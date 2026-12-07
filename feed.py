@@ -1387,7 +1387,7 @@ def fetch_due(cfg, state):
 
 
 def archive_2026_due(cfg, state):
-    every = float(cfg.get("archive_2026_every_hours", 3))
+    every = float(cfg.get("archive_2026_every_hours", 2))
     if every <= 0:
         return False
     last_arch = state.get("last_archive_2026")

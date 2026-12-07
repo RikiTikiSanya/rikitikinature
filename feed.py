@@ -25,10 +25,9 @@ import zlib
 # Основний ID для авторозсилки можна тримати в секреті TELEGRAM_CHAT_ID
 # або теж додати сюди. Усі вказані тут ID зможуть писати боту і тиснути кнопки.
 # ==========================================================================
-     EXTRA_CHAT_IDS = [
+EXTRA_CHAT_IDS = [
     "2084525738",
     "376215826",
-]
 ]
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -638,6 +637,18 @@ def keyboard(item, rating=0):
     return {"inline_keyboard": rows}
 
 
+def menu_keyboard():
+    return {
+        "inline_keyboard": [
+            [{"text": "📚 Прислати статтю з архіву", "callback_data": "arch:1"}]
+        ]
+    }
+
+
+def send_menu(tg, chat_id, text=None):
+    return tg.send(chat_id, text or HELP_TEXT, reply_markup=menu_keyboard())
+
+
 # --------------------------------------------------------------------------
 # Уподобання (оцінки 👍/👎)
 # --------------------------------------------------------------------------
@@ -1133,7 +1144,7 @@ HELP_TEXT = (
     "📖 Читати (EN / UA) — повний текст (включно з PDF, якщо відкритий) у Telegram та сторінці читання + терміни внизу\n"
     "💬 Обговорити — запитати, пояснити слово або перевірити розуміння (Reply на картку)\n\n"
     "Підказка зі словами: введіть @назва_бота слово у будь-якому чаті, щоб швидко дізнатися значення.\n"
-    "Команди: /fetch, /help"
+    "Команди: /fetch, /archive, /help"
 )
 
 
@@ -1216,7 +1227,7 @@ def handle_inline_query(tg, gem, state, iq):
     tg.call("answerInlineQuery", inline_query_id=qid, results=json.dumps(result, ensure_ascii=False), cache_time=30)
 
 
-def handle_updates(tg, gem, state, items, allowed_ids, wait=0):
+def handle_updates(tg, gem, state, items, allowed_ids, wait=0, cfg=None, saver=None):
     handled = 0
     for round_ in range(5):
         offset = state.get("tg_offset", 0)
@@ -1233,16 +1244,16 @@ def handle_updates(tg, gem, state, items, allowed_ids, wait=0):
                 if "inline_query" in u:
                     handle_inline_query(tg, gem, state, u["inline_query"])
                 elif "callback_query" in u:
-                    handle_callback(tg, gem, state, items, allowed_ids, u["callback_query"])
+                    handle_callback(tg, gem, state, items, allowed_ids, u["callback_query"], cfg=cfg, saver=saver)
                 elif "message" in u:
-                    handle_message(tg, gem, state, items, allowed_ids, u["message"])
+                    handle_message(tg, gem, state, items, allowed_ids, u["message"], cfg=cfg, saver=saver)
             except Exception as e:
                 log("[update] помилка обробки: %s: %s" % (type(e).__name__, e))
             handled += 1
     return handled
 
 
-def handle_message(tg, gem, state, items, allowed_ids, msg):
+def handle_message(tg, gem, state, items, allowed_ids, msg, cfg=None, saver=None):
     text = (msg.get("text") or "").strip()
     from_chat = str((msg.get("chat") or {}).get("id", ""))
     if not text or not from_chat:
@@ -1255,13 +1266,25 @@ def handle_message(tg, gem, state, items, allowed_ids, msg):
         return
     cmd = text.split()[0].split("@")[0].lower()
     if cmd in ("/start", "/help"):
-        tg.send(from_chat, HELP_TEXT)
+        send_menu(tg, from_chat, HELP_TEXT)
         return
     if cmd == "/fetch":
         state["force_fetch"] = True
         state["report_next"] = True
         state["_report_chat_id"] = from_chat
         tg.send(from_chat, "Шукаю нові публікації...")
+        return
+    if cmd in ("/archive", "/more2026"):
+        if not cfg:
+            tg.send(from_chat, "Не вдалося завантажити конфігурацію.", reply_markup=menu_keyboard())
+            return
+        tg.send(from_chat, "Шукаю статтю з архіву 2026...")
+        sent = pull_archive_2026_now(cfg, tg, gem, state, items, from_chat, count=1)
+        if saver:
+            prune(state, items)
+            saver.save()
+        if not sent:
+            tg.send(from_chat, "Нових підходящих статей в архіві 2026 зараз не знайдено.", reply_markup=menu_keyboard())
         return
     reply = msg.get("reply_to_message")
     item_id = state.get("msgmap", {}).get(str(reply["message_id"])) if reply else None
@@ -1284,7 +1307,7 @@ def handle_message(tg, gem, state, items, allowed_ids, msg):
     remember_message(state, sent, item_id)
 
 
-def handle_callback(tg, gem, state, items, allowed_ids, cb):
+def handle_callback(tg, gem, state, items, allowed_ids, cb, cfg=None, saver=None):
     msg = cb.get("message") or {}
     from_chat = str((msg.get("chat") or {}).get("id", ""))
     cid = cb.get("id")
@@ -1293,6 +1316,24 @@ def handle_callback(tg, gem, state, items, allowed_ids, cb):
         return
     data = cb.get("data", "")
     action, _, iid = data.partition(":")
+
+    if action == "arch":
+        tg.call("answerCallbackQuery", callback_query_id=cid, text="Шукаю статтю з архіву 2026...")
+        if not cfg:
+            tg.send(from_chat, "Не вдалося завантажити конфігурацію.")
+            return
+        try:
+            count = max(1, min(3, int(iid or "1")))
+        except ValueError:
+            count = 1
+        sent = pull_archive_2026_now(cfg, tg, gem, state, items, from_chat, count=count)
+        if saver:
+            prune(state, items)
+            saver.save()
+        if not sent:
+            tg.send(from_chat, "Нових підходящих статей в архіві 2026 зараз не знайдено.", reply_markup=menu_keyboard())
+        return
+
     item = items.get(iid)
     if not item:
         tg.call("answerCallbackQuery", callback_query_id=cid, text="Картку вже видалено з кешу.")
@@ -1474,6 +1515,51 @@ def run_archive_2026(cfg, tg, gem, state, items, chat_id, topics, wl, silent, be
     sent = send_cards(tg, gem, state, items, chat_id, cands[:15], quota, silent, emoji, labels, between=between)
     state["last_archive_2026"] = now_utc().isoformat()
     log("[archive-2026] надіслано карток: %d (кандидатів: %d)" % (sent, len(cands)))
+    return sent
+
+
+def pull_archive_2026_now(cfg, tg, gem, state, items, target_chat_id, count=1, between=None):
+    today = now_utc().date()
+    since = "2026-01-01"
+    until = today.isoformat()
+    topics = compile_topics(cfg)
+    wl = Whitelist(cfg)
+    arch_status = {}
+    raw = fetch_openalex(
+        cfg, topics, wl, since, until,
+        os.environ.get("OPENALEX_API_KEY", "").strip(),
+        arch_status, max_pages_override=2,
+    )
+    seen = state.setdefault("seen", {})
+    cands, ids = [], set()
+    for it in raw:
+        if not it.get("title") or not it.get("url") or not it.get("date"):
+            continue
+        if not it["date"].startswith("2026-"):
+            continue
+        it["id"] = make_id(it)
+        if it["id"] in seen or it["id"] in ids:
+            continue
+        topic_names, terms = match_topics(topics, it["title"] + " " + (it.get("abstract") or ""))
+        if not topic_names:
+            continue
+        it["topics"], it["terms"] = topic_names[:2], terms
+        it["_score"] = score_item(state, it)
+        if it["_score"] <= cfg.get("skip_score", -3):
+            seen[it["id"]] = today.isoformat()
+            continue
+        it["archive_2026"] = True
+        ids.add(it["id"])
+        cands.append(it)
+    cands.sort(key=lambda x: (x["_score"], x["date"]), reverse=True)
+    emoji = {t["name"]: t["emoji"] for t in topics}
+    labels = {t["name"]: t["label"] for t in topics}
+    sent = send_cards(
+        tg, gem, state, items, target_chat_id,
+        cands[:15], max(1, int(count)), kyiv_quiet(cfg),
+        emoji, labels, between=between,
+    )
+    log("[archive-on-demand] надіслано карток: %d (кандидатів: %d)" % (sent, len(cands)))
     return sent
 
 
@@ -1668,7 +1754,7 @@ def main():
     log("Старт. Працюю приблизно %.0f хв." % run_minutes)
 
     def between():
-        handle_updates(tg, gem, state, items, allowed_ids, wait=0)
+        handle_updates(tg, gem, state, items, allowed_ids, wait=0, cfg=cfg, saver=saver)
 
     try:
         while True:
@@ -1676,7 +1762,7 @@ def main():
             if left < 10 and not single:
                 break
             wait = 0 if single else int(max(0, min(25, left - 8)))
-            n = handle_updates(tg, gem, state, items, allowed_ids, wait=wait)
+            n = handle_updates(tg, gem, state, items, allowed_ids, wait=wait, cfg=cfg, saver=saver)
             if n is None:
                 time.sleep(4)
             if chat_id:

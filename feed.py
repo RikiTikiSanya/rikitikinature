@@ -23,9 +23,10 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(ROOT, "config.json")
 STATE_PATH = os.path.join(ROOT, "state.json")
 ITEMS_PATH = os.path.join(ROOT, "items.json")
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-BOT_UA = "nature-feed-bot/2.3 (personal science feed)"
 
+READER_VERSION = "v4"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+BOT_UA = "nature-feed-bot/4.0 (personal science feed)"
 AUTHOR = "Науковий дайджест"
 
 
@@ -59,7 +60,8 @@ class HttpError(Exception):
 def http(url, data=None, headers=None, timeout=45, retries=2, browser_ua=False):
     hdrs = {"User-Agent": UA if browser_ua else BOT_UA}
     if browser_ua:
-        hdrs.setdefault("Accept", "text/html,application/xhtml+xml,application/pdf,*/*;q=0.8")
+        hdrs.setdefault("Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,application/pdf,*/*;q=0.8")
+        hdrs.setdefault("Accept-Language", "en-US,en;q=0.9")
     hdrs.update(headers or {})
     last = None
     for attempt in range(retries + 1):
@@ -541,8 +543,7 @@ def enrich(gem, item):
         "Kind of item: %s\nTitle: %s\nSource: %s\nText: %s\n\n"
         "Return a JSON object with these keys (all values in Ukrainian, except \"evidence\"):\n"
         '"summary": 2-3 plain sentences: what this is about and the main finding (no hype).\n'
-        '"study_type": short label in Ukrainian, e.g. "польові спостереження", "лабораторний експеримент", '
-        '"геномний аналіз", "моделювання / симуляція", "огляд / метааналіз", "новина / прес-реліз".\n'
+        '"study_type": short label in Ukrainian.\n'
         '"evidence": one of "low", "moderate", "high" (English word).\n'
         '"evidence_reason": one concise sentence explaining the evidence rating.\n'
         '"glossary": list of up to 3 objects {"term": "складний термін", "note": "просте пояснення за 1 речення"} '
@@ -593,7 +594,7 @@ def render_card(item, topic_emoji, labels=None):
         parts.append("")
         parts.append("📌 <b>Складні терміни:</b>")
         for idx, g in enumerate(item["glossary"], 1):
-            parts.append("<sup>[%d]</sup> <b>%s</b> — %s" % (idx, esc(g["term"]), esc(g["note"])))
+            parts.append("[%d] <b>%s</b> — %s" % (idx, esc(g["term"]), esc(g["note"])))
     parts.append("")
     if kind == "news":
         parts.append("📰 Новина: першоджерело за посиланням у заголовку.")
@@ -603,7 +604,7 @@ def render_card(item, topic_emoji, labels=None):
     elif item.get("open") and item.get("oa_url"):
         parts.append("🔓 Відкритий доступ: <a href=\"%s\">текст</a>" % html.escape(item["oa_url"], quote=True))
     else:
-        parts.append("🔒 Може бути обмежений доступ: спочатку пробуємо відкритий текст / PDF.")
+        parts.append("📖 Повний текст / розбір та словник доступні нижче.")
     if item.get("doi"):
         parts.append("DOI: <code>%s</code>" % esc(item["doi"]))
     return "\n".join(parts)[:4000]
@@ -651,7 +652,7 @@ def apply_rating(state, item, value):
 
 
 # --------------------------------------------------------------------------
-# Повний текст (XML, HTML, PDF) і публікація на telegra.ph
+# Повний текст (XML, HTML, PDF) і публікація в Telegram / telegra.ph
 # --------------------------------------------------------------------------
 def _ltag(el):
     return el.tag.rsplit("}", 1)[-1] if isinstance(el.tag, str) else ""
@@ -719,7 +720,7 @@ def html_to_blocks(raw):
     for m in re.finditer(r"<(h[1-4]|p)[^>]*>(.*?)</\1>", txt, flags=re.S | re.I):
         tag, inner = m.group(1).lower(), m.group(2)
         cleaned = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", inner)).split())
-        if len(cleaned) > 25:
+        if len(cleaned) > 30:
             blocks.append(("h" if tag.startswith("h") else "p", cleaned))
     return blocks
 
@@ -738,7 +739,7 @@ def extract_pdf_text(raw):
     try:
         import pypdf  # type: ignore
         reader = pypdf.PdfReader(io.BytesIO(raw))
-        out = "\n\n".join((pg.extract_text() or "") for pg in reader.pages[:20]).strip()
+        out = "\n\n".join((pg.extract_text() or "") for pg in reader.pages[:25]).strip()
         if len(out) > 800:
             return out
     except Exception:
@@ -763,7 +764,7 @@ def extract_pdf_text(raw):
 
 def text_to_blocks(text):
     paras = [p.strip() for p in re.split(r"\n\s*\n|(?<=[.!?])\s{2,}", text) if len(p.strip()) > 35]
-    return [("p", p[:2500]) for p in paras[:90]]
+    return [("p", p[:2500]) for p in paras[:120]]
 
 
 def blocks_chars(blocks):
@@ -833,17 +834,39 @@ def fetch_fulltext(item):
         if raw.startswith(b"%PDF") or u.lower().endswith(".pdf") or "/pdf/" in u.lower():
             pdf_txt = extract_pdf_text(raw)
             blocks = text_to_blocks(pdf_txt)
-            if blocks_chars(blocks) > 1200:
+            if blocks_chars(blocks) > 1000:
                 return blocks, "PDF"
         else:
             blocks = html_to_blocks(raw)
-            if blocks_chars(blocks) > 1800:
+            if blocks_chars(blocks) > 1500:
                 return blocks, "HTML"
 
     return [], "unavailable"
 
 
-def translate_blocks(gem, blocks, limit_chars=26000):
+def build_expanded_blocks_from_abstract(gem, item):
+    base_txt = item.get("abstract") or item.get("summary") or item["title"]
+    blocks = [("h", "Анотація"), ("p", base_txt)]
+    if not gem.ready:
+        return blocks
+    prompt = (
+        "The full text/PDF of this article was blocked by the publisher's server, so only the title and abstract are available.\n"
+        "Using STRICTLY the facts from the title and abstract below (do NOT invent unstated numbers or results), "
+        "write a clear structured breakdown in Ukrainian with sections: "
+        "'Ключова ідея та контекст', 'Що саме перевіряли / як проводили', 'Основні висновки', 'Що не вказано в анотації'.\n"
+        'Return JSON array of objects: [{"heading": "...", "text": "..."}]\n\n'
+        "Title: %s\nJournal: %s (%s)\nAbstract: %s"
+    ) % (item["title"], item.get("journal", ""), item.get("date", ""), base_txt[:3500])
+    secs = gem.generate_json_list(prompt, system="You are a careful science editor. Never invent facts beyond the abstract.", max_tokens=2500)
+    if isinstance(secs, list):
+        for s in secs:
+            if isinstance(s, dict) and s.get("heading") and s.get("text"):
+                blocks.append(("h", str(s["heading"]).strip()))
+                blocks.append(("p", str(s["text"]).strip()))
+    return blocks
+
+
+def translate_blocks(gem, blocks, limit_chars=32000):
     trimmed = False
     kept, used = [], 0
     for kind, text in blocks:
@@ -891,8 +914,8 @@ def translate_blocks(gem, blocks, limit_chars=26000):
     return out, partial, trimmed
 
 
-def make_glossary_nodes(gem, item, blocks):
-    sample = " ".join(t for _, t in blocks[:12])[:2800] or (item.get("abstract") or "")[:2000]
+def make_glossary_list(gem, item, blocks):
+    sample = " ".join(t for _, t in blocks[:15])[:3200] or (item.get("abstract") or "")[:2000]
     if not sample.strip() or not gem.ready:
         return []
     prompt = (
@@ -903,17 +926,26 @@ def make_glossary_nodes(gem, item, blocks):
     notes = gem.generate_json_list(prompt, system="You explain complex science terms clearly in Ukrainian.", max_tokens=2048)
     if not notes:
         return []
-    nodes = [{"tag": "hr"}, {"tag": "h4", "children": ["Примітки та складні терміни"]}]
-    for i, n in enumerate(notes[:6], 1):
+    out = []
+    for n in notes[:6]:
         if isinstance(n, dict) and n.get("term") and n.get("explanation"):
-            nodes.append({
-                "tag": "p",
-                "children": [
-                    {"tag": "strong", "children": ["[%d] %s: " % (i, str(n["term"]).strip())]},
-                    str(n["explanation"]).strip(),
-                ],
-            })
-    return nodes if len(nodes) > 2 else []
+            out.append((str(n["term"]).strip(), str(n["explanation"]).strip()))
+    return out
+
+
+def make_glossary_nodes(notes_list):
+    if not notes_list:
+        return []
+    nodes = [{"tag": "hr"}, {"tag": "h4", "children": ["Примітки та складні терміни внизу"]}]
+    for i, (term, expl) in enumerate(notes_list, 1):
+        nodes.append({
+            "tag": "p",
+            "children": [
+                {"tag": "strong", "children": ["[%d] %s: " % (i, term)]},
+                expl,
+            ],
+        })
+    return nodes
 
 
 def node_bytes(node):
@@ -965,17 +997,17 @@ def link_node(text, url):
     return {"tag": "a", "attrs": {"href": url}, "children": [text]}
 
 
-def make_reader_page(gem, state, item, lang):
+def prepare_reader_content(gem, item, lang):
     blocks, source = fetch_fulltext(item)
     full = bool(blocks)
     note = ""
     if not full:
         if item.get("kind") == "news":
             note = "Це новина: повний текст за посиланням на оригінал."
+            blocks = [("h", "Опис"), ("p", item.get("abstract") or item.get("summary") or "Опис недоступний.")]
         else:
-            note = "Відкритий повний текст/PDF не вдалося отримати (може бути закритий доступ або сканований PDF) — показано анотацію."
-        abstract = item.get("abstract") or item.get("summary") or "Анотація недоступна."
-        blocks = [("h", "Abstract"), ("p", abstract)]
+            note = "Видавець обмежив пряме завантаження файлу/сторінки з сервера — підготовлено розбір за анотацією (оригінал відкривається за кнопкою «Оригінал»)."
+            blocks = build_expanded_blocks_from_abstract(gem, item)
 
     title = item["title"]
     partial = trimmed = False
@@ -989,43 +1021,107 @@ def make_reader_page(gem, state, item, lang):
         blocks = translated[1:]
         blocks = [("h", "Анотація") if (k == "h" and t.strip().lower() == "abstract") else (k, t) for k, t in blocks]
 
-    notes_nodes = make_glossary_nodes(gem, item, blocks)
+    notes_list = make_glossary_list(gem, item, blocks)
+    return {
+        "title": title,
+        "blocks": blocks,
+        "notes": notes_list,
+        "source": source,
+        "full": full,
+        "note": note,
+        "partial": partial,
+        "trimmed": trimmed,
+    }, ""
 
+
+def send_full_article_in_telegram(tg, state, item, content, lang):
+    header = "<b>%s</b>\n<i>%s · %s</i>" % (
+        esc(content["title"][:260]), esc(item.get("journal", "")), esc(item.get("date", "")))
+    if content["note"]:
+        header += "\n\n<b>%s</b>" % esc(content["note"])
+    elif content["full"]:
+        header += "\n\n<i>Джерело повного тексту: %s</i>" % esc(content["source"])
+
+    chunks, cur = [], header
+    for kind, text in content["blocks"]:
+        piece = ("\n\n<b>%s</b>" if kind == "h" else "\n\n%s") % esc(text[:2800])
+        if len(cur) + len(piece) > 3600:
+            chunks.append(cur)
+            cur = piece.lstrip("\n")
+        else:
+            cur += piece
+
+    if content["notes"]:
+        gloss_block = "\n\n📌 <b>Складні терміни внизу:</b>" + "".join(
+            "\n[%d] <b>%s</b> — %s" % (i, esc(t), esc(e)) for i, (t, e) in enumerate(content["notes"], 1)
+        )
+        if len(cur) + len(gloss_block) <= 3800:
+            cur += gloss_block
+        else:
+            chunks.append(cur)
+            cur = gloss_block.lstrip("\n")
+
+    if cur:
+        chunks.append(cur)
+
+    # Обмежуємо кількість повідомлень в одному чаті, щоб не заспамити чат
+    max_msgs = 8
+    extra = max(0, len(chunks) - max_msgs)
+    shown = chunks[:max_msgs]
+    for idx, ch in enumerate(shown, 1):
+        suffix = ""
+        if idx == len(shown):
+            if extra:
+                suffix += "\n\n<i>Ще %d фрагментів у повній сторінці читання або в оригіналі.</i>" % extra
+            suffix += "\n<i>Щоб дізнатися значення будь-якого слова, зробіть Reply або введіть @%s слово.</i>" % (
+                esc(state.get("bot_username") or "bot"))
+        sent = tg.send(state["_active_chat_id"], ch + suffix, parse_mode="HTML")
+        remember_message(state, sent, item["id"])
+        time.sleep(0.7)
+
+
+def make_reader_page(gem, state, item, lang):
+    content, err = prepare_reader_content(gem, item, lang)
+    if not content:
+        return None, "", err
+
+    notes_nodes = make_glossary_nodes(content["notes"])
     meta = " · ".join(x for x in [item.get("journal", ""), item.get("date", "")] if x)
     intro = [{"tag": "p", "children": [{"tag": "em", "children": [meta]}]}]
     if item.get("doi"):
         intro.append({"tag": "p", "children": ["DOI: ", {"tag": "code", "children": [item["doi"]]}]})
     if lang == "uk":
         msg = "Переклад зроблено ШІ; для цитування звіряйтеся з оригіналом."
-        if partial:
+        if content["partial"]:
             msg += " Частину фрагментів залишено мовою оригіналу."
-        if trimmed:
+        if content["trimmed"]:
             msg += " Текст скорочено через ліміт довжини."
         intro.append({"tag": "p", "children": [{"tag": "em", "children": [msg]}]})
-    if note:
-        intro.append({"tag": "p", "children": [{"tag": "strong", "children": [note]}]})
-    elif full:
-        intro.append({"tag": "p", "children": [{"tag": "em", "children": ["Джерело тексту: %s." % source]}]})
+    if content["note"]:
+        intro.append({"tag": "p", "children": [{"tag": "strong", "children": [content["note"]]}]})
+    elif content["full"]:
+        intro.append({"tag": "p", "children": [{"tag": "em", "children": ["Джерело повного тексту: %s." % content["source"]]}]})
     intro.append({"tag": "hr"})
 
     tail = [{"tag": "hr"}, {"tag": "p", "children": ["Оригінал: ", link_node(item["url"], item["url"])]}]
-    nodes = build_nodes(intro, blocks, notes_nodes, tail)
-    url = telegraph_create(state, title, nodes)
+    nodes = build_nodes(intro, content["blocks"], notes_nodes, tail)
+    url = telegraph_create(state, content["title"], nodes)
     if not url:
-        return None, "Не вдалося опублікувати сторінку для читання. Спробуйте пізніше."
-    return url, ""
+        return None, content, "Не вдалося опублікувати сторінку для читання. Спробуйте пізніше."
+    return url, content, ""
 
 
 # --------------------------------------------------------------------------
-# Обробка повідомлень і кнопок
+# Обробка повідомлень, кнопок та inline-пояснень слів
 # --------------------------------------------------------------------------
 HELP_TEXT = (
     "Стрічка наукових статей.\n\n"
     "Під карткою:\n"
     "👍 / 👎 — оцінка\n"
     "🇺🇦 Переклад — швидкий переклад картки/анотації\n"
-    "📖 Читати (EN / UA) — повний текст (XML/HTML/PDF, якщо відкритий) + примітки термінів внизу\n"
-    "💬 Обговорити — запитати або перевірити, чи правильно ви все зрозуміли (Reply на картку)\n\n"
+    "📖 Читати (EN / UA) — повний текст (включно з PDF, якщо відкритий) у Telegram та сторінці читання + терміни внизу\n"
+    "💬 Обговорити — запитати, пояснити слово або перевірити розуміння (Reply на картку)\n\n"
+    "Підказка зі словами: введіть @назва_бота слово у будь-якому чаті, щоб швидко дізнатися значення.\n"
     "Команди: /fetch, /help"
 )
 
@@ -1058,8 +1154,9 @@ def translate_item(gem, item):
 
 
 QA_SYSTEM = ("You are a sharp, friendly science tutor and discussion partner. "
-             "Answer in Ukrainian. If the user summarizes what they understood ('я зрозумів так...', 'чи правильно я зрозумів'), "
-             "explicitly check their understanding: confirm what is right, gently correct any misunderstanding, "
+             "Answer in Ukrainian. If the user asks what a word or term means, explain it clearly in simple language "
+             "and show how it fits this article. If the user summarizes what they understood, "
+             "check their understanding: confirm what is right, gently correct any misunderstanding, "
              "and separate what is in the abstract/text from broader background knowledge. Never invent facts.")
 
 
@@ -1073,13 +1170,48 @@ def answer_question(gem, item, question, previous):
     return gem.generate(ctx + "\nUser message: " + question, system=QA_SYSTEM, max_tokens=1500, temperature=0.3)
 
 
+def explain_word_inline(gem, query_text):
+    q = (query_text or "").strip()
+    if not q:
+        return "Введіть слово або термін після @бота", "Напишіть слово або науковий термін, щоб отримати просте пояснення українською."
+    if not gem.ready:
+        return "ШІ тимчасово недоступний", "Спробуйте за хвилину або зробіть Reply на картку в чаті."
+    prompt = (
+        "Explain the word or scientific term '%s' simply and clearly in Ukrainian (2-4 short sentences). "
+        "Include plain meaning, context of use, and an example if helpful."
+    ) % q[:120]
+    ans = gem.generate(prompt, system="You explain words and scientific terms clearly in Ukrainian.", max_tokens=500, temperature=0.2)
+    if not ans:
+        return "Не вдалося пояснити '%s'" % q[:40], "Спробуйте ще раз трохи пізніше."
+    return "Значення: %s" % q[:50], ans[:3500]
+
+
+def handle_inline_query(tg, gem, state, iq):
+    qid = iq.get("id")
+    query = (iq.get("query") or "").strip()
+    if not qid:
+        return
+    title, body = explain_word_inline(gem, query)
+    result = [{
+        "type": "article",
+        "id": hashlib.md5((query + str(time.time())).encode("utf-8")).hexdigest()[:16],
+        "title": title[:120],
+        "description": body[:160],
+        "input_message_content": {
+            "message_text": "<b>%s</b>\n\n%s" % (esc(query or "Термін"), esc(body)),
+            "parse_mode": "HTML",
+        },
+    }]
+    tg.call("answerInlineQuery", inline_query_id=qid, results=json.dumps(result, ensure_ascii=False), cache_time=30)
+
+
 def handle_updates(tg, gem, state, items, chat_id, wait=0):
     handled = 0
     for round_ in range(5):
         offset = state.get("tg_offset", 0)
         poll = wait if round_ == 0 else 0
         updates = tg.call("getUpdates", _http_timeout=poll + 20, offset=offset, timeout=poll, limit=100,
-                          allowed_updates=["message", "callback_query"])
+                          allowed_updates=["message", "callback_query", "inline_query"])
         if updates is None:
             return None if handled == 0 else handled
         if not updates:
@@ -1087,7 +1219,9 @@ def handle_updates(tg, gem, state, items, chat_id, wait=0):
         for u in updates:
             state["tg_offset"] = u["update_id"] + 1
             try:
-                if "callback_query" in u:
+                if "inline_query" in u:
+                    handle_inline_query(tg, gem, state, u["inline_query"])
+                elif "callback_query" in u:
                     handle_callback(tg, gem, state, items, chat_id, u["callback_query"])
                 elif "message" in u:
                     handle_message(tg, gem, state, items, chat_id, u["message"])
@@ -1120,7 +1254,11 @@ def handle_message(tg, gem, state, items, chat_id, msg):
     reply = msg.get("reply_to_message")
     item_id = state.get("msgmap", {}).get(str(reply["message_id"])) if reply else None
     if not item_id or item_id not in items:
-        tg.send(chat_id, "Натисніть 💬 під карткою або зробіть Reply на картку/повідомлення бота зі своїм запитанням чи переказом.")
+        if gem.ready and len(text) <= 80:
+            _, expl = explain_word_inline(gem, text)
+            tg.send(chat_id, expl, reply_to_message_id=msg["message_id"])
+            return
+        tg.send(chat_id, "Натисніть 💬 під карткою або зробіть Reply на картку зі своїм запитанням, словом чи переказом.")
         return
     if not gem.key:
         tg.send(chat_id, "Не задано GEMINI_API_KEY.")
@@ -1148,6 +1286,7 @@ def handle_callback(tg, gem, state, items, chat_id, cb):
         tg.call("answerCallbackQuery", callback_query_id=cid, text="Картку вже видалено з кешу.")
         return
     reply_to = msg.get("message_id")
+    state["_active_chat_id"] = chat_id
 
     if action in ("like", "dis"):
         val = apply_rating(state, item, 1 if action == "like" else -1)
@@ -1171,26 +1310,34 @@ def handle_callback(tg, gem, state, items, chat_id, cb):
 
     elif action in ("read", "readuk"):
         lang = "uk" if action == "readuk" else "en"
+        cache_key = "%s_%s" % (lang, READER_VERSION)
         pages = item.setdefault("pages", {})
-        cached = pages.get(lang)
+        cached = pages.get(cache_key)
         tg.call("answerCallbackQuery", callback_query_id=cid,
-                text="Відкриваю..." if cached else "Шукаю повний текст/PDF і готую сторінку...")
-        url, err = (cached, "") if cached else make_reader_page(gem, state, item, lang)
-        if not url:
+                text="Відкриваю..." if cached else "Готую повний текст та примітки...")
+        if cached:
+            url, content, err = cached, None, ""
+        else:
+            url, content, err = make_reader_page(gem, state, item, lang)
+        if not url and not content:
             tg.send(chat_id, err or "Не вдалося підготувати сторінку.", reply_to_message_id=reply_to)
             return
-        pages[lang] = url
-        label = "українською" if lang == "uk" else "оригіналом"
-        sent = tg.send(chat_id, '📖 <a href="%s">Читати в Telegram (%s)</a>' % (html.escape(url, quote=True), label),
-                       parse_mode="HTML", disable_web_page_preview=False, reply_to_message_id=reply_to,
-                       reply_markup={"inline_keyboard": [[{"text": "📖 Відкрити", "url": url}]]})
-        remember_message(state, sent, iid)
+        if url:
+            pages[cache_key] = url
+        if content:
+            send_full_article_in_telegram(tg, state, item, content, lang)
+        if url:
+            label = "українською" if lang == "uk" else "оригіналом"
+            sent = tg.send(chat_id, '📖 <a href="%s">Сторінка читання в Telegram (%s)</a>' % (html.escape(url, quote=True), label),
+                           parse_mode="HTML", disable_web_page_preview=False, reply_to_message_id=reply_to,
+                           reply_markup={"inline_keyboard": [[{"text": "📖 Відкрити сторінку", "url": url}]]})
+            remember_message(state, sent, iid)
 
     elif action == "chat":
         tg.call("answerCallbackQuery", callback_query_id=cid)
         sent = tg.send(
             chat_id,
-            "Зробіть Reply на це повідомлення: можна поставити запитання або написати «Я зрозумів так: ... — чи правильно я все зрозумів?», і я перевірю ваше розуміння.",
+            "Зробіть Reply на це повідомлення: можна написати незрозуміле слово/термін, поставити запитання або написати «Я зрозумів так: ... — чи правильно я зрозумів?», і я поясню та перевірю.",
             reply_to_message_id=reply_to,
         )
         remember_message(state, sent, iid)
@@ -1199,7 +1346,7 @@ def handle_callback(tg, gem, state, items, chat_id, cb):
 
 
 # --------------------------------------------------------------------------
-# Пошук і розсилка (свіжі + архів за 2026 рік раз на ~3 години)
+# Пошук і розсилка (свіжі + архів за 2026 рік)
 # --------------------------------------------------------------------------
 def kyiv_quiet(cfg):
     hours = cfg.get("quiet_hours_kyiv") or []
@@ -1236,7 +1383,7 @@ def fetch_due(cfg, state):
     if not last:
         return True
     hours = (now_utc() - dt.datetime.fromisoformat(last)).total_seconds() / 3600
-    return hours >= float(cfg.get("fetch_every_hours", 6))
+    return hours >= float(cfg.get("fetch_every_hours", 3))
 
 
 def archive_2026_due(cfg, state):
@@ -1279,7 +1426,6 @@ def send_cards(tg, gem, state, items, chat_id, cands, quota, silent, emoji, labe
 
 
 def run_archive_2026(cfg, tg, gem, state, items, chat_id, topics, wl, silent, between=None):
-    """Раз на ~3 години досилає цікавіші статті за 2026 рік, яких ще не було."""
     today = now_utc().date()
     since = "2026-01-01"
     until = (today - dt.timedelta(days=int(cfg.get("max_age_days", 10)) + 1)).isoformat()
@@ -1479,6 +1625,10 @@ def main():
     tg = Telegram(token)
     gem = Gemini(os.environ.get("GEMINI_API_KEY", "").strip(), state)
     saver = Saver(state, items)
+
+    me = tg.call("getMe")
+    if isinstance(me, dict) and me.get("username"):
+        state["bot_username"] = me["username"]
 
     try:
         run_minutes = float(os.environ.get("RUN_MINUTES", "1") or "1")

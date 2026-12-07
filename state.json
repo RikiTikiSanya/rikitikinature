@@ -39,9 +39,11 @@
   "47": "e9c410b6f3",
   "48": "c7d6b79e46",
   "50": "d0ed5d4912",
-  "52": "fd07df3c77"
+  "52": "fd07df3c77",
+  "53": "fd07df3c77",
+  "55": "fd07df3c77"
  },
- "tg_offset": 153478324,
+ "tg_offset": 153478326,
  "telegraph_token": "c4e14586b8d32304d3f6bc3d99f9c1c07ad3e344e97ed45e1c98d8201c77",
  "last_fetch": "2026-12-07T12:30:07.199764+00:00",
  "force_fetch": false,

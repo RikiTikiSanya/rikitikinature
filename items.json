@@ -277,5 +277,40 @@
   "pages": {
    "uk": "https://telegra.ph/Graña-Nicolaou-Lee-Bill-Griffiths-and-Tatiana-Ivleva-eds-2024-The-Bloomsbury-Handbook-of-Experimental-Approaches-to-Roman-Archae-12-07"
   }
+ },
+ "7760befad2": {
+  "title": "“They Run Dayly to Your Towns”: Mobility and Sanctuary in Florida",
+  "abstract": "This article explores how contemporary immigration activism might inform archaeological interpretation through retrospective ethnoarchaeological analogy. Drawing on the author’s long-term involvement in an immigrant rights organization in Florida, alongside archaeological and archival research at the site of Fort Mose, also in Florida, it considers how mobility and the creation of sanctuary are materially expressed in both contexts. The article offers context for contemporary immigration activism in Florida, introduces the site of Fort Mose, a Spanish fort manned by an all-Black militia, situates the project in relation to archaeologies of marronage and contemporary migration, considers points of material and historical connection between the two contexts, and discusses the methodological possibilities and limitations of the project. Placing present-day undocumented immigrants and their allies in conversation with Afrodiasporans in the eighteenth century suggests shared material and spatial strategies for navigating constrained autonomy which may be legible in the archaeological record.",
+  "journal": "Ethnoarchaeology",
+  "date": "2026-12-05",
+  "doi": "10.1080/19442890.2026.2765239",
+  "url": "https://doi.org/10.1080/19442890.2026.2765239",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/19442890.2026.2765239?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/19442890.2026.2765239?needAccess=true",
+  "id": "7760befad2",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "archaeologies"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття досліджує зв'язок між сучасним активізмом щодо імміграції у Флориді та археологічною інтерпретацією через ретроспективну етноархеологічну аналогію. Автор зіставляє досвід сучасних нелегальних іммігрантів із життям афроафриканців XVIII століття в іспанському форті Мозе для виявлення спільних матеріальних і просторових стратегій виживання.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на тривалій участі автора в організації з захисту прав іммігрантів, а також на археологічних та архівних дослідженнях.",
+  "glossary": [
+   {
+    "term": "Етноархеологічна аналогія",
+    "note": "Метод, який використовує спостереження за сучасними суспільствами для інтерпретації матеріальної культури минулого."
+   },
+   {
+    "term": "Археологія мароняжу",
+    "note": "Напрямок археології, що вивчає поселення та побут людей, які втекли від рабства."
+   }
+  ]
  }
 }

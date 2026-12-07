@@ -19,6 +19,17 @@ import urllib.request
 import xml.etree.ElementTree as ET
 import zlib
 
+# ==========================================================================
+# ВСТАВТЕ СЮДИ ВСІ ДОЗВОЛЕНІ TELEGRAM ID (У ЛАПКАХ ЧЕРЕЗ КОМУ)
+# Наприклад: EXTRA_CHAT_IDS = ["123456789", "987654321"]
+# Основний ID для авторозсилки можна тримати в секреті TELEGRAM_CHAT_ID
+# або теж додати сюди. Усі вказані тут ID зможуть писати боту і тиснути кнопки.
+# ==========================================================================
+EXTRA_CHAT_IDS = [
+    # "2084525738",  # інший ваш акаунт
+    # "376215826",  # ID друга
+]
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(ROOT, "config.json")
 STATE_PATH = os.path.join(ROOT, "state.json")
@@ -1034,7 +1045,7 @@ def prepare_reader_content(gem, item, lang):
     }, ""
 
 
-def send_full_article_in_telegram(tg, state, item, content, lang):
+def send_full_article_in_telegram(tg, state, target_chat_id, item, content, lang):
     header = "<b>%s</b>\n<i>%s · %s</i>" % (
         esc(content["title"][:260]), esc(item.get("journal", "")), esc(item.get("date", "")))
     if content["note"]:
@@ -1064,7 +1075,6 @@ def send_full_article_in_telegram(tg, state, item, content, lang):
     if cur:
         chunks.append(cur)
 
-    # Обмежуємо кількість повідомлень в одному чаті, щоб не заспамити чат
     max_msgs = 8
     extra = max(0, len(chunks) - max_msgs)
     shown = chunks[:max_msgs]
@@ -1075,7 +1085,7 @@ def send_full_article_in_telegram(tg, state, item, content, lang):
                 suffix += "\n\n<i>Ще %d фрагментів у повній сторінці читання або в оригіналі.</i>" % extra
             suffix += "\n<i>Щоб дізнатися значення будь-якого слова, зробіть Reply або введіть @%s слово.</i>" % (
                 esc(state.get("bot_username") or "bot"))
-        sent = tg.send(state["_active_chat_id"], ch + suffix, parse_mode="HTML")
+        sent = tg.send(target_chat_id, ch + suffix, parse_mode="HTML")
         remember_message(state, sent, item["id"])
         time.sleep(0.7)
 
@@ -1205,7 +1215,7 @@ def handle_inline_query(tg, gem, state, iq):
     tg.call("answerInlineQuery", inline_query_id=qid, results=json.dumps(result, ensure_ascii=False), cache_time=30)
 
 
-def handle_updates(tg, gem, state, items, chat_id, wait=0):
+def handle_updates(tg, gem, state, items, allowed_ids, wait=0):
     handled = 0
     for round_ in range(5):
         offset = state.get("tg_offset", 0)
@@ -1222,61 +1232,62 @@ def handle_updates(tg, gem, state, items, chat_id, wait=0):
                 if "inline_query" in u:
                     handle_inline_query(tg, gem, state, u["inline_query"])
                 elif "callback_query" in u:
-                    handle_callback(tg, gem, state, items, chat_id, u["callback_query"])
+                    handle_callback(tg, gem, state, items, allowed_ids, u["callback_query"])
                 elif "message" in u:
-                    handle_message(tg, gem, state, items, chat_id, u["message"])
+                    handle_message(tg, gem, state, items, allowed_ids, u["message"])
             except Exception as e:
                 log("[update] помилка обробки: %s: %s" % (type(e).__name__, e))
             handled += 1
     return handled
 
 
-def handle_message(tg, gem, state, items, chat_id, msg):
+def handle_message(tg, gem, state, items, allowed_ids, msg):
     text = (msg.get("text") or "").strip()
     from_chat = str((msg.get("chat") or {}).get("id", ""))
-    if not text:
+    if not text or not from_chat:
         return
-    if not chat_id:
+    if not allowed_ids:
         if text.startswith("/start"):
-            tg.send(from_chat, "Ваш chat ID: %s\n\nДодайте як секрет TELEGRAM_CHAT_ID на GitHub." % from_chat)
+            tg.send(from_chat, "Ваш chat ID: %s\n\nДодайте його у EXTRA_CHAT_IDS в feed.py або у секрет TELEGRAM_CHAT_ID на GitHub." % from_chat)
         return
-    if from_chat != chat_id:
+    if from_chat not in allowed_ids:
         return
     cmd = text.split()[0].split("@")[0].lower()
     if cmd in ("/start", "/help"):
-        tg.send(chat_id, HELP_TEXT)
+        tg.send(from_chat, HELP_TEXT)
         return
     if cmd == "/fetch":
         state["force_fetch"] = True
         state["report_next"] = True
-        tg.send(chat_id, "Шукаю нові публікації...")
+        state["_report_chat_id"] = from_chat
+        tg.send(from_chat, "Шукаю нові публікації...")
         return
     reply = msg.get("reply_to_message")
     item_id = state.get("msgmap", {}).get(str(reply["message_id"])) if reply else None
     if not item_id or item_id not in items:
         if gem.ready and len(text) <= 80:
             _, expl = explain_word_inline(gem, text)
-            tg.send(chat_id, expl, reply_to_message_id=msg["message_id"])
+            tg.send(from_chat, expl, reply_to_message_id=msg["message_id"])
             return
-        tg.send(chat_id, "Натисніть 💬 під карткою або зробіть Reply на картку зі своїм запитанням, словом чи переказом.")
+        tg.send(from_chat, "Натисніть 💬 під карткою або зробіть Reply на картку зі своїм запитанням, словом чи переказом.")
         return
     if not gem.key:
-        tg.send(chat_id, "Не задано GEMINI_API_KEY.")
+        tg.send(from_chat, "Не задано GEMINI_API_KEY.")
         return
     ans = answer_question(gem, items[item_id], text, reply.get("text", ""))
     if not ans:
-        tg.send(chat_id, "ШІ зараз недоступний (%s). Спробуйте пізніше." % (gem.last_error or "помилка"),
+        tg.send(from_chat, "ШІ зараз недоступний (%s). Спробуйте пізніше." % (gem.last_error or "помилка"),
                 reply_to_message_id=msg["message_id"])
         return
-    sent = tg.send(chat_id, ans, reply_to_message_id=msg["message_id"])
+    sent = tg.send(from_chat, ans, reply_to_message_id=msg["message_id"])
     remember_message(state, sent, item_id)
 
 
-def handle_callback(tg, gem, state, items, chat_id, cb):
+def handle_callback(tg, gem, state, items, allowed_ids, cb):
     msg = cb.get("message") or {}
     from_chat = str((msg.get("chat") or {}).get("id", ""))
     cid = cb.get("id")
-    if not chat_id or from_chat != chat_id:
+    if not allowed_ids or from_chat not in allowed_ids:
         tg.call("answerCallbackQuery", callback_query_id=cid)
         return
     data = cb.get("data", "")
@@ -1286,26 +1297,25 @@ def handle_callback(tg, gem, state, items, chat_id, cb):
         tg.call("answerCallbackQuery", callback_query_id=cid, text="Картку вже видалено з кешу.")
         return
     reply_to = msg.get("message_id")
-    state["_active_chat_id"] = chat_id
 
     if action in ("like", "dis"):
         val = apply_rating(state, item, 1 if action == "like" else -1)
         tg.call("answerCallbackQuery", callback_query_id=cid,
                 text={1: "Записав 👍", -1: "Записав 👎", 0: "Оцінку знято"}[val])
-        tg.call("editMessageReplyMarkup", chat_id=chat_id, message_id=msg["message_id"],
+        tg.call("editMessageReplyMarkup", chat_id=from_chat, message_id=msg["message_id"],
                 reply_markup=keyboard(item, val))
 
     elif action in ("uk", "ru"):
         tg.call("answerCallbackQuery", callback_query_id=cid, text="Перекладаю...")
         if not gem.key:
-            tg.send(chat_id, "Переклад недоступний: не задано GEMINI_API_KEY.")
+            tg.send(from_chat, "Переклад недоступний: не задано GEMINI_API_KEY.")
             return
         out = translate_item(gem, item)
         if not out:
-            tg.send(chat_id, "Не вдалося перекласти (%s). Спробуйте пізніше." % (gem.last_error or "помилка ШІ"),
+            tg.send(from_chat, "Не вдалося перекласти (%s). Спробуйте пізніше." % (gem.last_error or "помилка ШІ"),
                     reply_to_message_id=reply_to)
             return
-        sent = tg.send(chat_id, out, reply_to_message_id=reply_to)
+        sent = tg.send(from_chat, out, reply_to_message_id=reply_to)
         remember_message(state, sent, iid)
 
     elif action in ("read", "readuk"):
@@ -1320,15 +1330,15 @@ def handle_callback(tg, gem, state, items, chat_id, cb):
         else:
             url, content, err = make_reader_page(gem, state, item, lang)
         if not url and not content:
-            tg.send(chat_id, err or "Не вдалося підготувати сторінку.", reply_to_message_id=reply_to)
+            tg.send(from_chat, err or "Не вдалося підготувати сторінку.", reply_to_message_id=reply_to)
             return
         if url:
             pages[cache_key] = url
         if content:
-            send_full_article_in_telegram(tg, state, item, content, lang)
+            send_full_article_in_telegram(tg, state, from_chat, item, content, lang)
         if url:
             label = "українською" if lang == "uk" else "оригіналом"
-            sent = tg.send(chat_id, '📖 <a href="%s">Сторінка читання в Telegram (%s)</a>' % (html.escape(url, quote=True), label),
+            sent = tg.send(from_chat, '📖 <a href="%s">Сторінка читання в Telegram (%s)</a>' % (html.escape(url, quote=True), label),
                            parse_mode="HTML", disable_web_page_preview=False, reply_to_message_id=reply_to,
                            reply_markup={"inline_keyboard": [[{"text": "📖 Відкрити сторінку", "url": url}]]})
             remember_message(state, sent, iid)
@@ -1336,7 +1346,7 @@ def handle_callback(tg, gem, state, items, chat_id, cb):
     elif action == "chat":
         tg.call("answerCallbackQuery", callback_query_id=cid)
         sent = tg.send(
-            chat_id,
+            from_chat,
             "Зробіть Reply на це повідомлення: можна написати незрозуміле слово/термін, поставити запитання або написати «Я зрозумів так: ... — чи правильно я зрозумів?», і я поясню та перевірю.",
             reply_to_message_id=reply_to,
         )
@@ -1387,7 +1397,7 @@ def fetch_due(cfg, state):
 
 
 def archive_2026_due(cfg, state):
-    every = float(cfg.get("archive_2026_every_hours", 2))
+    every = float(cfg.get("archive_2026_every_hours", 3))
     if every <= 0:
         return False
     last_arch = state.get("last_archive_2026")
@@ -1531,6 +1541,7 @@ def run_fetch(cfg, tg, gem, state, items, chat_id, between=None):
 
     if state.pop("report_next", False) or not state.get("reported"):
         state["reported"] = True
+        rep_chat = state.pop("_report_chat_id", None) or chat_id
         lines = ["Звіт про перевірку джерел:"]
         for k, v in status.items():
             lines.append("• %s: %s" % (k, v))
@@ -1541,7 +1552,7 @@ def run_fetch(cfg, tg, gem, state, items, chat_id, between=None):
             lines.append("⚠️ Не задано GEMINI_API_KEY.")
         elif gem.last_error:
             lines.append("⚠️ ШІ: " + gem.last_error)
-        tg.send(chat_id, "\n".join(lines))
+        tg.send(rep_chat, "\n".join(lines))
 
 
 def prune(state, items):
@@ -1610,12 +1621,29 @@ class Saver:
         self.last_sync = time.time()
 
 
+def build_allowed_ids(main_chat_id):
+    allowed = set()
+    for raw in [main_chat_id] + list(EXTRA_CHAT_IDS):
+        for part in str(raw or "").replace(";", ",").split(","):
+            val = part.strip()
+            if val:
+                allowed.add(val)
+    return allowed
+
+
 def main():
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token:
         log("Не задано секрет TELEGRAM_BOT_TOKEN.")
         return 1
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    allowed_ids = build_allowed_ids(chat_id)
+    if not chat_id and EXTRA_CHAT_IDS:
+        for cand in EXTRA_CHAT_IDS:
+            if str(cand).strip():
+                chat_id = str(cand).strip()
+                break
+
     cfg = load_json(CONFIG_PATH, None)
     if not cfg:
         log("Не вдалося прочитати config.json.")
@@ -1639,7 +1667,7 @@ def main():
     log("Старт. Працюю приблизно %.0f хв." % run_minutes)
 
     def between():
-        handle_updates(tg, gem, state, items, chat_id, wait=0)
+        handle_updates(tg, gem, state, items, allowed_ids, wait=0)
 
     try:
         while True:
@@ -1647,7 +1675,7 @@ def main():
             if left < 10 and not single:
                 break
             wait = 0 if single else int(max(0, min(25, left - 8)))
-            n = handle_updates(tg, gem, state, items, chat_id, wait=wait)
+            n = handle_updates(tg, gem, state, items, allowed_ids, wait=wait)
             if n is None:
                 time.sleep(4)
             if chat_id:

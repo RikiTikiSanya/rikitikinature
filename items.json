@@ -312,5 +312,43 @@
     "note": "Напрямок археології, що вивчає поселення та побут людей, які втекли від рабства."
    }
   ]
+ },
+ "59e1acffb7": {
+  "title": "Making archaeological research happen (better) through community/university collaboration: the Uist crannog survey project",
+  "abstract": "This article describes the ‘Islands of Stone’ project, a highly effective collaboration between university-based researchers and a community archaeology group in the Outer Hebrides, Scotland. Community group members played a vital, standalone role in the fieldwork side of the project, helping to achieve key academic goals and co-creating new archaeological knowledge of international significance. Here, we describe how effective collaboration was achieved from the start. Ethnographic interview data and written testimonials from all parties are analysed to reflect on the success of the project and its outcomes.",
+  "journal": "Journal of Community Archaeology & Heritage",
+  "date": "2026-12-04",
+  "doi": "10.1080/20518196.2026.2763976",
+  "url": "https://doi.org/10.1080/20518196.2026.2763976",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/20518196.2026.2763976?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/20518196.2026.2763976?needAccess=true",
+  "id": "59e1acffb7",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті описано проєкт «Islands of Stone», який є співпрацею між університетськими дослідниками та групою громадської археології на Зовнішніх Гебридських островах у Шотландії. Учасники громадської групи відіграли важливу роль у польових дослідженнях, допомагаючи досягти академічних цілей та створювати нові археологічні знання завдяки ефективній співпраці з початку проєкту.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Стаття базується на аналізі даних етнографічних інтерв'ю та письмових відгуків учасників без детального опису ширших кількісних випробувань.",
+  "glossary": [
+   {
+    "term": "Краног",
+    "note": "Тип стародавньої штучної чи напівштучної острівної споруди, поширеної переважно в Шотландії та Ірландії."
+   },
+   {
+    "term": "Етнографічне інтерв'ю",
+    "note": "Метод якісного дослідження, спрямований на збір досвіду та думок учасників через розмову."
+   }
+  ],
+  "pages": {
+   "uk_v4": "https://telegra.ph/Zdіjsnennya-arheologіchnih-doslіdzhen-krashche-cherez-spіvpracyu-gromadi-ta-unіversitetu-proekt-oglyadu-krannogіv-na-Uistі-12-07"
+  }
  }
 }

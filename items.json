@@ -350,5 +350,231 @@
   "pages": {
    "uk_v4": "https://telegra.ph/Zdіjsnennya-arheologіchnih-doslіdzhen-krashche-cherez-spіvpracyu-gromadi-ta-unіversitetu-proekt-oglyadu-krannogіv-na-Uistі-12-07"
   }
+ },
+ "9313786758": {
+  "title": "On the history and current knowledge of the genus Protobothrops Hoge & Romano Hoge, 1983 in Nepal, with first reports on snake bite envenoming (Squamata: Viperidae)",
+  "abstract": "Protobothrops himalayanus is one of the least studied pitvipers of the Himalaya, with its distribution, morphology and natural history only partially documented. We present a review of the species based on 41 historical and recent records, including nine previously unpublished locality records from central and eastern Nepal. These new distributional data close the gap between the known Central Nepalese localities and those from Sikkim, India. We provide detailed morphological descriptions—including, for the first time, descriptions of skull morphology—of specimens from Nepal, as well as the first photographs of living specimens from the country’s central and eastern provinces. In addition, we document habitat characteristics and ecological observations, providing the first account of the species’ ecology in Nepal. We also report the first documented snakebite incidents involving P. himalayanus in Nepal. To resolve the taxonomic ambiguities that have existed to date, we present a comprehensive chresonymy that clarifies the classification of the Nepalese records, thereby removing P. jerdonii from the list of pitvipers found in Nepal. Furthermore, we compare P. himalayanus with its closest congeners and provide an identification key to the species of Protobothrops occurring in the Himalaya. Our study aims to expand the current state of knowledge regarding the distribution, morphology, taxonomy, and life history of this previously little-studied Himalayan pitviper, and provides a basis for future taxonomic, ecological, and conservation-related research.",
+  "journal": "Zootaxa",
+  "date": "2026-11-26",
+  "doi": "10.11646/zootaxa.5910.2.1",
+  "url": "https://doi.org/10.11646/zootaxa.5910.2.1",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "9313786758",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake",
+   "viperidae",
+   "snakebite"
+  ],
+  "archive_2026": true,
+  "summary": "Стаття присвячена огляду поширення, морфології, екології та таксономії маловивченої гадюки Protobothrops himalayanus в Непалі на основі 41 історичного та нового запису. Автори заповнюють прогалину в поширенні між центральним Непалом і Сіккімом, надають детальні морфологічні описи та перші відомості про випадки укусів змій цим видом у країні.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на значній сукупності з 41 історичного та нового запису з польовими даними.",
+  "glossary": [
+   {
+    "term": "Protobothrops himalayanus",
+    "note": "Вид ямкоголових змій, що мешкає в Гімалаях."
+   },
+   {
+    "term": "Chresonymy",
+    "note": "Перелік усіх історичних назв та згадок таксона в літературі для розв'язання таксономічних невизначеностей."
+   }
+  ]
+ },
+ "c505a24093": {
+  "title": "Materializing a TransQueer Catterick ‘Gallus’",
+  "abstract": "This paper analyses a famous Romano-British burial excavated in the town of Cataractonium (modern Catterick), North Yorkshire, a Roman military fort and urban town situated at a key crossroads towards the northern frontiers and south towards York. The burial is unique for being a probable skeletally-sexed male, with DNA evidence identifying the burial as genetically female buried with burial goods more commonly associated with female burials in the archaeological record. Utilizing queer and trans theory alongside materialist and decolonial feminist theory, this paper reimagines the Catterick Gallus by critiquing previous analyses of her transgender identity for struggling to take full advantage of the material evidence and advancing negative stereotypes. By developing a materialist-feminist analysis, the aim will be to situate the Catterick Gallus in her social-historical environment under Roman imperial rule, one attuned to how her identity emerged and was constructed under colonial rule.",
+  "journal": "Theoretical Roman Archaeology Journal",
+  "date": "2026-11-26",
+  "doi": "10.16995/traj.26595",
+  "url": "https://doi.org/10.16995/traj.26595",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.16995/traj.26595",
+  "pdf_url": "",
+  "id": "c505a24093",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "burial",
+   "excavated",
+   "burials",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті аналізується відоме романо-британське поховання у місті Катарактоній (сучасний Каттерік) із використанням квір-, транс-, матеріалістичної та деколоніальної феміністичної теорій. Головний висновок полягає в переосмисленні ідентичності похованої особи, генетично жінки з тілесними ознаками чоловіка, у її соціально-історичному середовищі під час римського імперського панування без опертя на негативні стереотипи.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження спирається на археологічні дані, ДНК-аналіз та поховальний інвентар конкретного поховання.",
+  "glossary": [
+   {
+    "term": "Катарактоній",
+    "note": "Римський військовий форт і міське поселення, відоме сьогодні як Каттерік у Північному Йоркширі."
+   },
+   {
+    "term": "Матеріалістично-феміністичний аналіз",
+    "note": "Підхід, що досліджує ідентичність у її соціально-історичному середовищі та зв'язку з матеріальними докатами."
+   }
+  ]
+ },
+ "110e551361": {
+  "title": "Phylogenomics reveals pervasive introgression in global hare species of the genus Lepus",
+  "abstract": "The genus Lepus exhibits a global distribution and remarkable ecological adaptability. However, its rapid radiation and extensive morphological convergence have obscured species boundaries, leaving its phylogeny and evolutionary history unresolved. Here, we generated whole-genome sequencing data for 132 newly sampled individuals representing eight hare species and integrated 93 published genomes, covering a total of 19 Lepus species. By conducting large-scale phylogenomic analyses, phylogenetic network modeling, and gene flow quantification, we revealed widespread topological conflicts and severe cytonuclear discordance, decisively rejecting a strictly bifurcating evolutionary model for this genus. We demonstrated that the mosaic genomes of extant hares were shaped by a complex reticulate evolutionary history, driven jointly by deep incomplete lineage sorting (ILS) and pervasive historical introgressive hybridization. Furthermore, biogeographical and demographic reconstructions indicate that the genus originated in the Nearctic during the Miocene (∼18.33 Ma) and subsequently underwent an explosive radiation in the Palearctic, followed by multiple back-dispersals and transcontinental migrations. Demographic trajectories reveal a synchronized population bottleneck during the Naynayxungla glaciation (0.78-0.50 Ma). Ultimately, our study resolves long-standing taxonomic controversies, demonstrates that reticulate evolution, rather than simple cladogenesis, has been the primary driving force of diversification in Lepus, and provides a foundational genomic resource for understanding adaptation in this ecologically resilient group.",
+  "journal": "Molecular Biology and Evolution",
+  "date": "2026-12-06",
+  "doi": "10.1093/molbev/msag293",
+  "url": "https://doi.org/10.1093/molbev/msag293",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag293/74497080/msag293.pdf",
+  "pdf_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag293/74497080/msag293.pdf",
+  "id": "110e551361",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomics",
+   "phylogeny",
+   "phylogenomic",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене філогеніці та еволюційній історії глобальних видів зайців роду Lepus на основі повногеномних даних. Автори з'ясували, що еволюція цього роду була сітчастою через неповне сортування ліній та гібридизацію, а не простою розгалуженою.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі великого масиву повногеномних даних для 225 зразків (132 нових та 93 опублікованих), що охоплюють 19 видів роду Lepus.",
+  "glossary": [
+   {
+    "term": "Інтрогресивна гібридизація",
+    "note": "Перенесення генетичного матеріалу між різними видами внаслідок схрещування та зворотного схрещування їхніх потомків."
+   },
+   {
+    "term": "Неповне сортування ліній",
+    "note": "Ситуація, коли генетичні варіанти зберігаються незмінними під час швидкого поділу видів, що призводить до розбіжностей між генеалогією генів та історією видів."
+   },
+   {
+    "term": "Цитонуклеарна дискордантність",
+    "note": "Невідповідність між еволюційними деревами, побудованими за ДНК цитоплазматичних органел та ядерною ДНК."
+   }
+  ]
+ },
+ "04ac5c6953": {
+  "title": "Lineage-specific CYP71D clusters of tandemly duplicated genes drive abietane-type diterpenoid diversification in Salvia",
+  "abstract": "Clusters of tandemly duplicated genes (CTDGs) facilitate metabolic innovation in plants, yet their specific mechanistic role in driving structural diversification remains poorly characterized. Here, we demonstrate that CTDGs within the cytochrome P450 CYP71D subfamily act as the key evolutionary drivers for the extensive structural elaboration of abietane-type diterpenoids in the genus Salvia . By generating a chromosome-scale genome assembly for Salvia apiana and conducting broad-scale phylogenomics, we find that the pronounced expansion of CYP71D clusters is strictly lineage-specific. Systematic biochemical characterization of 51 CYP71D paralogs reveals substantial functional divergence, enabling diverse regioselective scaffold modifications. Furthermore, ancestral sequence reconstruction suggests a dynamic, non-linear evolutionary trajectory. We show that episodic phases of relaxed functional constraint, characterized by apparent catalytic loss and buffered by genetic redundancy, enabled subsequent neofunctionalization. These findings suggest that specialized metabolic diversity arises not solely through linear accumulation, but via complex cycles of catalytic loss and innovation.",
+  "journal": "Nature Communications",
+  "date": "2026-12-05",
+  "doi": "10.1038/s41467-026-80284-3",
+  "url": "https://doi.org/10.1038/s41467-026-80284-3",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-80284-3_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-80284-3_reference.pdf",
+  "id": "04ac5c6953",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomics"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню ролі кластерів тандемно дубльованих генів у диверсифікації дитерпеноідів у роді Salvia. Автори з'ясували, що кластери генів підродини CYP71D зумовлюють структурну різноманітність абієтанових дитерпеноідів завдяки еволюційним циклам каталітичної втрати та інновації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на збірці геному хромосомного рівня для Salvia apiana, широкомасштабній філогеноміці та систематичній біохімічній характеристиці 51 паралога CYP71D.",
+  "glossary": [
+   {
+    "term": "CYP71D",
+    "note": "Підродина геному цитохрому P450, яка бере участь у метаболічних процесах рослин."
+   },
+   {
+    "term": "Абієтанові дитерпеноіди",
+    "note": "Різновид природних сполук (дитерпеноідів), поширених у рослин."
+   },
+   {
+    "term": "Неофункціоналізація",
+    "note": "Еволюційний процес, під час якого дубльований ген набуває нової функції."
+   }
+  ]
+ },
+ "17b97cc3ca": {
+  "title": "Междисциплинарные подходы в антропологии: конвергентность генетики и лингвистики в исследовании истории формирования народов",
+  "abstract": "Рассматривается развитие генетических и лингвистических исследований как одного из направлений реконструкции истории формирования народов. Принципиальное различие механизмов биологического исследования и культурной передачи языка является исходной проблемой (языковая и генетическая дифференциация могут проходить параллельно, однако в результате миграции, смешения популяций, ассимиляции, многоязычия и языкового сдвига регулярно происходит расхождение генетической и лингвистической истории). Кроме того, наблюдается эволюция подходов – от геногеографии, глобальных сопоставлений до современных методов популяционной генетики, полногеномного секвенирования, а также палеогеномики и количественной исторической лингвистики. Также обсуждаются возможности и ограничения, применяемые для анализа геномных данных, данных филогенетики, типологических баз и ареально-контактных реконструкций. Принцип независимости исходных и лингвистических моделей и переход от формального поиска корреляций к проверке конкурирующих причинных исторических сценариев получает особое внимание. Рассмотрены на материале Северной Евразии и Сибири исследования, проводимые российской школой популяционной генетики, представлены результаты междисциплинарного проекта, в ходе которого были сопоставлены полногеномные, палеогеномные, Y-хромосомные данные и независимо реконструированные языковые дивергенции, контакты и субстратные процессы. Проиллюстрированы случаи усиления исторической гипотезы при совпадении генетических и языковых реконструкций, а при систематических расхождениях можно констатировать самостоятельное свидетельство языкового сдвига, а также ассимиляции, миграций и сохранения более древнего генетического субстрата. Наиболее надежной реконструкцией истории народов обозначается методика конвергенции независимых генетически, лингвистических, археологических, этнологических свидетельств и учета географии, временных масштабов и неопределенности, выявленных у данных каждой дисциплины. Обозначаются методологические особенности касательно того, что не следует автоматически отождествлять генетические компоненты с этническими и/или языковыми общностями, при этом генетическая и лингвистическая датировка должна привлекаться к сопоставлению как интервал независимой реконструкции, но не в качестве заранее совпадающих хронологических оценок. This article examines the development of genetic and linguistic research as an approach to reconstructing the history of peoples. A fundamental problem is the difference between the mechanisms of biological inheritance and the cultural transmission of language. Although genetic and linguistic differentiation may proceed in parallel, migration, population admixture, assimilation, multilingualism, and language shift frequently cause genetic and linguistic histories to diverge. The article traces the development of approaches from genetic geography and global comparisons to contemporary population genetics, whole-genome sequencing, paleogenomics, and quantitative historical linguistics. It also discusses the possibilities and limitations of methods used to analyze genomic data, linguistic phylogenies, typological databases, and reconstructions of areal relationships and language contact. Particular attention is paid to the independence of the initial genetic and linguistic models and to the shift from identifying formal correlations to testing competing causal scenarios of historical change. Drawing on Northern Eurasian and Siberian evidence, the article reviews research by the Russian school of population genetics and presents results from an interdisciplinary project comparing whole-genome, paleogenomic, and Y-chromosome data with independently reconstructed linguistic divergences, contacts, and substrate processes. It illustrates how agreement between genetic and linguistic reconstructions strengthens historical hypotheses, while systematic discrepancies can provide independent evidence of language shift, assimilation, migration, and the persistence of an older genetic substrate. The most reliable reconstructions of the history of peoples are achieved by bringing together independent genetic, linguistic, archaeological, and ethnological evidence while accounting for geography, timescales, and the uncertainties associated with each discipline’s data. Methodologically, genetic components should not be automatically equated with ethnic or linguistic communities, and genetic and linguistic dates should be compared as intervals derived from independent reconstructions, rather than assumed in advance to coincide.",
+  "journal": "Tomsk Journal of Linguistics and Anthropology",
+  "date": "2026-11-26",
+  "doi": "10.23951/2307-6119-2026-4-123-136",
+  "url": "https://doi.org/10.23951/2307-6119-2026-4-123-136",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://ling.tspu.ru/files/ling/PDF/articles/stepanov_v.a._123_136_4_54_2026.pdf",
+  "pdf_url": "https://ling.tspu.ru/files/ling/PDF/articles/stepanov_v.a._123_136_4_54_2026.pdf",
+  "id": "17b97cc3ca",
+  "topics": [
+   "Эволюция",
+   "Археология"
+  ],
+  "terms": [
+   "phylogenies",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається розвиток генетичних і лінгвістичних досліджень для реконструкції історії формування народів. Головним висновком є те, що найбільш надійною методологією є конвергенція незалежних даних із урахуванням можливих розбіжностей через міграції, асиміляцію та мовні зрушення.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Стаття базується на огляді наукових підходів та результатах междисциплинарного проєкту, однак повних кількісних даних та детального первинного аналізу в тексті не наведено.",
+  "glossary": [
+   {
+    "term": "Палеогеномика",
+    "note": "Науковий метод, що дозволяє вивчати ДНК вимерлих організмів та давніх людей із викопних решток."
+   },
+   {
+    "term": "Повногеномне секвенирование",
+    "note": "Процес визначення повного нуклеотидного послідовнового складу ДНК організму."
+   },
+   {
+    "term": "Мовний зрушення",
+    "note": "Процес, під час якого група людей поступово перестає користуватися рідною мовою і переходить на іншу."
+   }
+  ]
+ },
+ "0384b4c2e9": {
+  "title": "BUSTED-PH: Isolating the genomic signatures of convergent phenotypes",
+  "abstract": "Convergent evolution offers a natural test for adaptive predictability, yet characterizing its molecular correlates remains difficult. Current methods often grapple with distinguishing adaptive convergence from background noise, either by demanding overly stringent identical substitutions or relying on low-resolution evolutionary rate shifts. Here we introduce BUSTED-PH (Branch-site Unrestricted Statistical Test for Episodic Diversification - Phenotype), a branch-site codon model that detects phenotype-associated episodic diversifying selection. Unlike standard approaches, BUSTED-PH explicitly contrasts selective regimes between phenotype-positive (foreground) and phenotype-negative (background) lineages, effectively winnowing out spurious associations driven by pervasive background adaptation. BUSTED-PH has already been applied in numerous independent studies, and here we evaluate it using canonical positive controls and simulations to empirically assess its performance and error rates. A genome-wide scan of 120 mammalian species using strict statistical criteria (FDR ≤ 0:05) identified 72 genes associated with echolocation; while recovering paradigmatic auditory drivers (e.g., Prestin, TMC1), we also uncover novel candidates in physiological support systems ranging from lipid homeostasis to neural development. A parallel analysis of mammalian gigantism identifies 91 genes linked to musculoskeletal reinforcement, organ size governance, and genomic integrity, characterizing the molecular adaptations required to support massive body size. As projects like Zoonomia and the Vertebrate Genomes Project expand comparative datasets, BUSTED-PH provides a robust framework for dissecting the genetic architecture of complex convergent traits.",
+  "journal": "Molecular Biology and Evolution",
+  "date": "2026-12-04",
+  "doi": "10.1093/molbev/msag303",
+  "url": "https://doi.org/10.1093/molbev/msag303",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag303/74492256/msag303.pdf",
+  "pdf_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag303/74492256/msag303.pdf",
+  "id": "0384b4c2e9",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "convergent evolution"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено новий метод BUSTED-PH, призначений для виявлення епізодичного диверсифікаційного відбору, пов'язаного з певними фенотипами. Автори оцінили цей метод за допомогою симуляцій та контрольних тестів, а також застосували його до геномів ссавців для пошуку генів, пов'язаних з ехолокацією та гігантизмом.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Метод оцінено за допомогою канонічних позитивних контролів та симуляцій, а також застосовано до масштабного набору даних із 120 видів ссавців.",
+  "glossary": [
+   {
+    "term": "Конвергентна еволюція",
+    "note": "Незалежне виникнення подібних ознак у різних біологічних видів."
+   },
+   {
+    "term": "Епізодичний диверсифікаційний відбір",
+    "note": "Форма природного добору, що діє на певні гени протягом обмежених проміжків еволюційного часу."
+   }
+  ]
  }
 }

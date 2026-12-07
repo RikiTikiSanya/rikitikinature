@@ -847,5 +847,118 @@
   "pages": {
    "uk_v4": "https://telegra.ph/Denisіvcі-serednogo-ta-pіznogo-plejstocenu-ta-neviznachenij-Homo-u-pіvdennomu-Kitai-12-07"
   }
+ },
+ "4a31afbc48": {
+  "title": "Field‐Based Estimation of Bone Collagen Trophic Discrimination Factors in Brown Bears",
+  "abstract": "Trophic discrimination factors (TDFs) are essential for interpreting isotope data, but tissue- and species-specific estimates are often unavailable for long-turnover tissues in large mammals because long-term controlled feeding experiments are logistically difficult. This limitation is especially acute for bone collagen, which is the tissue most frequently analyzed in archaeological studies and is also promising for ecological studies of extant animals, because bone collagen permits retrospective reconstruction of isotopic histories. However, interpretation of bone collagen isotope ratios is often difficult because bone collagen-specific TDFs remain poorly resolved. Here, we estimated bone collagen TDFs for δ 13C and δ 15N in free-ranging brown bears (Ursus arctos) from the Shiretoko Peninsula, Hokkaido, Japan, using field-derived consumer and food-resource isotope data. Isotope ratios of femoral bone collagen were combined with isotope data for eight major dietary categories identified from regional food-resource and stomach-content information. Source isotope uncertainty was propagated by repeatedly drawing category-level source means from Bayesian posterior distributions, constructing source isotope convex hulls, and estimating the two-dimensional translation that best aligned source and consumer isotope spaces. Simulations evaluated recovery of known TDFs under varying diet compositions and isotope-space geometries. Estimated TDFs were 5.2‰ for δ 13C and 3.6‰ for δ 15N, with empirical 95% quantile intervals of 4.3‰-5.7‰ and 2.3‰-4.3‰, respectively. Recovery accuracy depended strongly on the geometry of consumer isotope ratios relative to the source mixing space, but simulated datasets most similar to the observed geometry showed lower median Euclidean error than the full simulation set. To our knowledge, this study provides the first estimates of TDFs for brown bear bone collagen. Although these estimates are derived from field data rather than conventional controlled feeding experiments, our approach provides a new framework for estimating TDFs in tissues such as bone collagen, for which experimental determination is difficult.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-11-26",
+  "doi": "10.1002/ece3.74796",
+  "url": "https://doi.org/10.1002/ece3.74796",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74796",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74796",
+  "id": "4a31afbc48",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У дослідженні оцінено коефіцієнти трофічної дискримінації для колагену кісток бурих ведмедів на основі польових даних із півострова Сіретоко в Японії. Автори встановили значення трофічної дискримінації, які становлять 5,2‰ для δ13C та 3,6‰ для δ15N.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Оцінки отримано на основі польових даних та моделювання, а не за допомогою контрольованих експериментів з годуванням.",
+  "glossary": [
+   {
+    "term": "Коефіцієнти трофічної дискримінації (TDFs)",
+    "note": "Різниця у співвідношенні стабільних ізотопів між раціоном харчування та тканинами тварини."
+   },
+   {
+    "term": "Колаген кісток",
+    "note": "Основний білок кісткової тканини, який часто використовується для аналізу ізотопів та реконструкції раціону."
+   }
+  ]
+ },
+ "a8d5bd8f75": {
+  "title": "Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings",
+  "abstract": "Spinal cord injury results in profound motor impairment, which affects approximately 20 million people worldwide. Regaining hand use is one of their highest priorities. Interestingly, even severely affected individuals can still use spared connections to generate detectable activity (measured with electromyography) in their paralysed muscles when attempting to perform a movement. Here we asked whether participants with no hand function due to a cervical spinal cord injury could still control the activity of motor units from paralysed muscles, which we detected using high-density surface electromyographic recordings. Participants could readily control their motor units to accurately perform three different one-dimensional tracking tasks that imposed different control requirements, with performance plateauing after a few days of practice. Moreover, this accurate control readily transferred to a two-dimensional cursor navigation task, allowing participants to play a series of one-dimensional ('Pong') and two-dimensional ('Snake') games and to navigate a virtual wheelchair using three independent control signals. This robust performance was achieved despite the presence of spasticity, and even in one participant who had a motor complete injury. These findings demonstrate the promise of non-invasive motor unit recordings for restoring hand function and suggest potential avenues for rehabilitation after paralysis.",
+  "journal": "Nature Human Behaviour",
+  "date": "2026-11-25",
+  "doi": "10.1038/s41562-026-02626-x",
+  "url": "https://doi.org/10.1038/s41562-026-02626-x",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41562-026-02626-x.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41562-026-02626-x.pdf",
+  "id": "a8d5bd8f75",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає, чи можуть пацієнти з паралічем рук після травми спинного мозку контролювати активність рухових одиниць у паралізованих м'язах за допомогою неінвазивних записів. Результати показали, що учасники здатні точно керувати цими руховими одиницями для виконання різних завдань на відстеження, навігацію курсором та ігри.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "У тексті не вказано кількість учасників та наведено лише загальні результати без детальних клінічних випробувань.",
+  "glossary": [
+   {
+    "term": "електроміографія",
+    "note": "Метод дослідження електричної активності скелетних м'язів."
+   },
+   {
+    "term": "рухові одиниці",
+    "note": "Сукупність м'язових волокон, які іннервуються одним руховим нейроном."
+   },
+   {
+    "term": "спастичність",
+    "note": "М'язовий розлад, що характеризується підвищеним тонусом і скутістю."
+   }
+  ]
+ },
+ "17cd5bce60": {
+  "title": "Quantifying extinction potential from invasive alien species",
+  "abstract": "Existing ecological impact assessments of invasive alien species (IAS), including categorical schemes, are highly useful for classification and communication but are not always straightforward to aggregate across species, places, and impact magnitudes, which can hamper the objective comparison of IAS cumulative impacts. We propose the Extinction Potential Metric (EPM), a suite of quantitative metrics designed to assess the cumulative conservation-relevant impact of IAS on multiple native species, weighting IAS contributions by the extinction risk of the species they threaten. Although not a predictive measure, the EPM score of an IAS can be interpreted as an extinction-equivalent burden associated with documented IAS threat records over a 50 year-horizon under a business-as-usual scenario. We derive three EPM indices, each capturing a different dimension of IAS impacts: EPM-A (absolute EPM), EPM-R (relative EPM, which accounts for other anthropogenic pressures), and EPM-D (EPM for Distinct species, adjusted for phylogenetic distinctiveness of impacted native species). We applied EPM to evaluate the impact of IAS on 1803 amphibians, 830 birds, 684 reptiles, and 357 mammals evaluated by the IUCN Red List. The highest-scoring IAS had EPM-A values equivalent to approximately 90–346 extinction-equivalents, depending on how missing impact-magnitude data were treated. Importantly, several of the most impactful IAS disproportionately affect evolutionarily distinct native mammal species. The EPM framework offers a standardised approach for assessing cumulative ecological impacts of IAS and is conceptually versatile enough to be applied to other anthropogenic pressures recorded by the Red List, and at different spatial, temporal, and taxonomic scales, when data is available. EPM could also guide the development of standardised indicators for assessing the impacts of other anthropogenic stressors. By making these computations explicit, transparent and updatable, it will allow to answer a range of quantitative ecological questions to provide important insights for conservation decisions, and to track trends in IAS impacts over time.",
+  "journal": "PLOS Ecosystems",
+  "date": "2026-11-25",
+  "doi": "10.1371/journal.pesy.0000048",
+  "url": "https://doi.org/10.1371/journal.pesy.0000048",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.plos.org/ecosystems/article/file?id=10.1371/journal.pesy.0000048&type=printable",
+  "pdf_url": "https://journals.plos.org/ecosystems/article/file?id=10.1371/journal.pesy.0000048&type=printable",
+  "id": "17cd5bce60",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "amphibians",
+   "reptiles"
+  ],
+  "archive_2026": true,
+  "summary": "У статті пропонується нова система кількісних показників — Метрика потенціалу вимирання (EPM) — для оцінки сукупного впливу інвазійних чужорідних видів на нативні види з урахуванням ризику їхнього зникнення. Автори застосували EPM до земноводних, птахів, рептилій та ссавців із Червоного списку МСОП і виявили, що показники найвпливовіших чужорідних видів еквівалентні сотням потенційних вимирань.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на чітко описану математичну методологію та дані Червоного списку МСОП для тисяч видів тварин.",
+  "glossary": [
+   {
+    "term": "Інвазійні чужорідні види (IAS)",
+    "note": "Види тварин або рослин поза межами їхнього природного ареалу, які негативно впливають на місцеві екосистеми."
+   },
+   {
+    "term": "Метрика потенціалу вимирання (EPM)",
+    "note": "Сукупність кількісних показників для оцінки накопиченого впливу інвазійних видів на основі ризику вимирання нативних видів."
+   },
+   {
+    "term": "Філогенетична відмінність",
+    "note": "Міра еволюційної унікальності виду залежно від його спорідненості з іншими живими організмами."
+   }
+  ]
  }
 }

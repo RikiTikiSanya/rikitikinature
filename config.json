@@ -15,14 +15,14 @@
       "emoji": "🧬",
       "label": "Еволюція",
       "keywords": ["natural selection", "adaptive evolution", "adaptive radiation", "speciation", "molecular evolution", "evolutionary biology", "evolutionary genetic*", "phylogen*", "macroevolution*", "microevolution*", "convergent evolution", "fossil record"],
-      "openalex": "\"natural selection\" OR \"adaptive radiation\" OR speciation OR \"molecular evolution\" OR \"evolutionary biology\" OR \"evolutionary genetics\" OR phylogenomic* OR \"convergent evolution\"",
+      "openalex": "\"natural selection\" OR \"adaptive radiation\" OR speciation OR \"molecular evolution\" OR \"evolutionary biology\" OR \"evolutionary genetics\" OR phylogenomic OR \"convergent evolution\"",
       "biorxiv_categories": ["evolutionary biology", "paleontology", "genomics", "genetics"]
     },
     "Антропогенез": {
       "emoji": "🦴",
       "label": "Антропогенез",
       "keywords": ["hominin*", "hominid*", "neanderthal*", "denisovan*", "homo sapiens", "homo erectus", "homo habilis", "homo naledi", "australopithecus", "paranthropus", "human evolution", "paleoanthropolog*", "palaeoanthropolog*", "early human*", "ancient human*", "archaic human*"],
-      "openalex": "hominin OR hominins OR Neanderthal* OR Denisovan* OR \"Homo sapiens\" OR \"Homo erectus\" OR Australopithecus OR Paranthropus OR \"human evolution\" OR paleoanthropology OR palaeoanthropology",
+      "openalex": "hominin OR hominins OR Neanderthal OR Denisovan OR \"Homo sapiens\" OR \"Homo erectus\" OR Australopithecus OR Paranthropus OR \"human evolution\" OR paleoanthropology OR palaeoanthropology",
       "biorxiv_categories": ["evolutionary biology", "paleontology", "genetics", "genomics"]
     },
     "Герпетология": {
@@ -36,7 +36,7 @@
       "emoji": "🐜",
       "label": "Мурахи",
       "keywords": ["ant", "ants", "ant colony", "ant colonies", "formicidae", "myrmec*", "social insect*", "eusocial*", "army ant*", "leafcutter*", "fire ant*", "weaver ant*"],
-      "openalex": "ants OR \"ant colony\" OR \"ant colonies\" OR Formicidae OR myrmecology OR \"social insects\" OR eusocial*",
+      "openalex": "ants OR \"ant colony\" OR \"ant colonies\" OR Formicidae OR myrmecology OR \"social insects\" OR eusocial",
       "biorxiv_categories": ["zoology", "ecology", "evolutionary biology", "animal behavior and cognition", "neuroscience", "genomics"]
     },
     "Поведенческая биология": {
@@ -50,7 +50,7 @@
       "emoji": "🪐",
       "label": "Біоастрономія",
       "keywords": ["astrobiolog*", "biosignature*", "technosignature*", "origin of life", "abiogenesis", "habitable zone", "exoplanet habitab*", "habitability", "extraterrestrial life", "life detection", "search for life", "extremophile*", "panspermia", "prebiotic*", "seti", "ocean world*", "enceladus", "europa"],
-      "openalex": "astrobiology OR biosignature* OR technosignature* OR \"origin of life\" OR abiogenesis OR \"extraterrestrial life\" OR \"life detection\" OR panspermia OR \"prebiotic chemistry\" OR \"habitable exoplanet\" OR \"exoplanet habitability\"",
+      "openalex": "astrobiology OR biosignature OR technosignature OR \"origin of life\" OR abiogenesis OR \"extraterrestrial life\" OR \"life detection\" OR panspermia OR \"prebiotic chemistry\" OR \"habitable exoplanet\" OR \"exoplanet habitability\"",
       "biorxiv_categories": ["evolutionary biology", "biochemistry", "microbiology", "biophysics"],
       "arxiv": "all:astrobiology OR all:biosignature OR all:biosignatures OR all:technosignature OR all:\"origin of life\" OR all:\"habitable zone\""
     },

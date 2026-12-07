@@ -1,0 +1,96 @@
+{
+  "_comment": "Настройки ленты. Можно править прямо на GitHub (значок карандаша). Ключевые слова: звёздочка * в конце означает любое окончание (snake* = snake, snakes).",
+
+  "max_age_days": 10,
+  "news_max_age_days": 4,
+  "fetch_every_hours": 6,
+  "max_cards_per_run": 10,
+  "max_cards_per_day": 20,
+  "skip_score": -3,
+  "openalex_max_pages": 4,
+  "quiet_hours_kyiv": [23, 7],
+
+  "topics": {
+    "Эволюция": {
+      "emoji": "🧬",
+      "keywords": ["natural selection", "adaptive evolution", "adaptive radiation", "speciation", "molecular evolution", "evolutionary biology", "evolutionary genetic*", "phylogen*", "macroevolution*", "microevolution*", "convergent evolution", "fossil record"],
+      "openalex": "\"natural selection\" OR \"adaptive radiation\" OR speciation OR \"molecular evolution\" OR \"evolutionary biology\" OR \"evolutionary genetics\" OR phylogenomic* OR \"convergent evolution\"",
+      "biorxiv_categories": ["evolutionary biology", "paleontology", "genomics", "genetics"]
+    },
+    "Антропогенез": {
+      "emoji": "🦴",
+      "keywords": ["hominin*", "hominid*", "neanderthal*", "denisovan*", "homo sapiens", "homo erectus", "homo habilis", "homo naledi", "australopithecus", "paranthropus", "human evolution", "paleoanthropolog*", "palaeoanthropolog*", "early human*", "ancient human*", "archaic human*"],
+      "openalex": "hominin OR hominins OR Neanderthal* OR Denisovan* OR \"Homo sapiens\" OR \"Homo erectus\" OR Australopithecus OR Paranthropus OR \"human evolution\" OR paleoanthropology OR palaeoanthropology",
+      "biorxiv_categories": ["evolutionary biology", "paleontology", "genetics", "genomics"]
+    },
+    "Герпетология": {
+      "emoji": "🐍",
+      "keywords": ["snake*", "lizard*", "reptile*", "amphibian*", "frog*", "toad*", "salamander*", "newt*", "gecko*", "turtle*", "tortoise*", "crocodil*", "alligator*", "herpetolog*", "caecilian*", "squamate*", "viper*", "cobra*", "pythons", "chameleon*", "iguana*"],
+      "openalex": "snake OR snakes OR lizard OR lizards OR reptile OR reptiles OR amphibian OR amphibians OR frog OR frogs OR salamander OR salamanders OR gecko OR turtle OR tortoise OR crocodilian OR herpetology OR squamate",
+      "biorxiv_categories": ["zoology", "ecology", "evolutionary biology", "animal behavior and cognition", "paleontology"]
+    },
+    "Муравьи": {
+      "emoji": "🐜",
+      "keywords": ["ant", "ants", "ant colony", "ant colonies", "formicidae", "myrmec*", "social insect*", "eusocial*", "army ant*", "leafcutter*", "fire ant*", "weaver ant*"],
+      "openalex": "ants OR \"ant colony\" OR \"ant colonies\" OR Formicidae OR myrmecology OR \"social insects\" OR eusocial*",
+      "biorxiv_categories": ["zoology", "ecology", "evolutionary biology", "animal behavior and cognition", "neuroscience", "genomics"]
+    },
+    "Поведенческая биология": {
+      "emoji": "🦉",
+      "keywords": ["animal behavio*", "behavioral ecology", "behavioural ecology", "ethology", "animal cognition", "collective behavio*", "social behavio* in", "animal personalit*", "foraging", "mate choice", "animal communication", "animal social", "sociobiology", "animal learning", "animal intelligence"],
+      "openalex": "\"animal behavior\" OR \"animal behaviour\" OR \"behavioral ecology\" OR \"behavioural ecology\" OR ethology OR \"animal cognition\" OR \"collective behavior\" OR \"collective behaviour\" OR \"animal communication\" OR \"animal personality\"",
+      "biorxiv_categories": ["animal behavior and cognition", "ecology", "evolutionary biology", "zoology"]
+    },
+    "Биоастрономия": {
+      "emoji": "🪐",
+      "keywords": ["astrobiolog*", "biosignature*", "technosignature*", "origin of life", "abiogenesis", "habitable zone", "exoplanet habitab*", "habitability", "extraterrestrial life", "life detection", "search for life", "extremophile*", "panspermia", "prebiotic*", "seti", "ocean world*", "enceladus", "europa"],
+      "openalex": "astrobiology OR biosignature* OR technosignature* OR \"origin of life\" OR abiogenesis OR \"extraterrestrial life\" OR \"life detection\" OR panspermia OR \"prebiotic chemistry\" OR \"habitable exoplanet\" OR \"exoplanet habitability\"",
+      "biorxiv_categories": ["evolutionary biology", "biochemistry", "microbiology", "biophysics"],
+      "arxiv": "all:astrobiology OR all:biosignature OR all:biosignatures OR all:technosignature OR all:\"origin of life\" OR all:\"habitable zone\""
+    },
+    "Археология": {
+      "emoji": "🏺",
+      "keywords": ["archaeolog*", "archeolog*", "neolithic", "paleolithic", "palaeolithic", "mesolithic", "bronze age", "iron age", "ancient dna", "excavat*", "burial*", "prehistoric*", "stone tool*", "radiocarbon", "pleistocene hunter*", "ancient genom*", "medieval skelet*"],
+      "openalex": "archaeology OR archaeological OR archeology OR Neolithic OR Paleolithic OR Palaeolithic OR Mesolithic OR \"Bronze Age\" OR \"Iron Age\" OR \"ancient DNA\" OR \"stone tools\"",
+      "biorxiv_categories": ["genetics", "genomics", "evolutionary biology", "paleontology", "microbiology"]
+    }
+  },
+
+  "journals_exact": [
+    "Nature", "Science", "Cell", "Current Biology", "PNAS",
+    "Proceedings of the National Academy of Sciences", "Science Advances", "eLife",
+    "Scientific Reports", "Communications Biology", "Nature Communications",
+    "Evolution", "The American Naturalist", "American Naturalist",
+    "Trends in Ecology & Evolution", "Trends in Genetics", "Ecology Letters",
+    "Molecular Biology and Evolution", "Molecular Ecology", "Systematic Biology",
+    "Journal of Evolutionary Biology", "Evolutionary Anthropology", "Journal of Human Evolution",
+    "American Journal of Biological Anthropology", "American Journal of Physical Anthropology",
+    "Current Anthropology", "Animal Behaviour", "Behavioral Ecology", "Behavioral Ecology and Sociobiology",
+    "Journal of Animal Ecology", "Ethology", "Animal Cognition", "Insectes Sociaux", "Myrmecological News",
+    "Herpetologica", "Copeia", "Journal of Herpetology", "Zootaxa", "Zoologica Scripta",
+    "Zoological Journal of the Linnean Society", "Astrobiology", "International Journal of Astrobiology",
+    "Journal of Archaeological Science", "Journal of Archaeological Science: Reports",
+    "Antiquity", "American Antiquity", "Archaeological and Anthropological Sciences",
+    "Quaternary Science Reviews", "Journal of Archaeological Method and Theory",
+    "Royal Society Open Science", "Biology Letters", "PeerJ", "Frontiers in Ecology and Evolution",
+    "Frontiers in Zoology", "BMC Ecology and Evolution", "BMC Biology", "Evolution Letters",
+    "Evolutionary Applications", "Journal of Zoology", "Biological Reviews", "Proceedings of the Royal Society B: Biological Sciences",
+    "Philosophical Transactions of the Royal Society B: Biological Sciences", "Palaeontology", "Journal of Vertebrate Paleontology",
+    "Journal of Anatomy", "Journal of Morphology", "Journal of Experimental Biology", "Journal of Experimental Zoology Part A"
+  ],
+  "journals_prefix": ["nature ", "plos ", "science ", "cell ", "current opinion in ", "trends in ", "annual review of "],
+  "journals_contains": ["herpetolog", "myrmecolog", "ethology", "ecology and evolution", "paleontolog", "palaeontolog", "archaeolog", "anthropolog"],
+
+  "feeds": [
+    {"name": "ScienceDaily · Evolution", "url": "https://www.sciencedaily.com/rss/plants_animals/evolution.xml"},
+    {"name": "ScienceDaily · Human evolution", "url": "https://www.sciencedaily.com/rss/fossils_ruins/human_evolution.xml"},
+    {"name": "ScienceDaily · Ancient DNA", "url": "https://www.sciencedaily.com/rss/fossils_ruins/ancient_dna.xml"},
+    {"name": "ScienceDaily · Fossils & Ruins", "url": "https://www.sciencedaily.com/rss/fossils_ruins.xml"},
+    {"name": "ScienceDaily · Plants & Animals", "url": "https://www.sciencedaily.com/rss/plants_animals.xml"},
+    {"name": "ScienceDaily · Animals", "url": "https://www.sciencedaily.com/rss/plants_animals/animals.xml"},
+    {"name": "Phys.org · Evolution", "url": "https://phys.org/rss-feed/biology-news/evolution/"},
+    {"name": "Phys.org · Biology", "url": "https://phys.org/rss-feed/biology-news/"},
+    {"name": "Phys.org · Archaeology & Fossils", "url": "https://phys.org/rss-feed/science-news/archaeology-fossils/"},
+    {"name": "Phys.org · Astrobiology", "url": "https://phys.org/rss-feed/space-news/astrobiology/"}
+  ]
+}

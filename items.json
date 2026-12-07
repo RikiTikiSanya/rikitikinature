@@ -246,6 +246,36 @@
   "tr": {
    "uk": "Використання соціальної інформації та зворотний зв'язок у динамічній грі з розлучення\n\nАнотація: Вважається, що соціальні сигнали є цінними для керування соціальними стосунками, проте вплив життєвого циклу та соціального зворотного зв'язку на використання інформації, а також наслідки для поведінки тварин вивчено недостатньо. Ми моделюємо динамічну гру, в якій кожен член статі, що здійснює вибір (наприклад, самиця), вирішує, чи інвестувати в збір соціальної інформації та чи розлучатися і входити до пулу пар, залежно від її уявлення про якість свого партнера. Ми досліджуємо ролі життєвого циклу, соціальності та структури невизначеності. Ми виявили, що хоча екзогенна невизначеність і тривалість життя справляють найбільший вплив на цінність соціальної інформації, петлі зворотного зв'язку соціальної інформації, що діють на ендогенну невизначеність і дефіцит, можуть мати тонкі, але важливі якісні ефекти. Загалом зворотний зв'язок щодо дефіциту та невизначеності зазвичай зменшує залежність цінності соціальних сигналів від віку та створює піки у використанні інформації для проміжних тривалостей життя, що свідчить про те, що для повного розуміння коеволюції соціальності, пізнання та життєвого циклу соціальну невизначеність необхідно розглядати як ендогенну, що водночас стимулює адаптивне прийняття рішень і зумовлюється ним."
   },
-  "pages": {}
+  "pages": {
+   "uk": "https://telegra.ph/Vikoristannya-socіalnoi-іnformacіi-ta-zvorotnij-zvyazok-u-dinamіchnіj-grі-z-rozluchennya-12-07"
+  }
+ },
+ "7a1cd24327": {
+  "title": "Graña Nicolaou, Lee, Bill Griffiths and Tatiana Ivleva (eds). 2024. The Bloomsbury Handbook of Experimental Approaches to Roman Archaeology. London: Bloomsbury Publishing; 978-1-350-21783-6; hardback £130.",
+  "abstract": "This is a review of The Bloomsbury Handbook of Experimental Approaches to Roman Archaeology edited by Lee Graña Nicolaou, Bill Griffiths and Tatiana Ivleva, published in 2024 by Bloomsbury.",
+  "journal": "Theoretical Roman Archaeology Journal",
+  "date": "2026-11-26",
+  "doi": "10.16995/traj.34072",
+  "url": "https://doi.org/10.16995/traj.34072",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.16995/traj.34072",
+  "pdf_url": "",
+  "id": "7a1cd24327",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Це рецензія на видання «The Bloomsbury Handbook of Experimental Approaches to Roman Archaeology», яке під редакцією Лі Грані Ніколау, Білла Гріффітса та Тетяни Івлєвої опубліковане у 2024 році видавництвом Bloomsbury. У тексті подано загальну інформацію про цю книжку та її вартість.",
+  "study_type": "огляд / метааналіз",
+  "evidence": "low",
+  "evidence_reason": "Текст є коротким описом рецензії на книжку без власних емпиричних досліджень чи нових даних.",
+  "glossary": [],
+  "pages": {
+   "uk": "https://telegra.ph/Graña-Nicolaou-Lee-Bill-Griffiths-and-Tatiana-Ivleva-eds-2024-The-Bloomsbury-Handbook-of-Experimental-Approaches-to-Roman-Archae-12-07"
+  }
  }
 }

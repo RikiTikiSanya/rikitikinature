@@ -623,5 +623,115 @@
   "pages": {
    "uk_v4": "https://telegra.ph/Nomenklatura-ta-taksonomіya-velikogo-chornogo-okunya-Micropterus-salmonoides-Bosc-in-Lacépède-1802-Gill-1874-malogo-chornogo-oku-12-07"
   }
+ },
+ "d1c1c16ee2": {
+  "title": "Island-wide habitat suitability of the Jeju salamander Hynobius quelpaertensis in relation to aquatic habitats and land use",
+  "abstract": "Landscape-scale habitat assessments can overlook small aquatic features that support amphibian reproduction, particularly where wetlands and drainage habitats are embedded within agricultural and urban mosaics. We evaluated island-wide habitat suitability for the Vulnerable Jeju salamander, Hynobius quelpaertensis , using recent field-verified occurrence records together with topographic, hydrological, road-related, and local land-cover predictors. A Random Forest model was fitted using 117 occurrence records, 1,932 background records, and 15 environmental predictors. Spatial block cross-validation across five land-cover neighborhood radii identified 50 m as the best-performing tested scale; at 50 m, five-fold spatial cross-validation repeated across 10 seeds yielded mean balanced accuracy of 0.7753 and mean true skill statistic (TSS) of 0.5506. The full-model OOB TSS was maximized at a threshold of 0.35. At this operational threshold, suitable habitat covered 272.29 km² (14.96% of the modeled area) and formed 3,529 spatially contiguous suitable units under eight-neighbor connectivity. Water cover within 50 m was the dominant predictor, followed by elevation, forest cover, agricultural cover, distance to road, and wetland cover. Suitable-unit size was strongly right-skewed, and four units ≥ 10 km² accounted for 41.72% of the total suitable area. Local aquatic availability emerged as the strongest predictive signal for H. quelpaertensis, while forest cover provided a complementary terrestrial-habitat signal and agricultural cover showed a generally negative modeled association. Spatial block cross-validation identified the 50 m neighborhood as the best-performing tested land-cover scale. The resulting suitability map provides an island-wide framework for prioritizing field surveys, habitat assessment, monitoring, and future independent validation on Jeju Island.",
+  "journal": "BMC Ecology and Evolution",
+  "date": "2026-11-26",
+  "doi": "10.1186/s12862-026-02612-x",
+  "url": "https://doi.org/10.1186/s12862-026-02612-x",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1186/s12862-026-02612-x",
+  "pdf_url": "",
+  "id": "d1c1c16ee2",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "salamander",
+   "amphibian"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження оцінює придатність середовища існування для вразливого саламандра Чеджу (Hynobius quelpaertensis) на всьому острові за допомогою моделі Random Forest. Головним висновком є те, що наявність водних об'єктів у радіусі 50 метрів є найсильнішим предиктором для цього виду, а придатні території охоплюють 14,96% модельованої площі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на польових записах та використанні статистичного моделювання для оцінки середовища існування.",
+  "glossary": [
+   {
+    "term": "Random Forest",
+    "note": "Метод машинного навчання на основі ансамблю дерев прийняття рішень для прогнозування та класифікації даних."
+   },
+   {
+    "term": "True Skill Statistic",
+    "note": "Статистичний показник для оцінки точності моделей прогнозування географічного поширення видів."
+   }
+  ]
+ },
+ "47163293eb": {
+  "title": "Visualizing Women in History: How a Critical Use of New Technologies Can Support the Representation of Women in Ancient Societies",
+  "abstract": "The significant discrepancy in the amount of data available for Roman men compared to women has led us to visualize environments with few to no women. Moreover, it seems that their active inclusion in contexts of production and labour, for instance, always requires solid data to ‘justify’ the choice, even when the representation of men is also based on very scarce data. Starting from the case of the Virtual Reality (VR) experience developed for the Republican ceramic kilns at Pollentia-Urbs Salvia (Italy), this paper argues that critically integrating archaeological research with new technologies, ethnoarchaeological studies and experimental archaeology can offer a method of embracing a new perspective on archaeological and historical reconstructions. Virtual reconstruction forces us to overcome the limit of data in the representation of both environments and people and can therefore support the adoption of a feminist, postcolonial approach.",
+  "journal": "Theoretical Roman Archaeology Journal",
+  "date": "2026-11-26",
+  "doi": "10.16995/traj.26596",
+  "url": "https://doi.org/10.16995/traj.26596",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.16995/traj.26596",
+  "pdf_url": "",
+  "id": "47163293eb",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується проблема нестачі даних про римських жінок, через яку їх часто усувають із віртуальних реконструкцій давніх суспільств. Автори доводять, що поєднання новітніх технологій, археологічних досліджень та експериментів допомагає долати дефіцит даних та впроваджувати фемінистичний підхід до історичних реконструкцій.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Висновки ґрунтуються на аналізі конкретного кейсу віртуальної реальності для керамічних печей у Полленції-Урбс-Сальвії та інтеграції археологічних методів.",
+  "glossary": [
+   {
+    "term": "Етноархеологія",
+    "note": "Вивчення живих культур для інтерпретації археологічних знахідок та матеріальної культури минулого."
+   },
+   {
+    "term": "Постколоніальний підхід",
+    "note": "Аналітична перспектива, спрямована на переосмислення владних структур, маргіналізованих груп та історіографії."
+   }
+  ]
+ },
+ "4ce2e88e6f": {
+  "title": "Early African Hominin Localities from Sahelanthropus to Australopithecus anamensis: A Source-Audited, GIS-Ready Dataset",
+  "abstract": "Spatial information for fossil localities central to the earliest stages of human evolution is dispersed across publications, maps, supplementary material and open datasets, and many localities lack published numerical coordinates. This dataset reconciles those sources and derives usable positions where necessary by georeferencing peer-reviewed locality maps in QGIS. It brings together the published locality record identified within its defined scope: 43 records from Sahelanthropus tchadensis to Australopithecus anamensis across Chad, Ethiopia and Kenya. Each coordinate has a published source or transparent derivation and an assigned precision category, while taxonomic, chronological, spatial and palaeoenvironmental uncertainties are retained. The resulting source-audited, GIS-ready resource can be downloaded and imported directly into GIS software, where the locality data can be overlaid with geological, climatic, topographic and other spatial datasets.",
+  "journal": "Journal of Open Archaeology Data",
+  "date": "2026-11-25",
+  "doi": "10.5334/joad.239",
+  "url": "https://doi.org/10.5334/joad.239",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://openarchaeologydata.metajnl.com/articles/239/files/6b06e1a5d3920.pdf",
+  "pdf_url": "https://openarchaeologydata.metajnl.com/articles/239/files/6b06e1a5d3920.pdf",
+  "id": "4ce2e88e6f",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominin",
+   "australopithecus",
+   "human evolution"
+  ],
+  "archive_2026": true,
+  "summary": "Ця робота описує набір геопросторових даних для ранніх місцезнаходжень викопних гомінінів від Sahelanthropus до Australopithecus anamensis. Набір містить 43 перевірені записи з Чаду, Ефіопії та Кенії з урахуванням таксономічних, хронологічних і екологічних невизначеностей.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дані базуються на ретельному зборі опублікованих джерел та геореференціюванні карт із зазначенням точності координат.",
+  "glossary": [
+   {
+    "term": "Гомініни",
+    "note": "Триба приматів, яка включає сучасних людей та їхніх вимерлих предків після відокремлення від загальної лінії шимпанзе."
+   },
+   {
+    "term": "Геореференціювання",
+    "note": "Процес прив'язки растрових карт або зображень до певної системи координат на земній поверхні."
+   },
+   {
+    "term": "Палеосередовище",
+    "note": "Сукупність природно-географічних умов минулих геологічних епох."
+   }
+  ]
  }
 }

@@ -1435,11 +1435,11 @@ def fetch_due(cfg, state):
     if not last:
         return True
     hours = (now_utc() - dt.datetime.fromisoformat(last)).total_seconds() / 3600
-    return hours >= float(cfg.get("fetch_every_hours", 3))
+    return hours >= float(cfg.get("fetch_every_hours", 2))
 
 
 def archive_2026_due(cfg, state):
-    every = float(cfg.get("archive_2026_every_hours", 3))
+    every = float(cfg.get("archive_2026_every_hours", 2))
     if every <= 0:
         return False
     last_arch = state.get("last_archive_2026")

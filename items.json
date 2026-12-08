@@ -2347,5 +2347,102 @@
   "evidence": "",
   "evidence_reason": "",
   "glossary": []
+ },
+ "9ee2c9088a": {
+  "title": "Complement as an evolutionary driver of vector-microbe immune evasion enabling pathogen transmission",
+  "abstract": "Overcoming a robust host immunity at initial infection sites is the prerequisite of pathogen invasion. For vector-borne pathogens, vector saliva is known to inhibit immune responses at the bite site, which supports the concept of vector-microbe synergy to facilitate pathogen transmission. The causative agent of Lyme disease, Borrelia burgdorferi ( Bb ), invades hosts through blood feeding by Ixodes ticks. This process is multimodal, requiring naïve larvae feeding simultaneously with physically close Bb -infected nymphs or subsequently to Bb -persistent hosts. Bb produces an outer surface protein, CspZ, binding to complement factor H (FH), a negative regulator of the alternative complement pathway (AP). Similarly, ticks secrete the Salp20 protein in saliva, binding to properdin, preventing AP activation. By modeling the structure of the Salp20-properdin complex, we mapped the properdin-binding functions to a Salp20 loop. We found CspZ-Salp20 collaboratively conferring multimodal Bb transmission by promoting AP inactivation and bite site infection. We also observed CspZ and Salp20 to collaboratively reduce Bb -triggered bite site inflammations by transcriptomics. We attribute this collaborative immunomodulation to the natural selection of Salp20 loop and the CspZ FH-binding pocket. These findings thus tested the concept of vector-pathogen synergy, providing candidate targets for transmission-disrupting public health interventions.",
+  "journal": "Nature Communications",
+  "date": "2026-11-27",
+  "doi": "10.1038/s41467-026-79424-6",
+  "url": "https://doi.org/10.1038/s41467-026-79424-6",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-79424-6_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-79424-6_reference.pdf",
+  "id": "9ee2c9088a",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується те, як слина кліщів та білки патогена хвороби Лайма спільно пригнічують імунну систему господаря для полегшення передачі інфекції. Автори виявили, що білки CspZ та Salp20 співпрацюють для інаквітації альтернативного шляху комплементу та зменшення запалення в місці укусу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження використовує моделювання структур та транскриптоміку для перевірки концепції синергії між переносником та патогеном.",
+  "glossary": [
+   {
+    "term": "система комплементу",
+    "note": "Частина імунної системи, що допомагає організму боротися з інфекціями шляхом знищення чужорідних клітин."
+   },
+   {
+    "term": "транскриптоміка",
+    "note": "Метод дослідження сукупності всіх молекул РНК у клітинах для аналізу активності генів."
+   }
+  ]
+ },
+ "1e29bd0f6d": {
+  "title": "Plastic litter kills baby turtles in major nesting site",
+  "abstract": "",
+  "journal": "Nature India",
+  "date": "2026-11-23",
+  "doi": "10.1038/d44151-026-00227-1",
+  "url": "https://doi.org/10.1038/d44151-026-00227-1",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "1e29bd0f6d",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття з джерела Nature India повідомляє, що пластикове сміття вбиває маленьких черепах у важливому місці їх гніздування. Відсутній детальний анотований текст, тому інші висновки неможливо навести.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "У наданому тексті відсутній повний огляд дослідження, абстракт та детальні дані.",
+  "glossary": []
+ },
+ "cfd8a413e5": {
+  "title": "A conserved oscillatory system that positions the divisome in Archaea",
+  "abstract": "Precise placement of the cell division machinery is essential for cell division across the tree of life, yet the mechanisms responsible for this process are poorly understood in archaea. Here we identify a three-protein system, which we term divisome positioning proteins A, B and C (DipA, DipB and DipC) that is essential for correct divisome positioning in Haloferax volcanii. We show that all three Dip proteins undergo pole-to-pole oscillation, and that DipB and DipC assemble into ring-like structures at midcell. Biochemical analyses demonstrate that DipA is a membrane-binding GTPase whose association with the membrane is disrupted by DipB. Dip homologues are widely conserved and broadly distributed across diverse archaeal lineages that employ FtsZ-based division. Despite its striking functional similarities to the bacterial Min system, the Dip system is entirely unrelated at the sequence level, representing a compelling example of convergent evolution of oscillatory spatial regulators in distinct domains of life.",
+  "journal": "Nature Microbiology",
+  "date": "2026-11-24",
+  "doi": "10.1038/s41564-026-02551-9",
+  "url": "https://doi.org/10.1038/s41564-026-02551-9",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41564-026-02551-9.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41564-026-02551-9.pdf",
+  "id": "cfd8a413e5",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "convergent evolution"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття досліджує механізми розташування клітинного поділу у домені археїв. Дослідники виявили трибілкову систему DipA, DipB та DipC у Haloferax volcanii, яка забезпечує правильне позиціонування дивісому за допомогою коливань від полюса до полюса.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження опубліковане у науковому журналі Nature Microbiology та описує ідентифікацію і характеристики нової білкової системи.",
+  "glossary": [
+   {
+    "term": "Дивісом",
+    "note": "Білковий комплекс, відповідальний за поділ клітини."
+   },
+   {
+    "term": "ГТФаз",
+    "note": "Фермент, здатний зв'язувати та розщеплювати ГТФ."
+   },
+   {
+    "term": "Археї",
+    "note": "Один із основних доменів живих організмів, одноклітинні мікроорганізми."
+   }
+  ]
  }
 }

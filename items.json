@@ -2017,5 +2017,124 @@
     "note": "Правила та логічні умови, які застосовуються для обробки результатів моделі."
    }
   ]
+ },
+ "31de24f837": {
+  "title": "Feeding in the Korean Plethodontid Salamander Karsenia and Its Evolutionary Implications",
+  "abstract": "The lungless salamanders (Plethodontidae) exhibit remarkable diversity in tongue feeding mechanisms, ranging from short-range protrusion to some of the longest and fastest projectile tongues among amphibians. However, the evolutionary pattern of tongue mechanisms within plethodontids remains incompletely resolved because the feeding behavior and tongue kinematics of Karsenia koreana, the only Asian plethodontid, have not been documented. Here, we report the first description of tongue morphology and function during feeding in Karsenia based on high-speed videography and dissection. We found that adult Karsenia captured prey from a horizontal distance of approximately 4 mm from the tip of the lower jaw, equivalent to about 10% of snout-to-vent length. During feeding, the tongue protruded at a mean speed of 0.13 m/s, while the tongue pad rotated forward at a mean angular speed of approximately 5790°/s. Both tongue protrusion and tongue pad rotation decelerated toward maximum reach. These results indicate that Karsenia uses a protrusive tongue mechanism, which is consistent with direct muscular actuation. Phylogenetic mapping suggests that ballistic tongue projection evolved twice within Plethodontidae. Two Old World plethodontid lineages with contrasting tongue mechanisms-a protrusive tongue in Karsenia and an extreme projectile tongue in Speleomantes-is consistent with the hypothesis that plethodontids were once more broadly distributed and functionally diverse in Eurasia. The survival of these two lineages may reflect historical biogeographic contingency.",
+  "journal": "Journal of Morphology",
+  "date": "2026-11-25",
+  "doi": "10.1002/jmor.70195",
+  "url": "https://doi.org/10.1002/jmor.70195",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "31de24f837",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "salamander",
+   "salamanders",
+   "amphibians"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджено морфологію та функцію язика під час живлення в єдиного азійського представника безлегенчних саламандр Karsenia koreana за допомогою високошвидкісної відеозйомки та дисекції. Дослідження показало, що Karsenia використовує протрузивний механізм язика, що відповідає прямому м'язовому приведенню в дію.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на прямих емпіричних даних, отриманих за допомогою високошвидкісної відеозйомки та дисекції.",
+  "glossary": [
+   {
+    "term": "Plethodontidae",
+    "note": "Родина безлегенчних саламандр, які вирізняються різноманітністю механізмів живлення за допомогою язика."
+   },
+   {
+    "term": "Протрузивний механізм язика",
+    "note": "Спосіб захоплення здобичі, за якого язик висувається вперед за допомогою прямого м'язового скорочення."
+   },
+   {
+    "term": "Філогенетичне картування",
+    "note": "Метод реконструкції еволюційної історії ознак на основі еволюційного дерева."
+   }
+  ]
+ },
+ "1b5b4c75ee": {
+  "title": "Further evidence on the advertisement calls in spiny-throated reed frogs (Anura: Hyperoliidae) of the Eastern Arc Mountains, Tanzania",
+  "abstract": "Vocalisation, especially in the form of mating calls, is an important component of anuran reproductive behaviour. Vocal sacs and vocalisations are particularly prominent in African reed frogs (Hyperolius spp.), which often form large choruses, but one group, thespiny-throated reed frogs (Hyperolius spinigularis species group), have long been considered voiceless. Among the eight known species, only two have been recently documented to vocalise. Here we present for the first time the advertisement calls of two more species we recorded recently in the field (H. ukaguruensis and H. burgessi) and additional data for H. minutissimus. Hyperolius ukaguruensis and H. minutissimus calls have two to three notes with overlapping call duration, but distinct dominant frequency and call structure. H. burgessi, on the other hand, produces a single-note call with a broader frequency range and a higher number of pulses per note. Overall, the calls of these species are quieter compared to those of most reed frogs, which might explain why they have been overlooked previously.",
+  "journal": "African Herpetology Notes",
+  "date": "2026-11-25",
+  "doi": "10.68547/ahn.v90i2.115",
+  "url": "https://doi.org/10.68547/ahn.v90i2.115",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://africanherpetology.org/ojs/index.php/AHN/article/download/115/268",
+  "pdf_url": "https://africanherpetology.org/ojs/index.php/AHN/article/download/115/268",
+  "id": "1b5b4c75ee",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frogs"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджуються шлюбні крики колючегорлих очеретянок (група видів Hyperolius spinigularis) у Східних Дугових горах Танзанії. Автори вперше описують шлюбні крики для двох видів (H. ukaguruensis та H. burgessi) та наводять додаткові дані для H. minutissimus.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на безпосередніх польових записах вокалізації видів, які раніше вважалися безголосими.",
+  "glossary": [
+   {
+    "term": "Anura",
+    "note": "Ряд земноводних тварин, до якого належать жаби та ропухи."
+   },
+   {
+    "term": "Hyperoliidae",
+    "note": "Родина африканських дереволазних або очеретяних жаб."
+   },
+   {
+    "term": "Домінантна частота",
+    "note": "Найбільш виражена частота звуку у спектрі вокалізації тварини."
+   }
+  ]
+ },
+ "67496951d4": {
+  "title": "A slow–fast genotypic difference in metabolic rate shapes thermal responses in honeybees",
+  "abstract": "Animals face mounting challenges to cope with rapidly changing thermal environments. In honeybees, allelic variation in the cytosolic malate dehydrogenase gene (MDH-1) has been linked to a role in thermal adaptation. The variation is also associated with a difference in metabolic rate that consists of bees with the 'slow' allele showing lower metabolic rate than bees with the 'fast' allele. To test how this genetic variation influences the thermal performance of traits that are tied to foraging performance, we measured metabolic rate, activity level and learning ability in three MDH-1 genotypes across four temperatures. Metabolic rate showed a significant genotype-by-temperature interaction, activity levels differed by genotype and temperature and learning performance was influenced by genotype but not temperature. These results demonstrate that genotypic variation related to metabolic rate and associated slow-fast variation could be related to differences in thermal performance. We discuss these findings in the context of how functional genetic diversity has implications for collective behaviour and how it can inform breeding strategies for honeybees in the face of rising temperatures.",
+  "journal": "Biology Letters",
+  "date": "2026-11-04",
+  "doi": "10.1098/rsbl.2026.0420",
+  "url": "https://doi.org/10.1098/rsbl.2026.0420",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://royalsocietypublishing.org/rsbl/article-pdf/doi/10.1098/rsbl.2026.0420/6176465/rsbl.2026.0420.pdf",
+  "pdf_url": "https://royalsocietypublishing.org/rsbl/article-pdf/doi/10.1098/rsbl.2026.0420/6176465/rsbl.2026.0420.pdf",
+  "id": "67496951d4",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging",
+   "collective behaviour"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає, як алельна варіація гена цитоплазматичної малатдегідрогенази (MDH-1), пов'язана з повільною і швидкою різницею швидкості метаболізму у медоносних бджіл, впливає на їхні теплові реакції. Результати показали значну взаємодію генотипу і температури для рівня метаболізму, відмінності в рівнях активності за генотипом і температурою, а також вплив генотипу на здатність до навчання.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження безпосередньо вимірювало метаболізм, активність і здатність до навчання у трьох генотипах MDH-1 за чотирьох температур.",
+  "glossary": [
+   {
+    "term": "MDH-1",
+    "note": "Цитоплазматичний ген малатдегідрогенази, алельна варіація якого пов'язана з термальною адаптацією у бджіл."
+   },
+   {
+    "term": "метаболізм",
+    "note": "Швидкість обміну речовин в організмі бджіл, яка відрізняється залежно від повільних і швидких алелів."
+   },
+   {
+    "term": "генотип",
+    "note": "Сукупність генів організму, у цьому випадку три варіанти гена MDH-1, які порівнювалися в експерименті."
+   }
+  ]
  }
 }

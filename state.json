@@ -83,16 +83,16 @@
  "prefs": {
   "kw": {
    "snake": 1,
-   "phylogeny": -2,
+   "phylogeny": -1,
    "phylogenomics": -1,
-   "phylogenetic": 0,
+   "phylogenetic": 1,
    "phylogenomic": -1,
    "lizards": 2,
    "ant": -2,
    "prebiotic": -1,
    "foraging": 4,
    "archaeology": 1,
-   "snakes": 1,
+   "snakes": 2,
    "herpetology": 1,
    "europa": 1,
    "archaeologists": 0,
@@ -111,11 +111,14 @@
    "reptiles": 1,
    "salamanders": -1,
    "fossil record": 1,
-   "geckos": 1
+   "geckos": 1,
+   "reptile": 1,
+   "amphibian": 1,
+   "turtle": -1
   },
   "topic": {
-   "Герпетология": 4.0,
-   "Эволюция": 1.5,
+   "Герпетология": 4.5,
+   "Эволюция": 2.0,
    "Муравьи": -1.0,
    "Биоастрономия": 0.0,
    "Поведенческая биология": 2.0,
@@ -239,7 +242,7 @@
   "189": "4feb6948f6",
   "190": "a6d614141f"
  },
- "tg_offset": 153478430,
+ "tg_offset": 153478435,
  "telegraph_token": "c4e14586b8d32304d3f6bc3d99f9c1c07ad3e344e97ed45e1c98d8201c77",
  "last_fetch": "2026-12-08T12:52:56.641935+00:00",
  "force_fetch": false,
@@ -274,6 +277,9 @@
   "89f71ecad6": 1,
   "86d17b6c33": 1,
   "8e9d8b3a03": 1,
-  "613116c6fb": 1
+  "613116c6fb": 1,
+  "977d315e83": 1,
+  "4feb6948f6": 1,
+  "a6d614141f": -1
  }
 }

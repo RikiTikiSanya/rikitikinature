@@ -1412,5 +1412,117 @@
     "note": "Сучасна геологічна епоха, яка почалася приблизно 11,7 тисячі років тому."
    }
   ]
+ },
+ "7f04cb2329": {
+  "title": "Relative, not absolute, flight feather lengths evolve fastest near the wingtip",
+  "abstract": "Form-function relationships are foundational to evolutionary biology, but we are only beginning to understand the mechanisms that link biomechanical function to morphological evolution. In bird wings, the pace of morphological evolution follows a gradient of aerodynamic force production along the wing, with the fastest rates experienced among the distal-most feathers. Here, we examined how this gradient has manifested in the evolution of the individual flight feathers that comprise the wing surface. Specifically, we tested whether the flight feathers scale allometrically with body size, whether these scaling relationships vary along the wing, and whether evolutionary rates across the primary-feather sequence mirror the previously described proximo-distal gradient in wing evolution. We analyzed eleven distal flight feathers using anatomical and geometric-wingtip alignments, with 211 and 161 species, respectively, in complete-case comparative datasets. We calculated morphological disparity and evolutionary rate for each feather in the primary sequence. Allometric slopes were compatible with isometry. When feather lengths were scaled by body size, evolutionary rate and morphological disparity increased toward the distal portion of the wing. Absolute feather lengths did not show any significant continuous distal-to-proximal patterns. These results provide further evidence that the mechanical sensitivity of morphological traits may be associated with their evolution, and this morphological pattern is scale dependent.",
+  "journal": "Evolution",
+  "date": "2026-11-27",
+  "doi": "10.1093/evolut/qpag211",
+  "url": "https://doi.org/10.1093/evolut/qpag211",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1101/2025.04.17.649363",
+  "pdf_url": "",
+  "id": "7f04cb2329",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "evolutionary biology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню того, як еволюціонують окремі махові пера пташиного крила залежно від аеродинамічної функції та положення на крилі. Автори виявили, що швидкість еволюції та морфологічна дисперсія зростають у напрямку до кінця крила, але лише тоді, коли довжина пер масштабується за розміром тіла.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на порівняльних наборах даних для 211 та 161 видів птахів із використанням анатомічного вирівнювання та вирівнювання за геометричним кінцем крила.",
+  "glossary": [
+   {
+    "term": "алометрія",
+    "note": "Співвідношення між розміром тіла та розміром окремих частин організму в процесі еволюції чи росту."
+   },
+   {
+    "term": "ізометрія",
+    "note": "Випадок пропорційного росту, за якого частини організму ростуть з такою ж швидкістю, що й усе тіло загалом."
+   },
+   {
+    "term": "морфологічна дисперсія",
+    "note": "Міра різноманітності форми або розмірів анатомічних структур у межах певної групи організмів."
+   }
+  ]
+ },
+ "6b30e73120": {
+  "title": "Squamate diversity and palaeoecology of the Late Miocene locality of Grytsiv, western Ukraine",
+  "abstract": "The Late Miocene locality of Grytsiv in western Ukraine preserves one of the most taxonomically diverse squamate assemblages known from the northern margin of the Paratethys Sea. This study describes newly-identified squamate remains from Grytsiv and evaluates their biogeographic and palaeoenvironmental significance. Fossil specimens were compared with extant and fossil reference material from contemporaneous European faunas to evaluate potential faunal affinities and environmental conditions. The assemblage comprises at least nine squamate taxa, including Lacertidae, Scincidae, Anguinae, Scolecophidia, Booidea, Natrix sp. and Viperidae. Their presence indicates warm-temperate, seasonally dry conditions, characterised by a mosaic of open habitats with locally available freshwater environments. Comparisons with contemporaneous faunas from Central Europe suggest possible faunal exchange across the Carpathian Region during the Tortonian, although the predominance of indeterminate material limits robust biogeographic conclusions. Despite taxonomic constraints, the Grytsiv assemblage provides valuable evidence for reconstructing Late Miocene environments and dispersal patterns along the Northern Paratethys margin. The persistence of thermophilic squamates further suggests that local habitat heterogeneity may have buffered some reptilian communities against regional faunal turnover during the Vallesian Crisis.",
+  "journal": "Swiss Journal of Palaeontology",
+  "date": "2026-11-27",
+  "doi": "10.3897/sjp.145.205863",
+  "url": "https://doi.org/10.3897/sjp.145.205863",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://sjp.pensoft.net/article/205863/download/pdf/",
+  "pdf_url": "https://sjp.pensoft.net/article/205863/download/pdf/",
+  "id": "6b30e73120",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "squamate",
+   "viperidae",
+   "squamates"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує залишки лускатих плазунів пізнього міоцену з локації Гриців у західній Україні та оцінює їхнє палеоекологічне значення. Знайдений комплекс вказує на помірно теплий і сезонно сухий клімат із мозаїкою відкритих ландшафтів та прісними водоймами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження спирається на аналіз викопних залишків та їх порівняння з референтним матеріалом, проте наявність невизначеного матеріалу обмежує остаточні біогеографічні висновки.",
+  "glossary": [
+   {
+    "term": "Squamate",
+    "note": "Лускаті плазуни, що включають ящірок та змій."
+   },
+   {
+    "term": "Paratethys",
+    "note": "Величезне мілководне море, що існувало в минулому на території Європи та Азії."
+   },
+   {
+    "term": "Tortonian",
+    "note": "Один із віків пізнього міоцену в геологічній історії."
+   }
+  ]
+ },
+ "ce2ef4e5e1": {
+  "title": "Trace instance generation for performance specifications with threshold constraints in cyber-physical systems",
+  "abstract": "Cyber-Physical Systems (CPS) combine discrete control, probabilistic branching, timing constraints, resource consumption, and continuous physical evolution. In quantitative analysis, a truth verdict or a single numerical value may not be sufficient when designers need explicit execution evidence showing how a threshold requirement is satisfied. This paper studies trace instance generation for threshold-constrained performance specifications in CPS. We use a Hybrid Probabilistic Timed Cost Transition System (HPTCTS) to describe CPS behavior and HPTCTS Metric Language (HPTCTS-ML), a performance-evaluation language, to express quantitative requirements. The bounded verification task is transformed into search over a finite acyclic unfolding graph, and the returned evidence is represented as a diagnostic subgraph that compactly records multiple contributing executions. On this basis, we propose QACO, which combines Q-learning based local guidance with ant-colony based global exploration. The method incrementally collects distinct diagnostic paths and merges them into a trace instance until the accumulated value of the accepted path set satisfies the target threshold. Experiments on an Automatic Emergency Braking (AEB)-inspired physically constrained benchmark show that QACO provides a balanced behavior in compact-reference recovery, success rate, and diagnostic-subgraph compactness under the tested settings. The benchmark is intended for reproducible method evaluation rather than industrial AEB certification.",
+  "journal": "Scientific Reports",
+  "date": "2026-11-27",
+  "doi": "10.1038/s41598-026-79046-4",
+  "url": "https://doi.org/10.1038/s41598-026-79046-4",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-79046-4_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-79046-4_reference.pdf",
+  "id": "ce2ef4e5e1",
+  "topics": [
+   "Муравьи"
+  ],
+  "terms": [
+   "ant"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується генерація примірників трас для специфікацій продуктивності з пороговими обмеженнями в кіберфізичних системах. Автори пропонують метод QACO, який поєднує локальне керування на основі Q-навчання та глобальне дослідження на основі мурашиних колоній для створення діагностичних підграфів. Експерименти на фізично обмеженому бенчмарку, натхненому системою екстреного гальмування, демонструють збалансовану поведінку методу за показниками відновлення та компактності.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Метод перевірено на одному бенчмарку, натхненому системою екстреного гальмування, без промислової сертифікації.",
+  "glossary": [
+   {
+    "term": "Кіберфізичні системи",
+    "note": "Системи, що поєднують дискретне керування, часові обмеження, споживання ресурсів та безперервну фізичну еволюцію."
+   },
+   {
+    "term": "Q-навчання",
+    "note": "Метод підкріпленого навчання, який використовується для локального керування у запропонованому підході."
+   }
+  ]
  }
 }

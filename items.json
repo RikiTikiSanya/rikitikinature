@@ -2254,5 +2254,98 @@
     "note": "Північноамериканська вік-одиниця ссавців (North American Land Mammal Age), що використовується для датування геологічних відкладень."
    }
   ]
+ },
+ "3357d30031": {
+  "title": "Unsupervised Bayesian neural networks enable inference of complex epidemiological and macroevolutionary processes",
+  "abstract": "Birth-death models quantify macroevolutionary and epidemiological processes, including speciation, extinction, and transmission, based on phylogenetic trees. Extensions of these models incorporate external covariates as predictors of these parameters, for instance linking traits or environmental variables with changes in these rates. However, the dependencies between predictors and model parameters are typically restricted to linear, additive effects and may thus fail to capture complex, nonlinear relationships underlying evolutionary dynamics. To address this limitation, we propose a framework that leverages unsupervised Bayesian neural networks to flexibly model functional relationships between these parameters and a broad set of predictors, including categorical traits, quantitative variables, and time series data. Based on these covariates, the network weights and thus the resulting birth-death dynamics are estimated jointly with the phylogenetic tree, obtained directly from sequence alignment data. Extensive simulations show that this approach accurately recovers predictor-parameter relationships, mitigates overfitting, and remains robust across both macroevolutionary and epidemiological contexts. Using explainable AI, we further show that our framework reliably identifies the most influential predictors and yields interpretable descriptions of their impact on the inferred rates. Finally, we apply our method in two empirical analyses: linking SARS-CoV-2 migration dynamics with travel data during its early spread in Europe, and inferring trait- and time-dependent speciation and extinction rates in the diversification of platyrrhines. Our framework substantially expands the capabilities of birth-death models, providing a powerful and flexible approach to infer complex epidemiological and macroevolutionary processes.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-11-23",
+  "doi": "10.1073/pnas.2603996123",
+  "url": "https://doi.org/10.1073/pnas.2603996123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://pnas.org/doi/pdf/10.1073/pnas.2603996123",
+  "pdf_url": "https://pnas.org/doi/pdf/10.1073/pnas.2603996123",
+  "id": "3357d30031",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "macroevolutionary",
+   "speciation",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено новий підхід на основі неконтрольованих байєсівських нейронних мереж для моделювання функціональних зв'язків між параметрами моделей народження-загибелі та різними предикторами. Головний висновок полягає в тому, що запропонований метод точно відновлює ці зв'язки, запобігає перенавчанню та надійно працює як у макроеволюційному, так і в епідеміологічному контекстах.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження підкріплене масштабними симуляціями та двома емпіричними аналізами.",
+  "glossary": [
+   {
+    "term": "Моделі народження-загибелі (Birth-death models)",
+    "note": "Математичні моделі для кількісної оцінки макроеволюційних та епідеміологічних процесів на основі філогенетичних дерев."
+   },
+   {
+    "term": "Філогенетичні дерева (Phylogenetic trees)",
+    "note": "Діаграми, що відображають еволюційні взаємозв'язки між різними видами чи організмами."
+   },
+   {
+    "term": "Байєсівські нейронні мережі (Bayesian neural networks)",
+    "note": "Штучні нейронні мережі, які використовують байєсівський вивід для моделювання невизначеності у своїх параметрах."
+   }
+  ]
+ },
+ "ec60294d7f": {
+  "title": "Field work in the mountains where lizards drink nectar",
+  "abstract": "",
+  "journal": "Nature Africa",
+  "date": "2026-11-23",
+  "doi": "10.1038/d44148-026-00377-5",
+  "url": "https://doi.org/10.1038/d44148-026-00377-5",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "ec60294d7f",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "lizards"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття має назву «Польова робота в горах, де ящірки п'ють нектар». У тексті відсутня анотація, тому конкретні результати дослідження не наводяться.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Наданий текст не містить анотації чи даних про результати дослідження.",
+  "glossary": []
+ },
+ "6060cceac8": {
+  "title": "Proteome-wide evolutionary rate covariation reveals the mitonuclear coevolutionary landscape in Squamata",
+  "abstract": "Background The mitochondrial and nuclear genomes must coevolve to ensure cell homeostasis, legacy and consequence of their endosymbiotic origin. Mitonuclear coevolution is central to the oxidative phosphorylation pathway (OXPHOS), where proteins encoded in both genomes interact. However, mitochondrial products are involved in many other pathways, and the extent of mitonuclear coevolution beyond OXPHOS remains largely uncharacterized. This goal could be achieved through an extensive use of evolutionary rate covariation (ERC), able to detect coevolutionary relationships by identifying gene pairs whose evolutionary rates covary across a phylogeny. We used the Squamata order as a model system, since this clade shows a deep phylogenetic discordance between nuclear and mitochondrial markers, allowing the ERC results to be validated against other phylogenetic methods. Results We found a robust ERC signal within OXPHOS genes in Squamata: nuclear-encoded subunits covary with the mitochondrial ones, in particular those at the physical mitonuclear interface. Then, we scaled up ERC to nearly three million protein pairs across 34 squamate proteomes, reconstructing a coevolutionary network. Mitochondrial OXPHOS genes emerge as network hubs, with coevolutionary neighborhoods encompassing broader energetic pathways, alongside a signal for neuron development. In parallel, mitonuclear coevolution left a marked phylogenetic signature: nuclear OXPHOS subunits that physically interact with mitochondrial subunits mirrored the mitochondrial topology, unlike non-contact ones. Only a few other mitochondrion-associated genes showed the same pattern. Conclusions ERC finely captures clues of coevolution, producing a graded signal across the proteome. By its nature, this method cannot disentangle the relative contribution of structural compensation and subtler functional dependencies. High ERC values are therefore not necessarily linked to balancing mutations at the interacting proteins’ interface, but rather reveal which nuclear pathways share a similar evolutionary trajectory with mitochondrial genes. Phylogenetic analyses also provide support for mitonuclear coevolution, but topological mirroring likely requires a stronger signal than ERC alone captures.",
+  "journal": "BMC Biology",
+  "date": "2026-11-19",
+  "doi": "10.1186/s12915-026-02776-4",
+  "url": "https://doi.org/10.1186/s12915-026-02776-4",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1186/s12915-026-02776-4",
+  "pdf_url": "",
+  "id": "6060cceac8",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogeny",
+   "phylogenetic",
+   "squamate"
+  ],
+  "archive_2026": true,
+  "summary": "",
+  "study_type": "",
+  "evidence": "",
+  "evidence_reason": "",
+  "glossary": []
  }
 }

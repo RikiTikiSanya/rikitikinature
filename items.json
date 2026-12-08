@@ -1900,5 +1900,122 @@
     "note": "Вид птахів, який використовувався для дослідження зв'язку між особистістю та поведінкою."
    }
   ]
+ },
+ "8e9d8b3a03": {
+  "title": "Phylogenetic relationships and taxonomic status of the short-fingered geckos of the genus Stenodactylus (Squamata: Gekkonidae) in Iran",
+  "abstract": "The short-fingered geckos of the genus Stenodactylus Fitzinger, 1826 currently comprise ten species, all adapted to the hot, arid environments of North Africa, Arabia, and the Iranian plateau. In Iran, two species, S. doriae (Blanford, 1874) and S. affinis (Murray, 1884) are widely distributed across the southern regions of the country. The present study investigates the genetic and morphological diversity within populations of these two species in Iran. Phylogenetic analyses based on two mitochondrial genes (16S rRNA and COI) and one nuclear gene (RAG2) supported the monophyly of each species, while revealing multiple distinct subclades within both taxa. Populations of S. affinis were partitioned into two well-supported subclades corresponding to western and eastern geographic groups. In contrast, S. doriae comprised three highly supported subclades: the first predominantly occupying southwestern Iran, the second restricted to the high sand dunes near Bandar-Abbas, and the third occurring in Baluchistan, southeastern Iran. Multivariate morphometric analyses based on 44 metric and meristic traits were largely inconsistent with the molecular findings. Although Iranian and Arabian populations of S. doriae exhibited substantial molecular divergence, morphological traits failed to provide reliable diagnostic characters at the species level for either clade. Notably, certain Iranian populations of S. doriae, ranging from central Hormozgan eastward to Sistan and Baluchestan, displayed significant genetic distances (P-distance > 9%) from those of the Arabian Peninsula.",
+  "journal": "Zootaxa",
+  "date": "2026-11-27",
+  "doi": "10.11646/zootaxa.5910.3.5",
+  "url": "https://doi.org/10.11646/zootaxa.5910.3.5",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "8e9d8b3a03",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "geckos"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню генетичного та морфологічного різноманіття короткопалих геконів роду Stenodactylus (S. doriae та S. affinis) в Ірані. Філогенетичний аналіз виявив кілька чітких субклад усередині обох видів, тоді як багатовирний морфометричний аналіз здебільшого не збігався з молекулярними результатами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на філогенетичному аналізі кількох генів та морфометричному аналізі 44 ознак.",
+  "glossary": [
+   {
+    "term": "Філогенетичний аналіз",
+    "note": "Метод дослідження еволюційних зв'язків між різними біологічними видами чи групами."
+   },
+   {
+    "term": "Монофілія",
+    "note": "Походження групи організмів від єдиного спільного предка."
+   },
+   {
+    "term": "Морфометрія",
+    "note": "Вимірювання зовнішніх форм і розмірів біологічних об'єктів."
+   }
+  ]
+ },
+ "613116c6fb": {
+  "title": "First documented record of the Ornate Flying Snake, Chrysopelea ornata (Shaw, 1802), from Africa",
+  "abstract": "The Ornate Flying Snake, Chrysopelea ornata (Shaw, 1802), is a diurnally active, arboreal colubrid snake, known for its unique gliding behaviour and the nominotypical subspecies with contrasting black and red colouration. This slender medium-sized snake species is native to South and Southeast Asia, occurring from India and Sri Lanka eastwards across mainland Southeast Asia in forested as well as forest margin habitats (Whitaker and Captain 2007;Das 2010). The species shows a preference for large trees and thick forests, where it can glide from higher to lower canopy (Dutta 2015), while it also shelters in anthropogenic structures in forest edge habitats. Here we report the first documented record of Chrysopelea ornata from Cameroon.",
+  "journal": "African Herpetology Notes",
+  "date": "2026-11-25",
+  "doi": "10.68547/ahn.v90i2.116",
+  "url": "https://doi.org/10.68547/ahn.v90i2.116",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://africanherpetology.org/ojs/index.php/AHN/article/download/116/269",
+  "pdf_url": "https://africanherpetology.org/ojs/index.php/AHN/article/download/116/269",
+  "id": "613116c6fb",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "У статті повідомляється про перший задокументований вияв прикрашеного літаючого змія (Chrysopelea ornata) на території Африки, а саме в Камеруні. Цей вид є денною деревнoю змією, яка природно поширена в Південній та Південно-Східній Азії.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Надано прямий задокументований доказ появи виду в новому регіоні.",
+  "glossary": [
+   {
+    "term": "colubrid snake",
+    "note": "Представник родини вужеподібних змій."
+   },
+   {
+    "term": "nominotypical subspecies",
+    "note": "Номінотиповий підвид, який є типовим для всього виду загалом."
+   },
+   {
+    "term": "arboreal",
+    "note": "Деревний спосіб життя, пов'язаний з мешканням переважно на деревах."
+   }
+  ]
+ },
+ "ad49cd6411": {
+  "title": "Towards 24/7 behavioural monitoring: Automated real‐time surveillance of animal behaviour from continuous video streams",
+  "abstract": "Behavioural monitoring is central to understanding how animals respond to naturally occurring and human‐induced environmental change, yet scalable approaches for behavioural data collection, analysis and interpretation remain limited. Zoological institutions provide a valuable setting for developing and validating automated behavioural monitoring tools, as they encompass complex environments containing wildlife while offering a degree of control relative to conditions in the wild. Although recent advances in machine learning (ML) facilitate behavioural inference from video data, few approaches translate these capabilities into real‐time, alert‐enabled monitoring systems capable of continuous deployment. We present ROAM (real‐time objective animal monitoring), a generalizable ML framework that integrates computer vision‐based models in an end‐to‐end pipeline to support automated animal behaviour surveillance in both wild and managed care settings, using polar bears (Ursus maritimus), giraffes (Giraffa reticulata), zebras (Equus spp.) and Siberian jays (Perisoreus infaustus) as focal species. This framework conducts real‐time classification of routine behaviours (e.g. foraging, locomotion, resting, swimming and head swinging), while repetitive behaviours such as loop swimming are inferred using logic‐based heuristics applied to frame‐wise model outputs. The system supports customizable alert thresholds based on behaviour duration and/or frequency, with automated notifications delivered to designated personnel. The ROAM toolkit was applied to publicly available datasets spanning distinct taxa and study contexts, where it generated behavioural alerts and automated post‐monitoring summaries with modification only to the detection and behaviour‐definition layers, requiring minimal adjustment to the core pipeline. Beyond real‐time alerts, ROAM streamlines downstream data processing and generates interpretable outputs, including activity budgets and spatiotemporal visualizations. Altogether, this open‐source pipeline provides a transferable and cost‐efficient method for converting continuous video streams into structured behavioural datasets suitable for quantitative analysis across welfare science, applied behavioural research and conservation management.",
+  "journal": "Methods in Ecology and Evolution",
+  "date": "2026-11-16",
+  "doi": "10.1111/2041-210x.70441",
+  "url": "https://doi.org/10.1111/2041-210x.70441",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210x.70441",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210x.70441",
+  "id": "ad49cd6411",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behaviour",
+   "foraging"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено фреймворк ROAM для автоматичного моніторингу поведінки тварин у реальному часі на основі безперервних відеотрансляцій. Система класифікує звичну та повторювану поведінку, генерує сповіщення та створює структуровані набори даних для екологічних досліджень і догляду за тваринами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження описує розробку та перевірку методу на кількох таксонах тварин із використанням публічних наборів даних.",
+  "glossary": [
+   {
+    "term": "Machine learning (ML)",
+    "note": "Технологія штучного інтелекту, яка дозволяє комп'ютерам навчатися на основі даних."
+   },
+   {
+    "term": "Computer vision",
+    "note": "Галузь штучного інтелекту, яка допомагає комп'ютерам розпізнавати та аналізувати зображення й відео."
+   },
+   {
+    "term": "Logic‐based heuristics",
+    "note": "Правила та логічні умови, які застосовуються для обробки результатів моделі."
+   }
+  ]
  }
 }

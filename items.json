@@ -2136,5 +2136,123 @@
     "note": "Сукупність генів організму, у цьому випадку три варіанти гена MDH-1, які порівнювалися в експерименті."
    }
   ]
+ },
+ "977d315e83": {
+  "title": "Informal rapid survey of herpetofauna in the Somali Regional State, Ethiopia yields new country records and noteworthy range extensions",
+  "abstract": "The Somali Regional State of Ethiopia belongs to one of the most unique biodiversity hotspots on Earth. It is home to nearly 70% of Ethiopia’s known reptile species of which 48% are regional endemics, and it accounts for 25% of the country’s endemic reptile taxa, yet it remains poorly surveyed. We conducted an informal, rapid survey of some of the region’s most underexplored areas to assess the feasibility of future biodiversity surveys and to improve knowledge of herpetofauna distribution within the region. We recorded 53 reptile taxa of which five were first country records for Ethiopia and four amphibian taxa were documented of which three represented significant range extensions. More than 30 herpetofauna records of 21 species represented noteworthy geographical range extensions, including the poorly-known Hemidactylus modestus, recorded for the first time in Ethiopia during this survey, more than 500 km outside its known range and in a different ecoregion. Additionally, we report on several incidental records documented over the past two decades, representing further range extensions and a new amphibian country record. Ethiopia’s multitude of unique biodiversity is under tremendous and multifaceted pressure, and urgent conservation planning is required. Such planning, however, depends on the collection of baseline data, of which little is available for the Horn of Africa in general. Our results highlight both the extent of sampling gaps in the region and the value of citizen science.",
+  "journal": "African Herpetology Notes",
+  "date": "2026-11-25",
+  "doi": "10.68547/ahn.v90i2.105",
+  "url": "https://doi.org/10.68547/ahn.v90i2.105",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://africanherpetology.org/ojs/index.php/AHN/article/download/105/271",
+  "pdf_url": "https://africanherpetology.org/ojs/index.php/AHN/article/download/105/271",
+  "id": "977d315e83",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "reptile",
+   "amphibian"
+  ],
+  "archive_2026": true,
+  "summary": "Неформальне швидке дослідження герпетофауни в Сомалійському регіоні Ефіопії мало на меті оцінити можливості майбутніх біологічних опитувань та покращити знання про поширення тварин. У результаті було зафіксовано 53 таксони рептилій і 4 таксони земноводних, що включало нові записи для країни та значне розширення ареалів поширення. Отримані дані підкреслюють наявність прогалин у дослідженні регіону та важливість термінового планування збереження природи.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Стаття містить конкретні даніпольових спостережень про нові знахідки видів та розширення їхніх ареалів в Ефіопії.",
+  "glossary": [
+   {
+    "term": "Герпетофауна",
+    "note": "Сукупність земноводних та плазунів, які мешкають на певній території."
+   },
+   {
+    "term": "Ендеміки",
+    "note": "Види тварин або рослин, які поширені лише на обмеженій географічній території."
+   },
+   {
+    "term": "Екорегіон",
+    "note": "Велика територія суші або води з характерним географічним середовищем та специфічними екосистемами."
+   }
+  ]
+ },
+ "4feb6948f6": {
+  "title": "Dietary specialization drives ecological upsizing within interspecific allometric constraints in neonatal Neotropical pitvipers (Bothrops)",
+  "abstract": "Neonatal body size is a critical life-history trait dictating initial survival, physiological performance, and ecological interactions in snakes. Its evolution is governed by maternal constraints, allometry, phylogeny, and ecology. To disentangle these drivers, we analyzed a reproductive dataset of lanceheads ( Bothrops ). We hypothesized that (1) maternal structural constraints limit reproduction, predicting maternal size and investment dictate fecundity and neonate size; and (2) biomechanical demands of bulky prey drive morphological divergence, predicting mammal-specialists exhibit ecological upsizing to overcome allometric constraints. Intraspecifically, increased maternal size and reproductive effort were channeled exclusively into higher fecundity. Neonate size remained canalized without a size-number trade-off, indicating it is an optimized trait independent of maternal condition. Interspecifically, phylogenetic comparative analyses revealed a partial phenotypic decoupling. While adult morphology tightly constrained neonatal body shape, length and body mass exhibited signals of ecological adaptation. Mammal-specialists produced longer and heavier neonates than generalists, whereas microhabitat had no effect. We propose this “ecological upsizing” enables mammal-specialists to overcome gape limitations for bulky endothermic prey while securing energetic reserves to handle longer inter-feeding intervals. Ultimately, although bounded by allometry and phylogenetic inertia, lancehead neonates exhibit coordinated linear and volumetric adaptations to circumvent severe early-life ecological bottlenecks.",
+  "journal": "Scientific Reports",
+  "date": "2026-11-24",
+  "doi": "10.1038/s41598-026-80725-5",
+  "url": "https://doi.org/10.1038/s41598-026-80725-5",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-80725-5_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-80725-5_reference.pdf",
+  "id": "4feb6948f6",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogeny",
+   "phylogenetic",
+   "snakes"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню факторів, що впливають на розмір тіла новонароджених змій роду Bothrops. Автори з'ясували, що спеціалізація на харчуванні ссавцями призводить до збільшення розмірів і маси новонароджених, допомагаючи їм долати екологічні обмеження раннього віку.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі репродуктивного набору даних та філогенетичному порівняльному аналізі.",
+  "glossary": [
+   {
+    "term": "Аллометрія",
+    "note": "Співвідношення між темпами росту різних частин тіла в процесі розвитку організму."
+   },
+   {
+    "term": "Філогенетична інерція",
+    "note": "Збереження еволюційно успадкованих ознак від предків, які обмежують подальшу адаптацію."
+   },
+   {
+    "term": "Фекундність",
+    "note": "Плодючість або здатність організму виробляти потомство."
+   }
+  ]
+ },
+ "a6d614141f": {
+  "title": "First records of Leptochoeridae (Artiodactyla) from the John Day Formation of Oregon",
+  "abstract": "Leptochoerids are a family of small bunodont artiodactyls with a sparse record dating to the Eocene and Oligocene of North America. Fieldwork at John Day Fossil Beds National Monument has yielded specimens of two leptochoerids, Leptochoerus and Stibarus from the Big Basin and Turtle Cove members of the John Day Formation, spanning from the Chadronian to Whitneyan NALMA in age. Leptochoerus is represented by a single specimen from the Chadronian (late Eocene) and fragmentary, associated cranial and postcranial specimens from the early Oligocene (Orellan and Whitneyan). A species of Stibarus is represented by a single upper molar from the Whitneyan. Due to the well-studied stratigraphy and traceable ash layers of John Day Formation, these specimens can be dated to between 36.21 and 31.347 Ma for Leptochoerus and between 31.347 and 30.616 Ma for Stibarus. Leptochoerids have primarily been reported from the Great Plains region, making these new discoveries from Oregon the first records of the family west of the Rockies. The presence of leptochoerids in the John Day fauna indicates a greater diversity in omnivorous artiodactyls in the late Eocene and early Oligocene of Oregon. Larger bunodont artiodactyls, entelodonts, and tayassuids are uncommon but well known from sites from the John Day Formation, alongside much more abundant merycoidodontids and hypertragulids. The eventual extinction of leptochoerids in the region may be linked to climate and habitat changes, as well as the diversification of small hypocarnivorous borophagine canids in the late Paleogene.",
+  "journal": "Journal of Paleontology",
+  "date": "2026-11-24",
+  "doi": "10.1017/jpa.2026.10311",
+  "url": "https://doi.org/10.1017/jpa.2026.10311",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EBC34938EBE7375FAD62F2DE085B1ED1/S0022336026103114a.pdf/div-class-title-first-records-of-leptochoeridae-artiodactyla-from-the-john-day-formation-of-oregon-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EBC34938EBE7375FAD62F2DE085B1ED1/S0022336026103114a.pdf/div-class-title-first-records-of-leptochoeridae-artiodactyla-from-the-john-day-formation-of-oregon-div.pdf",
+  "id": "a6d614141f",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtle"
+  ],
+  "archive_2026": true,
+  "summary": "У статті повідомляється про перші знахідки лептохоерід (Leptochoeridae) з формації Джон-Дей в штаті Орегон, що є першими реєстраціями цієї родини на захід від Скелястих гір. Зразки родів Leptochoerus та Stibarus були датовані за допомогою стратиграфії та попелястих шарів у межах від пізнього еоцену до раннього олігоцену.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на конкретних польових знахідках викопних зразків із добре вивченої стратиграфічної формації.",
+  "glossary": [
+   {
+    "term": "Leptochoeridae",
+    "note": "Вимерла родина невеликих парнокопитних тварин із будодонтними зубами, поширених у Північній Америці."
+   },
+   {
+    "term": "Artiodactyla",
+    "note": "Озброєний парнокопитними кінцівками ряд ссавців, до якого належать сучасні свині, жуйні та їхні вимерлі родичі."
+   },
+   {
+    "term": "NALMA",
+    "note": "Північноамериканська вік-одиниця ссавців (North American Land Mammal Age), що використовується для датування геологічних відкладень."
+   }
+  ]
  }
 }

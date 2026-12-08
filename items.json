@@ -1073,5 +1073,344 @@
     "note": "Метод пошуку оптимальних шляхів, що імітує поведінку мурах під час пошуку їжі."
    }
   ]
+ },
+ "1b2cb776e2": {
+  "title": "Phylogenetic placement and draft plastome of the mangrove-leaf isolate Tetratostichococcus sp. CCAH0201 (Trebouxiophyceae)",
+  "abstract": "A conserved ribosomal marker may place a green microalgal isolate within a genus while leaving its closest relatives unresolved. We used cell morphometrics and nuclear and plastid sequences to assess the phylogenetic placement of CCAH0201, an aerophytic alga isolated from a Rhizophora leaf in the Can Gio mangrove forest, Vietnam. A 550-bp window of small-subunit ribosomal DNA was identical in CCAH0201, strain P1 from acidic tropical peat soil, and the authentic strain of Tetratostichococcus jenerensis (Neustupa, Elia[s] & [S]ejnohova) Proschold & Darienko. The internal transcribed spacer (ITS) and the plastid markers rbcL and tufA each grouped CCAH0201 with P1. Across 3,262 comparable sites from four markers, CCAH0201 differed from P1 at 28 sites and from the authentic strain at 109 sites. Predicted ITS2 structures also showed fewer base-pair differences between CCAH0201 and P1. A phylogeny based on 20 plastid proteins supported their grouping at 100% in both branch-support tests. The draft plastome recovered from the mixed sequencing library comprised 12 contigs spanning 173,478 bp and contained 103 annotated features. Aligned blocks with P1 covered 81.90% of the CCAH0201 assembly and had a length-weighted mean identity of 96.85%. Nuclear ITS and plastid evidence place CCAH0201 close to P1 among the sampled strains. We retain the identification Tetratostichococcus sp. CCAH0201 pending broader sampling and independent nuclear evidence for species delimitation.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-07",
+  "doi": "10.64898/2026.11.05.764477",
+  "url": "https://doi.org/10.64898/2026.11.05.764477",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764477v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764477v2.full.pdf",
+  "id": "1b2cb776e2",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic",
+   "phylogeny"
+  ],
+  "summary": "Дослідження присвячене філогенетичному положенню та чорновій пластидомі зеленої мікроводорості Tetratostichococcus sp. CCAH0201, виділеної з листя мангрового дерева у В'єтнамі. Автори встановили, що цей ізолят тісно пов'язаний зі штамом P1 та автентичним штамом Tetratostichococcus jenerensis, хоча остаточне визначення виду потребує ширшої вибірки.",
+  "study_type": "Препринт",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на комбінації морфометричних, нуклеарних та пластидних даних, проте воно опубліковане у вигляді нерецензованого препринту.",
+  "glossary": [
+   {
+    "term": "Пластомі",
+    "note": "Сукупність генетичного матеріалу, що міститься в хлоропластах рослин чи водоростей."
+   },
+   {
+    "term": "Філогенетичне положення",
+    "note": "Місце організму в еволюційному дереві родинних зв'язків."
+   },
+   {
+    "term": "Контиги",
+    "note": "Набори перекривних ДНК-послідовностей, отриманих під час секвенування геному."
+   }
+  ]
+ },
+ "ff69d3bd24": {
+  "title": "Flavin cycling under prebiotic conditions: bidirectional electron transfer and versatility in nickel and iron containing environments",
+  "abstract": "Flavins are organic redox cofactors central to metabolism and uniquely capable of acting as extracellular electron shuttles. For life to have emerged, it must have disengaged itself from its stationary geochemical environment, a step requiring mobile redox-active components. The role of flavins at life's origin has been debated for decades, centered on their capacity for both one- and two-electron chemistry, distinguishing them from nicotinamides and iron-sulfur clusters. Here we chart the abiotic reduction of flavin mononucleotide (FMN), flavin adenine dinucleotide (FAD), and riboflavin under hydrothermal conditions (40 {degrees}C, 1 bar N2 or 5 bar H2, pH 6, 8, and 10) by nickel (Ni) and iron (Fe). Flavins show greater environmental versatility than hydride carriers such as NAD and can harvest electrons from metals that would otherwise reduce water's protons to H2. Reduction is favoured under acidic conditions, while increasing molecular charge at higher pH impedes electron transfer. Ni acts as a hydrogenation catalyst, reducing deprotonated flavins via hydride transfer, suggesting mineral composition could have influenced geochemical selection of early electron carriers. Reduced FMNH2 and FADH2 were tested as electron shuttles toward Fe3+-containing minerals, revealing that FMNH2 enables faster mineral dissolution than FADH2. We further demonstrate complete redox cycling of FMN through Ni-assisted H2 reduction and subsequent oxidation by magnetite (Fe3O4) under inert atmosphere, releasing Fe2+. This study highlights the versatility, stability and redox chemical capabilities of flavins in prebiotic context.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-07",
+  "doi": "10.64898/2026.07.08.736930",
+  "url": "https://doi.org/10.64898/2026.07.08.736930",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.07.08.736930v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.07.08.736930v2.full.pdf",
+  "id": "ff69d3bd24",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "prebiotic"
+  ],
+  "summary": "Дослідження присвячене вивченню абіотичного відновлення флавінів за гідротермальних умов за допомогою нікелю та заліза. Основний результат полягає в демонстрації здатності флавінів до двонаправленого переносу електронів, умов їх відновлення та здатності діяти як ефективні електронні човники у пребіотичному середовищі.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, результати якого ще не пройшли незалежну експертну оцінку.",
+  "glossary": [
+   {
+    "term": "Флавіни",
+    "note": "Органічні окисно-відновні кофактори, які відіграють центральну роль в метаболізмі та здатні переносити електрони."
+   },
+   {
+    "term": "Гідротермальні умови",
+    "note": "Умови, що характеризуються певними значеннями температури, тиску та pH, подібні до природних водних джерел."
+   },
+   {
+    "term": "Магнетит",
+    "note": "Мінерал, що містить залізо (Fe3O4) і використовувався у досліді для окиснення відновленого флавінмононуклеотиду."
+   }
+  ]
+ },
+ "da8266dedd": {
+  "title": "Lessening the bottleneck: reduced spatiotemporal overlap between krill fishing vessels and post-fledging chinstrap penguins led to increased apparent survival",
+  "abstract": "Fledging is a critical period in a seabird's life cycle, and mortality is often highest during the first weeks after birds leave the colony. Using satellite telemetry, we compared post-fledging movements and transmission duration (a proxy for survival) of chinstrap penguin (Pygoscelis antarcticus) fledglings tracked in 2017 (n = 8) and 2025 (n = 17) in relation to krill fishing vessel activity. In 2017, fishing vessels operated intensively near colonies throughout summer, and fledglings encountered fishing effort early (median 6.5 days post-fledging) and transmitted for a median of only 9.2 days; most (87.5%) ceased transmission within weeks, with half doing so shortly after entering areas of high fishing effort. In 2025, reduced fishing activity delayed first encounters (median 10.8 days) and nearly tripled transmission duration (median 24.0 days), with 65% of fledglings surviving beyond March and five transmitting until May after dispersing eastward to the South Orkney Islands. A Bayesian mixture model showed that movement persistence (G) was lower when fishing effort was present ({beta} = -0.34, 95% IQR -0.56 to -0.12) than when absent, an effect stronger than that of marine productivity, and Kaplan-Meier survival curves differed among colonies, with early drops in apparent survival coinciding with periods when birds crossed areas of high fishing effort. These findings suggest that spatiotemporal overlap with the krill fishery during the critical post-fledging window alters foraging behavior and is associated with shorter transmission durations. Our results support further research on post-fledging penguin ecology and, following the precautionary principle, the seasonal protection of important areas during critical periods of krill predators' life cycles.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-07",
+  "doi": "10.64898/2026.06.22.733719",
+  "url": "https://doi.org/10.64898/2026.06.22.733719",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.06.22.733719v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.22.733719v2.full.pdf",
+  "id": "da8266dedd",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "Дослідження порівнює пересування та тривалість передачі даних (показник виживання) пташенят антарктичних пінгвінів після оперення у 2017 та 2025 роках залежно від активності суден для вилову криля. Зменшення просторово-часового перетину з рибальством у 2025 році призвело до затримки перших зустрічей із суднами та майже потроїло тривалість передачі даних, що свідчить про зростання ймовірності виживання.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на даних супутникової телеметрії відносно невеликої кількості пташенят (8 у 2017 році та 17 у 2025 році) та є препринтом без незалежного рецензування.",
+  "glossary": [
+   {
+    "term": "Супутникова телеметрія",
+    "note": "Метод дистанційного відстеження пересування тварин за допомогою сигналів із супутників."
+   },
+   {
+    "term": "Баєсівська сумішева модель",
+    "note": "Статистичний метод для аналізу складних даних на основі теорії імовірностей."
+   },
+   {
+    "term": "Криві виживання Каплана-Мейєра",
+    "note": "Статистичний графік для оцінки ймовірності доживання об'єктів до певного моменту часу."
+   }
+  ]
+ },
+ "e98e7cf55d": {
+  "title": "Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland",
+  "abstract": "Animals were brought over vast distances to feed the Roman army in Britain, a new study shows. Researchers at Cardiff University, Vianova Archaeology and the British Geological Survey have shed new light on the wide supply network and diverse food production strategies that kept tens of thousands of soldiers nourished in the frontier zones of Hadrian's Wall, the Antonine Wall and South Wales.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-07",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-army-roman-food-networks-britain.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-army-roman-food-networks-britain.html",
+  "id": "e98e7cf55d",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "summary": "Нове дослідження показує, що продовольчі мережі римської армії у Британії охоплювали величезні території. Тварин привозили на великі відстані, щоб забезпечити харчуванням десятки тисяч солдатів у прикордонних зонах.",
+  "study_type": "наукове дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження проведене науковцями трьох організацій, але деталі методології в тексті не наводяться.",
+  "glossary": [
+   {
+    "term": "Адріана і Вал Антоніна",
+    "note": "Історичні прикордонні укріплення Римської імперії на території Британії."
+   }
+  ]
+ },
+ "ff59f5a61e": {
+  "title": "Undergraduate student discovers new snake species in 60-year-old collection",
+  "abstract": "In early 2022, a student at the University of Illinois Urbana-Champaign was cataloging snakes in the Illinois Natural History Survey's Herpetology Collection when he noticed that one of the specimens looked out of place. That observation sparked a multiyear investigation and the discovery that the decades-old specimen did indeed belong to a new species of garter snake living in the cloud forests of Hidalgo and Veracruz, Mexico.",
+  "journal": "Phys.org · Evolution",
+  "date": "2026-12-07",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-undergraduate-student-snake-species-year.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-undergraduate-student-snake-species-year.html",
+  "id": "ff59f5a61e",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake",
+   "snakes",
+   "herpetology"
+  ],
+  "summary": "На початку 2022 року студент Університету Іллінойсу в Урбана-Шампейн роздивлявся змій у герпетологічній колекції та помітив один незвичний екземпляр. Це спостереження призвело до багаторічного дослідження та відкриття нового виду підв'язкових змій, що мешкають у хмарних лісах Мексики.",
+  "study_type": "Новина",
+  "evidence": "moderate",
+  "evidence_reason": "Текст описує відкриття нового виду на основі музейного екземпляра та подальшого розслідування, але не наводить повних деталей рецензованого наукового дослідження.",
+  "glossary": [
+   {
+    "term": "Герпетологічна колекція",
+    "note": "Зібрання збережених зразків рептилій та земноводних для наукових досліджень."
+   },
+   {
+    "term": "Підв'язкова змія",
+    "note": "Рід неотруйних або слаботоксичних змій, поширених у Північній Америці."
+   }
+  ]
+ },
+ "89cedf2e02": {
+  "title": "Intraspecific trait variation shapes macro-scale patterns ofniche breadth and range size",
+  "abstract": "Morphological variation within species may promote adaptation across ecological and geographic space, perhaps reflecting evolutionary plasticity and adaptability. Based on this concept, species with greater intraspecific variation in morphological traits may be expected to occupy broader ecological niches and larger geographic ranges. However, even in the age of global trait datasets, intraspecific morphological variation remains poorly quantified at broad taxonomic and geographic scales, limiting our understanding of how trait flexibility shapes ecological and biogeographic patterns. Focusing on 161 species of bulbuls, a widespread avian family containing some of the most abundant bird species in the world, along with some of the rarest and most restricted in range, we conducted global-scale sampling of morphological traits. These included beak shape, tarsus length and wing length, associated with dietary niche, foraging strategy and dispersal, respectively. Using phylogenetic models, we tested whether ecological niche breadth and geographical range size are predicted by intraspecific morphological variation quantified from 8,251 museum specimens and 5,627 live captures. Our results demonstrate that morphological trait variation predicts both ecological niche breadth and geographic range size. Furthermore, widespread species exhibit greater morphological variation than restricted-range species even when comparisons are constrained to equivalent geographic extents, consistent with the hypothesis that intraspecific trait variation facilitates range expansion rather than simply accumulating as a consequence of occupying a larger range. These results identify intraspecific morphological variation as a potentially important, yet largely overlooked, predictor of ecological traits and biogeographic distributions in birds.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-06",
+  "doi": "10.64898/2026.10.31.763334",
+  "url": "https://doi.org/10.64898/2026.10.31.763334",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.10.31.763334v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.31.763334v2.full.pdf",
+  "id": "89cedf2e02",
+  "topics": [
+   "Эволюция",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "foraging"
+  ],
+  "summary": "Дослідження присвячене вивченню того, як внутрішньовидова морфологічна мінливість впливає на екологічну нішу та розмір географічного ареалу птахів. Автори проаналізували дані 161 виду бюльбюлів і виявили, що варіативність морфологічних ознак дійсно передбачає ширину екологічної ніші та розмір ареалу.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на значному обсязі емпіричних даних (музейні зразки та живі птахи), проте це нерецензований препринт.",
+  "glossary": [
+   {
+    "term": "Внутрішньовидова мінливість ознак",
+    "note": "Різноманітність фізичних чи екологічних характеристик між особами одного й того ж біологічного виду."
+   },
+   {
+    "term": "Філогенетичні моделі",
+    "note": "Статистичні методи аналізу, які враховують еволюційні зв'язки між різними видами."
+   },
+   {
+    "term": "Екологічна ніша",
+    "note": "Сукупність усіх екологічних умов і ресурсів, необхідних для виживання та розмноження виду."
+   }
+  ]
+ },
+ "60e4979b99": {
+  "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
+  "abstract": "NASA's Europa Clipper buzzed Earth on Thursday on its way to Jupiter's icy moon, where an underground ocean could hold the tantalizing ingredients for life.",
+  "journal": "Phys.org · Astrobiology",
+  "date": "2026-12-04",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+  "id": "60e4979b99",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "europa"
+  ],
+  "summary": "Космічний апарат NASA Europa Clipper пролетів повз Землю в четвер під час своєї подорожі до крижаного супутника Юпітера. Там підземний океан може містити необхідні інгредієнти для життя.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "Це коротке повідомлення про новинну подію без результатів наукового дослідження.",
+  "glossary": [
+   {
+    "term": "Europa Clipper",
+    "note": "Космічний апарат NASA, призначений для дослідження крижаного супутника Юпітера."
+   }
+  ]
+ },
+ "de161bbb17": {
+  "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+  "abstract": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
+  "journal": "ScienceDaily · Ancient DNA",
+  "date": "2026-12-05",
+  "doi": "",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+  "id": "de161bbb17",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeologists"
+  ],
+  "summary": "У німецькій печері археологи виявили дві деталізовані фігурки птахів віком 40 000 років, викарбувані з бивня мамонта. Ці скульптури завдовжки лише два сантиметри демонструють високий рівень мистецьких здібностей ранніх сучасних людей.",
+  "study_type": "Археологічне відкриття",
+  "evidence": "moderate",
+  "evidence_reason": "Надано опис археологічної знахідки без посилань на детальну наукову методику чи рецензоване дослідження.",
+  "glossary": [
+   {
+    "term": "бивень мамонта",
+    "note": "Збільшений верхній зубатий відросток вимерлого мамонта, який використовувався давніми людьми як матеріал для різьблення."
+   },
+   {
+    "term": "ранні сучасні люди",
+    "note": "Представники виду Homo sapiens, які жили в давні епохи та володіли розвиненими культурними й мистецькими навичками."
+   }
+  ]
+ },
+ "bc814ced5d": {
+  "title": "When does ancestral state estimation improve disparity analyses? A simulation-based evaluation",
+  "abstract": "Morphological trait datasets and phylogenies are routinely paired to investigate macroevolutionary patterns during disparity analyses. However, incomplete fossil sampling can distort disparity estimates, obscuring true evolutionary signals. Ancestral state estimation can be used for continuous and discrete traits to extend these analyses beyond incomplete fossil data and generate a more complete trait space. However, ancestral states can be estimated before or after ordination and the uncertainty in these estimations complicate their integration into the resulting trait space. Determining the most robust workflow for integrating ancestral state estimation in disparity analyses remains a critical methodological challenge. Using simulations to attain a ground-truth disparity value, we evaluated different approaches to performing ancestral state estimation and incorporating uncertainty across varying continuous and discrete trait models, fossil sampling densities and disparity metrics. Ancestral state estimation generally improved recovery of true disparity relative to sampled-taxa-only analyses, though the optimal approach depended on the interaction between trait model and fossil sampling density. For continuous traits, probabilistic approaches were most accurate, but sensitive to model misspecification under low fossil sampling. For discrete traits, pre-ordination methods were most reliable and probabilistic approaches outperformed point estimates under low fossil sampling, while point estimates became increasingly accurate as sampling density increased. Fossil sampling density was a stronger predictor of disparity accuracy than estimation method, underscoring that methods are only as powerful as the data provided. Our findings offer a practical decision framework for selecting the most appropriate workflow given the fossil sampling density and trait characteristics of a dataset.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-06",
+  "doi": "10.64898/2026.04.21.719166",
+  "url": "https://doi.org/10.64898/2026.04.21.719166",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.04.21.719166v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.04.21.719166v2.full.pdf",
+  "id": "bc814ced5d",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenies",
+   "macroevolutionary"
+  ],
+  "summary": "Дослідження на основі симуляцій оцінює, як оцінка предкових станів та інтеграція невизначеності впливають на аналіз морфологічної диспаратності за умов неповного палеонтологічного літопису. Результати показують, що оцінка предкових станів загалом покращує відновлення справжньої диспаратності, проте оптимальний підхід залежить від моделі ознак і щільності вибірки скам'янілостей, причому щільність вибірки є сильнішим предиктором точчності, ніж метод оцінки.",
+  "study_type": "Симуляційне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Висновки ґрунтуються на комп'ютерному моделюванні (симуляціях) без емпіричної перевірки на живих організмах.",
+  "glossary": [
+   {
+    "term": "Диверсифікація або диспаратність (disparity)",
+    "note": "Міра морфологічної різноманітності або відмінностей між організмами в межах групи."
+   },
+   {
+    "term": "Оцінка предкових станів (ancestral state estimation)",
+    "note": "Метод реконструкції ймовірних характеристик вимерлих спільних предків на основі даних про сучасні та викопні таксони."
+   },
+   {
+    "term": "Ординація (ordination)",
+    "note": "Статистичний метод зменшення розмірності даних для візуалізації та аналізу багатовимірного простору ознак."
+   }
+  ]
+ },
+ "22aaa7385d": {
+  "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
+  "abstract": "While civilizations along the Yellow and Yangtze rivers flourished during the mid-Holocene, areas in southwest (SW) China appear almost abandoned. No one is quite certain why so little archaeological evidence exists in SW China for this period, known as the \"missing millennia.\"",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-05",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+  "id": "22aaa7385d",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "summary": "У той час як цивілізації вздовж річок Хуанхе та Янцзи процвітали в середині голоцену, регіони південно-західного Китаю здаються майже покинутими. Науковці не мають єдиної думки щодо причин такої малої кількості археологічних свідчень для цього періоду, відомого як «зниклі тисячоліття».",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "У тексті відсутні дані конкретного дослідження чи кількісні докази.",
+  "glossary": [
+   {
+    "term": "голоцен",
+    "note": "Сучасна геологічна епоха, яка почалася приблизно 11,7 тисячі років тому."
+   }
+  ]
  }
 }

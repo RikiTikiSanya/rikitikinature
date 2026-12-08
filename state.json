@@ -50,8 +50,12 @@
   "e64b248078": "2026-12-08"
  },
  "prefs": {
-  "kw": {},
-  "topic": {}
+  "kw": {
+   "snake": -1
+  },
+  "topic": {
+   "Герпетология": -0.5
+  }
  },
  "day": {
   "date": "2026-12-08",
@@ -153,11 +157,14 @@
   "171": "3a39a63e47",
   "172": "e64b248078"
  },
- "tg_offset": 153478399,
+ "tg_offset": 153478400,
  "telegraph_token": "c4e14586b8d32304d3f6bc3d99f9c1c07ad3e344e97ed45e1c98d8201c77",
  "last_fetch": "2026-12-08T00:32:24.944443+00:00",
  "force_fetch": false,
  "reported": true,
  "last_archive_2026": "2026-12-08T04:41:36.692191+00:00",
- "bot_username": "rikitikinaturebot"
+ "bot_username": "rikitikinaturebot",
+ "ratings": {
+  "a8d5bd8f75": -1
+ }
 }

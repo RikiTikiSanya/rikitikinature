@@ -2555,5 +2555,114 @@
     "note": "Утворення тепла тілом через м'язове тремтіння."
    }
   ]
+ },
+ "03996fa289": {
+  "title": "Multimodal robotic matter enabled by unified magnetic control primitives",
+  "abstract": "Robotic matter seeks to achieve collective functionality through interactions among modular units governed by global control signals. A persistent challenge is identifying control frameworks that are simultaneously scalable and deterministic. Here, we introduce a unified magnetic control paradigm that enables multimodal robotic matter using a minimal set of global-field primitives. We show that combinations of rotating and pulsed uniform fields, together with controlled field gradients, are sufficient to generate diverse behaviors-including multimodal locomotion, deterministic bottom-up assembly, and rapid, reversible shape morphing in origami-inspired modular robots. Each module incorporates permanent magnets with prescribed chirality and magnetic moment, encoding mechanical and magnetic asymmetries that map global field inputs to predictable forces, torques, and deformation pathways. Using a programmable three-dimensional Helmholtz coil system, we demonstrate four locomotion modes (rolling, steering, sliding, and walking), hierarchical assembly of three-dimensional robotic architectures, and millisecond-timescale transitions among discrete stable states, with applications to origami state machines and global shape change for navigation through confined spaces. By unifying locomotion, assembly, and reconfiguration within a single control framework, this work establishes a generalizable approach to magnetic robotic matter in which multifunctional collective behaviors emerge from a minimal set of control primitives.",
+  "journal": "Science Advances",
+  "date": "2026-11-25",
+  "doi": "10.1126/sciadv.aei2845",
+  "url": "https://doi.org/10.1126/sciadv.aei2845",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aei2845?download=true",
+  "pdf_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aei2845?download=true",
+  "id": "03996fa289",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "collective behaviors"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено єдину магнітну парадигму управління для мультимодальної робототехнічної матерії, яка використовує мінімальний набір глобальних польових примітивів. Автори демонструють, що комбінації полів дозволяють досягти різноманітних поведінок, таких як мультимодальне пересування, детерміноване збирання знизу вгору та швидка зворотна зміна форми в модульних роботах.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження опубліковане у рецензованому журналі Science Advances та демонструє практичні результати за допомогою програмованої тривимірної системи котушок Гельмгольца.",
+  "glossary": [
+   {
+    "term": "Робототехнічна матерія",
+    "note": "Колективна функціональність модульних одиниць, що керуються глобальними сигналами."
+   },
+   {
+    "term": "Хіральність",
+    "note": "Властивість симетрії, яка забезпечує механічні та магнітні асиметрії модулів."
+   },
+   {
+    "term": "Котушки Гельмгольца",
+    "note": "Програмна система для створення контрольованих магнітних полів."
+   }
+  ]
+ },
+ "e1d13df7a5": {
+  "title": "Meta-analysis shows that immunization reduces amphibian susceptibility to the chytrid fungus",
+  "abstract": "",
+  "journal": "Nature Ecology & Evolution",
+  "date": "2026-11-20",
+  "doi": "10.1038/s41559-026-03221-z",
+  "url": "https://doi.org/10.1038/s41559-026-03221-z",
+  "kind": "review",
+  "open": true,
+  "oa_url": "https://ecoevorxiv.org/repository/object/12006/download/21544/",
+  "pdf_url": "https://ecoevorxiv.org/repository/object/12006/download/21544/",
+  "id": "e1d13df7a5",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "amphibian"
+  ],
+  "archive_2026": true,
+  "summary": "У цій роботі представлено огляд, що досліджує імунізацію земноводних. Головний висновок полягає в тому, що імунізація знижує сприйнятливість земноводних до хітридієвого грибка.",
+  "study_type": "Рецензований огляд",
+  "evidence": "moderate",
+  "evidence_reason": "Це рецензований огляд мета-аналізу, однак повний текст статті та анотація відсутні.",
+  "glossary": [
+   {
+    "term": "хітридієвий грибок",
+    "note": "Патогенний грибок, який вражає земноводних по всьому світу."
+   }
+  ]
+ },
+ "d11ad9d100": {
+  "title": "Late Quaternary Chelonoidis (Testudines, Testudinidae) from the Puerto Rico Bank: extinction and ecological role of West Indian tortoises",
+  "abstract": "The West Indian fossil record of tortoises reveals a complex history of colonization, diversification, and extinction. Here, we report the first occurrence of a tortoise (Testudinidae), referred to herein to Chelonoidis on the Puerto Rico Bank based on fossils collected from two caves in the northern part of the island. The fossils likely represent an undescribed species and further support the broader regional distribution and endemic radiation of tortoises in the West Indies during the Quaternary. The associated fauna suggest an age of at least ∼16,300 years before present (BP) for some of the material, thus pre-dating human occupation of Puerto Rico, although more precise dating is still needed. This highlights an asynchronous pattern of extinction across the West Indies, with losses seemingly occurring before as well as after human colonization. Body size estimates for the Puerto Rican Chelonoidis suggest a medium-sized tortoise (∼6.8 kg) making it one of the largest frugivores of the island’s Quaternary fauna. The subsequent extinction of Chelonoidis, along with other large frugivores throughout the Late Pleistocene and Holocene of the West Indies resulted in a shift of at least an order in magnitude in seed disperser body size, likely affecting native and endemic plant communities, some of which show traits consistent of evolutionary anachronism.",
+  "journal": "Journal of Vertebrate Paleontology",
+  "date": "2026-11-19",
+  "doi": "10.1080/02724634.2026.2751429",
+  "url": "https://doi.org/10.1080/02724634.2026.2751429",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "d11ad9d100",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "fossil record",
+   "tortoises",
+   "tortoise"
+  ],
+  "archive_2026": true,
+  "summary": "У статті повідомляється про першу знахідку викопної сухопутної черепахи роду Chelonoidis на Пуерто-Риканській банці, виявлену в печерах на півночі острова. Вік деяких решток становить щонайменше близько 16 300 років до нашої ери, що вказує на вимирання цих тварин ще до появи людини та підтверджує асинхронний характер зникнення черепах у Вест-Індій.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на реальних викопних рештках черепах, зібраних у двох печерах, із зазначенням віку знахідок та їх екологічного значення.",
+  "glossary": [
+   {
+    "term": "Chelonoidis",
+    "note": "Рід сухопутних черепах, представники якого мешкають або мешкали в Новому Світі."
+   },
+   {
+    "term": "Фруговір",
+    "note": "Тварина, яка живиться переважно плодами та відіграє роль у поширенні насіння."
+   },
+   {
+    "term": "Еволюційний анахронізм",
+    "note": "Наявність у рослин ознак, які сформувалися для взаємодії з вимерлими у минулому тваринами."
+   }
+  ]
  }
 }

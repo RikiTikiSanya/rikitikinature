@@ -2444,5 +2444,116 @@
     "note": "Один із основних доменів живих організмів, одноклітинні мікроорганізми."
    }
   ]
+ },
+ "114016e45f": {
+  "title": "AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry",
+  "abstract": "Pathogens exploit host cellular machinery through protein-protein interactions (PPIs), often using molecular mimicry to hijack host cellular processes. While there have been thousands of host-pathogen PPIs determined to date, the lack of structural information for these impedes the study of the prevalence of molecular mimicry and convergent evolution of protein interaction interfaces. To address this, we benchmarked AlphaFold2 and 3 for prediction of structures of host-pathogen interactions observing that accurate models can be retrieved when ranking by modelling confidence, despite an overall low performance. We predicted structures for 6,782 pathogen-human PPIs yielding 803 models of higher confidence. Most pathogen proteins interacting with a common human protein are predicted to do so via the same interface, suggesting a high degree of convergent evolution of protein interaction interfaces. When comparing structural models from host-pathogen and host-host interactions, we observe that a majority of pathogen proteins are predicted to target existing human PPI interfaces. We categorized instances of mimicry into different modes, occurring at different frequencies: 1) via the same domain family (least common); 2) via a similar structural motif; and 3) via a similar linear peptide (most common). We selected examples of linear peptide interactions for binding assay testing, confirming 8 out of 12 predicted interfaces, including 3 viral linear peptide interactions. This validates AlphaFold's ability to model some host-pathogen interactions and the mechanisms underlying molecular mimicry. This work showcases the value of large-scale structural modelling to study convergent evolution of host-pathogen interactions and how molecular mimicry may contribute to infection or host defense.",
+  "journal": "PLoS Computational Biology",
+  "date": "2026-11-23",
+  "doi": "10.1371/journal.pcbi.1014932",
+  "url": "https://doi.org/10.1371/journal.pcbi.1014932",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1014932&type=printable",
+  "pdf_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1014932&type=printable",
+  "id": "114016e45f",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "convergent evolution"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене прогнозуванню структур взаємодій між білками хазяїна та патогена за допомогою AlphaFold для вивчення поширеності молекулярної мімікрії. Автори виявили, що більшість патогенних білків націлені на існуючі людські інтерфейси переважно через подібні лінійні пептиди.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Автори провели масштабне моделювання 6782 взаємодій та експериментально підтвердили 8 із 12 передбачених інтерфейсів за допомогою аналізів зв'язування.",
+  "glossary": [
+   {
+    "term": "Молекулярна мімікрія",
+    "note": "Явище, коли патогени використовують подібність структури для імітації білків хазяїна та захоплення клітинних процесів."
+   },
+   {
+    "term": "Конвергентна еволюція",
+    "note": "Незалежний розвиток подібних ознак або інтерфейсів взаємодії у різних організмів."
+   }
+  ]
+ },
+ "a7f38cd251": {
+  "title": "Establishment and characterization of a perivascular-like cell line from Pleurodeles waltl",
+  "abstract": "The Iberian ribbed newt (Pleurodeles waltl) is a salamander species with pronounced regenerative capacity that can regenerate complex structures, including full limbs, in adults. Uncovering the mechanisms that underlie this remarkable ability requires characterised in vitro systems for in-depth molecular analyses. However, no established P. waltl cell lines exist to date. Here, we derive and characterise the first cell line from P. waltl limb explant cultures, named Pwl3. Pwl3 cells can be maintained indefinitely in liquid culture and display no signs of replicative senescence. Through single-cell RNA-sequencing, we demonstrate that Pwl3 cells express perivascular, smooth muscle and myogenic markers, and validate these by gene expression and functional assays. We show that Pwl3 cells have limited myogenic capacity and accumulate lipids when cultured in adipogenic media. To expand their utility for molecular studies, we provide protocols for transfection and senescence induction. Our results describe the first perivascular-like cell line from P. waltl characterised at the single-cell level. Pwl3 provides a tractable resource for elucidating cellular and molecular principles of complex regeneration.",
+  "journal": "Cell Regeneration",
+  "date": "2026-11-23",
+  "doi": "10.1186/s13619-026-00307-8",
+  "url": "https://doi.org/10.1186/s13619-026-00307-8",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1186/s13619-026-00307-8.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1186/s13619-026-00307-8.pdf",
+  "id": "a7f38cd251",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "newt",
+   "salamander"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене створенню та характеристиці першої клітинної лінії Pwl3 з кінцівок іберійського ребристого тритона Pleurodeles waltl. Автори встановили, що ці клітини експресують періваскулярні, гладкомишцеві та міогенні маркери і можуть підтримуватися в культурі без ознак старіння.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Стаття містить результати експериментального виведення клітинної лінії з використанням секвенування РНК поодиноких клітин та функціональних аналізів.",
+  "glossary": [
+   {
+    "term": "Реплікативне старіння",
+    "note": "Стан, за якого клітини припиняють ділитися після певної кількості поділів у культурі."
+   },
+   {
+    "term": "Секвенування РНК поодиноких клітин",
+    "note": "Метод аналізу експресії генів на рівні окремих клітин."
+   },
+   {
+    "term": "Трансфекція",
+    "note": "Процес введення чужорідної нуклеїнової кислоти в клітини."
+   }
+  ]
+ },
+ "20e43a1aa0": {
+  "title": "Repeated evolution in deer mice from a gradient of native elevations",
+  "abstract": "The extent to which evolution proceeds predictably across environmental gradients remains a central question in modern biology. Phenotypic flexibility-the capacity for reversible responses to the environment-is one metric in which such predictability can be evaluated, as adaptation can modify the direction and degree of responses. High-elevation animals are well-suited to test how natural selection acts on flexibility, since selection pressures can be extreme and ancestral responses to such stressors are often flexible. We acclimated six taxa of Peromyscus mice spanning a gradient of native elevations (0-4,300m) to laboratory-generated hypobaria to test whether flexible responses to hypoxia have evolved predictably. We quantified responses across multiple biological levels of organization centering around oxygen transport but observed little evidence for predictable responses of aerobic performance or tissue composition. By contrast, a set of gene regulatory responses to hypoxia in skeletal muscle-the tissue responsible for shivering thermogenesis-showed predictable patterns between expression and elevation. Finally, higher elevation taxa exhibited reduced flexibility in red blood cell production and hemoglobin concentration, traits that supply oxygen to skeletal muscles. Our findings suggest that adaptation to high elevations may be frequently driven by limiting performance reductions associated with maladaptive flexibility.",
+  "journal": "Evolution",
+  "date": "2026-11-23",
+  "doi": "10.1093/evolut/qpag208",
+  "url": "https://doi.org/10.1093/evolut/qpag208",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://academic.oup.com/evolut/advance-article-pdf/doi/10.1093/evolut/qpag208/73964169/qpag208.pdf",
+  "pdf_url": "https://academic.oup.com/evolut/advance-article-pdf/doi/10.1093/evolut/qpag208/73964169/qpag208.pdf",
+  "id": "20e43a1aa0",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчало прогнозованість еволюції та фенотипної гнучкості у шістьох таксонах мишей Peromyscus з різного діапазону висот під час акліматизації до гіпоксії. Основний висновок полягає в тому, що адаптація до великих висот може часто зумовлюватися обмеженням зниження продуктивності, пов'язаного з дезадаптивною гнучкістю, хоча реакції регуляції генів у скелетних м'язах показали передбачувані закономірності.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на акліматизації шести таксонів мишей до лабораторно згенерованої гіпобарії та кількісній оцінці реакцій на багатьох біологічних рівнях.",
+  "glossary": [
+   {
+    "term": "Фенотипна гнучкість",
+    "note": "Здатність організму до зворотних реакцій у відповідь на зміни навколишнього середовища."
+   },
+   {
+    "term": "Гіпобарія",
+    "note": "Стан зниженого атмосферного тиску, характерний для великих висот."
+   },
+   {
+    "term": "Шиверююча термогенеза",
+    "note": "Утворення тепла тілом через м'язове тремтіння."
+   }
+  ]
  }
 }

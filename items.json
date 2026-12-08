@@ -1524,5 +1524,118 @@
     "note": "Метод підкріпленого навчання, який використовується для локального керування у запропонованому підході."
    }
   ]
+ },
+ "f22c5aaf40": {
+  "title": "Heart rate, metabolic rate and developmental time: local adaptations in thermal plasticity decrease developmental costs in prairie lizards",
+  "abstract": "Embryonic development in ectotherms is strongly shaped by temperature, yet the multivariate nature of metabolism complicates attempts to link local thermal environments to developmental physiology and energetic costs. In this study, we examined embryonic heart rate, metabolic rate (V̇CO2) and developmental time in two populations of the prairie lizard, Sceloporus consobrinus, from a cool, northern versus a warm, southern environment. Eggs from each population were incubated at 25 and 31°C to test for countergradient variation in developmental physiology and assess how populations differentially use these physiological pathways in relation to developmental cost and time. To that end, we evaluated predictions of developmental cost theory, which posits that the energetic cost of development is a product of metabolism and developmental time, with natural selection acting on each to minimize developmental costs, although the two phenotypes respond to temperature differently. Developmental time decreased with increasing temperature in both populations, but embryos from the cool environment developed faster overall, consistent with countergradient variation. Across populations and temperatures, heart rate and metabolic rate were dissociated: at the warmer incubation temperature, cool-population embryos exhibited higher heart rate but lower metabolic rate relative to the warm population, achieving faster development at lower estimated energetic cost, whereas reliance on increased metabolic rate in the warm population produced slower development and higher costs. These results show that populations can evolve distinct combinations of physiological traits to meet similar developmental challenges and underscore the complex nature of metabolism as a multivariate trait when predicting ectotherm responses to thermal variation.",
+  "journal": "Journal of Experimental Biology",
+  "date": "2026-11-27",
+  "doi": "10.1242/jeb.252728",
+  "url": "https://doi.org/10.1242/jeb.252728",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "f22c5aaf40",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "natural selection",
+   "lizards",
+   "lizard"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчало частоту серцевих скорочень, рівень метаболізму та час розвитку ембріонів у двох популяціях степової ящірки з різних температурних умов. Головний висновок полягає в тому, що популяції еволюціонують у напрямку різних комбінацій фізіологічних ознак, причому північна популяція досягає швидшого розвитку за менших оцінюваних енергетичних витрат завдяки вищій частоті серцевих скорочень і нижчому метаболізму.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на експериментальній інкубації яєць двох популяцій за різних температур із вимірюванням ембріологічних та метаболічних показників.",
+  "glossary": [
+   {
+    "term": "Ектотерми",
+    "note": "Організми, які залежать від зовнішніх джерел тепла для регуляції температури тіла."
+   },
+   {
+    "term": "Метаболічний рівень",
+    "note": "Швидкість, з якою організм споживає енергію та здійснює хімічні реакції."
+   },
+   {
+    "term": "Контраградієнтна варіація",
+    "note": "Явище, за якого генетичні відмінності між популяціями компенсують різницю у зовнішніх умовах середовища."
+   }
+  ]
+ },
+ "3a39a63e47": {
+  "title": "Juvenile sea turtles Glarichelys from the Oligocene of Czechia and Poland provide new insights into early ontogeny and distribution of the genus",
+  "abstract": "Glarichelys knorri (Chelonioidea) is one of the most famous fossil sea turtles; however, our knowledge about its taxonomy, geography, or stratigraphy is poor. Here, we revised the Swiss holotype material from the Canton of Glarus, together with the Polish and Czech referred material from the Menilite Formation: Winnica (Poland), Hermanowa (Poland), and Litenčice (Czechia), all dated to the Oligocene. All of the described material exhibits juvenile characters, except for the presence of well-ossified autopodia, which makes the diagnosis of the taxon even more puzzling. Thanks to the exceptional preservation of the Polish specimens, remnants of soft tissues, such as imprints of paddles, shell scutes, and digestive tract are described. After our review, the representatives of the genus Glarichelys are restricted to the Oligocene of Switzerland, Czechia, and Poland, with a single valid species.",
+  "journal": "Acta Palaeontologica Polonica",
+  "date": "2026-11-27",
+  "doi": "10.4202/app.01374.2026",
+  "url": "https://doi.org/10.4202/app.01374.2026",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.4202/app.01374.2026",
+  "pdf_url": "",
+  "id": "3a39a63e47",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене перегляду викопних морських черепах роду Glarichelys з олігоцену Швейцарії, Чехії та Польщі. Автори з'ясували, що представники цього роду мають лише один валідний вид і обмежені олігоценовими відкладеннями зазначених регіонів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на ретельному перегляді голотипу та численних зразків із кількох локацій із залученням виняткового збереження м'яких тканин.",
+  "glossary": [
+   {
+    "term": "Голотип",
+    "note": "Оригінальний екземпляр, за яким був вперше описаний новий вид тварини чи рослини."
+   },
+   {
+    "term": "Олігоцен",
+    "note": "Геологічна епоха, що тривала приблизно від 34 до 23 мільйонів років тому."
+   },
+   {
+    "term": "Автоподій",
+    "note": "Кінцева частина кінцівки наземних або вторинно водних хребетних (кисть або стопа)."
+   }
+  ]
+ },
+ "e64b248078": {
+  "title": "Cultural diffusion and ecological adaptation during the neolithic in the Upper Yellow River: a case study of the Zongri and Majiayao cultures",
+  "abstract": "",
+  "journal": "Archaeological Research in Asia",
+  "date": "2026-11-27",
+  "doi": "10.1016/j.ara.2026.100777",
+  "url": "https://doi.org/10.1016/j.ara.2026.100777",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.6149459",
+  "pdf_url": "",
+  "id": "e64b248078",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "neolithic"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття досліджує культурну дифузію та екологічну адаптацію в епоху неоліту у верхній течії Жовтої річки на прикладі культур Цунжуй і Мацзяяо. У наданому тексті анотація відсутня, тому основні висновки не можуть бути наведені.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "У наданому тексті відсутні дані анотації та результати дослідження.",
+  "glossary": [
+   {
+    "term": "Культура Цунжуй",
+    "note": "Археологічна культура епохи неоліту у верхній течії Жовтої річки."
+   },
+   {
+    "term": "Культура Мацзяяо",
+    "note": "Неолітична археологічна культура в регіоні верхньої течії Жовтої річки."
+   }
+  ]
  }
 }

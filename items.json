@@ -1674,5 +1674,121 @@
     "note": "Філогенічна помилка, через яку еволюційно далекі види з високою швидкістю мутацій помилково об'єднуються на дереві."
    }
   ]
+ },
+ "8b21d20e69": {
+  "title": "Ontogeny and implantation of the dentition in prismatic enamel‐bearing reptiles: Insights from extant uromastycine lizards (Squamata: Agamidae)",
+  "abstract": "Prismatic enamel represents a key evolutionary adaptation in vertebrates and likely evolved independently several times. Beyond mammals, the presence of prismatic enamel among extant vertebrates has been identified within uromastycine lizards (Acrodonta). However, many aspects of their dental ontogeny and histology remain poorly understood. This study provides a comprehensive investigation of the postnatal dental ontogeny and histology of the genera Uromastyx and Saara, using an extensive series of specimens analysed via X-ray micro-computed tomography, hard-tissue histology, and scanning electron microscopy (SEM). These comparisons reveal three ontogenetic stages that are associated with a shift in diet. We also provide the first documented evidence of limited, but consistent tooth replacement in the anterior dentary in the genus Uromastyx, challenging the traditional view that this group lacks a mixed pleurodont/acrodont dentition. Our histological results further reveal that the dentition is not strictly acrodont. Newly erupted teeth exhibit pleurodont implantation with a multi-tissue attachment system, subsequently acquiring an acrodont-like appearance through rapid pulp infilling and ankylosis. Furthermore, SEM analysis established that prismatic enamel and a complex tubule network are not only localized to posterior teeth but are a feature of the entire dentition across all ontogenetic stages, from insectivorous juveniles to herbivorous adults. These findings establish uromastycines as a model for understanding the convergent evolution of complex dental tissues and suggest that prismatic enamel may have evolved early in the history of this lineage as a specialized adaptation to arid environments and herbivory.",
+  "journal": "Journal of Anatomy",
+  "date": "2026-11-27",
+  "doi": "10.1111/joa.70279",
+  "url": "https://doi.org/10.1111/joa.70279",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/joa.70279",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/joa.70279",
+  "id": "8b21d20e69",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "convergent evolution",
+   "reptiles",
+   "lizards"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене постнатальному розвитку та гістології зубів у сучасних ящірок підродини Uromastycine з наявністю призматичної емалі. Автори з'ясували, що зуби цих ящірок демонструють плеуродонтну імплантацію на ранніх етапах з подальшим набуттям акродонтного вигляду, а також встановили наявність обмеженої заміни передніх зубів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі великої серії зразків із використанням рентгенівської мікрокомп'ютерної томографії, гістології твердих ткаنين та скануючої електронної мікроскопії.",
+  "glossary": [
+   {
+    "term": "Призматична емаль",
+    "note": "Спеціалізована структура емалі зубів, яка є ключовою еволюційною адаптацією у хребетних."
+   },
+   {
+    "term": "Акродонтна імплантація",
+    "note": "Тип прикріплення зубів, за якого вони зливаються з вершиною щелепної кістки."
+   },
+   {
+    "term": "Плеуродонтна імплантація",
+    "note": "Тип прикріплення зубів, за якого вони прикріплені до внутрішньої поверхні щелепної кістки."
+   }
+  ]
+ },
+ "b033e8fd8f": {
+  "title": "Hidden opportunities: pedagogical practice that leverages legacy collections for ethical collections stewardship",
+  "abstract": "Ethical standards and best practices represent dynamic reflections of social and cultural norms within academe and broader society, continuously adapting to changing values and understandings. For archaeologists and museum professionals, these standards have evolved in tandem, responding to shifts in both disciplinary knowledge and societal expectations regarding Indigenous rights, cultural heritage, and professional responsibility. Ethical stewardship within academic museums extends beyond collections management to encompass critical curricular development in archaeological ethics education. In this paper, we demonstrate how involving students in the preparation and stewardship of legacy collections offers an opportunity to develop student learning centred on archaeological ethics and culturally sensitive collections management practices.",
+  "journal": "Journal of Community Archaeology & Heritage",
+  "date": "2026-11-27",
+  "doi": "10.1080/20518196.2026.2739196",
+  "url": "https://doi.org/10.1080/20518196.2026.2739196",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/20518196.2026.2739196?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/20518196.2026.2739196?needAccess=true",
+  "id": "b033e8fd8f",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeologists",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається етичне управління фондами в академічних музеях через залучення студентів до роботи зі спадковими колекціями. Автори демонструють, що такий підхід допомагає розвивати навички студентів у сфері археологічної етики та культурно чутливого управління колекціями.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст описує концептуальний підхід та демонстрацію методу без надання емпіричних чи числових результатів дослідження.",
+  "glossary": [
+   {
+    "term": "Спадкові колекції",
+    "note": "Колекції артефактів, які раніше були зібрані та зберігаються установами, часто вимагаючи переосмислення підходів до їх зберігання."
+   },
+   {
+    "term": "Етичне управління фондами",
+    "note": "Практика догляду за музейними чи академічними колекціями, що відповідає сучасним соціальним нормам та повазі до культурної спадщини."
+   }
+  ]
+ },
+ "1ef9a470cb": {
+  "title": "Individual natal assignment in highly migratory species: The genomic baseline and its application in loggerhead turtles",
+  "abstract": "Effective conservation of highly migratory species requires understanding the genetic structure across breeding populations and access to high‐resolution markers capable of assigning individuals from mixed aggregates (e.g. bycatch or new nesting sites) to their natal origins. Genomic approaches provide unprecedented resolution but add methodological challenges; therefore, it is essential to first build a genomic baseline from known breeding areas and then evaluate strategies for assigning unknown individuals. To address this, we used 2bRAD sequencing, a genomic reduction technique useful for degraded DNA, and loggerhead turtles (Caretta caretta) as a case study. This species shows philopatric breeding, while juveniles and adults form mixed aggregations in foraging grounds. Our results highlight the importance of building baselines that include all potential source populations that contribute to mixed aggregations. We detected hierarchical genetic differentiation and high resolution and successfully assigned the natal origin of 124 unknown individuals from four Mediterranean foraging grounds. These grounds showed distinct source contributions, and comparisons with previous studies suggest possible temporal shifts in stock composition. We provide a comprehensive genomic baseline for individual assignment of Atlanto‐Mediterranean loggerhead turtles of unknown natal origin and a general framework for identifying population‐specific threats in highly migratory species.",
+  "journal": "Methods in Ecology and Evolution",
+  "date": "2026-11-25",
+  "doi": "10.1111/2041-210x.70453",
+  "url": "https://doi.org/10.1111/2041-210x.70453",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210x.70453",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210x.70453",
+  "id": "1ef9a470cb",
+  "topics": [
+   "Герпетология",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "turtles",
+   "foraging"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується генетична структура та методи визначення натального походження високомігруючих видів на прикладі логегердів із використанням 2bRAD-секвенування. Автори створили геномну основу з відомих місць розмноження та успішно визначили походження 124 особин із чотирьох Середземноморських кормових угідь.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на емпіричних даних із використанням геномного секвенування та успішному застосуванні створеної бази для визначення походження 124 невідомих особин.",
+  "glossary": [
+   {
+    "term": "2bRAD-секвенування",
+    "note": "Метод геномного зменшення, який є корисним для аналізу деградованої ДНК."
+   },
+   {
+    "term": "Філопатричний розмноження",
+    "note": "Схильність тварин повертатися для розмноження до місця свого народження."
+   },
+   {
+    "term": "Генетична база (baseline)",
+    "note": "Набір генетичних даних із відомих джерельних популяцій, необхідний для порівняння та ідентифікації походження невідомих особин."
+   }
+  ]
  }
 }

@@ -51,10 +51,16 @@
  },
  "prefs": {
   "kw": {
-   "snake": -1
+   "snake": -1,
+   "phylogeny": -1,
+   "phylogenomics": -1,
+   "phylogenetic": -1,
+   "phylogenomic": -1,
+   "lizards": 1
   },
   "topic": {
-   "Герпетология": -0.5
+   "Герпетология": 0.0,
+   "Эволюция": -0.5
   }
  },
  "day": {
@@ -155,9 +161,10 @@
   "169": "ce2ef4e5e1",
   "170": "f22c5aaf40",
   "171": "3a39a63e47",
-  "172": "e64b248078"
+  "172": "e64b248078",
+  "174": "57330e8576"
  },
- "tg_offset": 153478400,
+ "tg_offset": 153478403,
  "telegraph_token": "c4e14586b8d32304d3f6bc3d99f9c1c07ad3e344e97ed45e1c98d8201c77",
  "last_fetch": "2026-12-08T00:32:24.944443+00:00",
  "force_fetch": false,
@@ -165,6 +172,8 @@
  "last_archive_2026": "2026-12-08T04:41:36.692191+00:00",
  "bot_username": "rikitikinaturebot",
  "ratings": {
-  "a8d5bd8f75": -1
+  "a8d5bd8f75": -1,
+  "a29903d647": -1,
+  "52310cd7db": 1
  }
 }

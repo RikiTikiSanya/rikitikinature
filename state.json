@@ -77,10 +77,10 @@
    "phylogenomics": -1,
    "phylogenetic": -1,
    "phylogenomic": -1,
-   "lizards": 3,
+   "lizards": 2,
    "ant": -2,
    "prebiotic": -1,
-   "foraging": 3,
+   "foraging": 4,
    "archaeology": 1,
    "snakes": 1,
    "herpetology": 1,
@@ -90,22 +90,24 @@
    "macroevolutionary": 1,
    "archaeological": 0,
    "evolutionary biology": -1,
-   "squamate": 1,
+   "squamate": 2,
    "viperidae": 1,
-   "squamates": 1,
+   "squamates": 2,
    "natural selection": 1,
    "lizard": 1,
    "turtles": 2,
    "neolithic": -1,
    "convergent evolution": 1,
-   "reptiles": 1
+   "reptiles": 1,
+   "salamanders": -1,
+   "fossil record": 1
   },
   "topic": {
    "Герпетология": 3.0,
-   "Эволюция": 0.5,
+   "Эволюция": 1.0,
    "Муравьи": -1.0,
    "Биоастрономия": 0.0,
-   "Поведенческая биология": 1.5,
+   "Поведенческая биология": 2.0,
    "Археология": 0.5
   }
  },
@@ -217,7 +219,7 @@
   "180": "89f71ecad6",
   "181": "86d17b6c33"
  },
- "tg_offset": 153478425,
+ "tg_offset": 153478428,
  "telegraph_token": "c4e14586b8d32304d3f6bc3d99f9c1c07ad3e344e97ed45e1c98d8201c77",
  "last_fetch": "2026-12-08T06:33:00.606330+00:00",
  "force_fetch": false,
@@ -247,6 +249,9 @@
   "e64b248078": -1,
   "8b21d20e69": 1,
   "b033e8fd8f": -1,
-  "1ef9a470cb": 1
+  "1ef9a470cb": 1,
+  "20240bd143": -1,
+  "89f71ecad6": 1,
+  "86d17b6c33": 1
  }
 }

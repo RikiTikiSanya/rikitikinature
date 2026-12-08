@@ -960,5 +960,118 @@
     "note": "Міра еволюційної унікальності виду залежно від його спорідненості з іншими живими організмами."
    }
   ]
+ },
+ "a29903d647": {
+  "title": "Novel data filtering method resolves Chondrichthyan phylogeny",
+  "abstract": "Phylogenomics, which uses genome-scale data for phylogenetic inference, has clarified many controversial nodes in the tree of life. Such extensive data improve tree resolution and better reflect organismal history compared to analyses based on single or a few loci. However, some relationships within the tree of life remain unresolved, as increased data can yield high node support as a consequence of systematic error. For example, the order-level relationships among chondrichthyans are still contentious despite the use of phylogenomic data. While complex models have been developed to address some types of systematic error, locus selection approaches provide alternatives that are more readily interpreted and less computationally demanding. Current metric-based data filtering methods rank loci based on properties measured over all taxa, but problematic signals are often restricted to specific taxa, while data filtering approaches based on topology comparisons suffer from circular reasoning. In this study, we introduce two novel metric-based data filtering methods based on the ratio of local branch lengths (absRatioLen) or GC content (absDiffGC) between problematic clades. We apply these methods to a dataset of 4,452 single-copy exons extracted from 98 chondrichthyan samples, encompassing 85 species. When analyzing all loci, results position Hexanchiformes as sister group to the remaining Elasmobranchii, thus rendering Squalomorphii paraphyletic. In contrast, filtering for loci with more even branch lengths, the branch ratio method (absRatioLen) strongly supports the monophyly of all superorders of the chondrichthyans as well as their higher classification grouping, including sharks (Selachii) and rays (Batoidea) as reciprocally monophyletic groups. Our filtering method, absRatioLen, uses empirical data to locate problematic nodes instead of imposing a priori topological constraints. It shows strong potential for resolving contentious relationships in the tree of life, as demonstrated here for the phylogeny of extant Chondrichthyes.",
+  "journal": "Systematic Biology",
+  "date": "2026-11-27",
+  "doi": "10.1093/sysbio/syag088",
+  "url": "https://doi.org/10.1093/sysbio/syag088",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2025/08/23/2025.08.19.671162.full.pdf",
+  "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2025/08/23/2025.08.19.671162.full.pdf",
+  "id": "a29903d647",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogeny",
+   "phylogenomics",
+   "phylogenetic",
+   "phylogenomic"
+  ],
+  "archive_2026": true,
+  "summary": "У дослідженні запропоновано нові методи фільтрації даних на основі метрик для вирішення суперечливих філогенетичних зв'язків. Застосування методу співвідношення локальних довжин гілок дозволило чітко підтвердити монофілію надотрядів хрящових риб.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на значному наборі емпіричних даних із 4 452 екзонів, отриманих із 98 зразків хрящових риб.",
+  "glossary": [
+   {
+    "term": "Філогенуміка",
+    "note": "Метод дослідження еволюційних зв'язків між організмами, що використовує геномні дані."
+   },
+   {
+    "term": "Монофілія",
+    "note": "Походження групи організмів від єдиного спільного предка."
+   },
+   {
+    "term": "Систематична похибка",
+    "note": "Спотворення результатів аналізу, викликане систематичними відхиленнями в даних або моделях."
+   }
+  ]
+ },
+ "52310cd7db": {
+  "title": "Legless lizards of the genus Dopasia Gray, 1853 (Squamata, Anguidae): diversity and distribution",
+  "abstract": "The genus Dopasia Gray, 1853 (Anguidae) comprises rare and understudied legless lizards from Southeast Asia. Under the taxonomic framework adopted here, this genus includes seven species, three of which are island endemics (D. buettikoferi, D. formosensis, D. wegneri) and four on the mainland of southeastern Eurasia with unclear distribution patterns (D. gracilis, D. harti, D. ludovici and D. sokolovi). Due to the lack of a comprehensive synthesis of knowledge on this genus, the aim of this study is to compile the available data on its distribution and taxonomy, together with remarks on morphology, ecology, and other relevant aspects, in order to provide a comprehensive and up-to-date overview. Based on the different data sources we compiled 566 distribution records for the genus providing for the first time a comprehensive and updated view on the distribution of each species. Eleven distribution maps show data from published and unpublished sources (265 records from 1845 to 2026) and citizen-science platforms and online databases (301 records). We also provide photographs of the type material for each species, obtained from museum collections worldwide, which are important for assessing morphological differentiation among species. The information obtained suggests that similarly to western Palearctic Anguidae, the diversity in the eastern part remains incompletely understood, and further research is necessary to evaluate their diversity using integrative taxonomy.",
+  "journal": "Zootaxa",
+  "date": "2026-11-27",
+  "doi": "10.11646/zootaxa.5910.3.1",
+  "url": "https://doi.org/10.11646/zootaxa.5910.3.1",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "52310cd7db",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "lizards"
+  ],
+  "archive_2026": true,
+  "summary": "Стаття присвячена безногим ящіркам роду Dopasia з Південно-Східної Азії, які є рідкісними та маловивченими. Автори узагальнили таксономію, морфологію, екологію та зібрали 566 даних про поширення цих ящірок із різних джерел.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на комбінації 566 опублікованих та неопублікованих даних, музейних колекціях типового матеріалу та онлайн-баз даних.",
+  "glossary": [
+   {
+    "term": "Dopasia",
+    "note": "Рід безногих ящірок із родини веретільницевих, поширений у Південно-Східній Азії."
+   },
+   {
+    "term": "Інтегративна таксономія",
+    "note": "Підхід у класифікації організмів, який поєднує дані різних дисциплін, зокрема морфологію та генетику."
+   },
+   {
+    "term": "Типовий матеріал",
+    "note": "Зразки тварин або рослин, на основі яких вперше було описано новий біологічний вид."
+   }
+  ]
+ },
+ "57330e8576": {
+  "title": "Dynamic field aware ant colony optimization algorithm for data collection using mobile mules in agricultural wireless sensor network",
+  "abstract": "For mule-based data collection in agricultural wireless sensor network, dynamic field aware routing remains a critical challenge because of sensor node failures, varying terrain conditions, and energy-constrained environment. Conventional ant colony optimization algorithms are efficient for exploration of global path, but experience slow convergence speed, due to its dependence on static control parameters, and limited adaptability to dynamic constraints. This paper proposes a dynamic field aware ant colony optimization (DFA-ACO) framework for field aware path planning in wireless sensor networks to address the limitations of conventional path planning approaches. DFA-ACO utilizes a multi criteria heuristic function to enable terrain, distance, and energy aware path construction. An iteration dependent parameter scheduling technique is introduced to adjust the influence of heuristic information and the pheromone evaporation rate throughout the optimization process for stable shift from exploration to exploitation. A 2-opt local search is combined with an elitist pheromone reinforcement strategy to enhance convergence rate while avoiding stagnation. Simulation results show that the proposed DFA-ACO algorithm achieves better objective cost and path length reduction with a better convergence rate when compared with conventional ant colony optimization, improved Q-evaluation ant colony optimization (IQACO) algorithm, ant colony system (ACS), max-min ant system (MMAS), genetic algorithm (GA) and particle swarm optimization (PSO).",
+  "journal": "Scientific Reports",
+  "date": "2026-11-27",
+  "doi": "10.1038/s41598-026-81160-2",
+  "url": "https://doi.org/10.1038/s41598-026-81160-2",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-81160-2.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-81160-2.pdf",
+  "id": "57330e8576",
+  "topics": [
+   "Муравьи"
+  ],
+  "terms": [
+   "ant"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається збір даних за допомогою мобільних мулів у сільськогосподарських бездротових сенсорних мережах з урахуванням динамічних умов поля. Автори пропонують новий алгоритм оптимізації мурашиною колонією (DFA-ACO), який покращує швидкість збіжності, довжину шляху та загальну вартість порівняно з традиційними методами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Результати ґрунтуються на даних комп'ютерного моделювання без згадки про польові випробування на реальному обладнанні.",
+  "glossary": [
+   {
+    "term": "Бездротова сенсорна мережа",
+    "note": "Сукупність просторово розподілених датчиків для моніторингу фізичних чи екологічних умов."
+   },
+   {
+    "term": "Алгоритм оптимізації мурашиною колонією",
+    "note": "Метод пошуку оптимальних шляхів, що імітує поведінку мурах під час пошуку їжі."
+   }
+  ]
  }
 }

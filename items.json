@@ -1637,5 +1637,42 @@
     "note": "Неолітична археологічна культура в регіоні верхньої течії Жовтої річки."
    }
   ]
+ },
+ "6127b77a13": {
+  "title": "Long-branch attraction explains the conflicting placement of Lagriinae: loss and reversal of strand asymmetry in darkling beetle mitogenomes (Coleoptera: Tenebrionidae)",
+  "abstract": "Mitogenomic phylogenies of darkling beetles (Coleoptera: Tenebrionidae) disagree on whether Lagriinae or Pimeliinae diverged first. We sequenced five mitogenomes (Ceropria sulcifrons, Gonocephalum coriaceum, Idisia ornata, Micropedinus pallidipennis and Pedinus strigosus) and analysed them with 76 published ones, using first and second codon positions and amino acids. Twenty four taxa, 19 of them Lagriinae, were root to tip outliers. With them included, the long-branch Lagriinae fell next to the outgroups or among other long-branch taxa. Removing them, retaining them under RY coding or a site-heterogeneous mixture, or using closer outgroups removed that placement: pimeliine lineages formed a basal grade and the remaining subfamilies a tenebrionoid clade, as in nuclear data. Earlier placements of Lagriinae as sister to all other tenebrionids are best explained by long-branch attraction. Topology tests, distances and COI comparisons indicate three GenBank mitogenomes are misidentified. The Lagria + Cerogria clade combined extreme AT and codon bias with a loss or reversal of strand asymmetry, without gene rearrangement, arising on the clade stem. The reversal reached the ribosomal RNA genes, whose composition shifted opposite to the protein genes by the same amount, indicating a change in mutational bias rather than selection on proteins. The ribosomal genes diverged more slowly, so the rate increase was confined to protein coding genes. Selection was relaxed rather than positive: RELAX detected relaxation in six genes, and the single signal of episodic positive selection came from a segment where the compositional shift replaces conserved codons. We recommend screening for long-branch taxa, using heterogeneous models and verifying public sequences.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-07",
+  "doi": "10.64898/2026.12.06.771796",
+  "url": "https://doi.org/10.64898/2026.12.06.771796",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771796v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771796v1.full.pdf",
+  "id": "6127b77a13",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenies"
+  ],
+  "summary": "Дослідження присвячене філогенії чорнотілок (Tenebrionidae) за мітогеномами та суперечливому положенню підродини Lagriinae. Основний висновок полягає в тому, що попереднє віднесення Lagriinae до базової гілки було зумовлене артефактом притягання довгих гілок, а після його усунення результати збігаються з ядерними даними.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "high",
+  "evidence_reason": "Автори секвенували нові мітогеноми, проаналізували значний масив даних із публічних джерел та застосували кілька методів контролю філогенічних артефактів і перевірки послідовностей.",
+  "glossary": [
+   {
+    "term": "Мітогеном",
+    "note": "Повна генетична інформація, що міститься в мітохондріях організму."
+   },
+   {
+    "term": "Філогенія",
+    "note": "Еволюційні зв'язки та спорідненість між різними біологічними видами."
+   },
+   {
+    "term": "Притягання довгих гілок",
+    "note": "Філогенічна помилка, через яку еволюційно далекі види з високою швидкістю мутацій помилково об'єднуються на дереві."
+   }
+  ]
  }
 }

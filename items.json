@@ -1790,5 +1790,115 @@
     "note": "Набір генетичних даних із відомих джерельних популяцій, необхідний для порівняння та ідентифікації походження невідомих особин."
    }
   ]
+ },
+ "20240bd143": {
+  "title": "Evolutionary Neuroskeletal Biology",
+  "abstract": "Nerves reach deep into bone, where they influence how the skeleton grows, remodels, and repairs. Yet almost everything we know about neuroskeletal biology comes from mice and humans. The influence of nerves on bone is largely unknown in other vertebrates, whose physiology differs markedly from that of mammals: birds mobilize a fifth of their skeletal minerals to build each eggshell, some lizards regrow their tails, salamanders cannot regenerate after denervation, and fish maintain their skeleton without bone cells. In this Perspective, we outline a comparative framework for understanding bone innervation and detail what this framework can offer fields ranging from evolution and paleontology to medicine.",
+  "journal": "Nature Communications",
+  "date": "2026-11-25",
+  "doi": "10.1038/s41467-026-79611-5",
+  "url": "https://doi.org/10.1038/s41467-026-79611-5",
+  "kind": "review",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-79611-5.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-79611-5.pdf",
+  "id": "20240bd143",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "lizards",
+   "salamanders"
+  ],
+  "archive_2026": true,
+  "summary": "У статті обговорюється вплив нервів на ріст, ремоделювання та відновлення кісток, який переважно вивчався лише у мишей та людей. Автори пропонують порівняльний каркас для розуміння іннервації кісток у різних хребетних тварин із відмінною фізіологією.",
+  "study_type": "Огляд",
+  "evidence": "low",
+  "evidence_reason": "Це оглядова стаття у форматі перспективи, яка пропонує концептуальний каркас без нових експериментальних даних.",
+  "glossary": [
+   {
+    "term": "нейрокисткова біологія",
+    "note": "Галузь науки, що вивчає взаємозв'язок між нервовою системою та скелетом."
+   },
+   {
+    "term": "іннервація",
+    "note": "Постачання органів і тканин нервами."
+   },
+   {
+    "term": "денервація",
+    "note": "Втрата або штучне порушення нервових зв'язків з органом чи тканиною."
+   }
+  ]
+ },
+ "89f71ecad6": {
+  "title": "An alternative patterning mechanism for vertebrate tooth complexity",
+  "abstract": "How development reliably generates complex patterns remains a central question in biology. Teeth provide an ideal system for addressing this problem, linking cusp-patterning mechanisms to diversification and the fossil record, yet the developmental basis of multicuspid crown patterning beyond mammals remains unresolved. In mammals, cusp initiation and spacing are controlled by transient epithelial signaling centers called enamel knots (EKs). Here, we combine comparative developmental analyses, 3D morphometrics, mutant perturbation, and Bayesian inverse modeling (BITES; Bayesian Inference for Tooth Emergence Simulation) to examine tooth morphogenesis across six squamate species representing convergent multicuspid dentitions. We find that cusp patterning in these taxa does not rely on a discrete EK-based patterning system. Instead, cusps arise from a broad, persistent cusp signaling field (CSF) that deploys canonical tooth-patterning pathways but lacks the spatial restriction, apoptosis, and discrete secondary EKs (SEKs) characteristic of the mammalian system. Changes in epithelial growth and signaling are associated with disproportionate expansion of this field during tooth development and with the formation of additional cusps. Quantitative variation in field extent and dynamics can generate crown morphologies within and across species, providing a developmental basis for positional heterodonty and repeated gains and losses of multicuspidity in squamates. Our results identify an alternative epithelial patterning architecture for vertebrate cusp formation, in which conserved tooth-patterning signals are deployed through a broad field-based architecture rather than compact signaling centers. Together, these findings revise how tooth developmental complexity is encoded and show how similar complex crown forms can evolve through distinct flexible epithelial patterning mechanisms.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-11-24",
+  "doi": "10.1073/pnas.2630883123",
+  "url": "https://doi.org/10.1073/pnas.2630883123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://pnas.org/doi/pdf/10.1073/pnas.2630883123",
+  "pdf_url": "https://pnas.org/doi/pdf/10.1073/pnas.2630883123",
+  "id": "89f71ecad6",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "fossil record",
+   "squamate",
+   "squamates"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню механізмів формування складних форм зубів у хребетних на прикладі лускатих. Автори виявили, що у цих тварин багатобугорчасті зуби утворюються не через емалеві вузли, як у ссавців, а завдяки широкому постійному полю сигналізації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження поєднує порівняльний розвиток, 3D-морфометрію, мутантні збурення та баєсівське обернене моделювання на шести видах.",
+  "glossary": [
+   {
+    "term": "емалеві вузли (EKs)",
+    "note": "Тимчасові епітеліальні сигнальні центри, які контролюють ініціацію та розташування бугорців у ссавців."
+   },
+   {
+    "term": "позиційна гетеродонтія",
+    "note": "Наявність різних за формою зубів у різних ділянках щелепи."
+   },
+   {
+    "term": "баєсівське обернене моделювання (BITES)",
+    "note": "Метод комп'ютерного моделювання для симуляції появи зубів."
+   }
+  ]
+ },
+ "86d17b6c33": {
+  "title": "Context-dependent associations between personality and foraging-site decisions in Japanese quails",
+  "abstract": "",
+  "journal": "Behavioral Ecology and Sociobiology",
+  "date": "2026-11-18",
+  "doi": "10.1007/s00265-026-03828-z",
+  "url": "https://doi.org/10.1007/s00265-026-03828-z",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "86d17b6c33",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття опублікована в журналі Behavioral Ecology and Sociobiology та присвячена контекстно-залежним зв'язкам між особистістю та вибором місць для пошуку їжі у японських перепілок. У наданому тексті відсутній анотований опис, тому головні висновки не можуть бути наведені згідно з наданими даними.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "У наданому тексті відсутній абстракт або дані про результати дослідження.",
+  "glossary": [
+   {
+    "term": "Японські перепілки",
+    "note": "Вид птахів, який використовувався для дослідження зв'язку між особистістю та поведінкою."
+   }
+  ]
  }
 }

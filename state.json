@@ -75,10 +75,10 @@
  },
  "prefs": {
   "kw": {
-   "snake": 0,
+   "snake": 1,
    "phylogeny": -2,
    "phylogenomics": -1,
-   "phylogenetic": -1,
+   "phylogenetic": 0,
    "phylogenomic": -1,
    "lizards": 2,
    "ant": -2,
@@ -103,11 +103,12 @@
    "convergent evolution": 1,
    "reptiles": 1,
    "salamanders": -1,
-   "fossil record": 1
+   "fossil record": 1,
+   "geckos": 1
   },
   "topic": {
-   "Герпетология": 3.0,
-   "Эволюция": 1.0,
+   "Герпетология": 4.0,
+   "Эволюция": 1.5,
    "Муравьи": -1.0,
    "Биоастрономия": 0.0,
    "Поведенческая биология": 2.0,
@@ -225,7 +226,7 @@
   "183": "613116c6fb",
   "184": "ad49cd6411"
  },
- "tg_offset": 153478428,
+ "tg_offset": 153478430,
  "telegraph_token": "c4e14586b8d32304d3f6bc3d99f9c1c07ad3e344e97ed45e1c98d8201c77",
  "last_fetch": "2026-12-08T06:33:00.606330+00:00",
  "force_fetch": false,
@@ -258,6 +259,8 @@
   "1ef9a470cb": 1,
   "20240bd143": -1,
   "89f71ecad6": 1,
-  "86d17b6c33": 1
+  "86d17b6c33": 1,
+  "8e9d8b3a03": 1,
+  "613116c6fb": 1
  }
 }

@@ -3984,5 +3984,119 @@
     "note": "Метод порівняння геномів для визначення еволюційних зв'язків між організмами."
    }
   ]
+ },
+ "4c2f5bd453": {
+  "title": "Inclusive fitness and folk inclusive fitness",
+  "abstract": "Inclusive fitness is commonly used to develop and test hypotheses about factors that influence natural selection. It has helped us explain a diversity of traits throughout the tree of life, from sex allocation and altruism to genomic imprinting and cannibalism. However, recent papers have argued that inclusive fitness fails to predict the outcome of natural selection at the level of the organism and cannot explain traits such as extreme altruism in social insects. These papers suggest that inclusive fitness should be abandoned and replaced in textbooks with an alternative, termed 'folk inclusive fitness'. We assess these claims and find that: (i) purported problems with inclusive fitness are based on misunderstanding; (ii) folk inclusive fitness alone does not predict the direction of natural selection or provide a theory of organismal level adaptation; (iii) models where folk inclusive fitness has been used to provide an ostensibly correct prediction represent a situation where two errors effectively cancel out, such that predictions match those made by inclusive fitness; and (iv) inclusive fitness can explain the extreme altruism observed in the social insects and other organisms.",
+  "journal": "Proceedings of the Royal Society B Biological Sciences",
+  "date": "2026-11-18",
+  "doi": "10.1098/rspb.2026.1937",
+  "url": "https://doi.org/10.1098/rspb.2026.1937",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://royalsocietypublishing.org/rspb/article-pdf/doi/10.1098/rspb.2026.1937/6177549/rspb.2026.1937.pdf",
+  "pdf_url": "https://royalsocietypublishing.org/rspb/article-pdf/doi/10.1098/rspb.2026.1937/6177549/rspb.2026.1937.pdf",
+  "id": "4c2f5bd453",
+  "topics": [
+   "Эволюция",
+   "Муравьи"
+  ],
+  "terms": [
+   "natural selection",
+   "social insects"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається концепція інклюзивної пристосованості та нові претензії про те, що її слід замінити на «народну інклюзивну пристосованість». Автори оцінюють ці заяви і виявляють, що проблеми з інклюзивною пристосованістю ґрунтуються на непорозумінні, тоді як альтернативний підхід не здатен правильно передбачити напрямок природного добору.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Оцінка ґрунтується на прямих висновках рецензованої статті, яка аналізує та спростовує критику інклюзивної пристосованості.",
+  "glossary": [
+   {
+    "term": "Inclusive fitness",
+    "note": "Критерій еволюційного успіху, що включає як власний репродуктивний успіх особини, так і її вплив на успіх генетично близьких родичів."
+   },
+   {
+    "term": "Genomic imprinting",
+    "note": "Епігенетичний феномен, за якого експресія генів залежить від того, від якого з батьків вони були успадковані."
+   }
+  ]
+ },
+ "328c32af29": {
+  "title": "Flashing light modulates insect behavior in a species-specific manner",
+  "abstract": "Light is a powerful tool to study animal behavior.1-3 In contrast to natural light, almost all artificial light exhibits flicker, but most work on insect behavioral responses to light flicker focuses on flicker perceptual detection. We tested photopreference light-choice behavior across a wide range of Drosophila species in response to rhythmically flickering light using custom FLASH (flickering light of actuatable spectral hues) instrumentation and find species-specific behavioral responses and altered time-of-day-ordered behaviors that are evoked by light frequencies far beyond perceptual flicker frequency. Mutant analysis shows that behavioral responses to FLASH rely on all known classes of phototransduction, including Cryptochrome and Rhodopsin-7 expressed directly in brain neurons and the eyes. FLASH behavioral responses are abolished following ablation of the pigment-dispersing factor (PDF)-positive lateral ventral neuron circadian light input hub and in circadian mutants. These results suggest means for designing ecologically friendly light devices for species-specific insect behavioral control.",
+  "journal": "Current Biology",
+  "date": "2026-11-01",
+  "doi": "10.1016/j.cub.2026.10.072",
+  "url": "https://doi.org/10.1016/j.cub.2026.10.072",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.cub.2026.10.072",
+  "pdf_url": "",
+  "id": "328c32af29",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavior"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає поведінку різних видів дрозофіл у відповідь на ритмічне мерехтіння світла за допомогою спеціального обладнання. Автори виявили, що мерехтливе світло викликає специфічні для кожного виду поведінкові реакції та змінює поведінку залежно від часу доби, причому ці реакції залежать від фототрансдукції та циркадних систем.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на експериментальні тести з використанням спеціальної апаратури та аналіз мутантів.",
+  "glossary": [
+   {
+    "term": "фототрансдукція",
+    "note": "Процес перетворення світлової енергії на електричні сигнали нервовою системою."
+   },
+   {
+    "term": "криптохром",
+    "note": "Клас світлочутливих білків, які беруть участь у регуляції циркадних ритмів."
+   },
+   {
+    "term": "родопсин-7",
+    "note": "Світлочутливий білок, який експресується в нейронах головного мозку та очах."
+   }
+  ]
+ },
+ "6b780251d5": {
+  "title": "Great ape evolutionary genomics: demography, adaptation and the power of comparative approaches",
+  "abstract": "As our closest living relatives, the non-human great apes contextualise human evolution. They are also keystone species with a fundamental role in their ecosystems, but are endangered. Facilitated by advances in sampling, sequencing, computational processing and analysis, innovations in great ape genomics are occurring fast. Here we discuss the latest advances in our understanding of great ape evolution, focusing on demography and genetic adaptation. Demographic insights have transitioned from broad species and subspecies level patterns to the characterisation of fine-scale population level patterns, highlighting gene flow as an important force and revealing migration corridors and barriers that are sometimes shared across species. Genetic adaptation, previously limited to comparisons across broad phylogenetic groups, can now be identified at the fine geographic and ecological scale, exposing important adaptive differences even among closely related populations. A crucial challenge for the field going forward is how to incorporate insights gained from population genomics into meaningful conservation strategies for wild populations.",
+  "journal": "Current Opinion in Genetics & Development",
+  "date": "2026-11-14",
+  "doi": "10.1016/j.gde.2026.102555",
+  "url": "https://doi.org/10.1016/j.gde.2026.102555",
+  "kind": "review",
+  "open": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0959437X2600122X/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0959437X2600122X/pdf",
+  "id": "6b780251d5",
+  "topics": [
+   "Эволюция",
+   "Антропогенез"
+  ],
+  "terms": [
+   "phylogenetic",
+   "human evolution"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається еволюційна геноміка людиноподібних мавп із фокусом на демографії та генетичній адаптації. Новітні досягнення дозволяють досліджувати популяційні патерни та адаптивні відмінності на дрібному географічному рівні.",
+  "study_type": "Огляд (рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Це рецензований огляд літератури без конкретних експериментальних даних чи вимірювань.",
+  "glossary": [
+   {
+    "term": "Демографія",
+    "note": "У контексті генетики це вивчення чисельності, структури та міграції популяцій за геномними даними."
+   },
+   {
+    "term": "Філогенетичні групи",
+    "note": "Групи організмів, пов'язані спільним походженням в процесі еволюції."
+   },
+   {
+    "term": "Популяційна геноміка",
+    "note": "Розділ генетики, що вивчає геноми популяцій та зміни в них під впливом еволюційних факторів."
+   }
+  ]
  }
 }

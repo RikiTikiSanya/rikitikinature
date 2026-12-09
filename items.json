@@ -3874,5 +3874,115 @@
     "note": "Інструмент для керування та оркестрації робочих процесів на основі великих мовних моделей."
    }
   ]
+ },
+ "cac5938fbe": {
+  "title": "Arsenic in Groundwater of Obi-Uosu Brine fields, North Central, Nigeria",
+  "abstract": "Arsenic occurs naturally in the Earth’s crust and may enter groundwater through geochemical processes. Chronic exposure through drinking water can pose substantial health risks. This study assessed arsenic concentrations in shallow groundwater from the Obi-Uosu brine fields and considered potential sources and implications for local water use. Twenty-three samples were collected from shallow hand-dug wells and analysed for arsenic by inductively coupled plasma mass spectrometry (ICP-MS). Measured concentrations were compared with the World Health Organization (WHO) drinking-water guideline using a student’s t-test, as reported by the study. Arsenic concentrations ranged from 0.095 to 0.389 mg/L, with a mean of 0.171 mg/L. The mean concentration was significantly higher than the WHO guideline used for comparison. These results indicate that the sampled shallow groundwater is unsuitable for drinking without effective arsenic removal. Because the minimum reported concentration also exceeded the guideline applied in the study, the results warrant prompt confirmation through repeat sampling and laboratory quality-control review. Dissolution of arsenic-bearing minerals and oxidation of sulphides associated with regional lead–zinc mineralization is proposed as possible sources. However, arsenic speciation, mineralogical evidence and sourcetracing analyses were not reported; the proposed mechanisms therefore remain unverified. These results characterize sampled wells but cannot establish conditions in untested sources or prove a specific contamination pathway. Communities should use alternative supplies only after testing confirms low arsenic concentrations, and should receive clear guidance on exposure risks. Further work should verify spatial and seasonal variability, assess analytical quality assurance, determine arsenic species and investigate groundwater geochemistry and mineral sources.",
+  "journal": "Science Forum (Journal of Pure and Applied Sciences)",
+  "date": "2026-11-23",
+  "doi": "10.70882/xw0cc843",
+  "url": "https://doi.org/10.70882/xw0cc843",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://atbuscienceforum.com.ng/index.php/jpas/article/download/725/674",
+  "pdf_url": "https://atbuscienceforum.com.ng/index.php/jpas/article/download/725/674",
+  "id": "cac5938fbe",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження оцінювало концентрацію миш'яку в неглибоких ґрунтових водах соляних родовищ Обі-Уосу в Північно-Центральній Нігерії. Основний результат полягає в тому, що середня концентрація миш'яку значно перевищувала норму Всесвітньої організації охорони здоров'я, що робить воду непридатною для пиття без попереднього очищення.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на емпіричних аналізах 23 зразків води, але передбачувані джерела забруднення залишаються неперевіреними через відсутність аналізу форм миш'яку та мінералогічних доказів.",
+  "glossary": [
+   {
+    "term": "Індуктивно пов'язана плазмова мас-спектрометрія",
+    "note": "Високоточний лабораторний метод, який використовується для визначення хімічного та елементного складу зразків."
+   },
+   {
+    "term": "Спеціація миш'яку",
+    "note": "Визначення конкретних хімічних форм або сполук, у яких присутній миш'як у зразку."
+   },
+   {
+    "term": "Мінералізація",
+    "note": "Процес накопичення мінералів у земній корі, пов'язаний з утворенням корисних копалин."
+   }
+  ]
+ },
+ "8dfef6c396": {
+  "title": "Evolutionary selection pressures give rise to risky preferences in value-based decision-making",
+  "abstract": "We are living in a dynamically changing world, where optimal decision-making under uncertainty is linked to the survival of species. However, evolutionary selection pressures that shape value-based decision-making (VBDM, i.e. choosing between available options based on their expected value) under uncertainty have received only limited attention. The current work demonstrates that fitness associated with different VBDM preferences is influenced by the value properties of the environment, as well as the characteristics and the density of competitors in the population. Computational model-based analysis shows that, when there are an increasingly large number of discrete strategies competing for fitness, risk-seeking tendencies can eventually dominate the population. We demonstrate that the strength of these strategies was minimizing suboptimal decisions by tracking the expected value difference between available options more precisely. We discuss the broad implications of our finding across behavioural ecology, behavioural economics and also in relation to the evolutionary basis of vulnerability to psychiatric conditions such as gambling addiction.",
+  "journal": "Royal Society Open Science",
+  "date": "2026-11-04",
+  "doi": "10.1098/rsos.262048",
+  "url": "https://doi.org/10.1098/rsos.262048",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://royalsocietypublishing.org/rsos/article-pdf/doi/10.1098/rsos.262048/6177918/rsos.262048.pdf",
+  "pdf_url": "https://royalsocietypublishing.org/rsos/article-pdf/doi/10.1098/rsos.262048/6177918/rsos.262048.pdf",
+  "id": "8dfef6c396",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "behavioural ecology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження розглядає еволюційні чинники, що впливають на прийняття рішень на основі цінності в умовах невизначеності. Автори за допомогою комп'ютерного моделювання показали, що зі збільшенням кількості стратегій ризиковані вподобання можуть домінувати в популяції завдяки мінімізації субоптимальних рішень.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Висновки ґрунтуються на комп'ютерному моделюванні, однак текст не містить деталей щодо емпіричних експериментів на живих організмах.",
+  "glossary": [
+   {
+    "term": "Value-based decision-making",
+    "note": "Процес вибору між доступними варіантами на основі їхньої очікуваної цінності."
+   },
+   {
+    "term": "Fitness",
+    "note": "Здатність організму виживати та залишати потомство у певному середовищі."
+   }
+  ]
+ },
+ "125ce811e3": {
+  "title": "A quinoa-associated Pantoea isolate displays salinity-responsive auxin production and promotes plant growth under salt stress",
+  "abstract": "Plant-associated bacteria can promote plant growth under saline conditions, but salinity-dependent changes in bacterial physiological traits remain insufficiently understood. Here, we isolated bacteria from surface-sterilized seedlings of the quinoa Kd line and evaluated their activity under saline conditions. A quinoa-associated Pantoea isolate, strain 6PN, promoted primary root elongation and whole-plant dry weight of Arabidopsis thaliana under salt stress, whereas no significant effect was observed under non-saline conditions. Comparative analyses with reference Pantoea agglomerans strains showed that strain 6PN exhibited salinity-responsive indole-3-acetic acid (IAA) production. Genome analysis identified a putative ipdC gene and additional genes related to stress responses, nutrient acquisition, polysaccharide biosynthesis and export, flagellar biosynthesis, and chemotaxis. Phylogenomic analysis indicated that strain 6PN was genomically distinct from representative Pantoea species examined here. In an Arabidopsis trench-plate assay, GFP-labeled strain 6PN was recovered from spatially separated plant tissues at higher levels than a GFP-labeled reference strain under saline conditions. These results identify strain 6PN as a quinoa-associated Pantoea isolate with salinity-responsive IAA production and plant growth-promoting activity under defined salt-stress conditions.",
+  "journal": "Scientific Reports",
+  "date": "2026-11-22",
+  "doi": "10.1038/s41598-026-80573-3",
+  "url": "https://doi.org/10.1038/s41598-026-80573-3",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-80573-3_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-80573-3_reference.pdf",
+  "id": "125ce811e3",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomic"
+  ],
+  "archive_2026": true,
+  "summary": "У цьому дослідженні виділено та оцінено бактеріальний ізолят Pantoea штам 6PN із поверхнево-стерилізованих проростків кіноа. Головна знахідка полягає в тому, що штам 6PN демонструє продукцію індол-3-оцтової кислоти у відповідь на солоність і сприяє росту рослин в умовах сольового стресу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження включає виділення бактерій, експерименти з ростом рослин, порівняльний та геномний аналіз.",
+  "glossary": [
+   {
+    "term": "Pantoea",
+    "note": "Рід бактерій, асоційованих із рослинами."
+   },
+   {
+    "term": "індол-3-оцтова кислота",
+    "note": "Основний фітогормон групи ауксинів, що стимулює ріст рослин."
+   },
+   {
+    "term": "філогеномний аналіз",
+    "note": "Метод порівняння геномів для визначення еволюційних зв'язків між організмами."
+   }
+  ]
  }
 }

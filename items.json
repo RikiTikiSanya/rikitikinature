@@ -3612,5 +3612,43 @@
     "note": "Філософський підхід, який розглядає розвиток організму як результат взаємодії багатьох факторів, а не лише генів."
    }
   ]
+ },
+ "ae0acdca7f": {
+  "title": "Chemical speciation disparity underlies apparent preferential bioaccumulation of anthropogenic radioiodine in marine ecosystems",
+  "abstract": "Marine organisms strongly bioaccumulate iodine, making radioiodine transfer through food webs important for radiological risk assessment. Localized studies have reported higher 129I/127I atom ratios in marine biota than in seawater, suggesting apparent preferential accumulation of anthropogenic radioiodine over natural stable iodine. However, its broader occurrence and underlying mechanism remain unclear. Combining large-scale biological 129I/127I signatures with North Pacific seawater speciation data, we show that this enrichment spans multiple regions and is better explained by isotopic disequilibrium among seawater iodine species than by internal biological redistribution or trophic transfer. Major anthropogenic releases introduce radioiodine mainly as iodide, whereas stable iodine in open-ocean waters is dominated by iodate. Biological preference for iodide may link animal signatures more closely to iodide than to total iodine. Under nuclear accident scenarios, a chemical speciation-based calculation indicates that food chain models ignoring iodine speciation may underestimate radioiodine activity concentrations in marine animals by several-fold, up to approximately tenfold.",
+  "journal": "Science Advances",
+  "date": "2026-11-27",
+  "doi": "10.1126/sciadv.aej1916",
+  "url": "https://doi.org/10.1126/sciadv.aej1916",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1126/sciadv.aej1916",
+  "pdf_url": "",
+  "id": "ae0acdca7f",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню накопичення антропогенного радіойоду морськими організмами та з'ясуванню причин високих співвідношень 129I/127I у біоті порівняно з морською водою. Автори виявили, що це збагачення охоплює кілька регіонів і пояснюється ізотопним дизрівноваженням між видами йоду у воді, а не внутрішнім біологічним перерозподілом. Ігнорування хімічного стану йоду в моделях харчового ланцюга може призвести до недооцінки радіоактивності морських тварин у кілька разів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження поєднує масштабні біологічні дані щодо 129I/127I із даними про види йоду в морській воді Північного Тихого океану.",
+  "glossary": [
+   {
+    "term": "Хімічне спеціювання",
+    "note": "Визначення різних хімічних форм або видів елемента, що існують у середовищі."
+   },
+   {
+    "term": "Біоакумуляція",
+    "note": "Накопичення живими організмами речовин із навколишнього середовища."
+   },
+   {
+    "term": "Ізотопний дизрівноваження",
+    "note": "Стан, за якого співвідношення ізотопів у різних хімічних формах елемента відрізняється."
+   }
+  ]
  }
 }

@@ -2664,5 +2664,337 @@
     "note": "Наявність у рослин ознак, які сформувалися для взаємодії з вимерлими у минулому тваринами."
    }
   ]
+ },
+ "56d1c0f775": {
+  "title": "80 minutes underwater: How slowing their hearts helps sea turtles dive longer and deeper",
+  "abstract": "Some air-breathing animals can hold their breath underwater for very long periods of time, but it has been difficult to confirm what makes this possible, as it is challenging to study deep-diving animals in the wild. Researchers at the University of Tokyo have now gathered direct evidence of the behavioral and biological activity that occurs when loggerhead sea turtles dive.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-09",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-minutes-underwater-hearts-sea-turtles.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-minutes-underwater-hearts-sea-turtles.html",
+  "id": "56d1c0f775",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles"
+  ],
+  "summary": "Дослідники з Університету Токіо вивчали, як морські черепахи можуть затримувати дихання під водою на тривалий час. Вони зібрали прямі докази поведінкової та біологічної активності під час занурень головастих морських черепах.",
+  "study_type": "Наукове дослідження",
+  "evidence": "high",
+  "evidence_reason": "Дослідники зібрали прямі докази поведінкової та біологічної активності під час занурень тварин.",
+  "glossary": [
+   {
+    "term": "loggerhead sea turtles",
+    "note": "Вид морських черепах, який досліджували науковці."
+   }
+  ]
+ },
+ "5936421821": {
+  "title": "Sexual difference in defense and the evolution of sexual dimorphism in Mullerian mimicry",
+  "abstract": "Mullerian mimicry is the convergent evolution of warning signals among sympatric prey driven by positive frequency-dependent selection due to predator cognition. Theory therefore predicts signal homogeneity both within communities and within species that participate in Mullerian mimicry. Though rare, sexual dimorphism in Mullerian species does occur in poison frogs, beetles, and butterflies, but the underlying eco-evolutionary mechanisms are still relatively unexplored. This study uses a modeling approach to show that sexual dimorphism can evolve within Mullerian systems if the two sexes differ in defense, while factors such as the genetic architecture, the sensory basis of mate preference, mating system, and the existence of other warning signals also matter. Sexual dimorphism can only evolve when the color pattern gene is on the Y/W chromosome and when color pattern does not affect mating outcomes. The presence of another warning signal, which deviations of the original color pattern happens to resemble, also facilitates the evolution of sexual dimorphism. Sexual difference in defense often leads to diversification in appearance, especially in the heterogametic sex, even in situations where sexual dimorphism cannot evolve. On the the hand, vision-based mate preference tends to constrain the diversification of color pattern both within and between sexes. Mating system (polygamy vs. lottery polygyny) and the genomic location of the preference gene do not make qualitative difference. Findings from this study help explain how sexual dimorphism might evolve in Mullerian systems and why this phenomenon might be uncommon in nature. The roles of sexual difference in defense and other important factors demonstrated in this study can serve as hypotheses to be further tested in sexually dimorphic Mullerian systems.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-08",
+  "doi": "10.64898/2026.05.21.727037",
+  "url": "https://doi.org/10.64898/2026.05.21.727037",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.05.21.727037v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.05.21.727037v2.full.pdf",
+  "id": "5936421821",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "convergent evolution",
+   "frogs"
+  ],
+  "summary": "Дослідження розглядає еволюцію статевого диморфізму в Мюллерівській мімікрії за допомогою моделювання. Результати показують, що статевий диморфізм може еволюціонувати, якщо статі відрізняються за захистом, а гени забарвлення розташовані на Y/W хромосомі і не впливають на вибір партнерів.",
+  "study_type": "Препринт",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, що базується на моделюванні, а не на емпіричних даних.",
+  "glossary": [
+   {
+    "term": "Мюллерівська мімікрія",
+    "note": "Це явище, за якого різні види отруйних або неїстівних тварин мають схожі попереджувальні сигнали для захисту від хижаків."
+   },
+   {
+    "term": "Статевий диморфізм",
+    "note": "Це відмінності у зовнішньому вигляді між особами чоловічої та жіночої статі одного виду."
+   },
+   {
+    "term": "Гетерогаметна стать",
+    "note": "Це стать, яка виробляє гамети з різними статевими хромосомами (наприклад, XY або ZW)."
+   }
+  ]
+ },
+ "3c39fa601e": {
+  "title": "Paleogenomic time series reveal 14,000 years of extinction and recolonization in Alpine ibex",
+  "abstract": "Deep genomic time series can reveal how extinction and recolonization shape genetic diversity and persistence. Here, we analyse 40 high quality ancient genomes spanning 14'000 years of the Alpine ibex, a species driven to near-extinction in the 19th century and since reintroduced across the Alps. We demonstrate strong and stable population structure at continental scale, and frequent extinction and recolonization at local scale. These metapopulation dynamics resulted in small and largely isolated populations with low diversity but likely efficient purging, well before human pressure intensified. Present-day, reintroduced populations retain reduced but comparable diversity to ancient populations with only slightly higher mutation load. At the species level, however, the anthropogenic near extinction was severe, reducing diversity to the small fraction segregating within the single surviving Gran Paradiso population. Our results underscore the importance of a healthy genetic pool for successful recolonization and long-term survival, and the real possibility of regional extinctions.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-08",
+  "doi": "10.64898/2026.09.28.755134",
+  "url": "https://doi.org/10.64898/2026.09.28.755134",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.09.28.755134v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.28.755134v2.full.pdf",
+  "id": "3c39fa601e",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "ancient genomes"
+  ],
+  "summary": "Дослідження аналізує 40 високоякісних давніх геномів альпійського гірського козла за останні 14 000 років. Вчені виявили сильну популяційну структуру на континентальному рівні та локальні зникнення й реколонізації, що сформували невеликі ізольовані популяції з низьким різноманіттям ще до посилення антропогенного тиску.",
+  "study_type": "Препринт",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі 40 високоякісних давніх геномів, що охоплюють період у 14 000 років.",
+  "glossary": [
+   {
+    "term": "Палеогеноміка",
+    "note": "Науковий метод вивчення генетичного матеріалу, отриманого з давніх біологічних решток."
+   },
+   {
+    "term": "Метапопуляція",
+    "note": "Сукупність локальних популяцій одного виду, які певним чином пов'язані між собою міграцією."
+   },
+   {
+    "term": "Мутаційне навантаження",
+    "note": "Сукупність шкідливих мутацій у геномі популяції або організму."
+   }
+  ]
+ },
+ "137c3ce8fb": {
+  "title": "New research highlights Antarctic penguins' vulnerability and resilience to climate change",
+  "abstract": "Climate change is rapidly altering marine ecosystems, especially in polar regions. In Antarctica, declining sea ice and retreating glaciers leave an uncertain future for penguins, whose nesting and foraging grounds are disappearing. New research led by scientists from MBARI and the University of California, Santa Cruz—with collaborators from the Polar Oceans Research Group and the University of Delaware—studied how penguin behavior is linked to their resilience to a changing climate. The team recently shared its findings in the journal Limnology and Oceanography.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-08",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-highlights-antarctic-penguins-vulnerability-resilience.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-highlights-antarctic-penguins-vulnerability-resilience.html",
+  "id": "137c3ce8fb",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "У новому дослідженні вчені вивчали, як поведінка антарктичних пінгвінів пов'язана з їхньою стійкістю до зміни клімату. Скорочення морського льоду та відступ льодовиків у полярних регіонах призводять до зникнення місць їх гніздування та пошуку їжі.",
+  "study_type": "Наукове дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження опубліковано в науковому журналі, проте в тексті відсутні точні кількісні дані вимірювань.",
+  "glossary": [
+   {
+    "term": "морський лід",
+    "note": "Замерзла морська вода, яка покриває поверхню океану в полярних регіонах."
+   },
+   {
+    "term": "екосистеми",
+    "note": "Сукупність живих організмів та середовища їхнього існування, пов'язаних між собою."
+   }
+  ]
+ },
+ "a828fe881e": {
+  "title": "Saturn’s icy moon may be making alien life easier to find",
+  "abstract": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
+  "journal": "ScienceDaily · Plants & Animals",
+  "date": "2026-12-08",
+  "doi": "",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+  "id": "a828fe881e",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "enceladus"
+  ],
+  "summary": "Дослідники виявили, що супутник Сатурна Енцелад може мати природний механізм, який концентрує хімічні сполуки у крижаних зернах. Цей процес здатний спростити пошук можливого позаземного життя, зосередивши молекулярні сліди у невеликій частці частинок.",
+  "study_type": "наукове дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження описує потенційний природний механізм та його наслідки для пошуку життя, але не містить прямого доказу існування самого життя.",
+  "glossary": [
+   {
+    "term": "Енцелад",
+    "note": "Крижаний супутник Сатурна, під поверхнею якого прихований океан."
+   },
+   {
+    "term": "молекулярні сигнатури",
+    "note": "Унікальні хімічні або молекулярні ознаки, які можуть вказувати на наявність живих організмів."
+   }
+  ]
+ },
+ "974e1c67c1": {
+  "title": "The B-value calculator: Expected diversity with background selection",
+  "abstract": "Background selection (BGS), the indirect effect of purifying selection at linked and unlinked sites, is a key evolutionary process shaping genomic patterns of variation. Calculating the expected diversity at neutral sites experiencing BGS relative to that under strict neutrality (referred to as B -value or simply B) is important for developing null models when performing population genomic inference, in particular, demographic inference and detection of selective sweeps. We extend and integrate previous theory to estimate B -values analytically, assuming no selective interference, with novel expressions to account for gene conversion between proximal sites. Here, we present the B -value calculator, Bvalcalc, an easy-to-use command-line interface written in Python for efficient analytical calculation of expected genome-wide B at single base-pair resolution. Bvalcalc has several modules for calculating diversity as a function of distance from a single selected element or considering the multiplicative effects of all selected elements across the genome, accounting for recombination maps, gene conversion, self-fertilization, single population size changes, and unlinked effects from other chromosomes. We validated the effectiveness of Bvalcalc with comparisons against simulated results, and generated B -maps for the model species Homo sapiens, Drosophila melanogaster and Arabidopsis thaliana as a proof of concept using public data. Bvalcalc is available with documentation at https://johrilab.github.io/Bvalcalc/.",
+  "journal": "PLoS Genetics",
+  "date": "2026-12-07",
+  "doi": "10.1371/journal.pgen.1012370",
+  "url": "https://doi.org/10.1371/journal.pgen.1012370",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1371/journal.pgen.1012370",
+  "pdf_url": "",
+  "id": "974e1c67c1",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "homo sapiens"
+  ],
+  "summary": "У статті представлено новий програмний інструмент Bvalcalc для аналітичного розрахунку очікуваного генетичного різноманіття з урахуванням фонового відбору (B-значень) на рівні окремих пар основ. Автори розширили попередню теорію, інтегрувавши нові вирази для конверсії генів, та підтвердили ефективність програми порівнянням із результатами симуляцій для кількох модельних видів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження містить опис нового методу, його аналітичне та програмне впровадження, а також емпіричну валідацію на основі порівняння з результатами симуляцій та даних для модельних видів.",
+  "glossary": [
+   {
+    "term": "Фоновий відбір (background selection)",
+    "note": "Непрямий вплив очисного відбору на сусідні нейтральні ділянки ДНК, що зменшує очікуване генетичне різноманіття."
+   },
+   {
+    "term": "Конверсія генів (gene conversion)",
+    "note": "Процес нереципроктного генетичного обміну між хромосомами або гомологічними ділянками ДНК."
+   },
+   {
+    "term": "Селективне втручання (selective interference)",
+    "note": "Взаємодія між кількома сайтами під дією відбору, яка може змінювати ефективність еволюційних процесів."
+   }
+  ]
+ },
+ "63c47774a2": {
+  "title": "97.5% of Florida leatherback eggs were fertilized, shifting focus to embryo survival",
+  "abstract": "Leatherback sea turtles (Dermochelys coriacea) are the largest of all sea turtle species, growing up to 7 feet (2.1 meters) long and weighing as much as 2,000 pounds (900 kilograms). These giants of the ocean face a troubling reproductive challenge: Only about half of their eggs hatch, the lowest hatching success rate of any sea turtle species. Listed as vulnerable globally, with some populations considered endangered or critically endangered, leatherbacks face a significant problem: Scientists still don't fully understand why so many of their eggs fail.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-08",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-florida-leatherback-eggs-fertilized-shifting.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-florida-leatherback-eggs-fertilized-shifting.html",
+  "id": "63c47774a2",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles",
+   "turtle"
+  ],
+  "summary": "Шкірясті черепахи є найбільшими серед морських черепах, але мають найнижчий показник успішності вилуплення яєць серед усіх видів — вилуплюється лише близько половини. Науковці досі повністю не розуміють причини такого масового невдалого вилуплення.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "У тексті наведено лише загальні статистичні дані про проблему без детального опису нового наукового дослідження.",
+  "glossary": [
+   {
+    "term": "Dermochelys coriacea",
+    "note": "Наукова латинська назва шкірястих морських черепах."
+   }
+  ]
+ },
+ "e8e9aec86d": {
+  "title": "Identifiability of Phylogenetic Level-2 Networks under the Jukes-Cantor Model",
+  "abstract": "We investigate which evolutionary histories can potentially be reconstructed from sufficiently long DNA sequences by studying the identifiability of phylogenetic networks from sequence data generated under site independent models of molecular evolution. While previous work in the field has established the identifiability of phylogenetic trees and level-1 networks, networks with non-overlapping reticulation cycles, less is known about more complex network structures. In this work, we extend identifiability results to network classes that include pairs of tangled reticulations. Our main result shows that binary semi-directed level-2 phylogenetic networks are generically identifiable under the Jukes-Cantor model, provided they are triangle-free and strongly tree-child. We also strengthen existing identifiability results for level-1 networks, showing that the number of reticulation nodes is generically identifiable under the Jukes-Cantor model. In addition, we present more general identifiability results that do not restrict the network level at all and hold for the Jukes-Cantor as well as for the Kimura-2-parameter model. Specifically, we demonstrate that any two binary semi-directed networks that display different sets of 4-leaf subtrees (quartets) are distinguishable. This has direct implications for the identifiability of a network's reticulated components (blobs). We show that the tree-of-blobs of a network, the global branching structure of the network, is identifiable, as well as the circular ordering of the subnetworks around each blob, for networks in which edges do not cross and taxa are on the outside.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-08",
+  "doi": "10.1101/2025.04.18.649493",
+  "url": "https://doi.org/10.1101/2025.04.18.649493",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.1101/2025.04.18.649493v5.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.04.18.649493v5.full.pdf",
+  "id": "e8e9aec86d",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic",
+   "molecular evolution"
+  ],
+  "summary": "Дослідження присвячене ідентифікованості філогенетичних мереж за даними послідовностей ДНК у межах моделей молекулярної еволюції. Основним результатом є доведення того, що бінарні напівспрямовані філогенетичні мережі 2-го рівня є генерично ідентифікованими за моделлю Джукса-Кантора за певних структурних обмежень.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це не рецензований препринт, тому дані та висновки ще не пройшли незалежну експертну оцінку.",
+  "glossary": [
+   {
+    "term": "Філогенетична мережа",
+    "note": "Граф, який описує еволюційні зв'язки між видами та враховує складні події на кшталт гібридизації."
+   },
+   {
+    "term": "Модель Джукса-Кантора",
+    "note": "Проста математична модель замін нуклеотидів у ДНК із рівною ймовірністю переходів між усіма основами."
+   },
+   {
+    "term": "Ретикуляція",
+    "note": "Вузол у філогенетичній мережі, де відбувається злиття еволюційних ліній."
+   }
+  ]
+ },
+ "1d764ad148": {
+  "title": "Microregional Genetic Networks and Continuity of Sarmatian Communities at the Western Edge of Barbaricum",
+  "abstract": "Background: This study presents an archaeogenetic investigation of 3rd-4th century Sarmatian and 5th century Hunnic-period communities from the Pest Plain region of the Central European Carpathian Basin. The aim of our research is to explore the origin, genetic structure, interaction networks, and continuity into the Hunnic period of communities from three sampled Sarmatian sites, based on the analyses of 51 whole genomes. Results: Our results show that the Pest Plain Sarmatian groups were genetically relatively homogeneous and closely related to previously described Sarmatian populations of the Great Hungarian Plain. Their gene pool consisted primarily of local Iron Age European and steppe Sarmatian-related components. Identity-by-descent haplotype sharing analyses revealed close biological connections between the investigated sites, indicating intensive microregional interaction networks. In contrast, the genetic composition of the 5th-century individuals displaying Hunnic-period characteristics was more heterogeneous: alongside individuals with local Sarmatian ancestry, we identified persons with Inner Asian, Near Eastern, and Northern European affinities. Several Hunnic-period individuals showed genetic continuity with the studied earlier Sarmatian population, suggesting that local communities persisted into the Hunnic period, along with the new genetic influxes. We find genetic evidence that people, buried in a non-standard manner, belonged to the same biological community as those resting in regular graves. Conclusion: This microregional study demonstrates the importance of fine-scale research and highlights how it can complement large-scale studies based on sparse sampling.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-08",
+  "doi": "10.64898/2026.12.04.771319",
+  "url": "https://doi.org/10.64898/2026.12.04.771319",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771319v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771319v1.full.pdf",
+  "id": "1d764ad148",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "iron age"
+  ],
+  "summary": "Дослідження присвячене археогенетичному аналізу сарматських громад III-IV століть та громад гунського періоду V століття з регіону Пештської рівнини в Карпатському басейні. Основний результат полягає в тому, що сарматські групи були генетично гомогенними з локальними та степовими компонентами, тоді як населення гунського періоду виявилося більш гетерогенним, але водночас демонструвало генетичну наступність із попередніми сармати.",
+  "study_type": "Археогенетичне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на аналізі 51 цілого геному з трьох сарматських пам'яток, але є препринтом і ще не пройшло повне рецензування.",
+  "glossary": [
+   {
+    "term": "Археогенетика",
+    "note": "Науковий метод, що поєднує генетичний аналіз стародавньої ДНК з археологічними даними для вивчення минулого популяцій."
+   },
+   {
+    "term": "Identity-by-descent",
+    "note": "Спільний спадковий гаплотип, який вказує на біологічну спорідненість між окремими індивідами чи групами."
+   },
+   {
+    "term": "Гаплотип",
+    "note": "Сукупність варіантів послідовності ДНК на одній хромосомі, які зазвичай успадковуються разом."
+   }
+  ]
+ },
+ "66bc297c6a": {
+  "title": "Pigeons warn each other of danger with a glance",
+  "abstract": "Scientists have shown that pigeons share information about a predator's location simply by looking at it. In an experiment with flocks of foraging pigeons, birds that caught sight of a simulated predator tipped off their neighbors, who followed their gaze and spotted the threat faster.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-08",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-pigeons-predators-faster.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-pigeons-predators-faster.html",
+  "id": "66bc297c6a",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "Вчені виявили, що голуби діляться інформацією про розташування хижака, просто дивлячись на нього. Під час експерименту птахи, які помітили імітацію хижака, попереджали сусідів, і ті швидше помічали загрозу, слідуючи за поглядом перших.",
+  "study_type": "Експериментальне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Висновок зроблено на основі експерименту з групами голубів.",
+  "glossary": []
  }
 }

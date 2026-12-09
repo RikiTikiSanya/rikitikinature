@@ -3498,5 +3498,119 @@
     "note": "Методи дослідження, що враховують еволюційні зв'язки та спільне походження видів."
    }
   ]
+ },
+ "0b34ac4070": {
+  "title": "Subtle differences in performance in physical cognition tasks in Japanese quail selected for divergent social motivation",
+  "abstract": "Consistent interindividual differences in behaviour, referred to as animal personality, are increasingly recognized as being associated with variation in cognition. Among the main personality traits, sociability remains understudied regarding its relationship with cognitive abilities. Using females from two lines of Japanese quail, Coturnix japonica , selected for high (S+) and low (S-) social motivation, we investigated whether and how divergent levels of social motivation relate to performance across three physical, nonsocial, cognitive tasks: a colour discrimination and reversal learning task, a detour task and a spatial memory task. Our results revealed no differences between lines in low-demand tasks, such as colour discrimination, suggesting that simple cognitive processes are independent of social motivation. However, subtle differences emerged in more demanding tasks: in the reversal learning task, S+ quail showed longer latencies to visit the correct cup, suggesting greater persistence in the previously learned rule. In the detour task, S+ individuals achieved a higher success rate on initial trials and completed the transparent-cylinder detour faster, possibly reflecting stronger inhibitory control or greater persistence in applying a previously learned behavioural strategy with an opaque cylinder. S+ quail also spent more time actively pecking at the transparent cylinder during incorrect trials, further reflecting greater persistence alongside lower inhibition, which together may suggest a more proactive-like behavioural profile. In the spatial memory task, S- quail demonstrated a progressively faster and more efficient search strategy, suggesting more optimal and adaptive navigation compared to S+ quail, which exhibited lower efficiency. Overall, our findings reveal a consistent pattern: individuals with higher social motivation tended to be more impulsive and rigid, constraining how efficiently and flexibly they interact with and navigate their environment. This study highlights how selection for social motivation, an important feature of an individual's overall sociability, could underlie broader behavioural-cognitive patterns in a domesticated avian model.",
+  "journal": "Animal Behaviour",
+  "date": "2026-11-12",
+  "doi": "10.1016/j.anbehav.2026.123770",
+  "url": "https://doi.org/10.1016/j.anbehav.2026.123770",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0003347226003088/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0003347226003088/pdf",
+  "id": "0b34ac4070",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal personality"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчало зв'язок між різними рівнями соціальної мотивації та показниками у трьох фізичних когнітивних завданнях на японських перепілках. Результати показали, що особини з високою соціальною мотивацією демонструють вищу наполегливість, але також більшу імпульсивність і ригідність у складніших завданнях порівняно з перепілками з низькою соціальною мотивацією.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на використанні двох ліній японських перепілок з різною соціальною мотивацією та трьох типів фізичних когнітивних завдань.",
+  "glossary": [
+   {
+    "term": "Реверсивне навчання",
+    "note": "Здатність перенавчатися після зміни раніше вивченого правила чи стимулу."
+   },
+   {
+    "term": "Соціальна мотивація",
+    "note": "Внутрішній спонукальний чинник до взаємодії з іншими особинами свого виду."
+   }
+  ]
+ },
+ "0d50e60996": {
+  "title": "Mapping the Historical Roots of Astrobiology: A Reference Publication Year Spectroscopy (RPYS) Analysis",
+  "abstract": "Astrobiology, the interdisciplinary scientific study of life in the universe, encompasses its origin, evolution, distribution, and potential future. The study employs Reference Publication Year Spectroscopy (RPYS) to conduct a comprehensive bibliometric analysis of astrobiology publications from 1500 to 2024, aiming to uncover the seminal works, influential authors, and critical developments that have shaped the field. Using data from the Web of Science Core Collection and analyzed via CRExplorer software, RPYS method identifies citation peaks corresponding to historically significant publications that have contributed to astrobiology’s intellectual foundations. The analysis reveals early citation peaks linked to transformative works by Descartes, Boyle, Steno, and Newton that shaped foundational scientific thought. Minimal activity between 1701–1800 precedes the 1828 peak associated with Wöhler’s synthesis of urea, marking the birth of modern organic chemistry. Subsequent 19th-century peaks correspond to Reichenbach’s influential botanical taxonomy and Butlerov’s chemical structure theory and formose reaction discovery. The 20th century shows exponential citation growth, with seminal works by Sagan, Kasting, and Schopf driving astrobiology’s formal emergence. Post-2000 peaks, including 2010, highlight studies on microbial survivability and extraterrestrial organic chemistry, affirming the field’s ongoing interdisciplinary evolution. Traditionally, the identification of influential works within a discipline has relied on subjective expert assessment. In contrast, RPYS provides an objective means to uncover seminal publications recurrently cited within a body of literature. This study not only traces the rich multidisciplinary heritage and empirical milestones of astrobiology but also demonstrates RPYS as an effective quantitative tool for historical and bibliometric research. Anticipated future growth in astrobiology, driven by expanding space exploration and technological advances, will likely be reflected in evolving citation patterns. This work provides a systematic framework for understanding the historical evolution and dynamic development of astrobiology as a distinct scientific discipline.",
+  "journal": "Science & Technology Libraries",
+  "date": "2026-11-05",
+  "doi": "10.1080/0194262x.2026.2753054",
+  "url": "https://doi.org/10.1080/0194262x.2026.2753054",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "0d50e60996",
+  "topics": [
+   "Герпетология",
+   "Биоастрономия"
+  ],
+  "terms": [
+   "newton",
+   "astrobiology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується історичний розвиток астробіології за допомогою спектроскопії року публікації посилань (RPYS) на основі бібліометричного аналізу публікацій з 1500 по 2024 рік. Головний висновок полягає в тому, що метод RPYS дозволяє об'єктивно виявляти ключові праці та віхи, які сформували інтелектуальні основи астробіології від історичної епохи до сучасних досліджень мікробної виживаності та позаземної органічної хімії.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на комплексному бібліометричному аналізі даних з Web of Science Core Collection із застосуванням стандартизованого методу RPYS та програмного забезпечення CRExplorer.",
+  "glossary": [
+   {
+    "term": "Reference Publication Year Spectroscopy (RPYS)",
+    "note": "Метод бібліометричного аналізу, який використовується для виявлення історично важливих публікацій та визначення піків цитування."
+   },
+   {
+    "term": "Бібліометричний аналіз",
+    "note": "Кількісний метод дослідження масивів наукових публікацій за допомогою статистичних та математичних методів."
+   },
+   {
+    "term": "Астробіологія",
+    "note": "Міждисциплінарна наукова дисципліна, що вивчає походження, еволюцію, поширення та потенційне майбутнє життя у Всесвіті."
+   }
+  ]
+ },
+ "5707748a41": {
+  "title": "Philosophers of Science Facilitated Intellectual Exchange Between Developmental Approaches in Ethology and Evolutionary Biology",
+  "abstract": "Developmental processes have often been granted a secondary role in ethology and evolutionary biology. Yet, in ethology, developmental psychobiology was established as an alternative to the instinct concept, emphasizing the importance of environmental influences for the development of species‐typical behavior. Similarly, in evolutionary biology, the extended evolutionary synthesis rejects gene‐centric perspectives to recognize a crucial role of development for adaptation and diversification. In this paper, we study the connections between these developmentalist perspectives. We focus specifically on West and King's ontogenetic niche concept and its relationship to the constructive development principle of the extended evolutionary synthesis. Using tools from computational history and philosophy of science, we provide evidence that the philosophical tradition of developmental systems theory mediated the transfer of the ontogenetic niche concept into evolutionary biology. We conclude with reflections about the role of philosophers of science as bridge‐builders between research fields and perspectives.",
+  "journal": "Ethology",
+  "date": "2026-10-28",
+  "doi": "10.1111/eth.70125",
+  "url": "https://doi.org/10.1111/eth.70125",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eth.70125",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eth.70125",
+  "id": "5707748a41",
+  "topics": [
+   "Эволюция",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "evolutionary biology",
+   "ethology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується зв'язок між підходами розвитку в етології та еволюційній біології. Головна знахідка полягає в тому, що філософська традиція теорії систем розвитку сприяла перенесенню концепції онтогенетичної ніші в еволюційну біологію.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження спирається на інструменти обчислювальної історії та філософії науки для аналізу зв'язків між науковими концепціями.",
+  "glossary": [
+   {
+    "term": "етологія",
+    "note": "Наука про поведінку тварин в їхньому природному середовищі існування."
+   },
+   {
+    "term": "онтогенетична ніша",
+    "note": "Сукупність екологічних та соціальних умов, необхідних для розвитку організму."
+   },
+   {
+    "term": "теорія систем розвитку",
+    "note": "Філософський підхід, який розглядає розвиток організму як результат взаємодії багатьох факторів, а не лише генів."
+   }
+  ]
  }
 }

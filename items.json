@@ -3650,5 +3650,117 @@
     "note": "Стан, за якого співвідношення ізотопів у різних хімічних формах елемента відрізняється."
    }
   ]
+ },
+ "541ee74b1d": {
+  "title": "Developmental bias explains the evolutionary trend towards simple leaf shapes",
+  "abstract": "The relative influence of developmental bias and natural selection on evolutionary outcomes remains a central, unresolved question in evolutionary biology. Here, we combine large-scale phylogenetic trees with herbarium data to confirm that, across the evolutionary history of angiosperms, transitions from complex to simple leaf shapes have occurred at a significantly higher rate than the reverse. To investigate whether this directional trend reflects an underlying developmental bias, we simulate evolutionary transitions by introducing random mutations into a well-established computational model of leaf development. Despite excluding selection, the transition rates produced by the model closely align with those observed in the phylogenetic data. This agreement indicates that a strong developmental bias, reflecting the relative ease with which gene regulatory networks generate simple over complex leaves, has played a major role in shaping the evolution of leaf morphology. Our findings echo recent work showing that similar biases towards simplicity influence the evolution of molecular structures, including RNA secondary structures and protein quaternary assemblies. Together, these results suggest that a developmental bias favouring simplicity may be a widespread and general feature of evolutionary systems.",
+  "journal": "eLife",
+  "date": "2026-11-24",
+  "doi": "10.7554/elife.110692.3",
+  "url": "https://doi.org/10.7554/elife.110692.3",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://cdn.elifesciences.org/articles/110692/elife-110692-v1.pdf",
+  "pdf_url": "https://cdn.elifesciences.org/articles/110692/elife-110692-v1.pdf",
+  "id": "541ee74b1d",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection",
+   "evolutionary biology",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "У цій рецензованій статті досліджується відносний вплив еволюційного упередження та природного добору на еволюцію форм листя. Дослідники виявили, що переходи від складних форм листя до простих відбувалися значно частіше, і що комп'ютерна модель розвитку листя без урахування добору відтворює цю тенденцію.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на комбінації великомасштабних філогенетичних дерев, даних гербаріїв та комп'ютерного моделювання.",
+  "glossary": [
+   {
+    "term": "Філогенетичне дерево",
+    "note": "Схема, яка відображає еволюційні зв'язки між різними біологічними видами."
+   },
+   {
+    "term": "Генетичні мережі регуляції",
+    "note": "Системи взаємодій між молекулами всередині клітини, які контролюють активність генів."
+   }
+  ]
+ },
+ "81fc0bcd40": {
+  "title": "Single-cell genomics reveals genome streamlining and functional traits in dominant uncultured marine protists",
+  "abstract": "Marine protists are key players in marine ecosystems, yet a large fraction, particularly among the smallest taxa, belongs to uncultured lineages lacking genomic data, limiting our understanding of their ecology and evolution. Beyond determining their gene repertoires, genomic information is essential to reveal how genomes are organized. Features such as genome size, GC content, and structural gene architecture represent physical constraints that shape evolutionary fitness and adaptability in marine environments. Here, we present a genomic catalog of 147 marine picoplanktonic protist species, greatly expanding the genomic representation of uncultured and ecologically relevant lineages through a single-cell approach. This dataset enables refined phylogenomic placement of previously uncharacterized marine eukaryotes, including abundant marine protistan players as well as a few species belonging to novel or poorly known groups that are crucial for resolving deep questions in eukaryotic evolution. We uncover pronounced genome streamlining in ecologically successful lineages, coupled with extensive, mostly lineage-specific functional adaptations. At a broader scale, we identify functional traits enriched independently across several marine eukaryotic lineages, including genes involved in complex carbohydrate degradation in heterotrophic organisms and the presence of polyketide synthases. Together, these results provide a framework for investigating the genomic drivers and molecular mechanisms behind the ecological success of marine eukaryotic microbes.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-11-24",
+  "doi": "10.1073/pnas.2621594123",
+  "url": "https://doi.org/10.1073/pnas.2621594123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2621594123",
+  "pdf_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2621594123",
+  "id": "81fc0bcd40",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню геномів морських протистів за допомогою методу секвенування поодиноких клітин. Автори створили каталог геномів для 147 видів та виявили ознаки спрощення геному й функціональні адаптації в екологічно успішних ліній.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на реальному геномному каталозі 147 видів та використанні методу секвенування поодиноких клітин.",
+  "glossary": [
+   {
+    "term": "морські протисти",
+    "note": "Основоположні одноклітинні еукаріотичні організми, що мешкають у морських екосистемах."
+   },
+   {
+    "term": "спрощення геному",
+    "note": "Еволюційний процес зменшення розміру геному та видалення зайвої генетичної інформації."
+   },
+   {
+    "term": "полікетидсинтази",
+    "note": "Ферменти, які беруть участь у біосинтезі складних органічних сполук."
+   }
+  ]
+ },
+ "8410b1b413": {
+  "title": "Genomic differentiation and asymmetric mate preferences in marine sister species",
+  "abstract": "Contact zones between closely related species provide natural laboratories to study how species boundaries are maintained in the presence of gene flow. Although gene flow may continue after divergence, the processes limiting introgression at advanced stages of speciation remain poorly understood. Here, we investigate a pair of marine sister species ( Bostrychus donghaiensis and B. sinensis ) that diverged in allopatry and subsequently came into secondary contact following glacial sea-level fluctuations, providing an opportunity to examine genomic differentiation, introgression, and mate preferences in relation to the persistence of species boundaries. We generated a chromosome-level genome assembly for B. donghaiensis and conducted population genomic analyses of the two sister species. We found that B. donghaiensis and B. sinensis diverged approximately 1.91 Mya and exhibit extensive genome-wide differentiation. Despite subsequent secondary contact, the two species remained genetically distinct and exhibited only limited introgression. Olfaction-based mate-choice experiments revealed asymmetric intraspecific mate preferences, with the strength of preference varying according to species identity and geographic origin. Our findings demonstrate that substantial genomic differentiation persists between B. donghaiensis and B. sinensis despite gene flow following secondary contact. Asymmetric intraspecific mate preferences may contribute to the maintenance of species boundaries. Together, these findings highlight the potential roles of historical divergence, restricted gene flow, and behavioral differences in the persistence of species boundaries in marine fishes.",
+  "journal": "BMC Biology",
+  "date": "2026-11-24",
+  "doi": "10.1186/s12915-026-02801-6",
+  "url": "https://doi.org/10.1186/s12915-026-02801-6",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1186/s12915-026-02801-6",
+  "pdf_url": "",
+  "id": "8410b1b413",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується пара морських споріднених видів риб (Bostrychus donghaiensis та B. sinensis), які розійшлися в аллопатрії, а згодом увійшли в вторинний контакт. Головна знахідка полягає в тому, що між видами зберігається значна геномна диференціація та обмежена інтрогресія попри потік генів, а асиметричні вподобання щодо партнерів можуть сприяти збереженню видових меж.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на хромосомній збірці геному та популяційно-геномному аналізі поряд із експериментами на основі нюху.",
+  "glossary": [
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генетичного матеріалу від одного виду до іншого в результаті гібридизації та зворотного схрещування."
+   },
+   {
+    "term": "Аллопатрія",
+    "note": "Географічна ізоляція популяцій одного походження, яка призводить до їхнього розходження в різні види."
+   },
+   {
+    "term": "Геномна диференціація",
+    "note": "Ступінь генетичних відмінностей між геномами різних видів або популяцій."
+   }
+  ]
  }
 }

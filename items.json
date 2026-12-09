@@ -3229,5 +3229,121 @@
     "note": "Математична модель еволюції ознак, яка враховує стабілізуючий відбір навколо певного оптимального значення."
    }
   ]
+ },
+ "4f5849fe88": {
+  "title": "When is a mistake not a mistake? The value of studying misdirected behaviours",
+  "abstract": "From male deep-sea squid attaching spermatophores to other males to jewel beetles mating with beer bottles, animals are often observed directing behaviour towards targets or stimuli that, at first glance, may appear ‘incorrect’ or ‘inappropriate’. Such misdirected behaviours, broadly defined as behaviours directed towards targets other than those for which they likely evolved, have attracted researchers' attention for centuries. The persistence of misdirected behaviours, combined with their seemingly maladaptive nature, has often led them to be viewed as mistakes, anomalies or paradoxes. In this review, we make a case for rethinking how misdirected behaviours are studied. In particular, we highlight the behavioural filters framework as a way to reframe the study of misdirected behaviour. Under this framework, which draws on concepts introduced by signal detection theory, individual animals have a hypothetical filter through which targets are perceived. The breadth of this filter varies from broad to narrow and determines the range of targets that will elicit a given behaviour. Individuals with broad filters will engage in seemingly misdirected behaviours, such as mating with heterospecifics, members of the same sex or inanimate objects, whereas individuals with the narrowest filters will only ever direct behaviour towards the most appropriate targets. We discuss how the filters framework can link different forms of misdirected behaviour and focus attention on the internal and external conditions that influence when and why animals engage in it, including in the face of anthropogenic environmental change. Rather than viewing misdirected behaviours as mistakes, which limits our understanding of their evolution, a more productive approach is to consider them as a consequence of context-specific flexibility in animal behaviour.",
+  "journal": "Animal Behaviour",
+  "date": "2026-11-20",
+  "doi": "10.1016/j.anbehav.2026.123772",
+  "url": "https://doi.org/10.1016/j.anbehav.2026.123772",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0003347226003106/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0003347226003106/pdf",
+  "id": "4f5849fe88",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behaviour"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається вивчення поведінки тварин, яку часто вважають помилковою або невідповідною, наприклад, спарювання з пляшками з-під пива чи особинами іншої статі. Автори пропонують переосмислити такі дії не як помилки, а як наслідок контекстно-специфічної гнучкості поведінки за допомогою платформи поведінкових фільтрів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Це оглядова стаття, яка пропонує теоретичну рамку, а не результати конкретного емпиричного чи експериментального дослідження.",
+  "glossary": [
+   {
+    "term": "сперматофори",
+    "note": "Капсули або пакети зі спермою, які самці деяких тварин передають самкам або іншим самцям."
+   },
+   {
+    "term": "гетероспецифіки",
+    "note": "Особини, що належать до різних біологічних видів."
+   }
+  ]
+ },
+ "4f780cb3ac": {
+  "title": "Clinical features, first aid practices, and hospital management of snakebites in Northern Uganda: A multi-facility cross-sectional study",
+  "abstract": "Snakebite envenoming is a neglected tropical disease with a disproportionate burden in sub-Saharan Africa, where weak surveillance, limited antivenom availability, and reliance on traditional remedies compound morbidity and mortality. Evidence on how snakebite cases are clinically managed in routine practice in Uganda remains scarce. We conducted a facility-based cross-sectional study with retrospective abstraction of records from four purposively selected health facilities in Gulu and Arua Districts of Northern Uganda. Snakebite case records from outpatient, inpatient, paediatric, and intensive-care service points covering the period 2017-2021 were reviewed using a standardised abstraction tool. Descriptive statistics were computed in Stata version 14, with frequencies and proportions for categorical variables and medians with interquartile ranges (IQR) for continuous variables, both of which were right-skewed. All analyses were complete-case, and the denominator is reported wherever it differs from the full sample. We analysed 227 snakebite case records. Of these, 58.6% were female and the median age was 21 years (IQR 13-38); students or pupils accounted for 26.6% of the 192 records in which occupation was described. Most bites involved the lower limb (85.9%) and occurred in the second and third quarters of the year (59.9%). Snake species was undocumented in 76.2% of records. No pre-hospital first aid was recorded in 59.1% of cases; where first aid was documented it was usually harmful, most often a tourniquet (29.3%) or a herbal remedy (8.9%). The dominant clinical manifestations were pain (60.8%), swelling or blisters at the bite site (68.7%), and fang marks (26.9%). One or more features suggestive of systemic envenoming were documented in 18.5% of cases, of whom 33.3% received antivenom. Overall, only 15.0% of cases received antivenom, while supportive care predominated (intravenous fluids 68.1%, analgesics 64.2%, antibiotics 53.1%). Coagulation testing was rare (20-minute whole blood clotting test 17.3%; INR 12.0%). Overall, 93.4% of patients recovered, 3.1% died, 0.9% were referred to other healthcare facilities, and the rest (2.6%) had missing information on the outcomes. Snakebite management in Northern Uganda is largely symptomatic, with critical gaps in species identification, syndromic assessment, coagulation testing, antivenom utilisation, and pre-hospital first aid practices. Strengthening health-worker training, improving documentation and surveillance, and community education on appropriate first aid are urgently needed to reduce preventable morbidity and mortality.",
+  "journal": "PLoS ONE",
+  "date": "2026-11-19",
+  "doi": "10.1371/journal.pone.0363220",
+  "url": "https://doi.org/10.1371/journal.pone.0363220",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0363220&type=printable",
+  "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0363220&type=printable",
+  "id": "4f780cb3ac",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snakebites",
+   "snakebite",
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене клінічним особливостям, наданню першої допомоги та госпітальному лікуванню укусів змій у Північній Уганди за період 2017–2021 років. Головна виявлена проблема полягає в тому, що лікування здебільшого є симптоматичним, а також існують критичні прогалини в ідентифікації видів змій, проведенні тестів на згортання крові, використанні протизміїної сироватки та методах догоспітальної першої допомоги.",
+  "study_type": "перехресне дослідження у кількох закладах",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження охоплює значну кількість історій хвороби з кількох медичних закладів, проте є ретроспективним і базується на наявній документації.",
+  "glossary": [
+   {
+    "term": "Укус змії з отруєнням (Snakebite envenoming)",
+    "note": "Захворювання, що виникає внаслідок введення отрути змії під час укусу."
+   },
+   {
+    "term": "Системне отруєння (Systemic envenoming)",
+    "note": "Стан, за якого змідина отрута поширюється по всьому організму та викликає загальні патологічні симптоми."
+   },
+   {
+    "term": "Джгут (Tourniquet)",
+    "note": "Пристрій для перетискання кровоносних судин із метою зупинки кровотечі, який у контексті укусів змій часто є шкідливим методом першої допомоги."
+   }
+  ]
+ },
+ "3ac7dc8a1b": {
+  "title": "Evolutionary dynamics of collective behavior across the tree of ray-finned fishes",
+  "abstract": "Trait evolution and lineage diversification are thought to be driven by selection on the phenotypes of individuals. However, many important phenotypes are only manifested when individuals interact. Collective behavior is one such phenotype. During collective behavior, interactions among individuals lead to emergent group-level phenotypes that can govern individual fitness. Yet, whether collective behaviors exhibit similar patterns of trait evolution to individual traits and whether these group phenotypes have influenced macroevolutionary diversification is unknown. In ray-finned fishes, the most species-rich of all vertebrate classes, many species exhibit striking displays of collective behavior in the form of collective movement. Here, we use state-of-the-art machine learning methods for text and image analysis to quantify collective movement phenotypes for 2,839 Actinopterygian fishes, comprising nearly 10% of all extant species. We find that collective movement is highly evolutionarily stable in some clades and extremely labile in others, exhibiting over 300 evolutionary transitions. Consistent with theoretical predictions, collective movement is associated with more patchy diets and higher predation pressure. Finally, we find that the evolution of collective movement coincides with an increase in net macroevolutionary diversification rate. Our analyses reveal that collective behavior is deeply intertwined with ecological and evolutionary dynamics across a vast phylogenetic scale, unlocking questions about the evolution of collective phenotypes and their role in shaping the diversity of life on Earth.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-11-06",
+  "doi": "10.1073/pnas.2611720123",
+  "url": "https://doi.org/10.1073/pnas.2611720123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1073/pnas.2611720123",
+  "pdf_url": "",
+  "id": "3ac7dc8a1b",
+  "topics": [
+   "Эволюция",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "macroevolutionary",
+   "phylogenetic",
+   "collective behavior",
+   "collective behaviors"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню еволюційної динаміки колективної поведінки у променеперих риб. Автори виявили, що колективний рух є еволюційно стабільним у одних клад і дуже мінливим в інших, а також пов'язаний із вищими темпами макроеволюційної диверсифікації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на кількісному аналізі 2 839 видів риб із використанням сучасних методів машинного навчання.",
+  "glossary": [
+   {
+    "term": "Макроеволюційна диверсифікація",
+    "note": "Процес утворення нових біологічних видів та груп організмів протягом тривалого історичного часу."
+   },
+   {
+    "term": "Актиноптеригії (Actinopterygian fishes)",
+    "note": "Клас променеперих риб, що є найчисленнішим за кількістю видів серед хребетних."
+   },
+   {
+    "term": "Фенотип",
+    "note": "Сукупність усіх ознак і властивостей організму, які сформувалися в результаті взаємодії генотипу та середовища."
+   }
+  ]
  }
 }

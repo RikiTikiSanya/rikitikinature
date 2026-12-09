@@ -3762,5 +3762,117 @@
     "note": "Ступінь генетичних відмінностей між геномами різних видів або популяцій."
    }
   ]
+ },
+ "6e3e28314f": {
+  "title": "Interploidy massively increases meiotic crossovers in pericentromeric recombination deserts",
+  "abstract": "Meiotic recombination reshuffles genetic diversity through reciprocal DNA exchanges between chromosomes known as crossovers. In most eukaryotes, crossovers are highly constrained in both frequency and distribution, leaving large genomic regions with little or no recombination. A notable exception is the Brassica AAC allotriploid hybrid obtained from a cross between allotetraploid Brassica napus (AACC) and diploid Brassica rapa (AA), which exhibits elevated recombination and crossover formation near centromeres. Here, we generated a CCA allotriploid hybrid from a cross between B. napus and Brassica oleracea (CC), and subsequently produced AAC allotriploids by crossing the CCA hybrid with B. rapa. Both CCA and AAC allotriploids exhibit similar meiotic deregulation, demonstrating that this phenomenon is not restricted to AAC hybrids. Both systems displayed a marked increase in crossover frequency within normally low-recombining chromosome regions, reaching 9.4-fold in AAC and 13.4-fold in CCA allotriploids. Alternating CCA and AAC allotriploids efficiently reshuffled both B. napus subgenomes within only two generations. Using genetic mapping and cytogenetics, we further identified homoeologous exchanges. Remarkably, crossovers occurring on chromosomes involved in homoeologous associations exhibited a more pronounced redistribution toward nonrecombining regions than those on homologously paired chromosomes. Moreover, the frequency of homoeologous associations varied with the diploid progenitor genotype, indicating that genetic factors controlling homoeologous recombination already exist in Brassica diploids. Altogether, our results identify allotriploidy as a simple and powerful strategy to unlock recombination deserts, which harbor 21% of total resistance gene analogs, and provide insights into its potential role in allopolyploid evolution, adaptation, and speciation.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-11-24",
+  "doi": "10.1073/pnas.2616611123",
+  "url": "https://doi.org/10.1073/pnas.2616611123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1073/pnas.2616611123",
+  "pdf_url": "",
+  "id": "6e3e28314f",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується мейотична рекомбінація та утворення кросинговерів у гібридних рослин роду капуста (Brassica). Головний висновок полягає в тому, що алотріплоїдія значно збільшує частоту кросинговерів у регіонах геному, які зазвичай мають дуже низький рівень рекомбінації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на генетичному мапуванні та цитогенетичному аналізі отриманих гібридних рослин.",
+  "glossary": [
+   {
+    "term": "кросинговер",
+    "note": "Процес обміну ділянками між гомологічними хромосомами під час мейозу, що перерозподіляє генетичну різноманітність."
+   },
+   {
+    "term": "перицентромерні регіони",
+    "note": "Ділянки хромосом, що розташовані поблизу центромер і зазвичай характеризуються низькою частотою рекомбінації."
+   },
+   {
+    "term": "алотріплоїд",
+    "note": "Организм або гібрид, який має три набори хромосом, отриманих від різних видів."
+   }
+  ]
+ },
+ "3f9035975e": {
+  "title": "Exploration of complex shyness and the relationship between fear and approach behaviors in domestic cats (Felis catus)",
+  "abstract": "Shyness in human psychology is recognized as a complex trait distinct from pure fear, often characterized by an approach-avoidance conflict. While shyness and fear are frequently conflated in animal behavior studies, this research investigated shyness in domestic cats (Felis catus), exploring whether they exhibit multifaceted personality structures similar to those of human infants. We conducted three sequential surveys with cat owners: Study 1 included 82 cats of both sexes, Study 2 included 114 male cats to follow up on the sex-specific pattern observed in Study 1, and Study 3 included 114 stray-born male cats to further examine the pattern identified among stray-born cats in Study 2. We used adapted versions of the Colorado Childhood Temperament Inventory (CCTI) and the Infant Behavior Questionnaire-Revised (IBQ-R) to assess shyness, fear, and approach tendencies. The predicted quadratic relationship between shyness and approach scores was not statistically significant, and thus the primary confirmatory hypothesis was not supported. Subsequent exploratory hierarchical cluster analyses suggested four candidate personality phenotypes in stray-born male cats: \"Highly Sociable\" (low fear/high approach), \"Sociable\" (low fear/moderate approach), \"Fearful\" (high fear/low approach), and a \"Human infant-like shyness\" type (high fear/high approach). These findings suggest that cat shyness is predominantly linked to fear, as supported by the strong positive correlations between shyness and fear. However, the cluster analyses identified a specific subset of cats exhibiting a complex personality involving high-approach tendencies despite high fear, mirroring human infant-like shyness. This study highlights the multifaceted nature of cat temperament and demonstrates that adapting human psychological frameworks can provide significant insights into animal personality, potentially improving welfare in domestic cats.",
+  "journal": "PLoS ONE",
+  "date": "2026-11-04",
+  "doi": "10.1371/journal.pone.0360035",
+  "url": "https://doi.org/10.1371/journal.pone.0360035",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0360035&type=printable",
+  "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0360035&type=printable",
+  "id": "3f9035975e",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavior",
+   "animal personality"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчало сором'язливість і поведінку домашніх котів (Felis catus), адаптувавши психологічні опитувальники для людей. Головна гіпотеза про квадратичний зв'язок між сором'язливістю та наближенням не підтвердилася, проте кластерний аналіз виявив чотири фенотипи, зокрема підмножину котів із високим рівнем страху та водночас високим прагненням до наближення.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на три послідовні опитування власників кішок із загалом великою кількістю спостережень та використання адаптованих психологічних опитувальники.",
+  "glossary": [
+   {
+    "term": "Approach-avoidance conflict",
+    "note": "Психологічний стан, що виникає при одночасному бажанні наблизитися до стимулу та уникнути його."
+   },
+   {
+    "term": "Hierarchical cluster analyses",
+    "note": "Метод статистичного аналізу даних для групування об'єктів у кластери за їхньою схожістю."
+   }
+  ]
+ },
+ "e3fe7e194b": {
+  "title": "Advancing FAIR data management through AI-assisted curation of morphological data matrices",
+  "abstract": "Curation of biological and paleontological datasets is a labor-intensive process that requires standardization and validation to ensure data integrity. In particular, manual curation of datasets is prone to human errors such as typographical errors, inconsistent formatting, and incomplete metadata, which hinder reproducibility and compliance with Findability, Accessibility, Interoperability, and Reusability (FAIR) principles. Artificial Intelligence (AI) offers a transformative solution for enhancing research efficiency by automating data validation, improving accuracy, and streamlining curation workflows. This study presents a proof-of-concept implementation of an AI-assisted curation tool developed for MorphoBank, an open access repository established to enhance standardization and usability of morphological character datasets. Specifically, this work presents an AI tool designed to extract, structure, and standardize morphological character data from published literature into the NEXUS file format, a widely used format for phylogenetic analyses. This tool leverages machine learning techniques, including Large Language Models (LLMs) orchestrated via LangGraph and dynamically optimized using Declarative Self-improving Language Programs (DSPy), to automate the extraction of character names and states from text in various formats, reducing manual data entry errors and improving data completeness. The system enables efficient conversion of matrix-only files into complete, machine- and human-readable datasets that include key character metadata. By assisting with these tasks, the tool reduces the manual effort required for curation while improving consistency and standardization. This approach increases the FAIRness of morphological character data and provides a framework for extending AI-assisted curation to other types of biological data. These results illustrate the potential of AI-assisted workflows to support scalable data curation and reuse in paleontology, systematics, and evolutionary biology.",
+  "journal": "PLoS ONE",
+  "date": "2026-11-23",
+  "doi": "10.1371/journal.pone.0361639",
+  "url": "https://doi.org/10.1371/journal.pone.0361639",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0361639&type=printable",
+  "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0361639&type=printable",
+  "id": "e3fe7e194b",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic",
+   "evolutionary biology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує розробку інструменту на основі штучного інтелекту для курування морфологічних даних у репозиторії MorphoBank. Основний висновок полягає в тому, що використання мовних моделей та машинного навчання дозволяє автоматизувати витягнення і стандартизацію даних, зменшуючи кількість ручних помилок та підвищуючи їхню відповідність принципам FAIR.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Дослідження є концептуальною перевіркою ідеї (proof-of-concept) без широких емпіричних випробувань на великій кількості незалежних наборів даних.",
+  "glossary": [
+   {
+    "term": "морфологічна матриця",
+    "note": "Таблиця даних, яка описує фізичні характеристики організмів для порівняльного та філогенетичного аналізу."
+   },
+   {
+    "term": "NEXUS",
+    "note": "Спеціальний формат файлів, який широко використовується у філогенетичних дослідженнях для зберігання біологічних даних."
+   },
+   {
+    "term": "LangGraph",
+    "note": "Інструмент для керування та оркестрації робочих процесів на основі великих мовних моделей."
+   }
+  ]
  }
 }

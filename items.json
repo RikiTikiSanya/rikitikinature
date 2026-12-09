@@ -3116,5 +3116,118 @@
     "note": "Зміна екологічних умов та біорізноманіття залежно від географічної широти."
    }
   ]
+ },
+ "9de95cb3b3": {
+  "title": "Hybridization Along the Coast: Coastal Environmental Gradients Shape Admixture Between Two Pelophylax Water Frog Taxa in the Western Balkans",
+  "abstract": "Hybridization between closely related species is often structured by environmental variation influencing species distributions and opportunities for contact. We investigated hybridization between Pelophylax shqipericus and P. ridibundus kurtmuelleri in the western Balkans, where the range of the coastal endemic P. shqipericus largely overlaps that of the widespread P. r. kurtmuelleri. Using mitochondrial DNA and microsatellite markers, we analyzed 417 individuals from 32 localities across Albania and Montenegro. Genetic analyses identified two well-differentiated parental clusters and 10 admixed individuals (3.9% of individuals at syntopic localities), all occurring where both parental taxa coexisted. Pelophylax shqipericus ancestry declined sharply inland, with the estimated transition centered near the coast. Analyses of climatic variation revealed that the dominant climatic axis strongly covaried with distance from the coast and elevation, whereas a major precipitation-related axis was largely independent of both geographical variables. Models combining coastal distance and climatic variation explained ancestry composition better than either component alone. Coastal distance remained negatively associated with P. shqipericus ancestry after accounting for climatic variation, while precipitation-related variation provided additional explanatory information. Environmental analyses further showed that P. shqipericus occupied a restricted coastal-lowland subset of the broader environmental space occupied by P. r. kurtmuelleri. Our findings demonstrate that admixture is rare and spatially restricted despite broad geographic overlap, and that coastal proximity and climatic variation jointly structure genetic ancestry. This system highlights the importance of geographic and environmental gradients in shaping interspecific contact and hybridization.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-11-28",
+  "doi": "10.1002/ece3.74640",
+  "url": "https://doi.org/10.1002/ece3.74640",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74640",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74640",
+  "id": "9de95cb3b3",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене гібридизації між двома таксонами водних жаб (Pelophylax shqipericus та P. ridibundus kurtmuelleri) у Західних Балканах. Вчені з'ясували, що гібридизація є рідкісною та просторово обмеженою, а генетичне походження формується під спільним впливом прибережної близькості та кліматичних варіацій.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на генетичному аналізі 417 особин з 32 локацій із використанням мітохондріальної ДНК і мікросателітних маркерів.",
+  "glossary": [
+   {
+    "term": "Гібридизація",
+    "note": "Процес схрещування між особинами різних, але тісно пов'язаних видів чи таксонів."
+   },
+   {
+    "term": "Мікросателітні маркери",
+    "note": "Короткі повторювані ділянки ДНК, які використовуються для генетичного аналізу та популяційних досліджень."
+   },
+   {
+    "term": "Мітохондріальна ДНК",
+    "note": "ДНК, яка міститься в мітохондріях і зазвичай передається по материнській лінії."
+   }
+  ]
+ },
+ "97a776345c": {
+  "title": "Color preferences in dogs: A replication study",
+  "abstract": "Free-ranging dogs (Canis familiaris) in India have been shown to prefer approaching yellow bowls before blue and grey ones (Roy et al. 2025. Animal Cognition, 28(1), 1–9). However, it is not clear if this preference for the color yellow is specific to free-ranging dogs in India or whether it generalizes to other dog populations. We conducted a replication of the Roy et al. study to assess whether pet dogs in the United States show similar preferences by measuring whether they approached yellow, blue, or grey bowls first. We conducted two experiments and found that pet dogs younger than seven years old first approached yellow bowls most often, replicating Roy et al.’s findings. To test if brightness rather than color accounted for this preference, we conducted a third preference experiment with light, medium, and dark grey bowls. The dogs did not prefer the light grey bowl, indicating that there was not an overall preference for brighter shades. Therefore, a preference for yellow food-related objects extends beyond free-ranging dogs to our sample of pet dogs. Understanding dog color preferences is important for guiding the design of dog products and environments but also is critical for canine behavioral scientists who must make decisions about colors for experimental stimuli.",
+  "journal": "Animal Cognition",
+  "date": "2026-11-22",
+  "doi": "10.1007/s10071-026-02124-7",
+  "url": "https://doi.org/10.1007/s10071-026-02124-7",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1007/s10071-026-02124-7",
+  "pdf_url": "",
+  "id": "97a776345c",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal cognition"
+  ],
+  "archive_2026": true,
+  "summary": "Це дослідження перевіряє, чи віддають домашні собаки в США перевагу жовтому кольору, подібно до вільно вигулюваних собак в Індії. Результати показали, що домашні собаки віком до семи років найчастіше обирали жовті миски, і ця перевага не пояснюється яскравістю відтінків.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження є прямим реплікаційним експериментом, що підтверджує попередні висновки на іншій популяції собак.",
+  "glossary": [
+   {
+    "term": "Реплікаційне дослідження",
+    "note": "Наукове дослідження, яке повторює попередню роботу з метою перевірки отриманих раніше результатів на новій вибірці."
+   },
+   {
+    "term": "Експериментальні стимулі",
+    "note": "Об'єкти або подразники, які використовуються в експерименті для вивчення реакції живих організмів."
+   }
+  ]
+ },
+ "6a47b8d1d0": {
+  "title": "Ancestral state reconstruction of acoustic traits in tinamous (Aves: Tinamidae): a first approximation to the evolutionary history of complex phenotypes",
+  "abstract": "Reconstructing ancestral acoustic signals can reveal which aspects of animal communication are conserved, transformed, or reorganized during evolutionary diversification. However, these signals have a complex structure that is difficult to represent using conventional descriptors. Here, we used deep-learning models to characterize acoustic structure in Tinamidae, a lineage of Neotropical birds well suited for exploring the evolutionary history of vocal signals under a phylogenetic comparative framework. We processed 2,630 recordings from 46 species, extracted high-level acoustic traits, and reconstructed ancestral states using a dated phylogeny and a sample of posterior trees. We then sonified these reconstructions to interpret hypothetical acoustic structures at ancestral nodes and their evolutionary trajectories. We assessed methodological uncertainty and compared the reconstructions with ancestral states estimated from conventional acoustic traits. High-level acoustic traits showed strong phylogenetic signal and were best described by an Ornstein-Uhlenbeck model. Ancestral sonifications retained interpretable temporal and spectral organization, and spectral centroid showed strong consistency between conventional and high-level reconstructions. Overall, our results suggest that acoustic evolution in Tinamidae has unfolded within functional limits that allow variation among lineages without indefinite phenotypic drift. We emphasize that these reconstructions should be interpreted as hypotheses about ancestral acoustic structures, not as replicas of particular signals.",
+  "journal": "Evolution",
+  "date": "2026-11-11",
+  "doi": "10.1093/evolut/qpag206",
+  "url": "https://doi.org/10.1093/evolut/qpag206",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "6a47b8d1d0",
+  "topics": [
+   "Эволюция",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "phylogeny",
+   "animal communication"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження реконструює предкові акустичні сигнали у тинамустих (Tinamidae) за допомогою моделей глибокого навчання та філогенетичного аналізу. Результати показують, що еволюція звуків у цій групі птахів відбувалася у межах функціональних обмежень без нескінченного фенотипічного дрейфу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на значному обсязі даних (2630 записів 46 видів) із використанням сучасних моделей глибокого навчання та філогенетичних методів.",
+  "glossary": [
+   {
+    "term": "Реконструкція предкового стану",
+    "note": "Метод, що дозволяє оцінити ймовірні характеристики пращурів видів на основі сучасних даних та еволюційного дерева."
+   },
+   {
+    "term": "Філогенетичний компаративний підхід",
+    "note": "Аналіз біологічних ознак з урахуванням еволюційних зв'язків та спорідненості між різними видами."
+   },
+   {
+    "term": "Модель Орнштейна-Уленбека",
+    "note": "Математична модель еволюції ознак, яка враховує стабілізуючий відбір навколо певного оптимального значення."
+   }
+  ]
  }
 }

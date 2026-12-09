@@ -3384,5 +3384,119 @@
     "note": "Залежність між інтенсивністю видоутворення та площею території."
    }
   ]
+ },
+ "1fb0824d17": {
+  "title": "Landscape genetics reveals the role of watercourses in driving gene flow in Chioglossa lusitanica",
+  "abstract": "Riparian ecosystems are increasingly affected by human activities that alter habitats and reduce landscape connectivity. Riparian amphibians are particularly vulnerable because they depend on both aquatic and terrestrial environments. In this study, we examined how landscape features influence genetic connectivity in Chioglossa lusitanica , an endemic stream salamander from the western Iberian Peninsula, using a high-resolution watershed-scale landscape genetic approach in the Ceira River basin. Microsatellite data from 248 individuals sampled at 88 sites were analysed to evaluate isolation-by-distance and isolation-by-resistance models incorporating environmental, geographical, and topographic variables. Genetic analyses identified two main genetic clusters with extensive admixture in the Lousã Mountains, revealing fine-scale genetic structuring within a single drainage system. Patterns of genetic differentiation were strongly associated with the river network, indicating that watercourses play a key role in maintaining connectivity across the watershed. However, the observed genetic structure likely reflects the combined influence of contemporary connectivity and historical population processes. Lowland areas were associated with increased landscape resistance, consistent with reduced habitat suitability in human-modified landscapes. These findings highlight the importance of riparian landscapes for population connectivity and suggest that conservation efforts should prioritize the maintenance and restoration of riparian corridors, particularly in mountainous regions, to support long-term persistence of C. lusitanica and other riparian-dependent species.",
+  "journal": "Scientific Reports",
+  "date": "2026-11-19",
+  "doi": "10.1038/s41598-026-71431-3",
+  "url": "https://doi.org/10.1038/s41598-026-71431-3",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-71431-3.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-71431-3.pdf",
+  "id": "1fb0824d17",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "amphibians",
+   "salamander"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає вплив ландшафтних факторів на генетичну зв'язність ендемічної саламандри Chioglossa lusitanica у басейні річки Сейра. Головний висновок полягає в тому, що водні артерії відіграють ключову роль у підтримці генетичного потоку, тоді як низинні території та антропогенні зміни створюють перешкоди для зв'язку між популяціями.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі мікросатедлітних даних 248 особин із 88 ділянок із застосуванням моделей ізоляції за відстанню та опором.",
+  "glossary": [
+   {
+    "term": "Ландшафтна генетика",
+    "note": "Науковий підхід, який вивчає вплив особливостей ландшафту на генетичну структуру та потік генів у популяціях."
+   },
+   {
+    "term": "Мікросателітні дані",
+    "note": "Генетичні маркери, які використовуються для аналізу варіабельності ДНК та вивчення спорідненості між особами."
+   },
+   {
+    "term": "Ізоляція за відстанню",
+    "note": "Модель, яка описує зниження генетичної подібності між популяціями внаслідок збільшення географічної відстані між ними."
+   }
+  ]
+ },
+ "208528a57a": {
+  "title": "How I Found Joy Doing Science in India",
+  "abstract": "Here I recount with pleasure the twists and turns in my academic career and reflect on the many serendipitous events that have shaped the trajectory of my life. Beginning with my twin loves, molecular biology and animal behavior, I describe how I navigated between these disparate passions. Extreme fondness for the organisms and concepts I studied, a relentless desire to live and work in India with all its rewards and limitations, and a determination to do cutting-edge research without recourse to large grants and sophisticated laboratories have been the principal drivers of my scientific life. Understanding everything humanly possible about the society of Indian paper wasps, Ropalidia marginata, became my life's goal although I got there from unexpected and convoluted beginnings.",
+  "journal": "Annual Review of Entomology",
+  "date": "2026-11-12",
+  "doi": "10.1146/annurev-ento-120925-112822",
+  "url": "https://doi.org/10.1146/annurev-ento-120925-112822",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "208528a57a",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavior"
+  ],
+  "archive_2026": true,
+  "summary": "У рецензованій статті автор описує власний академічний шлях та події, що вплинули на його наукове життя. Головною метою його досліджень стало вивчення суспільства індійських паперових ос Ropalidia marginata.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст є автобіографічним оповіданням без формальної методології чи емпіричних даних.",
+  "glossary": [
+   {
+    "term": "молекулярна біологія",
+    "note": "Розділ біології, що вивчає живі організми на рівні їхніх молекул та макромолекул."
+   },
+   {
+    "term": "Ropalidia marginata",
+    "note": "Вид індійських паперових ос, суспільство яких стало головним об'єктом досліджень автора."
+   }
+  ]
+ },
+ "c230a8a306": {
+  "title": "The intermediate social resilience hypothesis: a testable framework linking animal sociality to population resilience under environmental change",
+  "abstract": "Sociality can improve access to information, cooperation, collective defense, parental care, collective decision-making, and social buffering, but it can also intensify competition and pathogen transmission, spread outdated information, and create dependence on particular partners, roles, or traditions. In this article, we propose the Intermediate Social Resilience Hypothesis (ISRH), which predicts that, under specified conditions, population resilience may be greatest at an intermediate value of a defined social dimension. We do not rank all animal societies on a single universal scale. Instead, low, intermediate, and high values must be defined within a measurable dimension, such as group size, cohesion, network connectivity, cooperative effort, or reliance on social information, and within a biologically comparable system. Resilience must likewise be specified as resistance, recovery, temporal stability, or persistence under a defined form and scale of environmental change. The distinctive contribution of the ISRH is not simply the recognition that sociality can generate both benefits and costs, but the explicit prediction that their balance can, under identifiable conditions, produce a testable intermediate maximum in population resilience. An intermediate optimum is expected only when social benefits initially increase but eventually saturate, whereas one or more relevant social costs continue to rise. Environmental harshness, variability, unpredictability, and the flexibility, modularity, redundancy, or multilevel organization of social systems may shift, flatten, or eliminate this relationship. The hypothesis generates two falsifiable predictions that can be tested through comparative, longitudinal, experimental, phylogenetic, network, and population-monitoring approaches. By integrating behavioral ecology, social evolution, resilience theory, and conservation, the framework explicitly recognizes the multidimensional nature of animal social systems while providing explicit criteria for distinguishing support for the ISRH from monotonic, threshold, flat, or context-dependent alternative relationships.",
+  "journal": "Frontiers in Ecology and Evolution",
+  "date": "2026-10-30",
+  "doi": "10.3389/fevo.2026.1899683",
+  "url": "https://doi.org/10.3389/fevo.2026.1899683",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2026.1899683/pdf",
+  "pdf_url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2026.1899683/pdf",
+  "id": "c230a8a306",
+  "topics": [
+   "Эволюция",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "behavioral ecology",
+   "animal social"
+  ],
+  "archive_2026": true,
+  "summary": "У статті запропоновано гіпотезу про проміжну соціальну стійкість (ISRH), яка передбачає, що стійкість популяції може бути найбільшою за проміжного значення певного соціального виміру. Автори зазначають, що такий проміжний оптимум виникає тоді, коли соціальні переваги спочатку зростають, але згодом досягають насичення, тоді як пов'язані з ними витрати продовжують зростати.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "У тексті представлено теоретичну концепцію та гіпотезу без наведення емпіричних даних чи результатів експериментів.",
+  "glossary": [
+   {
+    "term": "Гіпотеза про проміжну соціальну стійкість",
+    "note": "Теоретичне припущення про те, що стійкість популяції до змін середовища є найвищою за помірного рівня соціальності."
+   },
+   {
+    "term": "Соціальне буферування",
+    "note": "Зменшення негативного впливу стресу на особин завдяки присутності та підтримці з боку інших членів групи."
+   },
+   {
+    "term": "Філогенетичні підходи",
+    "note": "Методи дослідження, що враховують еволюційні зв'язки та спільне походження видів."
+   }
+  ]
  }
 }

@@ -3345,5 +3345,44 @@
     "note": "Сукупність усіх ознак і властивостей організму, які сформувалися в результаті взаємодії генотипу та середовища."
    }
   ]
+ },
+ "e3ea053d8e": {
+  "title": "Decoupled drivers of presence, richness, and speciation in island adaptive radiations",
+  "abstract": "Islands have served as natural laboratories for understanding the origins of biodiversity, yet the degree to which general principles govern diversification across isolated systems remains unclear. We tested whether two features of island biodiversity generalize across archipelagos and independently radiating lineages. Losos and Schluter (2000) identified a threshold island area above which in situ speciation accounts for the majority of species richness in Caribbean Anolis lizards, but whether this threshold holds across lineages and archipelagos has not been tested. We inferred species- and speciation-area relationships for Caribbean Anolis and Eleutherodactylus, Galapagos finches and Scalesia, and Hawaiian Tetragnatha and silverswords. Breakpoints in species-area relationships occurred at consistent island areas across four of the six radiations, but richness strongly increased above the breakpoint only in Caribbean lineages. Exceeding the threshold area therefore does not reliably indicate speciation-driven richness. We then fit regression models incorporating geological, environmental, and lineage-specific predictors to identify drivers of species richness and presence. Variables governing richness and presence were largely non-overlapping: island area and elevation predicted richness, while distance-based variables predicted presence. Together, these results show that species richness and presence are driven by distinct ecological filters, and that island area alone is insufficient to predict biodiversity patterns.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-08",
+  "doi": "10.64898/2026.12.04.771451",
+  "url": "https://doi.org/10.64898/2026.12.04.771451",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771451v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771451v1.full.pdf",
+  "id": "e3ea053d8e",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "speciation",
+   "lizards"
+  ],
+  "summary": "Дослідження перевіряло загальні закономірності біорізноманіття на островах для шести різних груп організмів у трьох архіпелагах. Головний висновок полягає в тому, що багатство видів та їхня присутність визначаються різними екологічними чинниками, а сама площа острова не є достатньою для прогнозування патернів біорізноманіття.",
+  "study_type": "Препринт",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт із попередніми результатами.",
+  "glossary": [
+   {
+    "term": "adaptive radiations",
+    "note": "Еволюційний процес швидкого утворення багатьох нових видів з одного спільного предка."
+   },
+   {
+    "term": "in situ speciation",
+    "note": "Утворення нових видів безпосередньо всередині певної географічної області."
+   },
+   {
+    "term": "speciation-area relationships",
+    "note": "Залежність між інтенсивністю видоутворення та площею території."
+   }
+  ]
  }
 }

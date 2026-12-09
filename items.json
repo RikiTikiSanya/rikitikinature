@@ -2996,5 +2996,125 @@
   "evidence": "moderate",
   "evidence_reason": "Висновок зроблено на основі експерименту з групами голубів.",
   "glossary": []
+ },
+ "9c2356d654": {
+  "title": "Geometric Morphometrics and Morphological Diagnosability of Head Shape Among Parental and Hybrid Lizards (Genus Aspidoscelis)",
+  "abstract": "Despite the advent of genomic approaches, many evaluations of admixture (=hybridity/introgression) within and among species remain morphologically based, often broadened and extended by geometric morphometrics' (GM) approaches. Here, we applied GM to diagnose the potential for admixture in head shape between two sympatric teiid lizard species and their hybrids collected from the Animas Mountains of New Mexico (NM; southwestern North America). Our samples were represented by: Aspidoscelis marmoratus (AM; N = 52); A. tigris punctilinealis (ATP; N = 56); and hybrids (MxP; N = 48) and our data were gleaned from the shapes of cephalic scales. We validated consistency of landmark placement in our samples by having a researcher iteratively digitize the same 10 individuals on sequential days. Subsequent analyses tested for potential shape differences due to age and sex, of which neither was detected. Multiple methods were also used to gauge if anatomical structures scaled with one another and with body size. We then quantified, then categorized, phenotypic outliers. We identified significant differences between parental species in frontal scale and ocular plate widths, while hybrids separated via the posterior parietal region of the skull (Procrustes ANOVA, p < 0.001). All groups significantly separated on Canonical Variate Analysis (Accuracy = 80.89%), with 92.8% correctly assigned to AM. A slightly higher overlap occurred between ATP and MxP. We extended our results by considering ecological parameters such as life history, community structure, and interspecific competition, which are confounded within Aspidoscelis by its status as an ecological guild. We conclude that methodological limitations of morphologically-based evaluations such as time-consuming manual steps can be potentially overcome by incorporating AI approaches in GM assessments. These have the potential to counterbalance the increased reliance on genomic approaches to identify hybrids, which lack applicability in field-based diagnoses.",
+  "journal": "Journal of Morphology",
+  "date": "2026-11-28",
+  "doi": "10.1002/jmor.70200",
+  "url": "https://doi.org/10.1002/jmor.70200",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jmor.70200",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jmor.70200",
+  "id": "9c2356d654",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "lizards",
+   "lizard"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження застосовувало геометричну морфометрію для вивчення форми голови та діагностики гібридизації між двома симпатричними видами ящірок роду Aspidoscelis та їхніми гібридами з Нью-Мексико. Автори виявили значні відмінності між батьківськими видами та гібридами у формах луски й черепа, а також зазначили, що штучний інтелект може покращити морфологічні оцінки гібридів у польових умовах.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на конкретній емпіричній вибірці ящірок (N=156) із застосуванням статистичних методів (Procrustes ANOVA, Canonical Variate Analysis) для перевірки гіпотез.",
+  "glossary": [
+   {
+    "term": "Геометрична морфометрія",
+    "note": "Метод кількісного аналізу геометрії біологічних форм за допомогою координат анатомічних орієнтирів."
+   },
+   {
+    "term": "Адміксиція",
+    "note": "Процес схрещування між різними генетичними лініями або видами (гібридизація чи інтрогресія)."
+   },
+   {
+    "term": "Прокрустів ANOVA",
+    "note": "Статистичний метод аналізу варіацій форми об'єктів після їх стандартизації за розміром і положенням."
+   }
+  ]
+ },
+ "d74238ad1f": {
+  "title": "Ancient DNA reveals selective use of woody lineages in archaeological fish traps and wattle structures",
+  "abstract": "Although wood anatomy typically allows easy identification at the genus level, accurate species-level identification of archaeological wood remains is often hindered by morphological similarity among related taxa and the degraded condition of ancient material. To overcome these limitations, we developed a series of short chloroplast-based mini-barcode markers designed to discriminate lineages within the genus Salix as well as to identify other common riparian taxa such as Corylus avellana and Fraxinus excelsior in the region of Belgium and the Netherlands. These markers were applied to excavated wood samples from fish traps and wattle constructions from the Iron Age until medieval times recovered in Antwerp, Berlare, and Utrecht. Amplification success varied among loci, reflecting the differential preservation of ancient DNA in the samples, yet several primer sets yielded informative sequences suitable for phylogenetic assignment at inter- and intrageneric level. The results demonstrate the exclusive use of willow ( Salix spp.) for fish traps, belonging to different intrageneric clades (subgenus Chamaetia/Vetrix and subgenus Salix s.l.), while wattle structures incorporated a broader range of wetland species, including hazel and ash alongside willow. These findings illustrate both functional and ecological criteria in past raw-material selection and confirm the potential of chloroplast mini-barcodes for resolving taxonomic composition in archaeobotanical wood assemblages where morphological identification alone is less sufficient.",
+  "journal": "Journal of Archaeological Science",
+  "date": "2026-11-25",
+  "doi": "10.1016/j.jas.2026.106739",
+  "url": "https://doi.org/10.1016/j.jas.2026.106739",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.jas.2026.106739",
+  "pdf_url": "",
+  "id": "d74238ad1f",
+  "topics": [
+   "Эволюция",
+   "Археология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "ancient dna",
+   "archaeological",
+   "excavated",
+   "iron age"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене розробці та застосуванню коротких хлоропластних міні-баркод-маркерів для видової ідентифікації археологічних залишків деревини з риболовних пасток та плетені Бельгії та Нідерландів. Головний висновок полягає в тому, що для риболовних пасток використовували виключно різні види верби, тоді як у плетЕНИХ конструкціях застосовували ширший спектр водно-болотних видів, зокрема ліщину та ясен.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на реальному аналізі витягнутих з розкопок зразків деревини із застосуванням ДНК-маркерів.",
+  "glossary": [
+   {
+    "term": "хлоропластні міні-баркод-маркери",
+    "note": "Короткі послідовності ДНК з хлоропластів, які використовуються для ідентифікації біологічних видів."
+   },
+   {
+    "term": "філогенетичне віднесення",
+    "note": "Визначення еволюційного споріднення організмів для їх класифікації."
+   },
+   {
+    "term": "археоботанічні ансамблі",
+    "note": "Сукупності викопних рослинних залишків, знайдених під час археологічних розкопок."
+   }
+  ]
+ },
+ "353581437e": {
+  "title": "Species diversity increases information flow about predation in bird communities",
+  "abstract": "The Biodiversity-Ecosystem Functioning (BEF) literature has shown species diversity to be essential for ecosystem functioning and services. Yet this concept has not been extended often to behavioral ecology, so that although it is understood that acquiring social information from heterospecific individuals is an important component of ecosystem functioning, it is unclear how animal signaling at the community level, and subsequent information flow, is related to increased species diversity. Eliciting vocal responses using predator models across 10 nature reserves on a latitudinal gradient, we first show that the species diversity of birds is correlated with signaling about predation, both in the low-risk system of mobbing and in the higher-risk system of alarm calls. After finding a similar result across a fragment area gradient in one reserve, we used this system to test how interspecific information flow is affected by species diversity. Potential mechanisms behind this effect include that species are complementary in the characteristics of their mobbing calls, so more species translates into more cumulative information, or there are higher signaling rates as more individuals are involved, or a specific keystone species is more likely to occur. This experiment varied the number of species producing mobbing calls (one, two, four, eight species), with two playback construction methods (standardizing call rate, as typical for BEF experiments, or letting it increase with species richness, as in natural assemblages). Heterospecific mobbing participation (number of vocal species, number of participating individuals), and responses (call rate, probability to call in the first minute and frequency range) increased with species richness. Construction method significantly interacted with species richness, as non-standardized exemplars showed accentuated response as species richness increased. These results match expectations that complementary differences among species in the acoustic characteristics of mobbing calls, and increased call rate, both contribute to the result. There was little evidence that the signals of one particular species changed the experimental result. The overall evidence thus supports the hypothesis that the species diversity of a community is a key component influencing the quantity and the characteristics of signaling and information flow inside it.",
+  "journal": "PLoS Biology",
+  "date": "2026-11-24",
+  "doi": "10.1371/journal.pbio.3003805",
+  "url": "https://doi.org/10.1371/journal.pbio.3003805",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003805&type=printable",
+  "pdf_url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003805&type=printable",
+  "id": "353581437e",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "behavioral ecology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає зв'язок між видовим різноманіттям птахів та поширенням інформації про хижаків у спільнотах. Основний результат полягає в тому, що видове різноманіття збільшує потік інформації про хижацтво та впливає на характеристики сигналізації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Автори провели польові дослідження на 10 природних заповідниках та експериментально протестували вплив видового різноманіття на інформаційний потік.",
+  "glossary": [
+   {
+    "term": "гетероспецифічні індивідууми",
+    "note": "Особини, що належать до різних біологічних видів."
+   },
+   {
+    "term": "мобінг",
+    "note": "Колективна поведінка птахів, коли вони нападають на хижака або сигналізують про нього."
+   },
+   {
+    "term": "градієнт широти",
+    "note": "Зміна екологічних умов та біорізноманіття залежно від географічної широти."
+   }
+  ]
  }
 }

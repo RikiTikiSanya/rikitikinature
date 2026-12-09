@@ -4098,5 +4098,119 @@
     "note": "Розділ генетики, що вивчає геноми популяцій та зміни в них під впливом еволюційних факторів."
    }
   ]
+ },
+ "f2d6f3b67d": {
+  "title": "MFSD2A, the major transporter of omega-3 DHA in the central nervous system, is expressed in the neural cells of the retina",
+  "abstract": "Docosahexaenoic acid (DHA) is an essential omega-3 fatty acid indispensable for neural tissue, with anti-inflammatory and neuroprotective properties. Numerous dietary supplements enriched in omega-3 fatty acids were tested in patients with neurodegenerative diseases, as decreased levels of DHA were demonstrated in the central nervous system and plasma of patients and animal models. However, these therapies did not fully report a positive effect. The transport mechanism of DHA to neural tissue remains poorly understood. It was described that the endothelium of the blood–brain and blood-retina barriers expresses the protein major facilitator superfamily domain 2A (MFSD2A), described as the major transporter for DHA. Nevertheless, how neurons incorporate the fatty acid is unknown. Herein, we hypothesized that neurons could express MFSD2A to internalize DHA. We studied the expression of MFSD2A in neural and non-neural retinal cells of humans and other animals. We are the first to demonstrate that the major transporter for the omega-3 fatty acid is expressed not only in retinal blood vessels but also in retinal cells of all animals studied. We performed immunofluorescence in retinal sections of human and other representative non-human animals from different taxonomic orders using three commercial anti-MFSD2A antibodies. To test the specificity of antibodies, pre-absorption control and Western blot were performed. We also did double immunostaining with specific cell markers to identify the different populations of retinal cells. The anti-MFSD2A antibodies tested reported a similar pattern of immunostaining. We confirmed the expression of MFSD2A in the retinal vessels, but we also described the expression of the transporter in both neural and non-neural cells in the retina. Expression of MFSD2A was demonstrated in both rod and cone photoreceptor cells, bipolar cells, horizontal cells, amacrine cells, and ganglion cells of all vertebrates studied. Concerning the non-neural retinal cells, we emphasized the expression of the transporter in Müller cells, because of their known role in retinal homeostasis. Retinal pigment epithelium, which is involved in nutrient supply to photoreceptors, was immunopositive for MFSD2A in frogs, cats, and dogs. Human Iba-1 + microglial cells did not express the transporter. This is the first study that describes the expression of MFSD2A in the neural retina. Both neural and non-neural retinal populations expressed MFSD2A, being conserved in all the animal species studied, regardless of their phylogenetic distance to Homo sapiens .",
+  "journal": "Scientific Reports",
+  "date": "2026-11-12",
+  "doi": "10.1038/s41598-026-77630-2",
+  "url": "https://doi.org/10.1038/s41598-026-77630-2",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-77630-2_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-77630-2_reference.pdf",
+  "id": "f2d6f3b67d",
+  "topics": [
+   "Эволюция",
+   "Антропогенез"
+  ],
+  "terms": [
+   "phylogenetic",
+   "homo sapiens",
+   "frogs"
+  ],
+  "archive_2026": true,
+  "summary": "Докозагексаєнова кислота (ДГК) є важливою омега-3 жирною кислотою для нервової тканини, проте транспортний механізм її надходження до нейронів залишався маловивченим. Дослідники вперше продемонстрували, що білок MFSD2A (головний переносник ДГК) експресується не лише в судинах, але й у нейральних та ненейральних клітинах сітківки всіх досліджених тварин і людини.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження включає експерименти на людях та інших представниках різних таксономічних порядків із використанням імунофлуоресценції, контролю преабсорбції, вестерн-блоттингу та подвійного імунофарбування.",
+  "glossary": [
+   {
+    "term": "Докозагексаєнова кислота (ДГК)",
+    "note": "Незамінна омега-3 жирна кислота, яка є критично важливою для нервової тканини та має протизапальні властивості."
+   },
+   {
+    "term": "MFSD2A",
+    "note": "Основний білок-транспортер, що забезпечує перенесення омега-3 жирної кислоти ДГК."
+   },
+   {
+    "term": "Імунофлуоресценція",
+    "note": "Метод мікроскопії, який використовує антитіла, сполучені з флуоресцентними мітками, для виявлення певних білків у клітинах."
+   }
+  ]
+ },
+ "090ace88ce": {
+  "title": "Physics-informed learning for collective behavior prediction",
+  "abstract": "",
+  "journal": "Science China Information Sciences",
+  "date": "2026-11-01",
+  "doi": "10.1007/s11432-026-5236-2",
+  "url": "https://doi.org/10.1007/s11432-026-5236-2",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "090ace88ce",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "collective behavior"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття має назву «Physics-informed learning for collective behavior prediction» та опублікована в журналі «Science China Information Sciences». У доступному тексті відсутній анотований опис або основні висновки дослідження.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст статті та анотація відсутні у джерелі.",
+  "glossary": [
+   {
+    "term": "Physics-informed learning",
+    "note": "Метод машинного навчання, який використовує закони фізики для покращення точності прогнозування."
+   },
+   {
+    "term": "Collective behavior prediction",
+    "note": "Прогнозування спільної поведінки багатьох об'єктів або систем."
+   }
+  ]
+ },
+ "a56c15bc40": {
+  "title": "Tracing Neanderthal ancestry patterns through successive population expansions in Europe",
+  "abstract": "During their expansion from Africa, modern humans interbred with Neanderthals, resulting in introgression of Neanderthal DNA into their genomes. This process contributed to a Southeast-to-Northwest gradient of Neanderthal ancestry across Europe. We investigate the population dynamics underlying the emergence and persistence of this gradient through two successive human range expansions. We developed a three-population, layered, spatially explicit simulation framework to track the spatiotemporal evolution of Neanderthal ancestry under a model of interactions among Neanderthals, pre-Neolithic hunter-gatherers, and Neolithic farmers. Our results indicate that the ancestry cline emerged from the interplay between the direction of the initial hunter-gatherer expansion, the northern limit of the Neanderthal range, and strong reproductive isolation, without requiring natural selection. The similar direction of the subsequent Neolithic expansion explains the cline's persistence and Neanderthal ancestry differences between hunter-gatherers and farmers. These findings demonstrate how spatiotemporal patterns in ancient DNA provide insights into past population dynamics.",
+  "journal": "Science Advances",
+  "date": "2026-11-11",
+  "doi": "10.1126/sciadv.aeg6161",
+  "url": "https://doi.org/10.1126/sciadv.aeg6161",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aeg6161?download=true",
+  "pdf_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aeg6161?download=true",
+  "id": "a56c15bc40",
+  "topics": [
+   "Эволюция",
+   "Антропогенез"
+  ],
+  "terms": [
+   "natural selection",
+   "neanderthal",
+   "neanderthals",
+   "neolithic",
+   "ancient dna"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню динаміки популяцій, яка призвела до появи та збереження градієнта неандертальського походження в Європі від Південного Сходу до Північного Заходу. Автори з'ясували, що цей клін виник через взаємодію напрямку поширення мисливців-збирачів, північної межі ареалу неандертальців та репродуктивної ізоляції, без потреби в природному доборі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження спирається на симуляційне моделювання без надання емпіричних клінічних даних.",
+  "glossary": [
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генетичного матеріалу від однієї виду до іншої внаслідок схрещування гібридів із батьківськими формами."
+   },
+   {
+    "term": "Клін",
+    "note": "Поступова зміна генетичних характеристик популяції вздовж географічного простору."
+   }
+  ]
  }
 }

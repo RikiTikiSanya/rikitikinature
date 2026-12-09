@@ -162,10 +162,13 @@
    "enceladus": 1,
    "homo sapiens": 1,
    "molecular evolution": 1,
-   "iron age": -1
+   "iron age": -1,
+   "behavioral ecology": -1,
+   "frog": -1,
+   "animal cognition": 1
   },
   "topic": {
-   "Герпетология": 7.0,
+   "Герпетология": 6.5,
    "Эволюция": 3.0,
    "Муравьи": -1.0,
    "Биоастрономия": 0.5,
@@ -329,7 +332,7 @@
   "227": "0d50e60996",
   "228": "5707748a41"
  },
- "tg_offset": 153478450,
+ "tg_offset": 153478453,
  "telegraph_token": "c4e14586b8d32304d3f6bc3d99f9c1c07ad3e344e97ed45e1c98d8201c77",
  "last_fetch": "2026-12-09T06:58:22.719404+00:00",
  "force_fetch": false,
@@ -382,6 +385,9 @@
   "63c47774a2": 1,
   "e8e9aec86d": 1,
   "1d764ad148": -1,
-  "9c2356d654": 1
+  "9c2356d654": 1,
+  "353581437e": -1,
+  "9de95cb3b3": -1,
+  "97a776345c": 1
  }
 }

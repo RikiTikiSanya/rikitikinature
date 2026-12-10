@@ -4212,5 +4212,123 @@
     "note": "Поступова зміна генетичних характеристик популяції вздовж географічного простору."
    }
   ]
+ },
+ "832f780a58": {
+  "title": "First record of Late Miocene squamates from Piram Island in Gujarat, India",
+  "abstract": "The Upper Miocene deposits of Piram Island in the Gulf of Khambhat (Cambay), India, are well known for producing a diverse assemblage of fossil mammals biostratigraphically dating to ca 8.7 million years ago. However, no squamate remains have been documented to date. Here, we describe the first squamate fossils from Piram Island based on vertebrae attributable to the monitor lizard Varanus, along with booid and colubrid snakes. The presence of squamates in the Piram Island deposits could suggest a land connection to mainland Kutch and Kathiawar during the Late Miocene. The occurrence of these reptiles also implies high mean annual temperatures. Asgar Hossain [asgar4001@gmail.com], Department of Geology, Central University of South Bihar, Gaya, Bihar 824236, India; Ningthoujam Premjit Singh* [ningthoujampremjit11@gmail.com], Wadia Institute of Himalayan Geology, Dehradun, Uttarakhand 248001, India; Academy of Scientific and Innovative Research, Ghaziabad, Uttar Pradesh 201002, India; Kongrailatpam Milankumar Sharma [milankumar.sharma@gmail.com], Department of Geology, Central University of South Bihar, Gaya, Bihar 824236, India; Rajeev Patnaik [rajeevpatnaik@gmail.com], Department of Geology, Panjab University, Chandigarh 160014, India; Raghavendra Prasad Tiwari [rptmzu@rediffmail.com], Pragjyotishpur University, Guwahati, Assam 781150, India; Tusar Ranjan Mohanty [11tusarranjan@gmail.com], Department of Geology, Central University of South Bihar, Gaya, Bihar 824236, India; Abhishek Pratap Singh [apsgeo002@gmail.com], Department of Geology, Nityanand Himalayan Research and Study Centre, Doon University, Dehradun, Uttarakhand 248001, India.",
+  "journal": "Alcheringa An Australasian Journal of Palaeontology",
+  "date": "2026-11-29",
+  "doi": "10.1080/03115518.2026.2761279",
+  "url": "https://doi.org/10.1080/03115518.2026.2761279",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "832f780a58",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "squamates",
+   "squamate",
+   "lizard",
+   "snakes",
+   "reptiles"
+  ],
+  "archive_2026": true,
+  "summary": "У статті описано перші знахідки викопних лускатих рептилій пізнього міоцену з острова Пірам у Індії. Знахідки включають хребці варана, а також боїдних та колубрідних змій, що свідчить про високі середньорічні температури та можливий сухопутний зв'язок із материком.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на конкретних знахідках викопних решток хребців рептилій з конкретного регіону.",
+  "glossary": [
+   {
+    "term": "squamates",
+    "note": "Лускаті — ряд плазунів, що включає ящірок та змій."
+   },
+   {
+    "term": "booid",
+    "note": "Боїдні — родина змій, до якої належать удави."
+   },
+   {
+    "term": "colubrid",
+    "note": "Колубрідні — представники найбільшої родини змій (вужеподібні)."
+   }
+  ]
+ },
+ "a0c6bada24": {
+  "title": "Demographic and Selection Inference in Inversion‐Rich Genomes",
+  "abstract": "Genomes often harbour extensive within-species structural variation and are far less collinear than traditionally assumed. Among structural variants, chromosomal inversions are increasingly recognized as being widespread across taxa, raising an important question: how do polymorphic inversions affect demographic and selection inference? Since inversions suppress recombination in heterokaryotypes, they can generate extended haplotypes, elevated linkage disequilibrium and arrangement-specific variation patterns distinct from those observed elsewhere in the genome. Consequently, these patterns may mimic signatures of specific demographic events or natural selection, potentially biasing population genomic analyses. However, the currently available empirical evidence suggests that polymorphic inversions may have a modest impact on the reconstruction of species' demographic histories, with qualitative conclusions often remaining consistent between analyses that include and exclude inversions. By contrast, the consequences for selection inference may be more method-dependent. In our opinion, whether the presence of polymorphic inversions affects evolutionary inferences depends on interactions between inversion-specific and species-specific characteristics. How do demographic history, inversion age, frequency, length, genomic distribution and selective pressures interact to shape patterns of genomic variation? Under which evolutionary scenarios do inversions substantially bias inference, and where do current methods remain robust? These questions remain poorly explored and addressing them is essential for defining the limits of demographic and selection inference in structurally complex genomes.",
+  "journal": "Molecular Ecology",
+  "date": "2026-11-29",
+  "doi": "10.1111/mec.70687",
+  "url": "https://doi.org/10.1111/mec.70687",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.70687",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.70687",
+  "id": "a0c6bada24",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається вплив хромосомних інверсій на демографічний аналіз та виявлення природного добору в геномах. Автори зазначають, що інверсії можуть спотворювати результати популяційно-геномних досліджень через пригнічення рекомбінації, проте наявні емпіричні дані свідчать про їх помірний вплив на реконструкцію демографічної історії.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Наявні емпіричні дані вказують на помірний вплив поліморфних інверсій на реконструкцію демографічної історії видів.",
+  "glossary": [
+   {
+    "term": "Хромосомні інверсії",
+    "note": "Тип структурної варіації геному, при якому сегмент хромосоми перевертається на 180 градусів."
+   },
+   {
+    "term": "Рекомбінація",
+    "note": "Процес обміну генетичним матеріалом між хромосомами, який пригнічується в гетерокаріотипах через інверсії."
+   },
+   {
+    "term": "Зсчепленість генів (linkage disequilibrium)",
+    "note": "Неслучайне асоціювання алелів у різних локусах на одному й тому ж хромосомному наборі."
+   }
+  ]
+ },
+ "9a273c0e5c": {
+  "title": "Chemoreceptor TRPγ coordinates locomotor activity via regulating intracellular Ca2+ homeostasis in Drosophila",
+  "abstract": "Chemosensation underlies animal behavioral adaptation in ever-changing environments. As a member of the canonical transient receptor potential (TRP), TRPγ orchestrates the chemosensation and the adaptive behavior via fine motor control in Drosophila. Yet, how TRPγ senses and transduces chemical cues has been elusive. Here, we explore cryo-EM structures of dTRPγ in both native and camphor-bound states, with resolutions of 2.18 Å and 3.44 Å, respectively, thereby capturing ligand-induced pore dilation. Through analysis of dTRPγ channel structure, we further identify two allosteric Ca2+-sensing modules: an activating site embedded within the voltage-sensor-like domain (VSLD) and an inhibitory site coordinated by the intracellular ankyrin repeat domain (ARD) and coiled-coil domain (CCD). These spatially segregated sensors convert cytoplasmic Ca2+ into opposing gating signals, maintaining calcium homeostasis via a dual-feedback manner. In vivo, this bidirectional regulation directly controls locomotor kinematics by modulating stride length and velocity, while mutants with lost Ca2+ regulatory functions exhibit impaired locomotor activity. Together, our findings reveal that dTRPγ acts as an independent ion channel, integrating environmental cues with ionic dynamics to drive adaptive behavior.",
+  "journal": "Nature Communications",
+  "date": "2026-10-31",
+  "doi": "10.1038/s41467-026-78915-w",
+  "url": "https://doi.org/10.1038/s41467-026-78915-w",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-78915-w_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-78915-w_reference.pdf",
+  "id": "9a273c0e5c",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavioral"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню ролі хеморецептора TRPγ у координації рухової активності Drosophila. Автори з'ясували структури dTRPγ за допомогою кріо-ЕМ та виявили два алостеричні модулі чутливі до Ca2+, які підтримують гомеостаз кальцію та керують руховими характеристиками.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на експериментальні дані кріо-ЕМ високої роздільної здатності та аналіз in vivo.",
+  "glossary": [
+   {
+    "term": "dTRPγ",
+    "note": "Канонічний транзиторний рецепторний потенціал у Drosophila, який діє як іонний канал."
+   },
+   {
+    "term": "Кріо-ЕМ",
+    "note": "Кріогенна електронна мікроскопія, що використовується для визначення структури білків."
+   },
+   {
+    "term": "Гомеостаз кальцію",
+    "note": "Підтримання стабільного рівня іонів кальцію всередині клітини."
+   }
+  ]
  }
 }

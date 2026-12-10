@@ -4932,5 +4932,70 @@
     "note": "Автоматичні камери, які використовуються для спостереження за тваринами в дикій природі."
    }
   ]
+ },
+ "6dfd8e0420": {
+  "title": "Rainforest adaptation in late Homo erectus from southern China",
+  "abstract": "Homo erectus represents one of the longest-persisting hominin species, with a geographic range from Africa to eastern Eurasia from approximately 1.9 million years ago1 to 108 thousand years ago (ka)2. Despite this, there are still large gaps in our understanding of the adaptation capabilities of this species and the extent of its persistence in China. Assumptions over ecological preferences based on the Trinil3, Sangiran4 and Ngandong2 (in Java) open woodland-grassland mosaics have persisted, combined with limited direct stable carbon isotope measurements in Asia. Here we present a rich temporal and environmental context for nine hominin teeth, eight of which were morphologically and genetically identified as H. erectus5, found in two sister caves in Guangxi province, southern China. We modelled 43 radiometric ages from five dating techniques to establish a timeline for H. erectus presence in this region. Stable and clumped isotopes and trace elements from teeth were used to establish the dominant environments and their behavioural responses. We show that H. erectus was present in southern China between 324 and 184 ka, which is substantially more recent than previously established in this region for unequivocally H. erectus fossils at approximately 400 ka. The evidence suggests that they were persisting in closed rainforest ecosystems, thought to be the domain of only Homo sapiens, and were demonstrating long-term mobility and ecological flexibility. This evidence challenges the assumptions over the ecological preferences and behavioural limitations of H. erectus.",
+  "journal": "Nature",
+  "date": "2026-11-18",
+  "doi": "10.1038/s41586-026-11155-6",
+  "url": "https://doi.org/10.1038/s41586-026-11155-6",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41586-026-11155-6.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41586-026-11155-6.pdf",
+  "id": "6dfd8e0420",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "homo erectus",
+   "hominin",
+   "homo sapiens"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує часовий та екологічний контекст для зубів пізніх представників Homo erectus, знайдених у печерах на півдні Китаю. Автори з'ясували, що ці гомініни жили у закритих екосистемах тропічних лісів між 324 і 184 тисячами років тому, що кидає виклик уявленням про їхні екологічні вподобання.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на моделюванні 43 радіометричних вікових дат з використанням п'яти методик та аналізі стабільних ізотопів і мікроелементів.",
+  "glossary": [
+   {
+    "term": "Homo erectus",
+    "note": "Вимерлий вид гомінінів, який вирізнявся тривалим існуванням та широким географічним поширенням."
+   },
+   {
+    "term": "радіометричні дати",
+    "note": "Вік знахідок, визначений за допомогою радіоізотопного датування."
+   },
+   {
+    "term": "стабільні ізотопи",
+    "note": "Атоми хімічних елементів, які використовують для реконструкції стародавніх середовищ та дієти."
+   }
+  ]
+ },
+ "752c6fdac6": {
+  "title": "A shared interbacterial membrane underlies mycobacterial cording",
+  "abstract": "Virulent mycobacteria grow into mechanically resilient serpentine cords, yet how individual cells coordinate growth, division, and adhesion to form cords remains unknown. Here, combining live-cell fluorescence microscopy with cryo-electron tomography, we show that snapping division generates a shared interbacterial membrane (IBM) between daughter cells, in which each bacterium contributes one leaflet continuous with the inner leaflet of the mycomembrane. During cord formation, the IBM extends laterally as the daughter cells align along a common axis, restricting the outer mycomembrane leaflet largely to the exterior. The increased IBM interleaflet spacing is consistent with the retention of trehalose mycolates in both leaflets. In Mycobacterium tuberculosis, an interleaflet density is associated with the secretion of phthiocerol dimycocerosate and ESX-1 substrates. Our results reveal a multi-bacterial membrane architecture that provides the structural basis for cording and for collective behaviors, including mechanical stability, molecular exchange, phage resistance, and the sequestration of surface-associated virulence factors within the cord interior.",
+  "journal": "Cell",
+  "date": "2026-11-01",
+  "doi": "10.1016/j.cell.2026.11.002",
+  "url": "https://doi.org/10.1016/j.cell.2026.11.002",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.cell.2026.11.002",
+  "pdf_url": "",
+  "id": "752c6fdac6",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "collective behaviors"
+  ],
+  "archive_2026": true,
+  "summary": "",
+  "study_type": "",
+  "evidence": "",
+  "evidence_reason": "",
+  "glossary": []
  }
 }

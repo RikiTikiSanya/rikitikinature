@@ -4330,5 +4330,339 @@
     "note": "Підтримання стабільного рівня іонів кальцію всередині клітини."
    }
   ]
+ },
+ "a25d422ba7": {
+  "title": "The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money",
+  "abstract": "Alumnus Rob Hepworth has graduated with a Ph.D. from the University of Birmingham—more than 50 years after starting his doctoral thesis on ancient Greek coinage. Hepworth studied ancient history and archaeology as an undergraduate at Birmingham in the late 1960s and stayed at the university in 1972 to start a doctorate on the history of the Boiotian Confederacy, which was the leading Greek power in the fourth century B.C. before the rise of Macedon.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-10",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-phd-years-ancient-greek-money.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-phd-years-ancient-greek-money.html",
+  "id": "a25d422ba7",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "summary": "Випускник Роб Гепворт здобув ступінь доктора філософії в Бірмінгемському університеті через понад 50 років після початку роботи над дисертацією. У 1972 році він розпочав дослідження історії Беотійської конфедерації, яка була провідною грецькою державою у четвертому столітті до нашої ери.",
+  "study_type": "Історичне дослідження",
+  "evidence": "high",
+  "evidence_reason": "Текст описує реальний факт успішного завершення та захисту докторської дисертації реальним випускником університету.",
+  "glossary": [
+   {
+    "term": "Доктор філософії (Ph.D.)",
+    "note": "Науковий ступінь, який присуджується після завершення аспірантури та захисту дисертації."
+   },
+   {
+    "term": "Беотійська конфедерація",
+    "note": "Провідна грецька держава у четвертому столітті до нашої ери до піднесення Македонії."
+   }
+  ]
+ },
+ "2dd1192ef8": {
+  "title": "Rogue moons: The next frontier of habitability?",
+  "abstract": "Rogue or free-floating planets (FFPs) are planets that roam interstellar space and are not attached to any solar system. Astronomers think many of them are ejected early in a solar system's life, when planets are still forming and shifting around. Researchers have pondered how they might be habitable and have explored different hypotheses for how that might be possible.",
+  "journal": "Phys.org · Astrobiology",
+  "date": "2026-12-10",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-rogue-moons-frontier-habitability.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-rogue-moons-frontier-habitability.html",
+  "id": "2dd1192ef8",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "habitability"
+  ],
+  "summary": "Вільноплаваючі планети мандрують міжзоряним простором без прив'язки до жодної зорі. Дослідники міркують над тим, чи можуть такі об'єкти бути придатними для життя, та вивчають різні гіпотези щодо цього.",
+  "study_type": "Астрономічна новина",
+  "evidence": "low",
+  "evidence_reason": "У тексті згадано лише міркування та гіпотези дослідників про потенційну придатність до життя без надання результатів конкретного дослідження.",
+  "glossary": [
+   {
+    "term": "Вільноплаваючі планети",
+    "note": "Планети, які блукають міжзоряним простором і не належать до жодної сонячної системи."
+   },
+   {
+    "term": "Придатність до життя",
+    "note": "Здатність небесного тіла підтримувати існування живих організмів."
+   }
+  ]
+ },
+ "8dc9965e9a": {
+  "title": "Micro-evolution of phage-bacteria interactions in natural populations",
+  "abstract": "Phage-bacteria antagonistic coevolution has traditionally been studied at opposite ends of the evolutionary timescale. In laboratory clonal systems, resistance often evolves rapidly by mutations in receptors. In natural communities, studies on distantly related isolates reveal modular networks shaped by adsorption specificity. To understand how these processes unfold at the microevolutionary scale in nature, we quantified 26,713 interactions between Vibrio crassostreae and lytic phages from six genera, using dense sampling of both partners. Quantifying infection efficiency revealed varying phylogenetic inertia among related phages, and mapping these efficiencies onto phage and host phylogenies exposed adaptive processes missed by profile-based clustering. We found no trade-off between infection efficiency and host range breadth: generalists infected shared hosts as efficiently as specialists while infecting additional hosts at lower efficiencies. Within previously identified adsorption modules, contrasting architectures emerged: submodules associated with defense/anti-defense variation and nested structures arising from recurrent phage diversification. Genetic associations, supported by targeted validation, linked variation in interaction profiles to mobile genetic element's integration, phage recombination, and replacement of receptor alleles and defense systems. Together, these results show that broad adsorption modules conceal diverse microevolutionary dynamics, shaped by genetic variation in both partners and extending beyond the receptor mutations typical of laboratory systems.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-09",
+  "doi": "10.64898/2026.12.08.772219",
+  "url": "https://doi.org/10.64898/2026.12.08.772219",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772219v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772219v1.full.pdf",
+  "id": "8dc9965e9a",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "microevolutionary",
+   "phylogenetic",
+   "phylogenies"
+  ],
+  "summary": "Дослідження присвячене мікроеволюції взаємодій між бактеріями Vibrio crassostreae та літичними фагами в природних популяціях із використанням щільного відбору зразків. Автори виявили, що широкі модулі адсорбції приховують різноманітні мікроеволюційні динаміки, які формуються під впливом генетичної варіації в обох партнерів і виходять за межі мутацій рецепторів, типових для лабораторних систем.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на кількісному аналізі 26 713 взаємодій за допомогою щільного відбору зразків та генетичної валідації.",
+  "glossary": [
+   {
+    "term": "Фаг",
+    "note": "Вірус, який інфікує бактерії та здатний їх руйнувати."
+   },
+   {
+    "term": "Адсорбція",
+    "note": "Процес прикріплення фага до поверхні бактерії на початку інфекції."
+   },
+   {
+    "term": "Філогенетична інерція",
+    "note": "Схильність споріднених організмів зберігати схожі риси через спільне походження."
+   }
+  ]
+ },
+ "f0801f5b55": {
+  "title": "Lateral enamel and dentin proportions in Chagyrskaya Cave Eastern Neanderthals",
+  "abstract": "",
+  "journal": "Archaeological and Anthropological Sciences",
+  "date": "2026-12-09",
+  "doi": "10.1007/s12520-026-02609-z",
+  "url": "https://doi.org/10.1007/s12520-026-02609-z",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "f0801f5b55",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "neanderthals"
+  ],
+  "summary": "Ця рецензована стаття має назву «Бічні пропорції емалі та дентину у східних неандертальців з печери Чагирська». У наданому тексті відсутні дані про анотацію, тому основні висновки не можуть бути наведені.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Надано лише назву статті та джерело без тексту анотації чи результатів.",
+  "glossary": [
+   {
+    "term": "Латеральна емаль і дентин",
+    "note": "Анатомічні складові зуба: зовнішнє тверде покриття та основна внутрішня тканина."
+   }
+  ]
+ },
+ "6501211685": {
+  "title": "Babesia and Theileria surveillance in human beings, wildlife, pet dogs and pastured livestock in northern China",
+  "abstract": "Background Piroplasm, haemoprotozoa transmitted by ticks, are widely prevalent in humans, domestic animals and wildlife worldwide. The aim of the present study was to determine the prevalence of piroplasm in tick-bitten patients, shepherds, pet dogs, pastured livestock and wildlife in northern China. Methodology During 2018-2026, a total of 1362 samples were collected, including 181 blood samples from tick-bitten patients (n=93) and shepherds (n=88), 1,108 visceral samples of wildlife (107 bats, 152 pikas, 408 wild rodents, 425 reptiles, 5 marbled polecats, 3 Mongolian gazelles, 4 wild boars, 3 red foxes and 1 Asian badger), and 10 pet dogs, 63 pastured livestock (35 sheep and 28 horses) . All samples were obtained from Xinjiang Uygur Autonomous Region (XUAR), Inner Mongolia Autonomous Region (IMAR) and Gansu Province, northern China. The identification of each animal species was based on morphological characteristics and mitochondrial gene amplification. Detection of piroplasm species was performed by amplifying part of the small subunit (18S) rRNA gene. The cox1 gene was used to validate the partial PCR positive results. Principal findings The samples were collected from 25 mammals and 9 reptiles. In these samples, the average rate of infection with piroplasm species was 14.02% (191/1,362). In total, 19 piroplasm species were identified, including 14 Babesia species and 5 Theileria species, such as, Babesia caballi, Babesia microti, Babesia cf. microti, Babesia occultans, Babesia sp. badger type B, Babesia sp. cattle/Sivas, Babesia sp. marbled polecat, Babesia sp. venatorum, Babesia venatorum, Babesia vesperuginis, Babesia vogeli, Theileria annulata, Theileria lestoquardi, Theileria sp. Kalecik, 3 clade-independent Babesia species and 2 clade-independent Theileria species. Conclusions A total of 19 piroplasm species (including 14 reported species and 5 newly found species) were identified by screening 1,362 samples, which belonged to 34 host species, including human beings, wildlife, pet dogs and pastured livestock. Overall, 14 Babesia species and 5 Theileria species were confirmed. Among them, Babesia venatorum (Babesia sp. venatorum), Babesia sp. badger type B, Theileria annulata and Theileria sp. were detected in blood samples of tick-bitten patients or shepherds. Multiple new records were found in surveillance of Babesia and Theileria in wildlife (e.g., Babesia occultans in Mongolian pikas, Theileria annulata in yellow steppe lemming, and Babesia vogeli in lizards).",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-09",
+  "doi": "10.64898/2026.12.08.772195",
+  "url": "https://doi.org/10.64898/2026.12.08.772195",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772195v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772195v1.full.pdf",
+  "id": "6501211685",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "reptiles",
+   "lizards"
+  ],
+  "summary": "Дослідження присвячене нагляду за піроплазмідами у людей, диких тварин, домашніх собак та худоби на півночі Китаю в період з 2018 по 2026 рік. Серед 1362 зібраних зразків середня частота зараження склала 14,02%, при цьому було ідентифіковано 19 видів піроплазм, включаючи 14 видів Babesia та 5 видів Theileria.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, тому дані слід сприймати з обережністю до офіційної публікації.",
+  "glossary": [
+   {
+    "term": "Піроплазміди",
+    "note": "Це паразитичні найпростіші крові, які переносяться кліщами та вражають людей і тварин."
+   },
+   {
+    "term": "Субстанція (18S) rRNA ген",
+    "note": "Це генетичний маркер, який використовують для ідентифікації та класифікації видів мікроорганізмів."
+   },
+   {
+    "term": "Cox1 ген",
+    "note": "Це мітохондріальний ген, який застосовують для перевірки та підтвердження результатів полімеразної ланцюгової реакції."
+   }
+  ]
+ },
+ "31fa3a6b4e": {
+  "title": "Spec2Track: Compiling Multimodal Specifications into Deterministic Behavior-Tracking Software",
+  "abstract": "Accurate behavior tracking at scale is critical to systems neuroscience and ethology, yet turning videos into calibrated, physically grounded measurements remains fundamentally constrained. Supervised pose estimators require extensive manual labeling and ignore assay physics, classical computer-vision pipelines require time-consuming specialist engineering, and running foundation models on video remains too brittle, stochastic, and costly for large-scale experiments. Here we resolve these trade-offs with Spec2Track, an open-source, specification-driven compilation framework that decouples multimodal AI reasoning from deterministic physical measurement. Biologists formalize arena geometry, optics, anatomy, and experimental invariants in a structured two-layer specification paired with 2-3 raw videos and zero pose labels. Invoked once during development and refined through closed-loop visual review, a multimodal large language model (MLLM) compiles those constraints into frozen classical vision software carrying no neural weights, stochastic calls, or network dependencies. Across 10 assays spanning mice, fat-tailed dunnarts, and zebrafish (covering 3D arenas, infrared pupillometry, 500 fps kinematics, and predator-prey interactions), tracking decomposes into seven shared conceptual and algorithmic stages onto which five independent MLLMs converge when guided by these specifications without solver prescriptions. Benchmarked across 3.19 million frames against DeepLabCut, SLEAP, SuperAnimal, SAM 2.1, and blinded three-rater human annotations, Spec2Track matches human localization accuracy and biological endpoints, wins 91.9% of contested disagreements against supervised networks without a single labeled frame, and eliminates physically impossible failures (out-of-arena snaps, through-wall teleports, and empty-arena hallucinations) without losing coverage. Frozen trackers run offline on one CPU core at up to 1,202 fps (median 76.8 fps) with bit-identical repeatability, $0 marginal cost, and zero-code stage-by-stage visual auditing and editing, showing how grounding compile-time AI in experimental physics and shared domain structure yields scalable, auditable, permanently reproducible scientific software.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-09",
+  "doi": "10.64898/2026.12.06.771725",
+  "url": "https://doi.org/10.64898/2026.12.06.771725",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771725v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771725v1.full.pdf",
+  "id": "31fa3a6b4e",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "ethology"
+  ],
+  "summary": "У роботі представлено Spec2Track — відкритий фреймворк для компіляції мультимодальних специфікацій у детерміноване програмне забезпечення для відстеження поведінки тварин. Головний результат полягає в тому, що система дозволяє досягти точності локалізації рівня людини та біологічних кінцевих точок без жодних маркованих кадрів, усуваючи фізично неможливі помилки та забезпечуючи високу продуктивність.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "high",
+  "evidence_reason": "Дослідження протестовано на великому масиві даних у 3,19 мільйона кадрів у 10 різних тестуваннях та порівняно з існуючими методами.",
+  "glossary": [
+   {
+    "term": "Мультимодальна велика мовна модель (MLLM)",
+    "note": "Штучний інтелект, здатний обробляти та розуміти різні типи даних, такі як текст і відео."
+   },
+   {
+    "term": "Пупілометрія",
+    "note": "Метод вимірювання розміру та змін зіниці ока."
+   },
+   {
+    "term": "Кінематика",
+    "note": "Розділ механіки, що вивчає рух об'єктів без урахування сил, які його викликають."
+   }
+  ]
+ },
+ "81683c4a2c": {
+  "title": "Honey bee nurse task allocation shows short, frequent cycles of feeding brood and resting interrupted by occasional bouts of eating",
+  "abstract": "Division of labor is a hallmark trait for social insects, which is often touted as a key explanation for their ecological success. In honey bees (Apis mellifera), where tasks are mainly driven by the age of workers, younger workers contribute to colony growth and reproduction by specializing on brood care (nursing). Though much is known about division of labor and nursing behavior in honey bees, little is known about how nurses allocate their time. Using second-by-second tracking of individual nurses over extensive periods of time (hours/days), we collected high-resolution behavioral data for nurse-aged bees in order to accurately describe their behavioral patterns. Specifically, we predict that nurses should cycle through repeated sequences of nursing, eating, and resting because caring for brood should expend nutritional reserves that must be replenished by consuming stored honey and pollen and, once fed, nurses need time to rest and metabolize consumed food to produce brood food. Our data show that nurses mainly cycle between short, frequent bouts of nursing and resting then only occasionally break out of this cycle for infrequent, lengthy bouts of eating food. We also show that nurses spend significant amounts of time as inactive, or resting, and spend relatively little of their overall time budgets nursing. These data suggest that honey bee nurses do not need to intake food as frequently as expected to perform their nursing duties and may not require rest after eating (i.e., do not suffer from postprandial lethargy).",
+  "journal": "PeerJ",
+  "date": "2026-12-08",
+  "doi": "10.7717/peerj.21956",
+  "url": "https://doi.org/10.7717/peerj.21956",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://peerj.com/articles/21956.pdf",
+  "pdf_url": "https://peerj.com/articles/21956.pdf",
+  "id": "81683c4a2c",
+  "topics": [
+   "Муравьи"
+  ],
+  "terms": [
+   "social insects"
+  ],
+  "summary": "Дослідження присвячене розподілу часу бджіл-годувальниць (неочищених від вікових обов'язків) під час догляду за розплодом. Автори з'ясували, що годувальниці переважно чергують короткі періоди годування та відпочинку, лише зрідка перериваючи цей цикл для тривалого споживання їжі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на зборі високодетальних поведінкових даних окремих бджіл за допомогою трекінгу.",
+  "glossary": [
+   {
+    "term": "Division of labor",
+    "note": "Поділ праці між членами соціумних комах, що є ключовою рисою їхньої соціальної організації."
+   },
+   {
+    "term": "Brood care",
+    "note": "Догляд за личинками та яйцями (розплодом) у колонії."
+   },
+   {
+    "term": "Postprandial lethargy",
+    "note": "Млявість або сонливість, яка часто виникає після прийому їжі."
+   }
+  ]
+ },
+ "259d7f7a2d": {
+  "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+  "abstract": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these prehistoric predators used their powerful necks to slice through meat with remarkable efficiency.",
+  "journal": "ScienceDaily · Ancient DNA",
+  "date": "2026-12-09",
+  "doi": "",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+  "id": "259d7f7a2d",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "prehistoric"
+  ],
+  "summary": "У нотиці йдеться про те, що хижі динозаври могли використовувати свої зуби інакше, ніж вважалося раніше. Експерименти показали, що тягнути зуби назад крізь м'ясо вимагало менше зусиль, ніж кусати прямо вниз, що вказує на ефективне розрізання м'яса шиєю.",
+  "study_type": "Експериментальне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Висновки базуються на результатах експериментів, але текст не містить деталей про розмір вибірки чи методологію.",
+  "glossary": [
+   {
+    "term": "хижі динозаври",
+    "note": "Вимерлі доісторичні хижаки, які харчувалися м'ясом."
+   }
+  ]
+ },
+ "574b39b75b": {
+  "title": "A nuclear-powered Starship mission could bring back pieces of Enceladus in less than 20 years",
+  "abstract": "New mission concepts are always fun to cover, and today we're going to look at a new proposal from a team led by Steven Oleson of NASA's Glenn Research Center: the Saturn Enceladus Return Explorer with Nuclear Electric Propulsion—SERENE. This ambitious project answers the decadal survey's call to enable a sample return mission from Enceladus and uses advanced technology to do so in less than 20 years.",
+  "journal": "Phys.org · Astrobiology",
+  "date": "2026-12-08",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-nuclear-powered-starship-mission-pieces.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-nuclear-powered-starship-mission-pieces.html",
+  "id": "574b39b75b",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "enceladus"
+  ],
+  "summary": "Дослідницька група під керівництвом Стівена Олесона з Дослідницького центру Гленна NASA запропонувала новий концепт місії під назвою SERENE. Проєкт передбачає повернення зразків з Енцелада менш ніж за 20 років завдяки використанню ядерної електричної рушійної установки.",
+  "study_type": "Новина / прес-реліз",
+  "evidence": "low",
+  "evidence_reason": "Це попередній концепт місії, а не результати завершеного наукового дослідження.",
+  "glossary": [
+   {
+    "term": "Nuclear Electric Propulsion",
+    "note": "Ядерна електрична рушійна установка — це технологія двигуна для космічних апаратів, яка використовує ядерну енергію для створення тяги."
+   }
+  ]
+ },
+ "2660e9b51f": {
+  "title": "An interplay of sexual, social and natural selection drives global patterns of avian sex differences",
+  "abstract": "Widespread morphological differences between female and male animals - known as sexual size dimorphism (SSD) - are often assumed to arise from sexual selection. However, the relative role of natural selection and social competition in shaping sex differences remains unclear, particularly at a macroevolutionary scale. Here, we present a global dataset of morphological sex differences for 9214 bird species, focusing on four traits (beak, tarsus, wing and tail) with different functions. Sexual selection, inferred from mating systems, was the strongest predictor of SSD, although its effect was weakened in species with more intense social selection and female-female competition, inferred from year-round territoriality. Natural selection both promoted and constrained SSD: species with more predatory diets were more dimorphic in trophic traits (beak and tarsus), whereas species with more aerial lifestyles were less dimorphic in their adaptations for flight (wing length). Our findings reveal that SSD arises from a complex interplay of factors, extending beyond sexual selection and varying in effect across different anatomical features according to their primary ecological or behavioural function. Morphological sex differences should therefore be interpreted in the context of multiple selection pressures and constraints, including flight adaptation, female aggression, and intersexual competition for food.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-09",
+  "doi": "10.64898/2026.12.07.771906",
+  "url": "https://doi.org/10.64898/2026.12.07.771906",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771906v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771906v1.full.pdf",
+  "id": "2660e9b51f",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection",
+   "macroevolutionary"
+  ],
+  "summary": "Дослідження аналізує глобальні закономірності статевих відмінностей у розмірах птахів для 9214 видів на основі чотирьох ознак. Головний висновок полягає в тому, що статевий диморфізм формується під впливом взаємодії статевого добору, соціальної конкуренції та природного добору.",
+  "study_type": "Препринт",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на глобальному наборі даних для 9214 видів птахів із аналізом чотирьох різних морфологічних ознак.",
+  "glossary": [
+   {
+    "term": "Статевий диморфізм у розмірах (SSD)",
+    "note": "Широко поширені морфологічні відмінності за розміром між самками та самцями тварин."
+   },
+   {
+    "term": "Макроеволюційний масштаб",
+    "note": "Дослідження еволюційних процесів та закономірностей на рівні вищих таксонів і глобальних масштабів часу."
+   }
+  ]
  }
 }

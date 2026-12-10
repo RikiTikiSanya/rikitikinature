@@ -5186,5 +5186,84 @@
     "note": "Максимальна кількість особин певного виду, яку може підтримувати середовище."
    }
   ]
+ },
+ "9da15ef80c": {
+  "title": "For a Feminist-Postcolonial Archaeology of the Roman World: Or On Framing the Archaeologies of Others",
+  "abstract": "Feminist and postcolonial approaches have shaped Roman archaeology for the last three decades at least. Yet narratives that are elite oriented, androcentric and built on acculturation paradigms are still relegating these critical approaches to a peripheral add-on to an otherwise mostly linear story. This special issue asks whether that marginalization owes something to the separate paths the two traditions have followed. This introduction argues that both feminist and postcolonial approaches are concerned with the production of the other, and that bringing them into sustained dialogue offers the best chance of changing the field rather than merely adding to it. Its organizing concept is framing. Like a photograph and its caption, archaeological narratives bring some lives into focus and leave others at the margin; the question is not to avoid framing, but how to be open about the agenda that specific framings involve and the exclusions they create. The stakes extend beyond the discipline, as the Roman world is becoming increasingly popular, not always for the nuanced social knowledge of the time that specialized and collaborative archaeologies are yielding. Political discourses built on primacy and domination continue to invoke the past as a source of values, and an archaeology that reframes Roman history can take responsibility for the present. Drawing on Black feminism, queer theory, feminist and gender theory, subaltern theory and posthumanism, and on epigraphic, ceramic and bioarchaeological evidence, the articles show that inclusion alone does not unsettle exclusionary frameworks, and that the categories and words we use shape what the past can mean as much as the material evidence we gather. Together, they contribute to a decolonial horizon understood as an ongoing effort rather than a final position.",
+  "journal": "Theoretical Roman Archaeology Journal",
+  "date": "2026-11-26",
+  "doi": "10.16995/traj.34257",
+  "url": "https://doi.org/10.16995/traj.34257",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.16995/traj.34257",
+  "pdf_url": "",
+  "id": "9da15ef80c",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology",
+   "archaeologies",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається потреба поєднання феміністичних та постколоніальних підходів у римській археології для подолання маргіналізації цих методологій. Автори зазначають, що орієнтовані на еліту та андроцентричні наративи досі переважають у дисципліні, а переосмислення рамки досліджень допомагає змінити поле, а не лише доповнювати його.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст є вступною статтею до спеціального випуску журналу і не містить емпіричних даних конкретного дослідження.",
+  "glossary": [
+   {
+    "term": "андроцентричний",
+    "note": "Такий, що ставить чоловіка в центр уваги та розглядає його досвід як загальнолюдський."
+   },
+   {
+    "term": "аккультурація",
+    "note": "Процес взаємодії та взаємовлию різних культур, у якому одна культура часто переймає риси іншої."
+   },
+   {
+    "term": "біоархеологія",
+    "note": "Науковий напрям, що вивчає залишки живих організмів, зокрема людські кістки, для розуміння минулого."
+   }
+  ]
+ },
+ "96ed7e3779": {
+  "title": "Poisoned hunting weapons, megafauna, and plant use at a 125,000-year-old Arabian paleolakeshore",
+  "abstract": "After the African origin of Homo sapiens, multiple dispersals radiated into Asia, yet the Saharo-Arabian archaeological record remains sparse. In this study, we report on 'Uruq Aljelibah, a Middle Paleolithic site dated to ~125,000 years ago (marine isotope stage 5e) and located on the shore of Mundafan paleolake, Saudi Arabia. Levallois assemblages, refits, and megafaunal associations indicate in situ tool production and carcass processing. Stone tool residues, use-wear, and biomarkers reveal animal and plant processing, including palms, tubers, trees, and shrubs. Several points exhibit impact damage and poison residues (from Acokanthera schimperi), indicating use as hafted weapon tips within composite hunting systems. Megafaunal remains include hippopotamus, buffalo, gazelle, ostrich, and camel, illuminating hominin use of freshwater and grassland ecosystems.",
+  "journal": "Science",
+  "date": "2026-11-12",
+  "doi": "10.1126/science.aef9342",
+  "url": "https://doi.org/10.1126/science.aef9342",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://orbi.uliege.be/bitstream/2268/350564/1/Clarkson%20et%20al_Science2026_Arabia.pdf",
+  "pdf_url": "https://orbi.uliege.be/bitstream/2268/350564/1/Clarkson%20et%20al_Science2026_Arabia.pdf",
+  "id": "96ed7e3779",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "homo sapiens",
+   "hominin",
+   "archaeological",
+   "paleolithic",
+   "stone tool"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує середньопалеолітичну стоянку Урук-Альджеліба в Саудівській Аравії віком близько 125 000 років на березі палеоозера Мундафан. Головною знахідкою є наявність кам'яних знарядь зі слідами ударів та залишками отрути, що вказує на використання складених мисливських систем поряд із переробкою туш мегафауни та рослин.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на комплексному аналізі кам'яних індустрій, залишків знарядь, біомаркерів та решток тварин і рослин із датованої археологічної стоянки.",
+  "glossary": [
+   {
+    "term": "Левалуа",
+    "note": "Метод виготовлення кам'яних знарядь, поширений у середньому палеоліті."
+   },
+   {
+    "term": "Мегафауна",
+    "note": "Сукупність великих видів тварин, які мешкали в певному регіоні в конкретну епоху."
+   }
+  ]
  }
 }

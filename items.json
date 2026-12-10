@@ -5337,5 +5337,85 @@
     "note": "Місце знахідки викопних слідів ніг давніх людей, яке використовується для реконструкції їхньої поведінки."
    }
   ]
+ },
+ "e9054ce9a1": {
+  "title": "Sea, sediments and settlement: reconstructing human–landscape interactions in the lower Ganges-Brahmaputra-Meghna Delta",
+  "abstract": "The lower Ganges–Brahmaputra–Meghna (GBM) Delta, particularly the tidally active Sundarbans, has long been considered archaeologically elusive because rapid sediment reworking, poor organic preservation, and complex stratigraphies which complicate conventional approaches to dating and site interpretation. Geoarchaeological investigation of sandy ridge–associated sites on the islands of Rakshaskhali, Uttar Surendraganj, and Dakshin Surendraganj demonstrates, however, that these challenges can be overcome through the integration of stratigraphic and sedimentological data with field and laboratory based optically stimulated luminescence (OSL) techniques. This study presents the first stratigraphically constrained OSL framework for archaeological deposits in the Sundarbans, spanning ~ 2.7 ka to the recent past. Basal ages indicate that the sandy ridge landscapes had formed by the early centuries BCE and raise the possibility of human presence in the lower delta during a period for which archaeological evidence has previously been lacking. Subsequent clusters of ages between ~ 400 and 1400 CE provide direct chronological evidence for early historic to medieval occupation and establish a temporal framework for interpreting material cultural indicators associated with early medieval dynasties previously reported from the region. Sedimentological and luminescence evidence further indicate that the archaeological deposits accumulated on relatively stable sandy ridge systems capable of preserving multiple phases of deposition and occupation within an otherwise highly dynamic deltaic environment. Rather than representing marginal or ephemeral settlement, these sites reflect sustained, adaptive occupation of elevated landforms that offered relative resilience to flooding while maintaining connectivity through the tidal network. The fragmentation of these sites in the modern landscape is therefore more plausibly attributed to subsequent geomorphic reorganisation than to their original isolation. By establishing a robust chronological and geomorphological framework, the evidence positions the lower Sundarbans as a long-term cultural landscape shaped by sustained human–environment interactions and provides a foundation for integrating the archaeology of the lower GBM Delta into broader narratives of South Asian history.",
+  "journal": "Archaeological and Anthropological Sciences",
+  "date": "2026-11-25",
+  "doi": "10.1007/s12520-026-02607-1",
+  "url": "https://doi.org/10.1007/s12520-026-02607-1",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s12520-026-02607-1.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12520-026-02607-1.pdf",
+  "id": "e9054ce9a1",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeologically",
+   "archaeological",
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджуються взаємодії між людиною та ландшафтом у нижній частині дельти Гангу–Брахмапутри–Мегни за допомогою стратиграфічних, седиментологічних даних та методу оптично стимульованої люмінесценції (ОСЛ). Основний висновок полягає в тому, що піщані гряди регіону були заселені ще з ранніх століть до нашої ери і служили стійкими платформами для тривалого проживання людей у динамічному дельтовому середовищі.",
+  "study_type": "Геоархеологічне дослідження",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на інтеграції стратиграфічних, седиментологічних даних та датування методом оптично стимульованої люмінесценції для побудови першої надійної хронологічної бази регіону.",
+  "glossary": [
+   {
+    "term": "Оптично стимульована люмінесценція (OSL)",
+    "note": "Метод датування, який визначає час, коли мінерали востаннє зазнавали впливу сонячного світла під час поховання під осадами."
+   },
+   {
+    "term": "Стратиграфія",
+    "note": "Наука про послідовність і взаєморозташування геологічних або археологічних шарів у часі."
+   },
+   {
+    "term": "Седиментологія",
+    "note": "Розділ геології, що вивчає осадові гірські породи та умови їх утворення."
+   }
+  ]
+ },
+ "f5de61d1aa": {
+  "title": "Late Pleistocene Hominin Tooth From Shizitan, Northern China",
+  "abstract": "OBJECTIVES: The present study reports an upper central incisor (I1) dated to approximately 20,000-21,000 years ago. This finding enriches our knowledge of hominin morphology during the Last Glacial Maximum (LGM) and helps construct the evolutionary sequence of Homo sapiens (H. sapiens) over the past 40,000 years. MATERIALS AND METHODS: We provide a detailed description of both metric and non-metric traits of this incisor and conduct comparative analyses with the samples of mid-Middle Pleistocene H. erectus, Neanderthals, fossil H. sapiens before and after the LGM, and recent H. sapiens. RESULTS: In addition to relatively primitive traits including a prominent lingual basal eminence and trace tuberculum dentale, the Shizitan incisor exhibits more derived traits, such as a flat labial surface and a relatively slender root. In terms of crown dimensions, it is more closely aligned with those of recent H. sapiens from East Asia. DISCUSSION: The mosaic of primitive and derived traits of the Shizitan incisor may indicate a gradual evolution of dental traits in East Asia over the past 40,000 years. In particular, the emergence of derived traits such as the flat labial surface at Shizitan suggests that traits commonly found in recent H. sapiens began to appear during the Last Glacial Maximum (LGM). However, the absence of the double-shoveling of incisors in the Shizitan and Dushan Cave populations suggests that population differentiation may not have emerged until the Holocene.",
+  "journal": "American Journal of Biological Anthropology",
+  "date": "2026-11-01",
+  "doi": "10.1002/ajpa.70402",
+  "url": "https://doi.org/10.1002/ajpa.70402",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "f5de61d1aa",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominin",
+   "homo sapiens",
+   "neanderthals"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує верхній центральний різець пізнього плейстоцену, датований приблизно 20 000–21 000 роками тому, знайдений у Шизитані, на півночі Китаю. Знахідка демонструє мозаїку примітивних та похідних ознак, що свідчить про поступову еволюцію зубних рис у Східній Азії протягом останніх 40 000 років.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Стаття містить детальний опис метрологічних та неметрологічних ознак зуба з порівняльним аналізом і опублікована в профільній науковій літературі.",
+  "glossary": [
+   {
+    "term": "Homo sapiens",
+    "note": "Біологічний вид, до якого належить сучасна людина."
+   },
+   {
+    "term": "Last Glacial Maximum",
+    "note": "Період найшвидшого похолодання в останньому льодовиковому циклі."
+   },
+   {
+    "term": "Homo erectus",
+    "note": "Вимерлий вид людей, що вважається попередником пізніших видів людини."
+   }
+  ]
  }
 }

@@ -4997,5 +4997,120 @@
   "evidence": "",
   "evidence_reason": "",
   "glossary": []
+ },
+ "370ef79659": {
+  "title": "Insights into foot loading in Homo naledi from trabecular and cortical bone architecture",
+  "abstract": "Homo naledi is a hominin from the Rising Star Cave system in South Africa that shows a mix of human- and ape-like skeletal features ~ 300,000 years ago. The H. naledi foot shows well-developed arches, an adducted and robust hallux, and an orthogonal ankle joint, but with relatively long, curved toes. Here, we present the first analysis of internal trabecular bone structure and metatarsal cross-sectional geometry (CSG) of the H. naledi foot. Using a whole-bone analysis, we quantify the density and alignment of trabecular bone preserved in the talus and first metatarsal (Mt1). We also quantify CSG and external shaft dimensions across all metatarsals. Compared with humans, African apes, and other hominin fossils, H. naledi exhibits a unique pattern of trabecular density and alignment in the talus and Mt1 base. CSG and external shaft dimensions in H. naledi show greater robusticity in the lateral metatarsals (Mt4–5) than medial ones (Mt2-3), resembling recent humans. These patterns indicate habitual bipedal propulsion with greater ankle and midfoot mobility than in recent humans. Overall, the results show a human-like, extended-limb gait well-suited for uneven terrain and/or climbing, but not habitual running.",
+  "journal": "Scientific Reports",
+  "date": "2026-11-28",
+  "doi": "10.1038/s41598-026-82518-2",
+  "url": "https://doi.org/10.1038/s41598-026-82518-2",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-82518-2.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-82518-2.pdf",
+  "id": "370ef79659",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "homo naledi",
+   "hominin"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується внутрішня структура трабекулярної кістки та геометрія поперечного перерізу плеснових кісток стопи Homo naledi з печерної системи Райзінг Стар у Південній Африці. Результати показують унікальний патерн щільності й вирівнювання трабекулярної кістки, а також більшу міцність бічних плеснових кісток порівняно з медіальними, що свідчить про ходу з випрямленими кінцівками, добре пристосовану до нерівної місцевості чи лазіння, але не до звичайного бігу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на первинному аналізі внутрішньої кісткової структури та геометрії плеснових кісток скам'янілостей за допомогою методу аналізу цілої кістки.",
+  "glossary": [
+   {
+    "term": "Трабекулярна кістка",
+    "note": "Губчаста кісткова тканина всередині кісток, яка забезпечує їхню легкість та амортизацію."
+   },
+   {
+    "term": "Морфологія",
+    "note": "Будова та форма живих організмів або їхніх викопних решток."
+   },
+   {
+    "term": "Плеснові кістки",
+    "note": "Кістки стопи, розташовані між передплесною та фалангами пальців."
+   }
+  ]
+ },
+ "8a8b6b15b3": {
+  "title": "Handwritten Babylonian Numerals (HBN) Dataset",
+  "abstract": "The Handwritten Babylonian Numerals (HBN) Dataset is an open, balanced image collection of 14,000 original handwritten samples contributed by 100 participants. It represents 14 numeral classes: 1–9, 10, 20, 30, 40, and 50. Each participant reproduced every class ten times on a structured form. Forms were digitized at 300 dpi, segmented using predetermined coordinates, stripped of printed frames, converted to grayscale, and standardized to 128 × 128 pixels. The multi-writer design preserves variation in symbol shape, stroke formation, spacing, orientation, and handwriting style. HBN supports reproducible research in ancient numeral recognition, image classification, structural analysis, digital humanities, and computational archaeology.",
+  "journal": "Journal of Open Archaeology Data",
+  "date": "2026-11-27",
+  "doi": "10.5334/joad.236",
+  "url": "https://doi.org/10.5334/joad.236",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://openarchaeologydata.metajnl.com/articles/236/files/6b0962aeb6955.pdf",
+  "pdf_url": "https://openarchaeologydata.metajnl.com/articles/236/files/6b0962aeb6955.pdf",
+  "id": "8a8b6b15b3",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Набір даних рукописних вавилонських цифр (HBN) містить 14 000 оригінальних зразків від 100 учасників, охоплюючи 14 числових класів від 1 до 50. Зображення були оцифровані, стандартизовані та призначені для підтримки відтворюваних досліджень із розпізнавання стародавніх цифр та цифрових гуманітарних наук.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Опис набору даних чітко заснований на тексті рецензованої статті без вигаданих фактів.",
+  "glossary": [
+   {
+    "term": "Вавилонські цифри",
+    "note": "Стародавні символи, які використовувалися в математичних та історичних записах."
+   },
+   {
+    "term": "Сегментація",
+    "note": "Процес поділу зображення на окремі частини за визначеними координатами."
+   },
+   {
+    "term": "Цифрові гуманітарні науки",
+    "note": "Галузь досліджень, що поєднує гуманітарні науки та комп'ютерні технології."
+   }
+  ]
+ },
+ "00b97bffc4": {
+  "title": "Open source laser-scanning photostimulation for neuroscience with Zapit",
+  "abstract": "Optogenetic tools are indispensable for understanding the causal neural mechanisms underlying animal behavior, providing millisecond-precision control over genetically defined neural populations. Random-access laser-scanning optogenetics is a powerful and underutilized method for transiently manipulating cortical activity in mice. Despite the utility of this technique, no general-purpose open-source implementation currently exists, and potential users need expertise across optics, real-time hardware control, and programming. This represents a major barrier to adoption, particularly for newly established research groups. Here we present 'Zapit', the first open-source general-purpose platform for random-access laser-scanning optogenetic experiments in head-fixed mice. Zapit is fully documented, has a user-friendly GUI, works in stereotaxic coordinates, and comes with easy-to-build hardware options that extend functionality beyond any published system. We validate Zapit's performance through electrophysiological recordings and cortical photoinhibition in behaving mice. Zapit is a novel and innovative tool with the potential to democratize laser-scanning optogenetics and significantly increase uptake throughout the scientific community.",
+  "journal": "eLife",
+  "date": "2026-10-26",
+  "doi": "10.7554/elife.111872.3",
+  "url": "https://doi.org/10.7554/elife.111872.3",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.7554/elife.111872.3",
+  "pdf_url": "",
+  "id": "00b97bffc4",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavior"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено «Zapit», першу загальнодоступну платформу з відкритим вихідним кодом для оптигенетичних експериментів із лазерним скануванням у мишей. Автори перевірили ефективність системи за допомогою електрофізіологічних записів та фотоінгібіції кори у піддослідних тварин.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Ефективність платформи підтверджено за допомогою електрофізіологічних записів та кортикальної фотоінгібіції у мишей.",
+  "glossary": [
+   {
+    "term": "Оптигенетика",
+    "note": "Метод дослідження, що використовує світло для контролю за активністю генетично визначених нервових популяцій."
+   },
+   {
+    "term": "Фотоінгібіція",
+    "note": "Пригнічення активності нейронів за допомогою світлового впливу."
+   },
+   {
+    "term": "Електрофізіологічні записи",
+    "note": "Метод реєстрації електричної активності клітин або тканин нервової системи."
+   }
+  ]
  }
 }

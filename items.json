@@ -4777,5 +4777,86 @@
     "note": "Хімічна сполука, що має стероїдну структуру з додаванням аміногруп."
    }
   ]
+ },
+ "a0102e8c12": {
+  "title": "Evidence for late Middle Pleistocene Homo erectus in mainland East Asia",
+  "abstract": "Hominin fossils and genetic evidence indicate that several hominin populations occupied East and Southeast Asia during the Middle and Late Pleistocene epoch1-10. Homo erectus fossils remain scarce in southern China and mainland Southeast Asia4,8,11. Here we report nine newly discovered late Middle Pleistocene hominin teeth from the Naxian and Baxian caves at the Chongzuo study area, Guangxi Zhuang Autonomous Region, southern China, dated to around 324-184 thousand years ago12. Palaeoproteomics reveals the presence of an endogenous dental proteome in all five hominin teeth studied molecularly. Four teeth contain a derived H. erectus substitution in ameloblastin that to date has been observed only in older Middle Pleistocene H. erectus specimens from China13. The proteomes of these four teeth differ from the previous H. erectus proteomes from China at another ameloblastin position, suggesting that these specimens represent a previously unsampled H. erectus population. Morphometric and geometric morphometric methods support an attribution of these teeth to H. erectus, as well as four additional teeth. This fills a gap in the geographical and chronological distribution of H. erectus in East Asia. The fifth tooth studied proteomically, PA1796, is morphologically distinct from H. erectus, Neanderthals (Homo neanderthalensis) and modern humans (Homo sapiens), and does not contain the H. erectus-derived amino acid sequence. The late survival of H. erectus on mainland East Asia suggests that at least two hominin lineages, H. erectus and Homo longi (Denisovans)6,7, possibly represented by PA1796, were present in the region towards the end of the Middle Pleistocene, with the first documented occurrence of H. sapiens not much later5.",
+  "journal": "Nature",
+  "date": "2026-11-18",
+  "doi": "10.1038/s41586-026-11271-3",
+  "url": "https://doi.org/10.1038/s41586-026-11271-3",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41586-026-11271-3.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41586-026-11271-3.pdf",
+  "id": "a0102e8c12",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "homo erectus",
+   "hominin",
+   "neanderthals",
+   "neanderthalensis",
+   "homo sapiens",
+   "denisovans"
+  ],
+  "archive_2026": true,
+  "summary": "У статті повідомляється про відкриття дев'яти нових зубів гомінінів пізнього середнього плейстоцену в печерах Насянь і Басянь у районі Чунцзуо, південний Китай. Дослідження палеопротеомів і морфології підтверджує належність цих знахідок до Homo erectus і вказує на пізнє виживання цього виду на материковій частині Східної Азії поряд з іншими лініями гомінінів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі нових викопних решток із застосуванням палеопротеомних, морфометричних та геометричних методів.",
+  "glossary": [
+   {
+    "term": "Палеопротеоміка",
+    "note": "Науковий метод вивчення давніх білків, що збереглися у викопних рештках."
+   },
+   {
+    "term": "Амелобластин",
+    "note": "Білок, який входить до складу зубної емалі."
+   },
+   {
+    "term": "Геометрична морфометрія",
+    "note": "Метод кількісного аналізу форм біологічних об'єктів на основі просторових координат точок."
+   }
+  ]
+ },
+ "fd98d49ed7": {
+  "title": "Plasticity associated with adoption of social roles in clown anemonefish",
+  "abstract": "Central questions of animal behavior are how individual phenotypes shape and how individual phenotypes are shaped by dominance hierarchies. Using clownfish (Amphiprion percula) as a model system, we investigated how individuals strategically modify their phenotype during hierarchy formation. We tested the overarching hypothesis that interactions among size- and age-matched rivals will lead to the emergence of social roles (dominant, subordinate, solitary), accompanied by divergence in four aspects of individual phenotypes: growth, feeding behavior, agonistic behaviors (aggression, submission), and gene expression. To test this, we created 30 replicates of juvenile clownfish, each comprising a size-matched pair housed together, and a solitary size-matched individual housed separately. Our results show that an individual's social context shapes its growth trajectory through coordinated changes in feeding behavior, agonistic behaviors, and gene expression. Individuals emerging as dominant within pairs grew twice as much compared to those emerging as subordinates, while subordinate and solitary individuals showed comparable growth. Initially, paired individuals consumed more food per capita than solitary individuals, but this difference declined as size hierarchies became established. Agonistic behaviors also decreased over time among paired individuals as size differences emerged. Transcriptomic analyses revealed upregulation of conserved vertebrate growth pathways and ossification-related genes, and downregulation of satiety-associated genes, in dominant individuals compared to subordinates and solitaries. Here, we identify associations between changes in gene expression, growth, and feeding behavior regulation that reinforce social role differentiation during dominance hierarchy formation in clownfish. Our findings lay the foundation for a broader framework to explore the mechanisms underpinning strategic growth in social vertebrates.",
+  "journal": "eLife",
+  "date": "2026-10-28",
+  "doi": "10.7554/elife.109871.3",
+  "url": "https://doi.org/10.7554/elife.109871.3",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.7554/elife.109871.3",
+  "pdf_url": "",
+  "id": "fd98d49ed7",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavior"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає, як клоунові анемонові риби стратегічно змінюють свої фенотипи під час формування ієрархій домінування. Основний результат полягає в тому, що соціальний контекст формує траєкторію росту особин через узгоджені зміни в харчуванні, агоністичній поведінці та експресії генів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на контрольованому експерименті з 30 репліками та транскриптомному аналізі.",
+  "glossary": [
+   {
+    "term": "агоністична поведінка",
+    "note": "Будь-яка поведінка, пов'язана з боротьбою, агресією чи підкоренням між тваринами."
+   },
+   {
+    "term": "транскриптомний аналіз",
+    "note": "Дослідження сукупності всіх молекул РНК для визначення активності генів у клітинах чи тканинах."
+   },
+   {
+    "term": "осифікація",
+    "note": "Процес утворення та розвитку кісткової тканини."
+   }
+  ]
  }
 }

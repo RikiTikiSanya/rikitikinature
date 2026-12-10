@@ -4858,5 +4858,79 @@
     "note": "Процес утворення та розвитку кісткової тканини."
    }
   ]
+ },
+ "195ef32e35": {
+  "title": "On the Paleo-Psychology of the Neanderthals",
+  "abstract": "We must now recognize Neanderthals as fully human, endowed with all intellectual, psychological, and social functions, capacities, and competencies, including a developed intelligence. They were human beings who were highly adapted to their changing environment and knew how to solve the problems and challenges of their reality in creative, flexible, and intelligent ways. For a long time, however, Neanderthals were portrayed as primitive, intellectually inferior, and cognitively less capable than modern humans. This view was shaped not only by early interpretations of the archaeological record but also by the difficulty of applying modern concepts of intelligence to prehistoric human populations. The present contribution examines the question of Neanderthal intelligence and cognitive abilities from an interdisciplinary perspective. It considers archaeological, anthropological, and behavioral evidence relating to brain development, adaptation to changing environments, tool production, the controlled use of fire, artistic and symbolic expression, hunting strategies, burial practices, social behavior, seafaring, and language. These aspects provide important indications of planning, problem-solving, learning, communication, social cooperation, emotional capacities, and the transmission of knowledge. Rather than interpreting Neanderthal behavior solely in terms of technological simplicity, the evidence suggests a highly adaptable human population capable of responding creatively and flexibly to diverse environmental and social challenges. Their technological, social, symbolic, and communicative behaviors reveal a complex cognitive and psychological repertoire that challenges traditional assumptions about their supposedly primitive nature. Since April 2010, we also know that Neanderthals and modern humans interbred genetically. This finding further emphasizes their close biological relationship with Homo sapiens and contributes to a more differentiated understanding of Neanderthals as an integral part of human evolutionary history.",
+  "journal": "American Journal of Anthropology",
+  "date": "2026-11-19",
+  "doi": "10.11648/j.aja.20260102.12",
+  "url": "https://doi.org/10.11648/j.aja.20260102.12",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://article.sciencepg.com/pdf/j.aja.20260102.12",
+  "pdf_url": "https://article.sciencepg.com/pdf/j.aja.20260102.12",
+  "id": "195ef32e35",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "neanderthals",
+   "neanderthal",
+   "homo sapiens",
+   "archaeological",
+   "prehistoric",
+   "burial"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається питання інтелекту та когнітивних здібностей неандертальців з міждисциплінарної перспективи. Основний висновок полягає в тому, що неандертальці були повністю людьми з розвиненим інтелектом і складним психологічним репертуаром, а не примітивними істотами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на широкий спектр археологічних, антропологічних та поведінкових доказів, включаючи генетичні дані про схрещування.",
+  "glossary": [
+   {
+    "term": "Палеопсихологія",
+    "note": "Вивчення психологічних функцій та здібностей давніх людей за викопними залишками та археологічними даними."
+   },
+   {
+    "term": "Homo sapiens",
+    "note": "Біологічний вид, до якого належать сучасні люди."
+   }
+  ]
+ },
+ "e653d5aabd": {
+  "title": "Home security cameras as a tool for behavior observations and science affordability",
+  "abstract": "Reliably capturing transient animal behavior in the field and laboratory remains a logistical and financial challenge, especially for small ectotherms. Here, we evaluate home security cameras as affordable, accessible and suitable alternatives for monitoring small, cold-blooded animals historically overlooked by commercial camera traps. These cameras are often lightweight, weather-resistant, operate offline or online, store data continuously for up to four weeks and can use phone notifications over local Wi-Fi to alert users to behaviorally relevant events. We first benchmark a representative home security camera against an established trail camera under matched laboratory conditions in both continuous and motion-triggered modes, comparing event detection, recording duration, and missed-event rates. We then validate the system during a 1.5-month deployment in a tropical primary rainforest, assessing weather durability, sensitivity-versus-data-volume trade-offs, and whether behavioral measurements obtained in the laboratory are reproducible under natural conditions. We discuss the relative affordability of our system for researchers in the Global South, home to the largest ectotherm diversity.",
+  "journal": "PLoS ONE",
+  "date": "2026-10-26",
+  "doi": "10.1371/journal.pone.0360298",
+  "url": "https://doi.org/10.1371/journal.pone.0360298",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0360298&type=printable",
+  "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0360298&type=printable",
+  "id": "e653d5aabd",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavior"
+  ],
+  "archive_2026": true,
+  "summary": "У цьому дослідженні оцінюються домашні камерами безпеки як доступна і зручна альтернатива традиційним фотопасткам для спостереження за дрібними холоднокровними тваринами. Автори порівнюють таку камеру зі звичайною польовою камерою в лабораторних умовах, а також перевіряють її роботу під час 1,5-місячного польового випробування в тропічному лісі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на порівнянні в лабораторних умовах та польовому тестуванні в одному тропічному регіоні.",
+  "glossary": [
+   {
+    "term": "ектотерми",
+    "note": "Тварини, температура тіла яких залежить від умов навколишнього середовища, наприклад, холоднокровні організми."
+   },
+   {
+    "term": "фотопастки",
+    "note": "Автоматичні камери, які використовуються для спостереження за тваринами в дикій природі."
+   }
+  ]
  }
 }

@@ -5112,5 +5112,79 @@
     "note": "Метод реєстрації електричної активності клітин або тканин нервової системи."
    }
   ]
+ },
+ "5c98ea3344": {
+  "title": "Montoya González, Rubén. 2024. Visualising Glocalization: Villas, Architectural Spaces and Pavements in Hispania Baetica (2nd Century AD – 4th Century AD). Archaeopress Roman Archaeology 123. Oxford: Archaeopress; 978-1-80327-895-7; paperback £55.",
+  "abstract": "This is a review of Visualising Glocalization: Villas, Architectural Spaces and Pavements in Hispania Baetica (2nd Century AD – 4th Century AD) by Rubén Montoya González, published in 2024 by Archaeopress.",
+  "journal": "Theoretical Roman Archaeology Journal",
+  "date": "2026-11-26",
+  "doi": "10.16995/traj.33984",
+  "url": "https://doi.org/10.16995/traj.33984",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.16995/traj.33984",
+  "pdf_url": "",
+  "id": "5c98ea3344",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Це рецензія на книгу Рубена Монтойї Гонсалеса, присвячену віллам, архітектурним просторам та мовіщенням у римській провінції Іспанія Бетіка у II–IV століттях нашої ери. У праці досліджуються процеси візуалізації глокалізації на основі археологічних даних.",
+  "study_type": "Рецензія на книгу",
+  "evidence": "low",
+  "evidence_reason": "Текст є оглядом публікації без власних емпіричних досліджень чи експериментів.",
+  "glossary": [
+   {
+    "term": "Глокалізація",
+    "note": "Поєднання глобальних та локальних елементів у певній культурі чи просторі."
+   },
+   {
+    "term": "Хіспанія Бетіка",
+    "note": "Одна з римських провінцій на території Піренейського півострова."
+   }
+  ]
+ },
+ "4d036f64ac": {
+  "title": "Interband connectivity and climate shaped Neanderthal extinction and Homo sapiens ’ dispersal",
+  "abstract": "To what extent Neanderthal extinction was triggered by climate change or the arrival of Homo sapiens, and by which mechanisms, remains unresolved. Here, on the basis of climate-driven changes in habitat favorability for primary and secondary consumers and in net primary productivity, we estimate carrying capacity, herbivore biomass, and intraguild predation pressure during the time Neanderthals and H. sapiens lived in Europe. These spatially explicit estimates were incorporated into an agent-based model simulating human demographic dynamics under various scenarios. Results indicate that carrying capacity changes cannot explain Neanderthal extinction at a continental scale, though they are essential to understanding spatiotemporal distribution patterns of both human species. Conversely, the arrival of H. sapiens remarkably increased Neanderthal extinction likelihood. Because of the successive demographic expansions and contractions, group connectivity emerges as the key factor shaping population stability in both species. These findings support that Neanderthal disappearance and H. sapiens dispersals were interconnected demographic processes.",
+  "journal": "Science Advances",
+  "date": "2026-11-18",
+  "doi": "10.1126/sciadv.aej5212",
+  "url": "https://doi.org/10.1126/sciadv.aej5212",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1126/sciadv.aej5212",
+  "pdf_url": "",
+  "id": "4d036f64ac",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "neanderthal",
+   "homo sapiens",
+   "neanderthals"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує вплив зміни клімату та появи Homo sapiens на вимирання неандертальців за допомогою екологічного моделювання. Основний висновок полягає в тому, що зміни ємності середовища не пояснюють вимирання неандертальців у континентальному масштабі, натомість прихід Homo sapiens та групова зв'язність стали ключовими факторами цього процесу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на просторово виражених оцінках та агентоорієнтованому моделюванні демографічної динаміки.",
+  "glossary": [
+   {
+    "term": "intraguild predation pressure",
+    "note": "Тиск хижацтва між видами, які споживають подібні ресурси та конкурують між собою."
+   },
+   {
+    "term": "agent-based model",
+    "note": "Комп'ютерна модель для симуляції поведінки та взаємодії окремих суб'єктів у часі та просторі."
+   },
+   {
+    "term": "carrying capacity",
+    "note": "Максимальна кількість особин певного виду, яку може підтримувати середовище."
+   }
+  ]
  }
 }

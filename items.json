@@ -4664,5 +4664,118 @@
     "note": "Дослідження еволюційних процесів та закономірностей на рівні вищих таксонів і глобальних масштабів часу."
    }
   ]
+ },
+ "894e22882f": {
+  "title": "A Trait Based‐Approach to the Diet of Grass Snakes (Colubridae: Natrix): Opportunists With Preferences",
+  "abstract": "Understanding the mechanisms by which predators select their prey can help us understand the evolution of ecological interactions and community-level patterns and can also have conservation implications. Grass snakes (Natrix spp.) are predators specialising on amphibians and fish. In this study, we used citizen science data and observations from social media to understand the mechanisms of prey selection in the snakes by coupling dietary and occurrence data to morphological and ecological traits of prey. Based on our results, the Iberian grass snake (N. astreptophora) and the dice snake (N. tessellata) specialise on amphibians and fish, respectively, while the barred grass snake (N. helvetica), the viperine snake (N. maura), and the grass snake (N. natrix) feed on both groups. We used Generalised Linear Models to test for the effects of prey ecological traits on the number of predation records for each species, and we found that among amphibians, most species prefer larger and more aquatic species, while prey abundance is also an important factor in prey selection. Among fish, most species prefer more abundant prey, while N. helvetica and N. natrix, which consume fish to a lesser extent, prey mostly on benthic species that are less agile swimmers and thus might be easier to catch. Defensive traits of both fish and amphibians were largely unimportant; however, N. natrix selected fish species with defensive dorsal spine modifications and lower scale complexity more often.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-11-29",
+  "doi": "10.1002/ece3.74793",
+  "url": "https://doi.org/10.1002/ece3.74793",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74793",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74793",
+  "id": "894e22882f",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snakes",
+   "amphibians",
+   "snake",
+   "viperine"
+  ],
+  "archive_2026": true,
+  "summary": "У дослідженні аналізуються механізми вибору здобичі вужами роду Natrix за допомогою даних громадянської науки та спостережень із соціальних мереж. Результати показують, що різні види вужів спеціалізуються на амфібіях чи рибах або споживають обидві групи, причому на вибір здобичі впливають її розмір, екологічні ознаки та чисельність.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на емпіричні дані та статистичний аналіз за допомогою узагальнених лінійних моделей.",
+  "glossary": [
+   {
+    "term": "Generalised Linear Models",
+    "note": "Статистичний метод для тестування впливу екологічних ознак здобичі на кількість записів хижацтва."
+   },
+   {
+    "term": "Benthic",
+    "note": "Стосується організмів, які мешкають на дні водойм."
+   }
+  ]
+ },
+ "6ec5fb5dd1": {
+  "title": "VHSeek: biology foundation model-based virus representations revealing virus host associations",
+  "abstract": "Virus-host association prediction is fundamental to virus-related disease control and phage therapy, yet many existing tools require candidate-host genome sequences, which may be unavailable for some eukaryotic hosts or impractical to search at the scale of large virome studies. We present VHSeek, a supervised virus-host association predictor that integrates DNA- and protein-derived viral representations. VHSeek combines nucleotide representations from AIDO.DNA and protein representations from ESM2 to learn virus-host association patterns, and then transfers predictions through known host taxonomies from lower to higher ranks. During inference, VHSeek uses viral sequence data and known host taxonomies, without host sequence data. Compared with iPHoP, the state-of-the-art baseline evaluated in this study, VHSeek improves genus-level maximum F1 score (Fmax), Top-1 accuracy, and area under the precision–recall curve (AUPR) by 12%, 19%, and 27%, respectively. Confidence thresholding enables abstention and reduces false discoveries. On the processed IMG/VR v4.1 metagenomic collection, VHSeek expands effective host coverage from 36.5% to 64.5% using a validation-calibrated confidence threshold. VHSeek prioritizes candidate viruses and reservoir hosts with potential human health impacts, including multi-host hypotheses in which one virus may be associated with humans and additional hosts (e.g., Saboya virus with Homo sapiens and Culicidae) not currently captured in the dataset.",
+  "journal": "Nature Communications",
+  "date": "2026-11-20",
+  "doi": "10.1038/s41467-026-79392-x",
+  "url": "https://doi.org/10.1038/s41467-026-79392-x",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-79392-x_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-79392-x_reference.pdf",
+  "id": "6ec5fb5dd1",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "homo sapiens"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено VHSeek — новий метод прогнозування асоціацій між вірусами та їхніми хазяями на основі моделей загального призначення для біології, які поєднують нуклеотидні та білкові представлення. Головний результат полягає в тому, що VHSeek перевершує поточні базові інструменти за точністю на рівні роду та розширює ефективне охоплення хазяїв для метагеномних даних без потреби у геномних даних хазяїна.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження містить кількісне порівняння з передовим базовим методом та випробування на метагеномній колекції.",
+  "glossary": [
+   {
+    "term": "Вірус-хазяїн асоціація",
+    "note": "Зв'язок між вірусом та організмом, який він інфікує."
+   },
+   {
+    "term": "Метагеномна колекція",
+    "note": "Сукупність генетичних даних, отриманих безпосередньо з природних зразків навколишнього середовища."
+   },
+   {
+    "term": "Філогенетичний ранг / таксономія",
+    "note": "Ієрархічна класифікація живих організмів та вірусів за їхнім спорідненням."
+   }
+  ]
+ },
+ "2d572bdfd0": {
+  "title": "Orally active aminosteroid RM-581 suppresses tumor growth and metastasis formation in a gemcitabine-resistant orthotopic xenograft pancreatic cancer model",
+  "abstract": "New agents with distinct mechanisms of action are urgently needed to overcome drug resistance and improve survival, particularly in highly lethal cancers. The estrane derivative RM-581, designed through structure–activity relationship studies, needed to demonstrate efficacy in poor-prognosis cancer models, such as pancreatic cancer, to validate its therapeutic potential. Oral administration of RM-581 (30 mg/kg) in female mice revealed improved pharmacokinetic parameters (C max , AUC, bioavailability) when formulated in Propylene glycol: DMSO, compared with Glycerol: DMSO. Plasma levels of RM-581 increased dose-dependently, and once-daily dosing produced exposure comparable to twice-daily administration. In an orthotopic PANC-1 human pancreatic cancer xenograft model with female nu/nu mice, orally administered RM-581 inhibited tumor growth in a dose-dependent manner by 11%, 54%, and 74% at 10, 40 and 80 mg/kg, respectively. RM-581 at 80 mg/kg suppressed tumor growth by 74–95% and prevented metastasis, whereas 33% of control mice developed metastatic lesions. The combination of RM-581 with Pravastatin also prevented metastasis. RM-581 was well tolerated during 35- and 48-day treatment periods, with no clinical signs of toxicity, including stable body weight, normal organ appearance, unremarkable histopathology, and normal animal behavior, indicating a favorable safety profile. Together, these findings position RM-581 as a promising preclinical candidate warranting advancement into clinical development.",
+  "journal": "Scientific Reports",
+  "date": "2026-10-31",
+  "doi": "10.1038/s41598-026-77945-0",
+  "url": "https://doi.org/10.1038/s41598-026-77945-0",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-77945-0_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-77945-0_reference.pdf",
+  "id": "2d572bdfd0",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavior"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується пероральний аміностероїд RM-581 як новий засіб проти резистентного до гемцитабіну раку підшлункової залози. Головний висновок полягає в тому, що RM-581 дозозалежно пригнічує ріст пухлин, запобігає метастазуванню та демонструє сприятливий профіль безпеки на мишачій моделі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження на тваринній (ортотопічній ксенографній) моделі надає помірні докази доклінічної ефективності.",
+  "glossary": [
+   {
+    "term": "Ортотопічна ксенографна модель",
+    "note": "Модель на тваринах, у якій людські ракові клітини пересаджують у той самий орган, звідки вони походять."
+   },
+   {
+    "term": "Фармакокінетичні параметри",
+    "note": "Характеристики того, як організм поглинає, розподіляє та виводить лікарську речовину."
+   },
+   {
+    "term": "Аміностероїд",
+    "note": "Хімічна сполука, що має стероїдну структуру з додаванням аміногруп."
+   }
+  ]
  }
 }

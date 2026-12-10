@@ -5417,5 +5417,106 @@
     "note": "Вимерлий вид людей, що вважається попередником пізніших видів людини."
    }
   ]
+ },
+ "134529ef52": {
+  "title": "Bronze Age Lifeways in Mallorca Through Archaeobotany and Geoarchaeology at Closos de Can Gaià",
+  "abstract": "This study combines archaeobotany and geoarchaeology to better understand everyday life and plant-related household activities during the Bronze Age at the Closos de Can Gaià archaeological site, which contains monumental dry-stone houses (so-called navetiforms) that saw long-lasting occupation. Our multi-proxy analysis combining palynology, phytoliths, micromorphology and anthracology elucidates the diachronic development of household activities, illustrating the co-evolutionary relationship between human agency and environmental management at the site. Our interdisciplinary results not only highlight how everyday domestic activities included agro-pastoral practices and plant-based cooking and food processing but shed light on site formation processes and postdepositional activity. Thanks to micromorphology, it is possible to recognise occupation surfaces and reveal insights into domestic architecture made out of raw earth by direct modelling, especially with regard to the creation of the floors. We conclude that integrated multi-proxy research and household archaeology generate substantial advances in the understanding of prehistoric human activities and landscape dynamics in Mallorca during the Bronze Age, such as cleaning processes and food transformation on a local scale, and the formation of a mosaic landscape on a regional scale.",
+  "journal": "Environmental Archaeology",
+  "date": "2026-11-25",
+  "doi": "10.1080/14614103.2026.2755120",
+  "url": "https://doi.org/10.1080/14614103.2026.2755120",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://hdl.handle.net/11380/1425877",
+  "pdf_url": "",
+  "id": "134529ef52",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "bronze age",
+   "archaeological",
+   "archaeology",
+   "prehistoric"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження поєднує археоботаніку та геоархеологію для вивчення повсякденного життя та рослинних господарських практик бронзового віку на пам'ятці Клосос-де-Кан-Гайа на Мальорці. Основні результати демонструють агропасторальну діяльність, процеси приготування їжі та формування ландшафту на основі комплексного багатопрофільного аналізу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на комплексній багатопрофільній методології, що включає палінологию, фітоліти, мікроморфологію та антракологію.",
+  "glossary": [
+   {
+    "term": "археоботаніка",
+    "note": "Науковий метод, що вивчає рештки рослин для розуміння взаємодії людини з рослинним світом у минулому."
+   },
+   {
+    "term": "геоархеологія",
+    "note": "Галузь, яка використовує методи наук про Землю для вивчення геологічних процесів, що вплинули на археологічні пам'ятки."
+   },
+   {
+    "term": "антракологія",
+    "note": "Розділ археоботаніки, який досліджує знахідки деревного вугілля для реконструкції давньої рослинності та використання деревини."
+   }
+  ]
+ },
+ "700d6c0ad8": {
+  "title": "Daily briefing: Homo erectus had what it takes to thrive in the rainforest",
+  "abstract": "",
+  "journal": "Nature",
+  "date": "2026-11-19",
+  "doi": "10.1038/d41586-026-03797-3",
+  "url": "https://doi.org/10.1038/d41586-026-03797-3",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "700d6c0ad8",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "homo erectus"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття у виданні Nature присвячена дослідженню Homo erectus. Головний висновок полягає в тому, що цей вид мав усе необхідне для успішного виживання в тропічних лісах.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст джерела не містить анотації чи детальних даних дослідження.",
+  "glossary": [
+   {
+    "term": "Homo erectus",
+    "note": "Вимерлий вид ранніх людей, який жив у плейстоцені."
+   }
+  ]
+ },
+ "a7d1a4fe3b": {
+  "title": "Antarctica as a guide for future astrobiology ethics",
+  "abstract": "",
+  "journal": "Nature Astronomy",
+  "date": "2026-11-16",
+  "doi": "10.1038/s41550-026-03019-w",
+  "url": "https://doi.org/10.1038/s41550-026-03019-w",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "a7d1a4fe3b",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "astrobiology"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття у журналі Nature Astronomy розглядає Антарктиду як орієнтир для майбутньої етики в астробіології. У наданому тексті відсутній повний огляд чи анотація для детальнішого опису основних висновків.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Наданий текст не містить анотації чи результатів дослідження.",
+  "glossary": [
+   {
+    "term": "Астробіологія",
+    "note": "Наука, що вивчає походження, еволюцію, поширення та майбутнє життя у Всесвіті."
+   }
+  ]
  }
 }

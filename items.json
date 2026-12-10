@@ -5265,5 +5265,77 @@
     "note": "Сукупність великих видів тварин, які мешкали в певному регіоні в конкретну епоху."
    }
   ]
+ },
+ "ecf2b8e462": {
+  "title": "AI-assisted reconstruction of lost architectural heritage: integrating generative models with archaeological typology",
+  "abstract": "Vanished architectural heritage embodies urban historical memory and cultural identity, yet its reconstruction is often limited by incomplete historical evidence. This study presents a framework integrating generative AI (Jimeng AI powered by Seedream), typological analysis, and 3D modeling (3ds Max) to reconstruct lost sites, exemplified by the Kuishan pagoda in Xuzhou, China. Sparse historical imagery and structured typology from four contemporaneous Ming-dynasty geomantic pagodas guided AI-generated reconstructions. Unlike unconstrained generative reconstruction approaches, the proposed framework embeds AI generation within archaeological reasoning and typological constraints to improve historical plausibility, methodological transparency, and uncertainty control. Reconstruction results were evaluated by 20 experts in architecture and archaeology using the AHP–FCE method across appearance accuracy, structural plausibility, and methodological transferability. The overall evaluation score reached 3.73/5.00, corresponding to a “good” level. The study demonstrates that combining AI with archaeological reasoning can digitally preserve vanished cultural heritage through transparent evidence encoding, expert oversight, and repeatable reconstruction work-flows, though limitations in internal structural inference remain.",
+  "journal": "Scientific Reports",
+  "date": "2026-11-26",
+  "doi": "10.1038/s41598-026-81544-4",
+  "url": "https://doi.org/10.1038/s41598-026-81544-4",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-81544-4_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-81544-4_reference.pdf",
+  "id": "ecf2b8e462",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує метод реконструкції втраченої архітектурної спадщини шляхом поєднання генеративного штучного інтелекту з археологічною типологією та 3D-моделюванням на прикладі пагоди Куйшань у Китаї. Оцінювання 20 експертами за методом AHP–FCE дало загальний бал 3.73 з 5.00, що відповідає «доброму» рівню.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Оцінку наведено на основі експертного тестування для одного конкретного прикладу з обмеженнями внутрішнього структурного виведення.",
+  "glossary": [
+   {
+    "term": "Археологічна типологія",
+    "note": "Метод класифікації та групування історичних об'єктів за їхніми спільними формальними та структурними ознаками."
+   },
+   {
+    "term": "Генеративні моделі",
+    "note": "Програми штучного інтелекту, здатні створювати нові візуальні дані на основі закладених параметрів і підказок."
+   }
+  ]
+ },
+ "a8b470b113": {
+  "title": "Energetics of hominin group locomotion: Modeling coordinated mobility using the Engare Sero footprint assemblage",
+  "abstract": "Locomotor coordination is a fundamental pillar of human sociality, yet reconstructing group dynamics in deep time remains a significant challenge. The Late Pleistocene footprint archaeological site of Engare Sero (Tanzania) provides a unique record of anatomically modern humans moving collectively across a volcanic landscape. While previous studies have inferred group composition and speed from footprint morphology, the energetic consequences of coordinated group movement remain largely unexplored. This study models the cost of Transport and energetic penalties for three representative profiles: adult male, adult female, and nonadult, using experimentally validated equations. Multiple walking scenarios derived from the assemblage were evaluated, including age- and sex-specific means, directional mean speeds (northeast and southwest), and the group average, which were compared with the calculated optimal locomotion speed for each profile. The results identify an energetically efficient range between 1.35 and 1.41 m·s-1 (4.86-5.08 km·h-1), where individual optima overlap. The reconstructed group mean speed (1.41 m·s-1) yielded the lowest overall penalty (0.26%). However, given the female-biased demography of the site, the southwest scenario (1.35 m·s-1) appears demographically favorable, reducing the energetic penalty for the majority group to 0.09%. These findings provide a quantitative framework for interpreting locomotor coordination, cooperation, and group-level mobility strategies in Late Pleistocene Homo sapiens.",
+  "journal": "Journal of Human Evolution",
+  "date": "2026-11-07",
+  "doi": "10.1016/j.jhevol.2026.103912",
+  "url": "https://doi.org/10.1016/j.jhevol.2026.103912",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0047248426001065/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0047248426001065/pdf",
+  "id": "a8b470b113",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "hominin",
+   "homo sapiens",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження моделює енергетичні витрати під час групового пересування анатомно сучасних людей на основі слідової пам'ятки Енгаре Серо пізнього плейстоцену. Результати визначають енергетично ефективний діапазон швидкостей та показують, що середня швидкість групи та південно-західний сценарій забезпечують найнижчі енергетичні штрафи для учасників.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на моделюванні за допомогою експериментально валідованих рівнянь для конкретної археологічної слідової пам'ятки.",
+  "glossary": [
+   {
+    "term": "Вартість транспорту (Cost of Transport)",
+    "note": "Кількість енергії, необхідна для переміщення на певну відстань."
+   },
+   {
+    "term": "Антропологічна слідова пам'ятка (Footprint archaeological site)",
+    "note": "Місце знахідки викопних слідів ніг давніх людей, яке використовується для реконструкції їхньої поведінки."
+   }
+  ]
  }
 }

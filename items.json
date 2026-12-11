@@ -4899,40 +4899,6 @@
    }
   ]
  },
- "e653d5aabd": {
-  "title": "Home security cameras as a tool for behavior observations and science affordability",
-  "abstract": "Reliably capturing transient animal behavior in the field and laboratory remains a logistical and financial challenge, especially for small ectotherms. Here, we evaluate home security cameras as affordable, accessible and suitable alternatives for monitoring small, cold-blooded animals historically overlooked by commercial camera traps. These cameras are often lightweight, weather-resistant, operate offline or online, store data continuously for up to four weeks and can use phone notifications over local Wi-Fi to alert users to behaviorally relevant events. We first benchmark a representative home security camera against an established trail camera under matched laboratory conditions in both continuous and motion-triggered modes, comparing event detection, recording duration, and missed-event rates. We then validate the system during a 1.5-month deployment in a tropical primary rainforest, assessing weather durability, sensitivity-versus-data-volume trade-offs, and whether behavioral measurements obtained in the laboratory are reproducible under natural conditions. We discuss the relative affordability of our system for researchers in the Global South, home to the largest ectotherm diversity.",
-  "journal": "PLoS ONE",
-  "date": "2026-10-26",
-  "doi": "10.1371/journal.pone.0360298",
-  "url": "https://doi.org/10.1371/journal.pone.0360298",
-  "kind": "article",
-  "open": true,
-  "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0360298&type=printable",
-  "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0360298&type=printable",
-  "id": "e653d5aabd",
-  "topics": [
-   "Поведенческая биология"
-  ],
-  "terms": [
-   "animal behavior"
-  ],
-  "archive_2026": true,
-  "summary": "У цьому дослідженні оцінюються домашні камерами безпеки як доступна і зручна альтернатива традиційним фотопасткам для спостереження за дрібними холоднокровними тваринами. Автори порівнюють таку камеру зі звичайною польовою камерою в лабораторних умовах, а також перевіряють її роботу під час 1,5-місячного польового випробування в тропічному лісі.",
-  "study_type": "Рецензована стаття",
-  "evidence": "moderate",
-  "evidence_reason": "Дослідження базується на порівнянні в лабораторних умовах та польовому тестуванні в одному тропічному регіоні.",
-  "glossary": [
-   {
-    "term": "ектотерми",
-    "note": "Тварини, температура тіла яких залежить від умов навколишнього середовища, наприклад, холоднокровні організми."
-   },
-   {
-    "term": "фотопастки",
-    "note": "Автоматичні камери, які використовуються для спостереження за тваринами в дикій природі."
-   }
-  ]
- },
  "6dfd8e0420": {
   "title": "Rainforest adaptation in late Homo erectus from southern China",
   "abstract": "Homo erectus represents one of the longest-persisting hominin species, with a geographic range from Africa to eastern Eurasia from approximately 1.9 million years ago1 to 108 thousand years ago (ka)2. Despite this, there are still large gaps in our understanding of the adaptation capabilities of this species and the extent of its persistence in China. Assumptions over ecological preferences based on the Trinil3, Sangiran4 and Ngandong2 (in Java) open woodland-grassland mosaics have persisted, combined with limited direct stable carbon isotope measurements in Asia. Here we present a rich temporal and environmental context for nine hominin teeth, eight of which were morphologically and genetically identified as H. erectus5, found in two sister caves in Guangxi province, southern China. We modelled 43 radiometric ages from five dating techniques to establish a timeline for H. erectus presence in this region. Stable and clumped isotopes and trace elements from teeth were used to establish the dominant environments and their behavioural responses. We show that H. erectus was present in southern China between 324 and 184 ka, which is substantially more recent than previously established in this region for unequivocally H. erectus fossils at approximately 400 ka. The evidence suggests that they were persisting in closed rainforest ecosystems, thought to be the domain of only Homo sapiens, and were demonstrating long-term mobility and ecological flexibility. This evidence challenges the assumptions over the ecological preferences and behavioural limitations of H. erectus.",
@@ -5072,44 +5038,6 @@
    {
     "term": "Цифрові гуманітарні науки",
     "note": "Галузь досліджень, що поєднує гуманітарні науки та комп'ютерні технології."
-   }
-  ]
- },
- "00b97bffc4": {
-  "title": "Open source laser-scanning photostimulation for neuroscience with Zapit",
-  "abstract": "Optogenetic tools are indispensable for understanding the causal neural mechanisms underlying animal behavior, providing millisecond-precision control over genetically defined neural populations. Random-access laser-scanning optogenetics is a powerful and underutilized method for transiently manipulating cortical activity in mice. Despite the utility of this technique, no general-purpose open-source implementation currently exists, and potential users need expertise across optics, real-time hardware control, and programming. This represents a major barrier to adoption, particularly for newly established research groups. Here we present 'Zapit', the first open-source general-purpose platform for random-access laser-scanning optogenetic experiments in head-fixed mice. Zapit is fully documented, has a user-friendly GUI, works in stereotaxic coordinates, and comes with easy-to-build hardware options that extend functionality beyond any published system. We validate Zapit's performance through electrophysiological recordings and cortical photoinhibition in behaving mice. Zapit is a novel and innovative tool with the potential to democratize laser-scanning optogenetics and significantly increase uptake throughout the scientific community.",
-  "journal": "eLife",
-  "date": "2026-10-26",
-  "doi": "10.7554/elife.111872.3",
-  "url": "https://doi.org/10.7554/elife.111872.3",
-  "kind": "article",
-  "open": true,
-  "oa_url": "https://doi.org/10.7554/elife.111872.3",
-  "pdf_url": "",
-  "id": "00b97bffc4",
-  "topics": [
-   "Поведенческая биология"
-  ],
-  "terms": [
-   "animal behavior"
-  ],
-  "archive_2026": true,
-  "summary": "У статті представлено «Zapit», першу загальнодоступну платформу з відкритим вихідним кодом для оптигенетичних експериментів із лазерним скануванням у мишей. Автори перевірили ефективність системи за допомогою електрофізіологічних записів та фотоінгібіції кори у піддослідних тварин.",
-  "study_type": "Рецензована стаття",
-  "evidence": "high",
-  "evidence_reason": "Ефективність платформи підтверджено за допомогою електрофізіологічних записів та кортикальної фотоінгібіції у мишей.",
-  "glossary": [
-   {
-    "term": "Оптигенетика",
-    "note": "Метод дослідження, що використовує світло для контролю за активністю генетично визначених нервових популяцій."
-   },
-   {
-    "term": "Фотоінгібіція",
-    "note": "Пригнічення активності нейронів за допомогою світлового впливу."
-   },
-   {
-    "term": "Електрофізіологічні записи",
-    "note": "Метод реєстрації електричної активності клітин або тканин нервової системи."
    }
   ]
  },
@@ -5516,6 +5444,117 @@
    {
     "term": "Астробіологія",
     "note": "Наука, що вивчає походження, еволюцію, поширення та майбутнє життя у Всесвіті."
+   }
+  ]
+ },
+ "71c7926171": {
+  "title": "A nothosaur-dominated marine reptile assemblage from the Alpine Middle Triassic (Anisian) of the Ducan area, Switzerland",
+  "abstract": "Alpine Triassic sauropterygians are documented by a rich fossil record predominantly originating from small intraplatform basins, such as the Monte San Giorgio in the Southern Alps. However, because these settings represent restricted environments dominated by small-sized autochthonous taxa, they paint an incomplete picture of the regional sauropterygian diversity that is difficult to compare with taphonomically and environmentally distinct records from neighbouring regions in the Western Tethys, like the Germanic Basin. We describe a new marine reptile assemblage from the late Anisian S-charl Formation of the eastern Swiss Alps (Canton Grisons) from a small but diverse fossil sample (25 individuals), enabling closer comparisons between the Alpine Triassic and other provinces. The fragmentary and disarticulated vertebrate remains originate from a current-influenced lagoonal setting showing strong taphonomical similarities to the Germanic Muschelkalk of Winterswijk, but temporally and geographically closer to the Besano Formation at Monte San Giorgio. The taxonomic composition of the S-charl Fm. assemblage is comparable to the Besano Fm. and includes placodonts, pachypleurosaurs, nothosaurs, and Tanystropheus. However, contrary to the Besano Fm., nothosaurs are numerically dominant. Diagnostic nothosaur remains are assigned to the eponymous genus Nothosaurus, abundant in the Germanic Basin but classically considered rare in the Alpine Triassic. These specimens document not only the large widespread species N. giganteus, but also a small-sized Nothosaurus species potentially representing a new taxon distinct from Muschelkalk taxa. We also briefly describe scarce marine reptile material from the underlying Ducan Fm. in the same region, including an unknown taxon with possible saurosphargid affinities.",
+  "journal": "Swiss Journal of Palaeontology",
+  "date": "2026-11-30",
+  "doi": "10.3897/sjp.145.201271",
+  "url": "https://doi.org/10.3897/sjp.145.201271",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://sjp.pensoft.net/article/201271/download/pdf/",
+  "pdf_url": "https://sjp.pensoft.net/article/201271/download/pdf/",
+  "id": "71c7926171",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "fossil record",
+   "reptile"
+  ],
+  "archive_2026": true,
+  "summary": "Досліджено новий комплекс морських рептилій пізнього анізійського віку з формації S-charl у східних Швейцарських Альпах, що налічує 25 особин. Головною знахідкою є чисельне домінування нотозаврів, зокрема великого виду Nothosaurus giganteus та дрібного потенційно нового виду, що контрастує з іншими альпійськими родовищами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі фактичної скам'янілої вибірки з 25 особин морських рептилій.",
+  "glossary": [
+   {
+    "term": "sauropterygians",
+    "note": "Вимерла група переважно морських рептилій мезозойської ери."
+   },
+   {
+    "term": "taphonomical",
+    "note": "Стосується процесів захоронення організмів та їх збереження у вигляді скам'янілостей."
+   },
+   {
+    "term": "nothosaurs",
+    "note": "Ряд вимерлих напівводних хижих морських рептилій з довготою шиєю."
+   }
+  ]
+ },
+ "4fd998ca89": {
+  "title": "Tail regeneration and growth following amputation in a Phelsuma day gecko",
+  "abstract": "Tissue sampling in scientific research prioritises methods that minimise impact. Many lizard species can autotomise and regenerate body parts, allowing for minimally invasive tissue collection. Tail amputation is often used to obtain muscle samples from lizards; however, the regeneration process may impose costs that affect the animal’s fitness. We examined tail regeneration and its effects on body and tail growth in captive Manapany day geckos, Phelsuma inexpectata, a species endemic to Réunion Island (Western Indian Ocean), following tail amputation for tissue sampling. Tail regeneration involved an initial lag phase corresponding to wound healing and latency period (mean duration: 17.4 ± 3.7 days), followed by regenerative outgrowth at an average rate of 0.04 ± 0.03 mm day−1. Bayesian modelling and hypothesis testing showed that regeneration rate increased with greater amputated tail length, while lag phase duration had no effect on regeneration rate. Regenerating geckos exhibited lower tail growth than control geckos in both sexes, with a potentially stronger effect in males. Snout–vent length growth did not differ detectably between regenerating and control females but showed a directional reduction in males. Male geckos and smaller individuals exhibited faster growth in both snout–vent length and tail length compared to females and larger individuals, respectively. The relatively slow regeneration rate and prolonged lag phase may result from tissue damage caused by tail amputation. Our findings highlight the importance of evaluating the impacts of tissue sampling methods to better understand their potential fitness consequences.",
+  "journal": "African Journal of Herpetology",
+  "date": "2026-11-30",
+  "doi": "10.1080/21564574.2026.2743545",
+  "url": "https://doi.org/10.1080/21564574.2026.2743545",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/21564574.2026.2743545?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/21564574.2026.2743545?needAccess=true",
+  "id": "4fd998ca89",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "gecko",
+   "lizard",
+   "lizards",
+   "geckos"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню регенерації хвоста та її впливу на загальний ріст у неволі денних геконів Манапані (Phelsuma inexpectata) після ампутації хвоста для відбору тканин. Основним висновком є те, що процес регенерації включав початкову фазу затримки та повільний ріст, причому регенеруючі гекони демонстрували менший приріст хвоста порівняно з контрольними особинами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на емпіричних спостереженнях за регенерацією та ростом контрольних і піддослідних тварин із застосуванням статистичного та баєсівського моделювання.",
+  "glossary": [
+   {
+    "term": "Автотомія",
+    "note": "Здатність тварини відкидати частину свого тіла (зокрема хвоста) у разі небезпеки."
+   },
+   {
+    "term": "Довжина від кінчика носа до клоаки",
+    "note": "Стандартний показник для вимірювання розміру тіла рептилій (Snout–vent length)."
+   }
+  ]
+ },
+ "cdfb5c3c3d": {
+  "title": "Adherence to linguistic laws in Java sparrow songs at the population and individual level",
+  "abstract": "Linguistic laws, which describe common statistical patterns in human language, are often studied in animal communication systems. Despite good evidence for adherence to these laws in nonhuman primate communication, there is still a paucity of data on other taxa. Birdsong is often used as a model for human language development due to similarities in vocal learning processes. Investigating whether birdsong also adheres to linguistic laws may provide further value or help determine the limitations of such comparisons. Here, we looked for patterns consistent with Menzerath's law, the tendency for longer sequences to be made up of smaller constituent parts, and Zipf's law of abbreviation, the tendency for more frequently used elements to be shorter in length, in the songs of Java sparrows, Padda oryzivora . We found that songs conformed to Menzerath's law at both the population and individual level; longer sequences were made up of shorter notes. This pattern was achieved through note type selection rather than the shortening of existing note types. Adherence to Menzerath's law may reflect species-specific constraints on song durations. We did not find evidence to support adherence to Zipf's law of abbreviation, either at the population or individual level; although the direction of effect was consistent with Zipf's law of abbreviation, more frequently used note types were not significantly shorter in length. However, as repertoire size in Java sparrows is small, we expect our power to detect Zipf's law of abbreviation to be weak. Although there may be some limitations in applying linguistic laws derived from human language to birdsong, these laws may still provide insights into animal and human communication systems.",
+  "journal": "Animal Behaviour",
+  "date": "2026-11-30",
+  "doi": "10.1016/j.anbehav.2026.123776",
+  "url": "https://doi.org/10.1016/j.anbehav.2026.123776",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0003347226003143/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0003347226003143/pdf",
+  "id": "cdfb5c3c3d",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal communication"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується дотримання лінгвістичних законів у піснях яванських горобців на популяційному та індивідуальному рівнях. Автори виявили, що пісні відповідають закону Менцерата, але не знайшли підтвердження закону скорочення Ціпфа.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження демонструє чіткі докази дотримання закону Менцерата, проте виявляє слабку статистичну потужність для перевірки закону Ціпфа через невеликий розмір репертуару птахів.",
+  "glossary": [
+   {
+    "term": "Закон Менцерата",
+    "note": "Статистична закономірність, згідно з якою дольші послідовності складаються з менших складових частин."
+   },
+   {
+    "term": "Закон скорочення Ціпфа",
+    "note": "Тенденція, за якої елементи, що використовуються частіше, мають меншу довжину."
    }
   ]
  }

@@ -6332,5 +6332,87 @@
     "note": "Еволюційний процес, що усуває шкідливі мутації з популяції."
    }
   ]
+ },
+ "033dd3aa97": {
+  "title": "Geoarchaeological evidence of karst instability at Grotta dei Santi: A multi-scalar perspective on cave microclimate and human occupation dynamics",
+  "abstract": "Understanding the drivers of occupation patterns at sheltered sites is of primary importance for reconstructing the behavior of Palaeolithic hunter-gatherers. These patterns are often linked to climate oscillations and related environmental factors, yet they frequently fail to explain the complex depositional and behavioral dynamics observed at the site level. Grotta dei Santi (Tuscany, Italy) is an important Palaeolithic site that exemplifies this mismatch between regional climate trends and local site-scale dynamics. The archaeological record documents a complex pattern of intermittent occupations of the cave by Neanderthal groups followed by their definitive abandonment. Both occupation and abandonment occurred during a period when climate and related ecological drivers (such as prey abundance) had not undergone any significant changes and remained generally favorable for settlement. This paper examines the clastic succession of Grotta dei Santi through high-resolution sedimentological data and a process-based analysis. The results demonstrate that the cave's sedimentary infilling accumulated during three main phases, during which geological processes appear to correspond to frequentation and abandonment of the cave. More specifically, these phases correspond to distinct stages of hydrological activity and depositional settings within the cave, documenting a complex evolution culminating in the development of a subterranean swamp where deposition was primarily driven by sediment-laden flows. This evidence suggests that human presence at the site was conditioned and ultimately halted by the cave system's endogenous hydrological evolution, rather than by regional climate patterns.",
+  "journal": "Quaternary Science Reviews",
+  "date": "2026-11-30",
+  "doi": "10.1016/j.quascirev.2026.110407",
+  "url": "https://doi.org/10.1016/j.quascirev.2026.110407",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.quascirev.2026.110407",
+  "pdf_url": "",
+  "id": "033dd3aa97",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "neanderthal",
+   "palaeolithic",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження розглядає причини заселення та залишення палеолітичної стоянки Гротта-дей-Санті неандертальцями. Автори з'ясували, що людська присутність залежала не від регіональних кліматичних змін, а від ендогенної гідрологічної еволюції печерної системи.",
+  "study_type": "рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Висновок ґрунтується на детальних седиментологічних даних високої роздільної здатності та процесно-орієнтованому аналізі кластичної сукцесії.",
+  "glossary": [
+   {
+    "term": "Геоархеологія",
+    "note": "Міждисциплінарна галузь, що застосовує методи наук про Землю до археологічних досліджень."
+   },
+   {
+    "term": "Седиментологія",
+    "note": "Наука про осадові гірські породи та процеси їх утворення."
+   },
+   {
+    "term": "Кластична сукцесія",
+    "note": "Послідовність шарів осадових уламкових порід."
+   }
+  ]
+ },
+ "c011b2d60d": {
+  "title": "Identifying the Levant as a potential contact and interbreeding zone for Neanderthals and modern humans",
+  "abstract": "The timing of interbreeding between modern humans and Neanderthals has been the subject of numerous studies, but its geography remains largely unknown. Genetic evidence suggests three main interbreeding events: in Marine Isotope Stage (MIS) 7 (~ 250–200 ka), MIS 5 (~ 120–100 ka) and around the MIS 4–3 transition (~ 60–50 ka). Some other studies suggest that the main admixture pulse have occurred c. 50–43 ka. Here, we used archaeological sites dated to 60–50 ka and 50–43 ka associated with Neanderthal and modern human presence, together with paleoenvironmental data, to reconstruct the habitat suitability of both species using ecological niche modeling (ENM). By assessing their geographic overlap, we identified potential zones of contact and possible interbreeding. The two main overlap areas were the Iberian Peninsula and the Levant. Given its position on the main out-of-Africa dispersal route and the fossil, archaeological and genetic evidence, we consider the Levant the more likely contact zone during the third event. This provides independent ecological support for the long-standing view of the Levant as a contact zone. Previous research identified the Zagros Mountains in Iran as a potential interbreeding zone during the second event (MIS 5). Combining these results can help to understand the dynamics of interbreeding in time and space. The potential contact zones identified here should be priorities for future archaeological research.",
+  "journal": "Scientific Reports",
+  "date": "2026-11-29",
+  "doi": "10.1038/s41598-026-80820-7",
+  "url": "https://doi.org/10.1038/s41598-026-80820-7",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-80820-7_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-80820-7_reference.pdf",
+  "id": "c011b2d60d",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "neanderthals",
+   "neanderthal",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене визначенню географічного розташування зон схрещування між неандертальцями та сучасними людьми. Використовуючи моделювання екологічних ніш та археологічні дані, автори встановили, що Левант був найбільш імовірною зоною контакту під час третьої події схрещування.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Оцінка ґрунтується на моделюванні екологічних ніш та аналізі археологічних і палеосередовищних даних для визначення зон перекриття ареалів.",
+  "glossary": [
+   {
+    "term": "моделювання екологічних ніш",
+    "note": "Метод, що використовує комп'ютерні алгоритми для прогнозування придатності середовища проживання видів на основі даних про навколишнє середовище."
+   },
+   {
+    "term": "адміксія",
+    "note": "Процес схрещування між генетично різними популяціями або видами."
+   },
+   {
+    "term": "Marine Isotope Stage",
+    "note": "Морські ізотопні стадії, що є періодами глобальних кліматичних змін, які реконструюються за ізотопами кисню в глибоководних осадових породах."
+   }
+  ]
  }
 }

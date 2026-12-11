@@ -5557,5 +5557,120 @@
     "note": "Тенденція, за якої елементи, що використовуються частіше, мають меншу довжину."
    }
   ]
+ },
+ "02e8fdd4c0": {
+  "title": "Traffic Noise Effects on Anuran Vocalizations: Methodological Challenges and Opportunities",
+  "abstract": "Anthropogenic noise pollution disrupts animal communication and can negatively impact ecosystems. Over the last two decades, an increasing number of studies have assessed the effects of traffic noise on anuran vocalizations. However, it is unclear whether there are general patterns about the impact of traffic noise on the calling behavior of this group. After a systematic search, we identified three methodological approaches used in the field: Playback, Spatial, and Temporal experiments. Our review reveals that traffic noise elicits diverse, but not consistent, spectral-temporal changes in vocalizations among anuran species. Each of the three main methodologies used provides valuable but distinct insights into how traffic noise affects frog vocal behavior. Playback experiments offer strong causal inference but may have limited ecological validity. Spatial approaches capture natural variation and population-level effects, but the interpretation of the findings is limited by habitat differences and challenges associated with site independence. Temporal studies reveal rapid behavioral adjustments to fluctuating noise but are constrained by narrow sampling windows. We suggest combining methods to enhance validity, despite increased logistical complexity. Our results indicate that methodological descriptions often lack key information. Many studies provide minimal descriptions of the noise stimuli used and often omit key spectral, temporal, and intensity information, despite their strong influence on acoustic masking. Given that the spectrum and level of traffic noise can shift substantially with different factors (e.g., road surface, vehicle type, speed, traffic volume, and urban structure), detailed characterizations of noise pollution are needed to adequately interpret biological responses. Ultimately, we identify methodological issues that reduce internal, external, and ecological validity and constrain our ability to make broad conclusions reflecting the impact of noise pollution on frogs and toads. We outline reporting standards to improve reproducibility across studies and lay the foundation for robust approaches in future studies.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-11-30",
+  "doi": "10.1002/ece3.74730",
+  "url": "https://doi.org/10.1002/ece3.74730",
+  "kind": "review",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74730",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74730",
+  "id": "02e8fdd4c0",
+  "topics": [
+   "Герпетология",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "frog",
+   "frogs",
+   "toads",
+   "animal communication"
+  ],
+  "archive_2026": true,
+  "summary": "У цьому огляді досліджується вплив транспортного шуму на вокалізацію безхвостих амфібій та оцінюються три основні методологічні підходи, що використовуються у цій сфері. Автори виявили, що дорожній шум спричиняє різноманітні, але не узгоджені спектрально-темпоральні зміни у вокалізації, а також наголошують на нестачі детальних описів параметрів шуму в існуючих дослідженнях.",
+  "study_type": "Огляд (рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Висновки ґрунтуються на систематичному пошуку та аналізі попередніх досліджень, проте виявлено методологічні обмеження та нестачу важливих даних у наявній літературі.",
+  "glossary": [
+   {
+    "term": "Анурани",
+    "note": "Ряд безхвостих земноводних, що включає жаб та ропух."
+   },
+   {
+    "term": "Акустичне маскування",
+    "note": "Явище, за якого сторонній шум заважає тваринам сприймати або передавати звукові сигнали."
+   },
+   {
+    "term": "Спектрально-темпоральні зміни",
+    "note": "Зміни у частотних та часових характеристиках звукових сигналів."
+   }
+  ]
+ },
+ "bc0e102ac2": {
+  "title": "Monarch butterfly Na + /K + -ATPase substitutions match plant chemical defense of their dominant milkweed host species",
+  "abstract": "Convergent evolution at the same molecular positions is often interpreted as evidence of predictable adaptation, yet whether alternative substitutions at these conserved sites indicate local adaptation remains unresolved. Many insect lineages feeding on milkweeds have independently evolved substitutions at the same three amino acid positions in their Na+/K+-ATPases, providing resistance to milkweeds' toxic cardenolides. Here we investigate whether the monarch butterfly's particular substitutions (111V, 119S, 122H) reflect specific adaptation to their dominant host plants. We found that the monarch's amino acid substitutions conferred stronger enzymatic resistance to the chemical defense of their four dominant milkweed hosts relative to minor hosts. Genome-edited Drosophila with VSH also showed rescued survival and growth on diets spiked with extracts of the dominant, but not minor, milkweed hosts. Minor milkweed hosts inhibited sensitive and resistant enzymes equally and decreased organismal performance of sensitive and resistant fly lines equally. The in vitro and in vivo advantage on dominant hosts was explained by cardenolide composition, not by cardenolide concentration or uptake into the body. Both fly lines showed low levels of toxin sequestration, accumulating cardenolides proportional to their concentration in diverse milkweed-spiked diets. In sum, the monarch's resistance substitutions closely match the defense chemistry of their dominant milkweed hosts, without altering toxin sequestration. Together, cardenolides and other specialized metabolites in host plants have likely created a selective environment that has shaped the specific substitutions in Na+/K+-ATPases across specialized herbivores. Alternative substitutions at convergent positions may allow fine-tuning of molecular adaptation to the ecological agents of natural selection.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-11-30",
+  "doi": "10.1073/pnas.2621346123",
+  "url": "https://doi.org/10.1073/pnas.2621346123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1073/pnas.2621346123",
+  "pdf_url": "",
+  "id": "bc0e102ac2",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "convergent evolution",
+   "natural selection"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню замін амінокислот у ферменті Na+/K+-АТФ-ази метелика-монарха, які забезпечують стійкість до токсичних карденолідів рослин-господарів. Автори виявили, що ці специфічні заміни забезпечують сильніший ферментний захист проти чотирьох домінуючих видів ваточника порівняно з мінорними хостами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження включає як біохімічні аналізи in vitro, так і експерименти in vivo на геномно-редагованих мухах Drosophila.",
+  "glossary": [
+   {
+    "term": "Na+/K+-ATPase",
+    "note": "Ключовий фермент клітинної мембрани, який транспортує іони натрію та калію і є мішенню для рослинних токсинів."
+   },
+   {
+    "term": "Карденоліди",
+    "note": "Тип токсичних хімічних сполук, які рослини використовують як захист від гербіворів."
+   },
+   {
+    "term": "Секвестрація токсинів",
+    "note": "Здатність організму накопичувати та використовувати токсичні речовини для власного захисту."
+   }
+  ]
+ },
+ "129275bd34": {
+  "title": "Immediate behavioural responses to acoustic playback and a visual predator model in guppies (Poecilia reticulata)",
+  "abstract": "Anthropogenic noise sources often have detrimental impacts on aquatic animals, for instance altering their antipredator responses. However, conducting experiments to assess these impacts in natural environments is costly and it is particularly difficult to exclude extraneous abiotic and biotic confounding factors. Laboratory-based experiments provide a valuable opportunity and controlled approach to studying these effects. We investigated whether ongoing acoustic playback modifies responses to a visual predator cue in the Trinidadian guppy ( Poecilia reticulata ), a model species in behavioural ecology and evolution. Each subject was assigned to either acute noise playback or an ambient control with silent playback. Within the same experimental trial, we assessed immediate behavioural responses to playback onset and subsequently examined whether acoustic treatment modified responses to a visual predator model. We compared swimming speed, startle counts, and freezing-bout counts between acoustic treatments during the first 20 s after playback began. We assessed predator-related changes using the 20 s immediately before and after model presentation. Direct comparisons of predator-related behavioural change scores did not detect statistically significant differences between acoustic treatments in startle responses, freezing, or swimming speed. At playback onset, no statistically significant differences between acoustic treatments were detected in startle responses or freezing bouts, whereas swimming speed was significantly higher under acute noise playback than under ambient control conditions. Following predator presentation, the number of freezing bouts increased significantly within both acoustic treatments, while no statistically significant changes in startle responses or swimming speed were detected. These findings characterise immediate behavioural responses under controlled laboratory conditions but do not establish equivalence between acoustic treatments or demonstrate detrimental effects or fitness consequences. Further research is needed to assess the persistence and ecological relevance of the observed behavioural responses.",
+  "journal": "BMC Ecology and Evolution",
+  "date": "2026-11-30",
+  "doi": "10.1186/s12862-026-02622-9",
+  "url": "https://doi.org/10.1186/s12862-026-02622-9",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1186/s12862-026-02622-9",
+  "pdf_url": "",
+  "id": "129275bd34",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "behavioural ecology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчало, чи впливає акустичне відтворення антропогенного шуму на поведінкові реакції тринідадських гупі на візуальний сигнал хижака в лабораторних умовах. Результати показали, що швидкість плавання була суттєво вищою під час відтворення шуму порівняно з контролем, проте прямих відмінностей у реакціях на хижака між акустичними умовами виявлено не було.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на контрольованому лабораторному експерименті з модельною візуальною загрозою та шумовим відтворенням, проте не доводить екологічних наслідків у природному середовищі.",
+  "glossary": [
+   {
+    "term": "Poecilia reticulata",
+    "note": "Наукова назва тринідадського гупі, який використовується як модельний вид у поведінковій екології."
+   },
+   {
+    "term": "Антихижацька реакція",
+    "note": "Поведінкова реакція тварини, спрямована на уникнення або захист від нападу хижака."
+   }
+  ]
  }
 }

@@ -6030,5 +6030,121 @@
     "note": "Вимерлий вид або підвиду людей, відомий за генетичними рештками."
    }
   ]
+ },
+ "a933a4e0e2": {
+  "title": "Hidden diversity in mesophotic ecosystems: new insights into the coral genus Madracis (Scleractinia: Pocilloporidae) in the western central Atlantic, including a new species description",
+  "abstract": "Mesophotic coral ecosystems remain among the least explored marine habitats and are increasingly recognized as reservoirs of undocumented biodiversity. In this study, we investigate the diversity and relationships of mesophotic and deep-water colonial species of the coral genus Madracis in the western central Atlantic, with a particular focus on the widespread species Madracis myriaster. These species are known to be habitat forming, thus playing an important ecological role. Using an integrative approach that combines multiple genetic techniques-nuclear ultraconserved elements and exon loci, single nucleotide polymorphisms, complete mitochondrial genomes-and morphological analyses, we reveal the presence of a previously unrecognized cryptic lineage. Phylogenomic reconstructions and species delimitation analyses consistently recover two well-supported, genetically distinct lineages within M. myriaster, with one lineage representing a new species herein described as Madracis primalba sp. nov. We also characterize for the first time-both genetically and morphometrically-two additional mesophotic and deep Madracis species (Madracis asperula and Madracis brueggemanni) filling an important gap in the knowledge of the genus and geographic diversity. Our results highlight the power of integrative approaches in revealing overlooked diversity and provide a robust framework for future biodiversity assessments, conservation, and restoration of deep coral communities.",
+  "journal": "PeerJ",
+  "date": "2026-11-30",
+  "doi": "10.7717/peerj.21933",
+  "url": "https://doi.org/10.7717/peerj.21933",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.7717/peerj.21933",
+  "pdf_url": "",
+  "id": "a933a4e0e2",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню різноманітності мезофотичних та глибоководних кораблів роду Madracis у західній частині центральної Атлантики з акцентом на вид Madracis myriaster. За допомогою інтегративного підходу, що поєднує генетичний та морфологічний аналізи, вчені виявили новий криптичний вид Madracis primalba sp. nov.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на поєднанні багатьох генетичних методик та морфологічних аналізах.",
+  "glossary": [
+   {
+    "term": "Мезофотні екосистеми",
+    "note": "Морські середовища існування на глибинах із помірним освітленням, які залишаються маловивченими."
+   },
+   {
+    "term": "Ультраконсервативні елементи",
+    "note": "Дільниці геному, які практично не змінилися в процесі еволюції у різних видів."
+   },
+   {
+    "term": "Однонуклеотидні поліморфізми",
+    "note": "Відмінності в одну нуклеотидну основу ДНК між особами одного виду."
+   }
+  ]
+ },
+ "75a498b5b9": {
+  "title": "Recalibrating the human mutation rate: insights from trios, tissues, and new technologies",
+  "abstract": "Studies of human origins depend on an estimate of the human mutation rate to translate patterns of genetic differentiation into dates. Collection of mutation data from tens of thousands of families has now pinpointed this rate to within a narrow range: we review evidence that a rate of 4.1×10-10 muts/site/year accurately calibrates demographic inference within the last 500 000 years, with departure from this rate expected only for deeper events involving hominins with substantially shorter generation times than modern humans. Though this rate is not much different from previous per-year mutation rates estimated from smaller datasets in past decades, modern germline and somatic datasets have uncovered new biological knowledge regarding how mutations are distributed across tissues, life histories, and rates of cell division. These discoveries have led to the recognition that CpG transitions track cell divisions while most other germline mutations arise from DNA damage and translesion synthesis, reversing the longstanding view that CpG transitions reflect spontaneous cytosine deamination while non-CpG mutations arise from replication errors. The human germline mutational portrait is further complicated by rare heritable mutator alleles, population-specific mutational processes, and tradeoffs between single-nucleotide and indel mutagenesis. Such phenomena complicate simple molecular clock analyses, but enrich our power to use large datasets for complex evolutionary inference.",
+  "journal": "Current Opinion in Genetics & Development",
+  "date": "2026-11-06",
+  "doi": "10.1016/j.gde.2026.102554",
+  "url": "https://doi.org/10.1016/j.gde.2026.102554",
+  "kind": "review",
+  "open": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0959437X26001218/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0959437X26001218/pdf",
+  "id": "75a498b5b9",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominins"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізують частоту мутацій у людини на основі даних про сім'ї та нових технологій. Головний висновок полягає в тому, що показник 4,1×10-10 мутацій на сайт за рік точно калібрує демографічні висновки за останні 500 000 років.",
+  "study_type": "Огляд (рецензований)",
+  "evidence": "high",
+  "evidence_reason": "Дані зібрано з десятків тисяч сімей, що дозволило визначити частоту мутацій у вузькому діапазоні.",
+  "glossary": [
+   {
+    "term": "CpG-переходи",
+    "note": "Тип мутацій, які відстежують клітинні поділи у ДНК."
+   },
+   {
+    "term": "інделі (indel)",
+    "note": "Випадіння або вставка нуклеотидів у послідовності ДНК."
+   },
+   {
+    "term": "транслізійний синтез",
+    "note": "Процес реплікації ДНК, який дозволяє клітинам копіювати пошкоджену матрицю ДНК."
+   }
+  ]
+ },
+ "8ef2bfa285": {
+  "title": "Relevance of the Avalon Assemblage as an Astrobiological Analog for Icy Ocean Worlds",
+  "abstract": "We discuss the astrobiological potential of Earth's first animals--the nearly 600-million-year-old Avalon assemblage--and the relevance that these ancient communities may have for the search for life on icy or cold water worlds. The Avalon assemblage originated on deep, dark, salty, and cold seafloors with intriguing similarities to hypothesized icy ocean world habitats. These fossils provide an opportunity to study the signatures of entire communities of organisms that lived under conditions unlike those on Earth today. We discuss how information gleaned from the Avalon assemblage applies to the search for life on icy ocean worlds and explore how the physicochemical nature of their habitat could provide insights for astrobiology search strategies. Although the focus in astrobiology is on microbial communities, complex macroscopic life modifies its environment in ways and at scales that microbes cannot. The Avalon assemblage allows investigation of the circumstances under which such life emerged, clarifying the role of stochastic and probabilistic processes in evolution. Avalonian communities and their paleoenvironments capture the ecosystems of a world in transition from microbe- to animal-dominated, illuminating the potential changes driven by these first animals-and their potentially detectable biosignatures. We close by framing questions that can leverage insights from the Avalon assemblage for biosignature detection and identify research opportunities for further exploration.",
+  "journal": "Astrobiology",
+  "date": "2026-11-05",
+  "doi": "10.1177/15311074261505107",
+  "url": "https://doi.org/10.1177/15311074261505107",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.repository.cam.ac.uk/bitstreams/81a1dfac-9aae-4caf-8750-9b36af2a0abe/download",
+  "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/81a1dfac-9aae-4caf-8750-9b36af2a0abe/download",
+  "id": "8ef2bfa285",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "astrobiological",
+   "ocean worlds",
+   "search for life",
+   "ocean world",
+   "astrobiology",
+   "biosignatures",
+   "biosignature"
+  ],
+  "archive_2026": true,
+  "summary": "У статті обговорюється астробіологічний потенціал перших тварин Землі — авалонівського комплексу віком близько 600 мільйонів років — та його актуальність для пошуку життя на крижаних океанічних світах. Досліджуються екосистеми та середовище існування цих організмів для розуміння біосигнатур складного життя та вдосконалення стратегій пошуку позаземного життя.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст є оглядовим обговоренням концепцій та стратегій для астробіології без надання нових кількісних чи експериментальних даних.",
+  "glossary": [
+   {
+    "term": "авалонівський комплекс",
+    "note": "Спільнота перших тварин на Землі віком майже 600 мільйонів років, що жила в глибоких, темних, солоних і холодних морських водах."
+   },
+   {
+    "term": "біосигнатури",
+    "note": "Об'єкти, елементи або речовини, які слугують науковими доказами наявності життя у минулому чи теперішньому."
+   }
+  ]
  }
 }

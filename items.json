@@ -6259,5 +6259,78 @@
     "note": "Науковий напрямок, що досліджує походження, еволюцію та поширення життя у Всесвіті."
    }
   ]
+ },
+ "5af29088eb": {
+  "title": "Signs of Eagle Predation on a 22‐ kg Adult Primate",
+  "abstract": "OBJECTIVES: Some researchers have adopted a 20 kg upper limit to avian predation on primates, with no confirmed cases exceeding 13 kg. Here, we report evidence of eagle interactions with adult male olive baboons (Papio anubis) and evaluate the implications for understanding past predation pressures during hominin evolution. MATERIALS AND METHODS: Fieldwork was conducted in Réserve Naturelle et Culturelle d'Ennedi, Chad, in February-March 2025. Surveys of sandstone cliffs and talus deposits yielded cranial and postcranial remains of P. anubis, including proximal femora. We measured the superoinferior breadth of each femoral head to estimate body mass using established cercopithecid regression equations. The remains were examined for taphonomic signatures of eagle predation. RESULTS: Our sample of nine individuals includes eight adult males with a mean estimated body mass of 22.2 ± 3.8 kg. We observed punctured orbits in two males, along with a raked scapula, two telling signs of eagle predation and/or feeding activity. One male was associated with a femur, enabling a body mass estimate of 21.8 kg. Postscript: in June 2026, we recovered the cranium and partial skeleton of an adult male with an estimated body mass of 26.2 kg; and again, we observed evidence of talon punctures and severe raking of the scapulae. DISCUSSION: Our findings are consistent with the depredations of Verreaux's eagles (Aquila verreauxii). If confirmed, the interaction exceeds the primate body-mass threshold deemed susceptible to avian predation, indicating that moderately large primates, including some hominins, may have experienced greater avian predation pressure than previously recognized.",
+  "journal": "American Journal of Biological Anthropology",
+  "date": "2026-11-01",
+  "doi": "10.1002/ajpa.70377",
+  "url": "https://doi.org/10.1002/ajpa.70377",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajpa.70377",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajpa.70377",
+  "id": "5af29088eb",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominin",
+   "hominins"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує залишки дорослих приматів, зокрема саців оливкових бабуїнів, зі слідами нападу орлів у Чаді. Головна знахідка вказує на те, що орли можуть полювати на приматів вагою понад 22 кг, що перевищує попередні межі маси тіла для пташиного хижацтва.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Наявні сліди від кігтів та пошкодження кісток на декількох особинах свідчать про ймовірне пташине хижацтво.",
+  "glossary": [
+   {
+    "term": "Тафономія",
+    "note": "Науковий розділ, що вивчає процеси походження та збереження решток організмів у викопному стані."
+   },
+   {
+    "term": "Церкопітекоїдні",
+    "note": "Родина приматів, до якої належать мавпи Старого Світу."
+   }
+  ]
+ },
+ "2d8ee5f1dd": {
+  "title": "Neanderthal introgressed ancestry reveals human genomic regions enriched with recessive deleterious mutations",
+  "abstract": "Negative selection on deleterious mutations plays a key role in shaping human genetic variation, yet the dominance effects of these mutations remain poorly understood because existing statistical methods often cannot distinguish dominance effects from the overall selective effects. In this work, we take a fundamentally different approach by leveraging the distribution of Neanderthal ancestry across the human genome. Simulations show that recessive deleterious mutations can increase archaic introgressed ancestry through heterosis in the absence of positive selection, in contrast to the depletion expected under additive effects. We use this signal to develop DominL, a machine learning classifier trained on simulations of human demography with Neanderthal introgression to identify megabase-scale genomic windows enriched with recessive mutations. DominL demonstrates robust accuracy, with particularly high power in exon-dense regions. Applied to 7 non-African populations from the 1000 Genomes Project, DominL identifies approximately 3-9% of the genome as enriched for recessive mutations, with most high-confidence regions shared across populations. Predicted regions show patterns consistent with expected signatures from recessive mutations, including weakened background selection, depletion of runs of homozygosity, and enrichment of non-additive trait-associated variants. These regions also contain genes associated with metabolic and immune-related functions.",
+  "journal": "Nature Communications",
+  "date": "2026-10-31",
+  "doi": "10.1038/s41467-026-78708-1",
+  "url": "https://doi.org/10.1038/s41467-026-78708-1",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-78708-1_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-78708-1_reference.pdf",
+  "id": "2d8ee5f1dd",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "neanderthal"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню домінантних ефектів шкідливих мутацій у геномі людини за допомогою аналізу неандертальської спадковості. Автори розробили алгоритм машинного навчання DominL, який виявив, що близько 3-9% геному людини збагачені рецесивними мутаціями.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на комп'ютерне моделювання та аналіз популяційних даних із проєкту «1000 геномів».",
+  "glossary": [
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генетичного матеріалу від одного виду до іншого внаслідок схрещування."
+   },
+   {
+    "term": "Гетерозис",
+    "note": "Ефект гібридної сили, за якого нащадки мають кращі показники виживаності порівняно з батьківськими формами."
+   },
+   {
+    "term": "Негативний відбір",
+    "note": "Еволюційний процес, що усуває шкідливі мутації з популяції."
+   }
+  ]
  }
 }

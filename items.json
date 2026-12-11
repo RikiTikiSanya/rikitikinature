@@ -6414,5 +6414,89 @@
     "note": "Морські ізотопні стадії, що є періодами глобальних кліматичних змін, які реконструюються за ізотопами кисню в глибоководних осадових породах."
    }
   ]
+ },
+ "8f785c2371": {
+  "title": "The Zambezian Biome: A Biogeographic Pump for Quaternary Hominin Evolution",
+  "abstract": "Human evolutionary research in Africa draws primarily on evidence from nutrient-rich savanna ecosystems in eastern or southern Africa. The nutrient-poor open woodland savannas of the Zambezian Biome (ZB) are a distinct ecoregion that physically separates these better-studied areas. Understanding the paleoenvironmental history of the ZB has vital implications for hominin evolution and biogeographic dynamics within its boundaries and in adjacent regions. For more than 100 years, the ZB has made important contributions to the Pliocene-Quaternary fossil and archeological records, but low levels of research investment have limited understanding of its long-term significance. Fresh research underscores this region as rich in potential, with distinctive Quaternary oscillations in open habitat availability, strong intra-annual seasonality, and persistent availability of nutrient-rich river valley grasslands. Fossil, paleoenvironmental, archeological, and geochronological data show that the region had the potential to act as a regional biogeographic pump for large vertebrate communities, including hominins, from at least the Early Pleistocene, making it an important region for hominin interactions and dispersals.",
+  "journal": "Evolutionary Anthropology Issues News and Reviews",
+  "date": "2026-11-24",
+  "doi": "10.1002/evan.70053",
+  "url": "https://doi.org/10.1002/evan.70053",
+  "kind": "review",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "8f785c2371",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "hominin",
+   "hominins",
+   "archeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження розглядає Замбезійський біом як окремий екорегіон саван, який фізично відокремлює Східну та Південну Африку. Нові дані показують, що цей регіон міг діяти як біогеографічна помпа для великих хребетних і гомінінів від раннього плейстоцену.",
+  "study_type": "Огляд",
+  "evidence": "moderate",
+  "evidence_reason": "Нові дані свідчать про потенціал регіону, проте низький рівень інвестицій у дослідження історично обмежував розуміння його довгострокового значення.",
+  "glossary": [
+   {
+    "term": "Замбезійський біом",
+    "note": "Бідний на поживні речовини екорегіон відкритих рідколісних саван у Африці."
+   },
+   {
+    "term": "Біогеографічна помпа",
+    "note": "Регіон, який спричиняв міграції та взаємодії видів під час екологічних коливань."
+   },
+   {
+    "term": "Гомініни",
+    "note": "Триба приматів, яка включає сучасних людей та їхніх вимерлих предків."
+   }
+  ]
+ },
+ "19d99acbb0": {
+  "title": "The Dadong Paleolithic Site in Helong, Jilin",
+  "abstract": "Located in the Changbai Mountains of Jilin Province, the Dadong site is the largest open-air late Paleolithic site in northeastern China and the broader Northeast Asian region. Excavations from 2021 to 2024 yielded a total of 19,162 lithic artifacts and animal fossils from a high-resolution stratigraphic sequence spanning 50 to 15 ka BP. The continuous archaeological record spans three phases. Phase I (50–30 ka BP) featured a simple core-and-flake industry associated with large mammal fossils. Phase II (28–24 ka BP) documented the emergence of blade technology and early pressure-flaked microblades, alongside tools such as burins and partially ground stone tools. Phase III (17–15 ka BP) marked the maturation of microblade technology, represented by wedge-shaped microblade cores accompanied by burins, end scrapers, and bifacial points. Dominated by obsidian raw materials, these lithic assemblages establish an uninterrupted Paleolithic cultural sequence. The site provides vital physical evidence—including artificial stone features—for reconstructing how lithic technology transitioned from a small-flake industry to blade and microblade technologies, and how hominins adapted ecologically during the Last Glacial period.",
+  "journal": "Chinese Archaeology",
+  "date": "2026-11-01",
+  "doi": "10.1515/char-2026-0002",
+  "url": "https://doi.org/10.1515/char-2026-0002",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "19d99acbb0",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "hominins",
+   "paleolithic",
+   "excavations",
+   "archaeological",
+   "stone tools"
+  ],
+  "archive_2026": true,
+  "summary": "У статті описано палеолітичну стоянку Дадун у провінції Цзілінь, яка є найбільшою відкрита стоянкою пізнього палеоліту на північному сході Китаю та ширшому регіоні Північно-Східної Азії. Розкопки 2021-2024 років виявили понад 19 000 артефактів та викопних решток тварин у стратиграфічній послідовності від 50 до 15 тисяч років тому, що демонструє еволюцію кам'яної індустрії.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Високий рівень доказовості базується на масштабних розкопках із знахідкою понад 19 000 артефактів у чіткій стратиграфічній послідовності.",
+  "glossary": [
+   {
+    "term": "lithic artifacts",
+    "note": "Штучні вироби з каменю, створені стародавніми людьми."
+   },
+   {
+    "term": "microblade technology",
+    "note": "Технологія виготовлення дрібних кам'яних пластинок, які використовувалися як знаряддя праці."
+   },
+   {
+    "term": "stratigraphic sequence",
+    "note": "Послідовність шарів гірських порід або ґрунту, що допомагає встановити вік знахідок."
+   }
+  ]
  }
 }

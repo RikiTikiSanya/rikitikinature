@@ -6146,5 +6146,118 @@
     "note": "Об'єкти, елементи або речовини, які слугують науковими доказами наявності життя у минулому чи теперішньому."
    }
   ]
+ },
+ "1af58101c4": {
+  "title": "Carotenoid-producing bacteria from the aphotic zones of Morca Cave (Türkiye) and the cave’s relevance as a terrestrial analogue for subsurface astrobiology",
+  "abstract": "Caves serve as terrestrial analogues for extraterrestrial subsurface environments: permanently dark, nutrient-poor and physicochemically stable on biologically relevant timescales. Morca Cave (Anamur, Mersin, Türkiye) extends to depths below 1200 m and is one of Türkiye’s deepest and least disturbed cave systems. Within our study, Gram-positive bacteria dominated at four of the five sampling sites (64.4–86.7%), while Gram-negative bacteria predominated at only one site (51.4%). Thirty-nine isolates produced visible yellow or orange pigmentation under laboratory conditions and were selected for further characterisation. Thin-layer chromatography detected xanthophyll-type pigments in 35 of these 39 isolates and a β-carotene-range spot in 22. HPLC tentatively identified a lutein-like xanthophyll in 36 of 39 isolates at concentrations of 1.34–34.65 ppb. Only two isolates yielded quantifiable HPLC peaks tentatively assigned to putative β-carotene; the remaining high-Rf TLC bands likely correspond to other apolar carotenoids. All pigment identifications are tentative, based on TLC and HPLC matching against authentic standards, and require LC-MS/MS or NMR confirmation. 16S rRNA gene sequencing assigned 31 of the 39 pigmented isolates to known taxa. Actinomycetia accounted for 20 isolates, Betaproteobacteria for six, Alphaproteobacteria for two, Bacilli for two and Gammaproteobacteria for one. Lutein-like pigment was recovered from bacteria isolated from surface samples at all three depths (−400, −620, −680 m) and from sediment samples at −400 and −620 m under standard heterotrophic cultivation; these isolates therefore retain biosynthetic capacity for carotenoid production independent of light. To our knowledge, this is the first study combining carotenoid profiling with 16S rRNA gene-based taxonomic assignment across a vertical depth gradient in a Turkish deep-karst cave system. The pigment concentration ranges and taxonomic distribution reported here provide an initial empirical reference dataset for carotenoid biosignature research in aphotic, oligotrophic subsurface environments proposed as terrestrial analogues for Mars and icy-moon habitability studies.",
+  "journal": "International Journal of Astrobiology",
+  "date": "2026-11-03",
+  "doi": "10.1017/s147355042610038x",
+  "url": "https://doi.org/10.1017/s147355042610038x",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E811AE81EE9A08E871FFE81184419C79/S147355042610038Xa.pdf/div-class-title-carotenoid-producing-bacteria-from-the-aphotic-zones-of-morca-cave-turkiye-and-the-cave-s-relevance-as-a-terrestrial-analogue-for-subsurface-astrobiology-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E811AE81EE9A08E871FFE81184419C79/S147355042610038Xa.pdf/div-class-title-carotenoid-producing-bacteria-from-the-aphotic-zones-of-morca-cave-turkiye-and-the-cave-s-relevance-as-a-terrestrial-analogue-for-subsurface-astrobiology-div.pdf",
+  "id": "1af58101c4",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "astrobiology",
+   "biosignature",
+   "habitability"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню пігментоутворюючих бактерій з афотних зон печери Морка в Туреччині, яка розглядається як земний аналог позаземних підземних середовищ. Головною знахідкою є те, що багато виділених штамів здатні виробляти каротиноїдні пігменти, зокрема лютеїноподібні ксантофіли, в умовах повної темряви та оліготрофності.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на лабораторному аналізі ізолятів, тонкошаровій хроматографії, ВЕРХ та секвенуванні генів 16S рРНК.",
+  "glossary": [
+   {
+    "term": "Каротиноїди",
+    "note": "Природні органічні пігменти жовтого, помаранчевого або червоного кольору, які синтезуються бактеріями, водоростями та рослинами."
+   },
+   {
+    "term": "Афотна зона",
+    "note": "Глибинна область водойми або печери, куди повністю не проникає сонячне світло."
+   },
+   {
+    "term": "Оліготрофне середовище",
+    "note": "Середовище, яке бідне на поживні речовини та органічні споруди."
+   }
+  ]
+ },
+ "b3056b45bb": {
+  "title": "A rarefaction approach to identify local introgression in a three population tree",
+  "abstract": "Patterson's D statistic, also known as the ABBA-BABA statistic, is widely used to detect the presence of archaic genome-wide introgression between two non-sister taxa. Patterson's D counts the imbalance between the number of biallelic sites where either the second and third taxa (ABBA site) share the derived allele or the first and third taxa (BABA site) share the derived allele in a four taxa tree. Here, the fourth taxon acts as an outgroup to determine the ancestral allele. When there is no introgression, these counts are expected to be equal, and a discordance between counts suggests introgression from the third taxon into either the first or second. Patterson's D is limited to the detection of genome-wide introgression and exhibits a high false-positive rate when applied to smaller genomic segments. Here, we present a new method, D STatistic with allelic rarefaction (D*), to address these limitations. D* uses multiple lineages and does not require an outgroup to calculate the imbalance between the number of alleles found exclusively in the second and third taxa and the number of alleles found exclusively in the first and third taxa. D* employs a rarefaction technique to correct for unequal sample size and allows multiallelic sites. We use simulations to show that D* has better precision and recall for detecting introgressed segments of DNA when compared to other methods. We conclude by recovering Denisovan DNA related to immune function in modern-day Papuans.",
+  "journal": "Molecular Biology and Evolution",
+  "date": "2026-11-01",
+  "doi": "10.1093/molbev/msag280",
+  "url": "https://doi.org/10.1093/molbev/msag280",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://academic.oup.com/mbe/article-pdf/43/11/msag280/73795453/msag280.pdf",
+  "pdf_url": "https://academic.oup.com/mbe/article-pdf/43/11/msag280/73795453/msag280.pdf",
+  "id": "b3056b45bb",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "denisovan"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено новий метод D* з алельним вирідженням (rarefaction) для виявлення локальної інтрогресії у трипопуляційному дереві без потреби в аутгрупі. За допомогою симуляцій автори показали, що цей метод має кращу точність і повноту порівняно з іншими методами, і застосували його для виявлення ДНК денисівців у сучасних папуасів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження використовує симуляції для підтвердження ефективності нового методу та демонструє його результати на реальних біологічних даних.",
+  "glossary": [
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генетичного матеріалу між різними видами або популяціями внаслідок схрещування."
+   },
+   {
+    "term": "Статистика D Паттерсона",
+    "note": "Метод, який використовується для виявлення давньої геномної інтрогресії між двома несестринськими таксонами."
+   },
+   {
+    "term": "Вирідження (rarefaction)",
+    "note": "Метод корекції для вирівнювання нерівних розмірів вибірки."
+   }
+  ]
+ },
+ "9f7f874232": {
+  "title": "Communicating the uncertainty of extraterrestrial life: how the news media portrayed the contested phosphine detection on Venus",
+  "abstract": "The contested 2020 report of phosphine in Venus’s atmosphere triggered one of the most prominent recent debates in astrobiology, raising the possibility of extraterrestrial life while exposing deep scientific uncertainty. This study examines how English-language news media communicated this uncertainty over time and across news outlet types. Drawing on a standardized content analysis of news coverage published between September 2020 and June 2025, we trace shifts in uncertainty framing across four periods of the scientific debate. Findings show that media coverage was closely aligned to the scientific agenda. However, media reports – particularly during the initial discovery period – often expressed greater certainty about both phosphine and extraterrestrial life than was apparent in exemplary scientific publications. Consensus uncertainty was the most prominent uncertainty frame, accurately reflecting expert disagreement while posing potential challenges for public trust. Media types differed markedly, with mass-market media exhibiting more sensational framing and specialist science outlets adopting greater epistemic caution. Notably, clickbaiting strategies were relatively rare across the sample. Together, the findings show how media coverage selectively communicates and contextualizes uncertainty in reporting on frontier science.",
+  "journal": "International Journal of Astrobiology",
+  "date": "2026-10-27",
+  "doi": "10.1017/s1473550426100408",
+  "url": "https://doi.org/10.1017/s1473550426100408",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8F4B29768AC36AC3B54D68AE31CC4631/S1473550426100408a.pdf/div-class-title-communicating-the-uncertainty-of-extraterrestrial-life-how-the-news-media-portrayed-the-contested-phosphine-detection-on-venus-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8F4B29768AC36AC3B54D68AE31CC4631/S1473550426100408a.pdf/div-class-title-communicating-the-uncertainty-of-extraterrestrial-life-how-the-news-media-portrayed-the-contested-phosphine-detection-on-venus-div.pdf",
+  "id": "9f7f874232",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "extraterrestrial life",
+   "astrobiology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує те, як англомовні новинні ЗМІ висвітлювали наукову невизначеність щодо виявлення фосфіну в атмосфері Венери у період з вересня 2020 по червень 2025 року. Основна знахідка полягає в тому, що медіа загалом слідували за науковим порядком денним, проте в періоди початкових відкриттів часто висловлювали більшу впевненість щодо фосфіну та позаземного життя, ніж це було в наукових публікаціях.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на стандартизований контент-аналіз новинних матеріалів, опублікованих у період з вересня 2020 по червень 2025 року.",
+  "glossary": [
+   {
+    "term": "фосфін",
+    "note": "Хімічна сполука, виявлення якої в атмосфері Венери спричинила дискусію щодо можливої наявності позаземного життя."
+   },
+   {
+    "term": "астробіологія",
+    "note": "Науковий напрямок, що досліджує походження, еволюцію та поширення життя у Всесвіті."
+   }
+  ]
  }
 }

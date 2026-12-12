@@ -6581,5 +6581,123 @@
     "note": "Організми, які пристосовані до життя у середовищах із високим рівнем pH (лужним середовищем)."
    }
   ]
+ },
+ "4b5e692313": {
+  "title": "Reduced Head Size for Body Size Characterizes Herbivorous Lizards",
+  "abstract": "Herbivory has independently evolved multiple times within Diapsida, the group that includes lizards, other reptiles, and birds. Although herbivorous lizards have enlarged digestive tracts, how their diet is reflected in the skeleton overall remains unclear. We approached this question by testing two predictions: that herbivores have enlarged body cavities to house the gut, and that they have smaller heads for their body size, as reported in herbivorous tetrapods more broadly. We measured craniomandibular and postcranial features from 3D models and dried skeletons of 92 specimens, representing 83 extant species across 20 families. Complete data were available for 75 species, 65 of which were included in phylogenetic comparative analyses. Diet classification using Phylogenetic Flexible Discriminant Analysis was modest and largely attributable to body size, declining to chance when size was removed, and we detected no enlargement of the body cavity through our skeletal proxies. Instead, herbivores were distinguished by their smaller heads, which were independent of body size and present across phylogeny. Herbivores appear to accommodate the digestive demands of plant-eating through larger overall size rather than through changes in trunk or pelvic proportions. Smaller heads may reflect a release from the selective demands of prey capture, together with a diet limited more by digestion than by food acquisition. This difference may provide an additional line of evidence for inferring the diets of extinct diapsids from fossilizable material.",
+  "journal": "Journal of Morphology",
+  "date": "2026-12-01",
+  "doi": "10.1002/jmor.70201",
+  "url": "https://doi.org/10.1002/jmor.70201",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jmor.70201",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jmor.70201",
+  "id": "4b5e692313",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "phylogeny",
+   "lizards",
+   "reptiles"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає скелетні особливості травоїдних ящірок у порівнянні з іншими діапсидами. Головним відкриттям є те, що травоїдні ящірки характеризуються меншими головами відносно розміру тіла, незалежно від філогенії.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на вимірюваннях 92 екземплярів та філогенетичному порівняльному аналізі.",
+  "glossary": [
+   {
+    "term": "Діапсиди",
+    "note": "Велика група тварин, що включає ящірок, інших рептилій та птахів."
+   },
+   {
+    "term": "Філогенетичний порівняльний аналіз",
+    "note": "Метод дослідження еволюційних зв'язків між різними видами живих організмів."
+   },
+   {
+    "term": "Краніомандибулярні ознаки",
+    "note": "Анатомічні характеристики черепа та нижньої щелепи."
+   }
+  ]
+ },
+ "03dabf9bfe": {
+  "title": "A hypothesis of snake axial repatterning: implications for convergent elongate neck evolution in amniotes",
+  "abstract": "Snakes represent one of the most extreme vertebrate groups in terms of body elongation and limb loss and have undergone remarkable ecological and taxonomic diversification relative to other elongate lineages. Contrary to the long-held conception that snakes have unregionalized axial skeletons, evidence suggests snakes show subtle vertebral regionalization that may reflect functional innovation. Here, we extend the argument that relative to other squamates, snakes have an additional axial module interposed between traditional cervical and thoracic domains that extends the length of the neck, convergent with the hyper-elongated necks of other amniotes. We posit this novel module emerged early in snake evolution after the complete loss of forelimbs uncoupled this developmental field from the cardiopharyngeal field, allowing for vascular remodelling and posterior displacement of the heart deep into the thorax. This axial repatterning disrupted Hox codes specifying limb innervation, which were progressively coopted for specifying trunk motor columns that are now specialized for limbless locomotion and modular lung ventilation. These events likely permitted extensive organ reorganization in snakes and facilitated the evolution of unique prey restraint behaviours, including rapid striking and constriction, that spurred the feeding innovations associated with the spectacular diversification of this clade.",
+  "journal": "Zoological Journal of the Linnean Society",
+  "date": "2026-12-01",
+  "doi": "10.1093/zoolinnean/zlag195",
+  "url": "https://doi.org/10.1093/zoolinnean/zlag195",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "03dabf9bfe",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake",
+   "snakes",
+   "squamates"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається гіпотеза осьового перепрофілювання у змій та його наслідки для еволюції їхньої шиї. Автори припускають, що у змій з'явився додатковий осьовий модуль, який подовжує шию та пов'язаний із втратою передніх кінцівок і зміщенням серця.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст описує гіпотезу та припущення без наведення конкретних експериментальних чи кількісних даних.",
+  "glossary": [
+   {
+    "term": "Осьовий скелет",
+    "note": "Сукупність кісток, що утворюють основу тіла тварини, зокрема хребет."
+   },
+   {
+    "term": "Hox коди",
+    "note": "Сукупність генів, які керують правильним формуванням будови тіла під час ембріонального розвитку."
+   }
+  ]
+ },
+ "b2247c1904": {
+  "title": "Revalidation and type locality correction of Rana melli Vogt, 1922, with its taxonomic relationship with respect to Odorrana huanggangensis Chen, Zhou & Zheng, 2010 (Anura: Ranidae: Odorrana)",
+  "abstract": "Mell’s frog Rana melli Vogt, 1922 is a poorly known ranid from southern China that is currently treated as a junior synonym of Odorrana schmackeri (Boettger, 1892). In this study, we correct the explanation for the type locality of this species at first based on revisiting the pertinent literature, museum catalogues, and the holotype, and then evaluate the taxonomic validity of this species using molecular phylogenetic analysis and morphological comparison based on the corrected type information. The result reveals R. melli is a valid species within the genus Odorrana as Odorrana melli comb. nov., and Odorrana huanggangensis syn. nov. is a junior synonym of this species. Thus, we redescribe the holotype and update the distribution for this species. Finally, we also highlight the importance of evaluating available synonyms in taxonomic studies.",
+  "journal": "Zootaxa",
+  "date": "2026-12-01",
+  "doi": "10.11646/zootaxa.5911.1.5",
+  "url": "https://doi.org/10.11646/zootaxa.5911.1.5",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "b2247c1904",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "frog"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене переоцінці статусу маловідокремленої жаби Мелла (Rana melli Vogt, 1922) з південного Китаю та виправленню її типового місцезнаходження. Автори з'ясували, що цей вид є валідним у складі роду Odorrana (як Odorrana melli comb. nov.), а Odorrana huanggangensis визнано його молодшим синонімом.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на повторному аналізі літератури, музейних каталогів, голотипу, а також на молекулярно-філогенетичному та морфологічному порівнянні.",
+  "glossary": [
+   {
+    "term": "Голотип",
+    "note": "Один конкретний екземпляр тварини, за яким був вперше описаний новий для науки вид."
+   },
+   {
+    "term": "Синонім",
+    "note": "Інша наукова назва, яка раніше давалася тому ж самому біологічному виду."
+   },
+   {
+    "term": "Філогенетичний аналіз",
+    "note": "Метод дослідження еволюційних зв'язків між різними організмами за допомогою генетичних даних."
+   }
+  ]
  }
 }

@@ -7024,5 +7024,112 @@
     "note": "Місце поховання людей, яке належить до минулих історичних епох."
    }
   ]
+ },
+ "ca65dd8d0c": {
+  "title": "Rarely recorded trionychid turtles in Kerala: Pelochelys cantorii and Nilssonia leithii",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.1921",
+  "url": "https://doi.org/10.33256/hb178.1921",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.33256/hb178.1921",
+  "pdf_url": "",
+  "id": "ca65dd8d0c",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles"
+  ],
+  "archive_2026": true,
+  "summary": "У статті з журналу Herpetological Bulletin повідомляється про рідкісні реєстрації трионіхових черепах видів Pelochelys cantorii та Nilssonia leithii в штаті Керала. Будь-який детальний огляд чи висновки відсутні через відсутність анотації в джерелі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст джерела містить лише назву та тип публікації без жодних даних чи анотації.",
+  "glossary": [
+   {
+    "term": "trionychid turtles",
+    "note": "М'якотілі черепахи, що характеризуються пласким панцирем без рогових щитків."
+   },
+   {
+    "term": "Pelochelys cantorii",
+    "note": "Вид прісноводних черепах з родини трионіхових."
+   },
+   {
+    "term": "Nilssonia leithii",
+    "note": "Ще один вид черепах з родини трионіхових, поширений в Індії."
+   }
+  ]
+ },
+ "964336948d": {
+  "title": "UV-Induced fluorescence in olive ridley sea turtles Lepidochelys olivacea",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.3233",
+  "url": "https://doi.org/10.33256/hb178.3233",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.33256/hb178.3233",
+  "pdf_url": "",
+  "id": "964336948d",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття у виданні Herpetological Bulletin описує дослідження УФ-індукованої флуоресценції у морських черепах видів оливкова рідлі (Lepidochelys olivacea). Текст не містить анотації, тому головні висновки у наданій інформації відсутні.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Наданий текст не містить анотації та будь-яких даних про результати дослідження.",
+  "glossary": [
+   {
+    "term": "Lepidochelys olivacea",
+    "note": "Наукова назва морської черепахи, відомої як оливкова рідлі."
+   }
+  ]
+ },
+ "21313866da": {
+  "title": "Are epibiotic barnacles global indicators of habitat use in sea turtles?",
+  "abstract": "Sea turtles are highly migratory, shifting between habitats across life stages and reproductive cycles. Understanding their movements is essential to their ecology, yet conventional tracking methods can be labour-intensive or expensive. The occurrence of specific epibiotic taxa may offer a complementary approach to assessing broad-scale habitat use. We collated data from published literature and online databases to characterize the distribution and frequency of four epibiotic barnacle genera: Chelonibia as a potential indicator of neritic habitat use, and Conchoderma, Lepas and Platylepas as potential indicators of pelagic habitat use. All four genera showed circumglobal distributions, supporting their potential applicability across ocean basins. A co-occurrence test revealed that Chelonibia and, particularly, Conchoderma co-occurred less frequently than expected by chance, suggesting settlement in distinct habitats. Our findings support Chelonibia as a neritic indicator and Conchoderma, Lepas and Platylepas as pelagic indicators, although evidence was strongest for Conchoderma, particularly Conchoderma virgatum, and weakest for Platylepas. Further validation requires quantitative data (prevalence, intensity and barnacle size), species-level identification and larger samples from both neritic and pelagic habitats and from several turtle species.",
+  "journal": "Royal Society Open Science",
+  "date": "2026-12-01",
+  "doi": "10.1098/rsos.251319",
+  "url": "https://doi.org/10.1098/rsos.251319",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://royalsocietypublishing.org/rsos/article-pdf/doi/10.1098/rsos.251319/6182177/rsos.251319.pdf",
+  "pdf_url": "https://royalsocietypublishing.org/rsos/article-pdf/doi/10.1098/rsos.251319/6182177/rsos.251319.pdf",
+  "id": "21313866da",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles",
+   "turtle"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає можливість використання епібіотичних вусоногих раків як індикаторів середовища існування морських черепах на основі літературних даних. Автори з'ясували, що рід Chelonibia є потенційним індикатором нериткового середовища, тоді як Conchoderma, Lepas і Platylepas вказують на пелагічне середовище.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Докази є помірними, оскільки для підтвердження потрібні кількісні дані, ідентифікація на рівні видів та більші вибірки.",
+  "glossary": [
+   {
+    "term": "Епібіотичні",
+    "note": "Організми, що живуть на поверхні інших живих істот, не завдаючи їм шкоди як паразити."
+   },
+   {
+    "term": "Неритковий",
+    "note": "Стосується прибережних морських зон над континентальним шельфом."
+   },
+   {
+    "term": "Пелагічний",
+    "note": "Стосується товщі води у відкритому океані, поза межами прибережної зони."
+   }
+  ]
  }
 }

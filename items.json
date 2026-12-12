@@ -6463,5 +6463,123 @@
     "note": "Послідовність шарів гірських порід або ґрунту, що допомагає встановити вік знахідок."
    }
   ]
+ },
+ "d5b66a1629": {
+  "title": "Beyond the capital–income dichotomy: a global synthesis of sea turtle inter-nesting foraging behaviour",
+  "abstract": "Understanding how organisms acquire and allocate energy for reproduction is fundamental to ecology and evolution. Sea turtles have long been considered capital breeders, relying on stored energy reserves throughout the nesting season. However, increasing evidence of both interspecific and intraspecific variation points to an intermediate position between capital and income (C/I) breeding strategies. This study investigates whether nesting female sea turtles forage during inter-nesting intervals (income breeding) or depend exclusively on stored energy (capital breeding). We conducted a comprehensive global literature review from 1900 to 2024. The different methodologies applied in the identified studies (n = 70) were classified as visual, morphological, physical, physiological and behavioural. Of the 70 studies, 50% (n = 35) indicated fasting behaviour, 44.3% (n = 31) reported feeding and 5.7% (n = 4) reported a mixed strategy, with no clear geographical structure across populations. These findings challenge the traditional C/I breeding dichotomy in sea turtles and support a more population-based interpretation of reproductive energy strategies in sea turtles. We identify current challenges in cross-study comparability and propose future research directions to refine our understanding of sea turtle energy use during reproduction.",
+  "journal": "Royal Society Open Science",
+  "date": "2026-12-01",
+  "doi": "10.1098/rsos.261420",
+  "url": "https://doi.org/10.1098/rsos.261420",
+  "kind": "review",
+  "open": true,
+  "oa_url": "https://royalsocietypublishing.org/rsos/article-pdf/doi/10.1098/rsos.261420/6182491/rsos.261420.pdf",
+  "pdf_url": "https://royalsocietypublishing.org/rsos/article-pdf/doi/10.1098/rsos.261420/6182491/rsos.261420.pdf",
+  "id": "d5b66a1629",
+  "topics": [
+   "Герпетология",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "turtle",
+   "turtles",
+   "foraging"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження розглядає стратегії отримання та розподілу енергії самками морських черепах під час сезону розмноження, перевіряючи традиційну дихотомію між капітальним та дохідним розмноженням. Глобальний огляд літератури показав, що 50% досліджених популяцій голодують, 44,3% харчуються, а 5,7% демонструють змішану стратегію, що спростовує уявлення про виключно капітальне розмноження цих тварин.",
+  "study_type": "Огляд (рецензований)",
+  "evidence": "high",
+  "evidence_reason": "Оцінка ґрунтується на всебічному глобальному огляді літератури з 1900 по 2024 рік, що охоплює 70 наукових досліджень із різними методологіями.",
+  "glossary": [
+   {
+    "term": "Капітальні та дохідні споживачі (capital and income breeders)",
+    "note": "Організми, які використовують або виключно накопичені енергетичні резерви, або енергію, отримувану безпосередньо під час розмноження."
+   },
+   {
+    "term": "Міжгніздовий інтервал (inter-nesting interval)",
+    "note": "Період часу між відкладанням кладок яєць однією самкою морської черепахи протягом одного сезону розмноження."
+   }
+  ]
+ },
+ "a835d5a97a": {
+  "title": "Revisiting the morphology of the bearded snake genus Parafimbrios (Squamata: Xenodermidae), with new distribution records from China and Thailand",
+  "abstract": "The bearded snake genus Parafimbrios remains one of the least-known lineages of Asian snakes, with only two recognized species and few documented specimens. Based on an integrative assessment of morphology and mitochondrial DNA sequences (CO1 and Cyt b), we report the first record of Parafimbrios vietnamensis from China and the second locality record of P. lao from Thailand. Phylogenetic analyses strongly support the assignment of the specimen from Lüchun County, Yunnan Province, China, to P. vietnamensis, and the specimen from Doi Tung Mountain, Chiang Rai Province, Thailand, to P. lao. Morphological examination of the newly collected material refines the diagnoses of both species and expands their known distribution ranges. In addition, we reassess several diagnostic characters of Parafimbrios and provide standardized definitions and counting methods for key morphological traits, clarifying ambiguities present in previous studies. Our results contribute to a better understanding of the morphology, taxonomy, and biogeography of Parafimbrios in Indochina and southwestern China.",
+  "journal": "Zootaxa",
+  "date": "2026-12-01",
+  "doi": "10.11646/zootaxa.5911.1.2",
+  "url": "https://doi.org/10.11646/zootaxa.5911.1.2",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "a835d5a97a",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "snake",
+   "snakes"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене морфології та поширенню рідкісного роду азійських змій Parafimbrios. Автори повідомляють про першу знахідку Parafimbrios vietnamensis у Китаї та другу знахідку P. lao у Таїланді на основі морфологічного та генетичного аналізу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на інтегрованій оцінці морфології та послідовностей мітохондріальної ДНК нових зразків.",
+  "glossary": [
+   {
+    "term": "Мітохондріальна ДНК",
+    "note": "ДНК, що міститься в мітохондріях і використовується для генетичних досліджень та визначення спорідненості видів."
+   },
+   {
+    "term": "Філогенетичний аналіз",
+    "note": "Метод дослідження еволюційних зв'язків між різними біологічними видами."
+   },
+   {
+    "term": "Таксономія",
+    "note": "Галузь біології, що займається класифікацією та описом живих організмів."
+   }
+  ]
+ },
+ "d61ce432c1": {
+  "title": "Shared Resources and Divergent Microbiomes: Ecological Differentiation in a Recent Radiation of Extremophile Cichlids",
+  "abstract": "Ecological niche partitioning is a key feature of adaptive radiations and typically involves the diversification of diets and habitats, both of which influence gut microbial communities. Divergence in gut microbiome composition among species can therefore serve as an indirect indicator of ecological partitioning. Soda lake cichlids (Oreochromis alcolapia) are notable for their adaptation to extreme conditions and rapid diversification. Despite inhabiting an environment with limited resources, the three species endemic to Lake Natron (Tanzania) exhibit significant diet-associated morphological variation. To understand how species with similar trophic niches co-exist, we applied metabarcoding to investigate the diet and gut microbiome of Alcolapia. Compared to other cichlid radiations, the Alcolapia gut microbiome lacks some core bacterial taxa and is enriched with halophilic and alkaliphilic genera. The diet of all three species is dominated by cyanobacteria, the most abundant of which could only be identified to the level of class or phylum, indicating high levels of uncharacterised algal diversity in this lake. We found significant differences in the diet and microbiome among the three species, although most of the variation was explained by site differences. Our findings indicate that the divergence in Alcolapia trophic morphology is predominantly linked to utilisation of the same resources using alternate foraging techniques, with the exploitation of different resource types as a secondary factor. Differences in gut bacterial composition among host species were more pronounced than those associated with diet, suggesting that gut microbial communities might more accurately mirror longer-term ecological variations than dietary habits among closely related species occupying the same trophic level.",
+  "journal": "Molecular Ecology",
+  "date": "2026-12-01",
+  "doi": "10.1111/mec.70686",
+  "url": "https://doi.org/10.1111/mec.70686",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "d61ce432c1",
+  "topics": [
+   "Поведенческая биология",
+   "Биоастрономия"
+  ],
+  "terms": [
+   "foraging",
+   "extremophile"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню раціону та мікробіому кишківника трьох ендемічних видів риб родини цихлових (Alcolapia) з озеру Натрон. Головний висновок полягає в тому, що ці види демонструють значні відмінності у мікробіомі та харчуванні попри використання однакових ресурсів завдяки різним технікам фуражирування.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на емпіричних даних із застосуванням методу метабаркодингу для аналізу раціону та мікробіому трьох видів цихлових.",
+  "glossary": [
+   {
+    "term": "метабаркодинг",
+    "note": "Метод швидкого ідентифікування видів за допомогою секвенування ДНК зразків довкілля."
+   },
+   {
+    "term": "галофільні",
+    "note": "Організми, які здатні жити та розмножуватися в умовах високої солоності."
+   },
+   {
+    "term": "алкалофільні",
+    "note": "Організми, які пристосовані до життя у середовищах із високим рівнем pH (лужним середовищем)."
+   }
+  ]
  }
 }

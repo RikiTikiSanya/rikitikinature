@@ -6699,5 +6699,330 @@
     "note": "Метод дослідження еволюційних зв'язків між різними організмами за допомогою генетичних даних."
    }
   ]
+ },
+ "c9c320e980": {
+  "title": "Teicoplanin demonstrates comparable acute efficacy to vancomycin while better preserving gut microbiota in a murine model of Clostridioides difficile infection",
+  "abstract": "Effective treatment of Clostridioides difficile infection (CDI) requires suppression of the pathogen while preserving the gut microbiota that mediates colonization resistance. We compared teicoplanin (TEI) and vancomycin (VAN) in a murine CDI model and in an ex vivo colonization resistance model. Mice received TEI (40 mg/kg) or VAN (50 mg/kg) once daily for three days; disease severity was assessed by clinical outcomes, histopathology, serum amyloid A (SAA), and C. difficile burden, and gut microbiota by full-length 16S rRNA gene sequencing with PICRUSt2 functional prediction. TEI achieved efficacy comparable to VAN, with similar improvements in intestinal inflammation, systemic inflammation (SAA: TEI ~500 vs untreated CDI ~2,000 g/mL, P < 0.05), histopathological damage (pathology score 5.2 vs 8.2, P < 0.05), and C. difficile suppression. Despite comparable clinical efficacy, TEI-treated mice retained significantly greater microbial richness than VAN-treated mice in both models (observed ASVs ~45 vs ~18 in the ex vivo model, P < 0.001; ~29 vs ~19 during active infection, P < 0.05), and greater phylogenetic diversity in the ex vivo model (Faith's PD ~3.4 vs ~0.7, P < 0.01), whereas evenness-based indices did not favour TEI; Pielou evenness was in fact higher after VAN. Community structure in TEI-treated mice remained closer to that of uninfected controls. In ex vivo assays, cecal contents from TEI-treated mice supported markedly less C. difficile expansion than VAN-treated contents (P < 0.01). Functional prediction suggested better preservation of bile acid and short-chain fatty acid pathways with TEI. These exploratory findings warrant validation in recurrence models.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-11",
+  "doi": "10.64898/2026.12.08.772437",
+  "url": "https://doi.org/10.64898/2026.12.08.772437",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772437v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772437v1.full.pdf",
+  "id": "c9c320e980",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic"
+  ],
+  "summary": "У цій роботі на мишиній моделі та ex vivo моделі порівнювали ефективність тейкопланіну та ванкоміцину для лікування інфекції Clostridioides difficile. Дослідження показало, що тейкопланін демонструє порівнянну гостру ефективність із ванкоміцином, але краще зберігає мікробіоту кишківника.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт дослідження на тваринній моделі, результати якого потребують подальшої валідації.",
+  "glossary": [
+   {
+    "term": "Clostridioides difficile infection",
+    "note": "Інфекція, спричинена бактерією Clostridioides difficile, яка зазвичай вражає кишківник."
+   },
+   {
+    "term": "16S rRNA gene sequencing",
+    "note": "Метод молекулярного аналізу, що використовується для ідентифікації та вивчення складу мікроорганізмів."
+   },
+   {
+    "term": "PICRUSt2 functional prediction",
+    "note": "Програмний метод для прогнозування метаболічних функцій мікробних спільнот на основі даних секвенування."
+   }
+  ]
+ },
+ "1013fc5090": {
+  "title": "Lizards prefer to poop seeds in sunny spots, helping light-seeking plants get out of the shade",
+  "abstract": "By eating fruit and later pooping out the seeds somewhere else, lizards play a significant role in seed dispersal, aiding in the spread of plants. Many species of lizards also like to bask in sunny, open habitats, which helps these ectothermic animals regulate their body temperature.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-11",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html",
+  "id": "1013fc5090",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "lizards"
+  ],
+  "summary": "Ящірки відіграють важливу роль у поширенні насіння, поїдаючи фрукти та випорожнюючись в інших місцях. Дослідження показує, що ці рептилії воліють випорожнюватися на сонячних і відкритих ділянках, допомагаючи світлолюбним рослинам уникати тіні.",
+  "study_type": "Новина біології",
+  "evidence": "moderate",
+  "evidence_reason": "Текст описує загальний біологічний факт і поведінку ящірок без наведення даних конкретного наукового експерименту.",
+  "glossary": [
+   {
+    "term": "ектотермічні тварини",
+    "note": "Це організми, які регулюють температуру свого тіла за рахунок зовнішніх джерел тепла, наприклад, сонячного світла."
+   },
+   {
+    "term": "поширення насіння",
+    "note": "Це процес перенесення насіння рослин на нові території за допомогою тварин або вітру."
+   }
+  ]
+ },
+ "aefebb634b": {
+  "title": "Divers uncover submerged parts of a Bronze Age settlement off the coast of Israel",
+  "abstract": "For thousands of years, the remains of an ancient Bronze Age settlement have been hidden beneath the waters of the Mediterranean off the coast of Israel. Now, thanks in part to the shifting sands of the seabed, archaeologists are getting a clearer picture of what was once a thriving maritime trading town.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-11",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html",
+  "id": "aefebb634b",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "bronze age",
+   "archaeologists"
+  ],
+  "summary": "Протягом тисячоліть залишки стародавнього поселення бронзового віку були приховані під водами Середземного моря біля узбережжя Ізраїлю. Завдяки зміні пісків на морському дні археологи тепер отримують чіткіше уявлення про те, яким колись було процвітаюче морське торгове місто.",
+  "study_type": "Археологічне відкриття",
+  "evidence": "low",
+  "evidence_reason": "Текст надає лише загальне повідомлення про знахідку без деталей дослідження, методології чи кількісних даних.",
+  "glossary": [
+   {
+    "term": "Бронзовий вік",
+    "note": "Історичний період, для якого характерне використання знарядь і зброї з бронзи."
+   },
+   {
+    "term": "Морська торгівля",
+    "note": "Торгівля, що здійснюється морськими шляхами між різними поселеннями чи регіонами."
+   }
+  ]
+ },
+ "497ad7573f": {
+  "title": "Deciding while walking - extended action-planning horizon in premotor cortex for remote targets",
+  "abstract": "Foraging requires animals to select among action goals that lie beyond immediate reach, often while moving. How the primate motor cortex supports such decisions remains unclear. Using wireless intracortical recordings, we compared primary motor cortex and dorsal premotor cortex in rhesus macaques choosing between two targets before or while walking toward them. Primary motor cortex mainly reflected arm movements supporting locomotion and immediate adjustments to body motion. Dorsal premotor cortex instead represented the emergence and dynamic updating of choices between distant goals while tracking body position and orientation throughout the approach. These findings reveal an extended action-planning horizon in dorsal premotor cortex, expanding its well-established role in sensorimotor decision-making for immediate arm movements to the selection of remote action goals across broader spatiotemporal scales.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-11",
+  "doi": "10.64898/2026.12.10.772905",
+  "url": "https://doi.org/10.64898/2026.12.10.772905",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772905v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772905v1.full.pdf",
+  "id": "497ad7573f",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "Дослідження вивчає, як моторна кора приматів підтримує прийняття рішень під час руху до віддалених цілей. За допомогою бездротових внутрішньокортикальних записів у макак резус вчені з'ясували, що дорсальна премоторна кора відображає вибір між віддаленими цілями та оновлює його під час пересування, демонструючи розширений горизонт планування дій.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це препринт на основі експериментів на тваринах, який ще не пройшов незалежного рецензування.",
+  "glossary": [
+   {
+    "term": "Дорсальна премоторна кора",
+    "note": "Длянка головного мозку, яка бере участь у плануванні та прийнятті рішень щодо рухів."
+   },
+   {
+    "term": "Внутрішньокортикальні записи",
+    "note": "Метод реєстрації електричної активності нейронів за допомогою датчиків, імплантованих безпосередньо в кори головного мозку."
+   }
+  ]
+ },
+ "1865ec92f9": {
+  "title": "Behavioral states are associated with microRNA-driven phenotypic canalization",
+  "abstract": "Phenotypic canalization, post-developmentally, defines the organismal capacity to maintain specific phenotypic values irrespective of genetic noise and environmental fluctuation. In animals, phenotypic canalization is hypothesized to underlie the maintenance of behavioral states, or the probability an individual will exhibit stereotypic behavioral responses to environmental stimuli. Behavioral states maintain fitness via the regulation of species-specific behaviors associated with feeding, reproduction, and viability. However, the neurogenetic mechanisms underlying phenotypic canalization in the context of behavioral states remain mostly unknown. Due to their role as phenotypic buffering factors, we tested the hypothesis that some microRNAs (miRNAs) function as post-transcriptional regulators of the neurogenetic networks defining behavioral states. We used a comparative approach to identify transcriptomic shifts in miRNAs associated with nonreproductive division of labor in eusocial bee colonies and female mating status in the solitary vinegar fly Drosophila melanogaster. Through integrative genomic and genetic approaches, we identified mir-210 as a conserved factor regulating the transition from nursing to foraging behaviors in Apis mellifera, as well as the behavioral states associated with virgin and post-mating reproductive status in Drosophila females. Although the specific molecular targets and neural substrates mediating the regulation of female behavioral states by mir-210 remain unknown, our data indicate these effects are likely related to visual and/or olfactory stimulus response. We demonstrate some conserved, neuronally expressed miRNAs represent nodes in neurogenetic networks that maintain behavioral states associated with female reproductive states in insects, and provide insights into behavioral phenotypic canalization at the molecular and cellular levels.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-11",
+  "doi": "10.64898/2026.12.09.770657",
+  "url": "https://doi.org/10.64898/2026.12.09.770657",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.770657v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.770657v1.full.pdf",
+  "id": "1865ec92f9",
+  "topics": [
+   "Муравьи",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "eusocial",
+   "foraging"
+  ],
+  "summary": "Дослідження присвячене вивченню того, як мікроРНК регулюють поведінкові стани у тварин через фенотипічну каналізацію. Автори виявили, що консервативна мікроРНК mir-210 відіграє роль у регуляції поведінкових переходів у бджіл та плодових мушок.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, результати якого потребують подальшої перевірки науковою спільнотою.",
+  "glossary": [
+   {
+    "term": "Фенотипічна каналізація",
+    "note": "Здатність організму підтримувати певні фенотипні ознаки попри генетичні та екологічні коливання."
+   },
+   {
+    "term": "МікроРНК (miRNA)",
+    "note": "Невеликі молекули РНК, які беруть участь у посттранскрипційній регуляції експресії генів."
+   }
+  ]
+ },
+ "74ecf1ffd6": {
+  "title": "Valorizing biodiesel-derived crude glycerol through a thermoacidophilic archaeal cell factory",
+  "abstract": "Industrial side streams generated under harsh conditions may provide particularly suitable feedstocks for extremophilic cell factories. Here, we show that an acidic glycerol-rich stream from biodiesel processing supports high biomass formation and recombinant protein production in the thermoacidophilic archaeon Sulfolobus acidocaldarius after limited conditioning. Controlled repetitive-batch cultivation identified micronutrient availability as an important process parameter, with zinc availability contributing to growth limitation at high biomass concentrations. We further established a glycerol-responsive promoter that couples recombinant protein production directly to substrate utilization and demonstrated production of active archaeal enzymes {beta}-galactosidase and trehalose glycosyltransferring synthase. Beyond recombinant proteins, the high biomass formation on glycerol provides a basis for valorizing distinctive archaeal products, including membrane-spanning tetraether lipids and valuable metabolites such as compatible solutes. Our findings link biodiesel side-stream valorization and thermoacidophilic archaeal biotechnology and illustrate how matching feedstock properties, extremophile physiology, process conditions, and distinctive products can open biotechnological opportunities complementary to established microbial cell factories.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-11",
+  "doi": "10.64898/2026.12.10.772892",
+  "url": "https://doi.org/10.64898/2026.12.10.772892",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772892v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772892v1.full.pdf",
+  "id": "74ecf1ffd6",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "extremophile"
+  ],
+  "summary": "У препринті досліджується використання кислих залишків гліцерину після виробництва біодизелю як сировини для вирощування термоацидофільного археону Sulfolobus acidocaldarius. Дослідники показали, що цей підхід забезпечує високий біомасоутворення та продукцію рекомбінантних білків за умови належного контролю мікронутрієнтів.",
+  "study_type": "Препринт",
+  "evidence": "moderate",
+  "evidence_reason": "Це нерецензований препринт, що описує експериментальні результати лабораторного дослідження.",
+  "glossary": [
+   {
+    "term": "Термоацидофільний археон",
+    "note": "Мікроорганізм, здатний виживати та рости за умов високих температур та підвищеної кислотності."
+   },
+   {
+    "term": "Тетраефірні ліпіди",
+    "note": "Специфічні мембранні ліпіди, що входять до складу клітинних стінок деяких екстремофільних організмів."
+   },
+   {
+    "term": "Рекомбінантний білок",
+    "note": "Білок, отриманий за допомогою генетично модифікованих організмів."
+   }
+  ]
+ },
+ "4e15806d2a": {
+  "title": "Human ancestors butchered an elephant 2.6 million years ago",
+  "abstract": "Small-brained hominins already show surprisingly sophisticated tool use and behaviour",
+  "journal": "Science",
+  "date": "2026-12-10",
+  "doi": "10.1126/science.aeo8982",
+  "url": "https://doi.org/10.1126/science.aeo8982",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "4e15806d2a",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominins"
+  ],
+  "summary": "У статті розповідається про те, що гомініни з маленьким мозком 2,6 мільйона років тому обробили тушу слона. Вони вже демонстрували напрочуд складне використання знарядь праці та поведінку.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Наданого тексту недостатньо для оцінки надійності доказів, оскільки в ньому відсутні деталі методології дослідження.",
+  "glossary": [
+   {
+    "term": "гомініни",
+    "note": "група приматів, яка включає людей та їхніх вимерлих предків."
+   }
+  ]
+ },
+ "7495817a3a": {
+  "title": "Direct Estimate of the Germline Mutation Rate in the European Spruce Bark Beetle",
+  "abstract": "Although mutations are the ultimate source of genetic variation, direct estimates of mutation rates are overrepresented in certain taxonomic groups. This bias is particularly evident in insects: the most species-rich order, beetles (Coleoptera), is represented by only one direct mutation rate estimate. In this study, we present first direct estimate of the de novo mutation rate in, the European spruce bark beetle (Ips typographus), a major forest pest, known for its recurrent outbreak dynamics. Using deep (>90x) whole-genome resequencing of a large family (two parents and 69 offspring) and stringent variant filtering, we estimated a germline mutation rate of 4.55 x 10-9; per site per generation. The relatively high mutation rate as for insects, combined with the large and highly connected populations of I. typographus, indicates a substantial supply of new mutations potentially available for natural selection. We characterized the mutational spectrum and revealed an excess of C>T mutations. We also evaluated the impact of base quality score recalibration on mutation-rate estimation and found that it had a minor effect on the final estimates. As the first direct estimate of the mutation rate in a bark beetle and only second in beetles, our study provides a key parameter for estimating the effective population size of I. typographus and related species, and for reconstructing their demographic history.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-11",
+  "doi": "10.64898/2026.12.09.772475",
+  "url": "https://doi.org/10.64898/2026.12.09.772475",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772475v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772475v1.full.pdf",
+  "id": "7495817a3a",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection"
+  ],
+  "summary": "У цьому дослідженні вперше безпосередньо оцінено швидкість мутацій de novo у європейського короїда-типографа за допомогою глибокого повногеномного ресекціонування великої родини. Автори встановили швидкість зародкових мутацій на рівні 4,55 × 10^-9 на сайт за покоління та охарактеризували мутаційний спектр.",
+  "study_type": "Препринт",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на емпіричних генетичних даних великої родини, але є препринтом без офіційного рецензування.",
+  "glossary": [
+   {
+    "term": "Зародкова мутація",
+    "note": "Зміна в ДНК, яка передається від батьків до нащадків через статеві клітини."
+   },
+   {
+    "term": "Повногеномне ресекціонування",
+    "note": "Метод повного читання нуклеотидної послідовності всього геному організму."
+   },
+   {
+    "term": "Мутаційний спектр",
+    "note": "Розподіл різних типів генетичних мутацій, що виникають у геномі."
+   }
+  ]
+ },
+ "d8e09cf568": {
+  "title": "Toad versus road: Ecuador court case tests rights of nature",
+  "abstract": "A small, black toad is at the center of a dispute over an Ecuador highway that landed at the country's Constitutional Court on Thursday.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-11",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-toad-road-ecuador-court-case.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-toad-road-ecuador-court-case.html",
+  "id": "d8e09cf568",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "toad"
+  ],
+  "summary": "Маленька чорна ропуха стала центром судового спору щодо шосе в Еквадорі. Справа дійшла до Конституційного суду країни.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "Це короткий новинний репортаж про судовий розгляд, а не наукове дослідження.",
+  "glossary": []
+ },
+ "c2601d0d6e": {
+  "title": "Ancient burials on Alor Island show tooth removal tradition reached farther into eastern Indonesia than thought",
+  "abstract": "While digging in an ancient cemetery in Indonesia, archaeologists uncovered the remains of four people, each with the same striking smile. Four upper teeth had been removed, but was it an accident, or had it been done on purpose?",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-11",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-ancient-burials-alor-island-tooth.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-ancient-burials-alor-island-tooth.html",
+  "id": "c2601d0d6e",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "burials",
+   "archaeologists"
+  ],
+  "summary": "Археологи розкопали стародавній цвинтар в Індонезії та виявили залишки чотирьох людей. У кожного з них були видалені чотири верхні зуби, що свідчить про поширення традиції видалення зубів далі на схід Індонезії, ніж вважалося раніше.",
+  "study_type": "археологічне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Знайдено рештки чотирьох людей із однаковим видаленням зубів, що вказує на існування традиції.",
+  "glossary": [
+   {
+    "term": "стародавній цвинтар",
+    "note": "Місце поховання людей, яке належить до минулих історичних епох."
+   }
+  ]
  }
 }

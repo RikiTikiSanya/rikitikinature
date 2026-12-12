@@ -7553,5 +7553,113 @@
     "note": "Вид ящірок, відомий як індійський варан."
    }
   ]
+ },
+ "e54e604bb8": {
+  "title": "The subgrisea colour morph of the Aesculapian snake Zamenis longissimus in central Italy, with the description of partial inheritance cases and further melanistic forms in the wild",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.1418",
+  "url": "https://doi.org/10.33256/hb178.1418",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.33256/hb178.1418",
+  "pdf_url": "",
+  "id": "e54e604bb8",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття у виданні Herpetological Bulletin описує колірну морфу subgrisea ескулапового полоза Zamenis longissimus у центральній Італії. У роботі також наведено опис випадків часткового успадкування та додаткових меланістичних форм у дикій природі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Надано лише назву статті та джерело без наявності тексту анотації чи результатів дослідження.",
+  "glossary": [
+   {
+    "term": "Subgrisea",
+    "note": "Визначена у тексті колірна морфа ескулапового полоза."
+   },
+   {
+    "term": "Zamenis longissimus",
+    "note": "Наукова назва ескулапового полоза."
+   },
+   {
+    "term": "Меланістичні форми",
+    "note": "Форми тварин із надлишковим чорним забарвленням."
+   }
+  ]
+ },
+ "675669be61": {
+  "title": "Molecular Evolution of the VEGF Gene Family in Mudskippers: Selective Pressures and Terrestrial Adaptation, With a Focus on Periophthalmus magnuspinnatus",
+  "abstract": "Mudskippers represent a pivotal model for investigating the transition of vertebrates from aquatic to terrestrial habitats, with the vascularization constituting a fundamental adaptation to terrestrial hypoxia. This study characterized the sequence features of the vascular endothelial growth factor (VEGF) family in Periophthalmus magnuspinnatus and reconstructed its phylogeny, predicted conserved motifs and domains, modeled protein three-dimensional structures, and performed branch site model analyses against comparative datasets comprising fully aquatic and air-breathing groups (mudskippers, Gobiiformes, and outgroups), aiming to elucidate the evolutionary patterns and selective pressures acting on the VEGF family. The results showed: (1) five VEGF genes were identified, namely, VEGFaa, VEGFab, VEGFba, VEGFc, and PIGF, among which VEGFaa and VEGFab are paralogous genes; this duplication provides a genetic basis for enhanced angiogenesis. (2) All VEGF family members contain a conserved PDGF domain, whereas VEGFaa and VEGFab uniquely possess the VEGF_C domain. The latter is the minimal functional unit responsible for binding to VEGF receptors. (3) Phylogenetic analyses demonstrate that the air-breathing fishes form monophyletic groups within the VEGFa and VEGFc clades; this is congruent with the species phylogeny that was obtained from TimeTree. (4) Selective pressure analyses indicate that the VEGF family members are predominantly subject to strong purifying selection (ω = 0.189). However, positively selected sites are detected within the air-breathing lineages and concentrated in critical domains such as PDGF and VEGF_C. These adaptive modifications enhance cutaneous vascularization and hypoxia tolerance in air-breathing fishes, offering crucial molecular insights into the vertebrate aquatic-terrestrial transition.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1002/ece3.74849",
+  "url": "https://doi.org/10.1002/ece3.74849",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74849",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74849",
+  "id": "675669be61",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "molecular evolution",
+   "phylogeny",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене молекулярній еволюції родини генів VEGF у стрибунів та їхній адаптації до наземного середовища. Головний результат полягає в тому, що ген VEGF зазнав дупликації та сильного очисного відбору з позитивно селекційними сайтами, які покращують судинну систему та толерантність до гіпоксії.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на детальному секвенуванні, філогенетичному аналізі, моделюванні білків та аналізі селективного тиску порівняльних наборів даних.",
+  "glossary": [
+   {
+    "term": "VEGF",
+    "note": "Фактор росту ендотелію судин, який відіграє ключову роль у процесах утворення нових кровоносних судин."
+   },
+   {
+    "term": "Очисний відбір",
+    "note": "Форма природного добору, яка усуває шкідливі мутації та зберігає стабільність важливих функціональних послідовностей."
+   },
+   {
+    "term": "Філогенетика",
+    "note": "Галузь біології, що вивчає еволюційну спорідненість і походження різних груп живих організмів."
+   }
+  ]
+ },
+ "bdae402447": {
+  "title": "Spindly leg syndrome in captive-bred southern corroboree frogs Pseudophryne corroboree, with a link to video evidence",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.2426",
+  "url": "https://doi.org/10.33256/hb178.2426",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-178-winter-2026/4714-08-spindly-leg-syndrome-in-captive-bred-southern-corroboree-frogs-i-pseudophryne-corroboree-i-with-a-link-to-video-evidence/file",
+  "pdf_url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-178-winter-2026/4714-08-spindly-leg-syndrome-in-captive-bred-southern-corroboree-frogs-i-pseudophryne-corroboree-i-with-a-link-to-video-evidence/file",
+  "id": "bdae402447",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frogs"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття описує синдром тонких ніг у розведених у неволі південних коров'ячих жаб Pseudophryne corroboree та надає посилання на відеодокази. У тексті відсутній анотований опис або висновки щодо результатів дослідження, окрім констатації самого явища.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст статті та анотація відсутні, тому детальні результати не можуть бути оцінені.",
+  "glossary": [
+   {
+    "term": "Pseudophryne corroboree",
+    "note": "Наукова назва виду амфібій, відомого як південна коров'яча жаба."
+   }
+  ]
  }
 }

@@ -7887,5 +7887,113 @@
     "note": "Це група одноклітинних та колоніальних джгутикових протистів, які є найближчими живими родичами тварин."
    }
   ]
+ },
+ "24706a2755": {
+  "title": "An Introduction to the Amphibians of Ecuador, Volumes I–IV",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.4647",
+  "url": "https://doi.org/10.33256/hb178.4647",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-178-winter-2026/4728-20-an-introduction-to-the-amphibians-of-ecuador-volumes-i-iv/file",
+  "pdf_url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-178-winter-2026/4728-20-an-introduction-to-the-amphibians-of-ecuador-volumes-i-iv/file",
+  "id": "24706a2755",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "amphibians"
+  ],
+  "archive_2026": true,
+  "summary": "Ця публікація є рецензією на чотиритомне видання, присвячене земноводним Еквадору. У тексті відсутня анотація, тому конкретні висновки дослідження не наводяться.",
+  "study_type": "Рецензія на книгу",
+  "evidence": "low",
+  "evidence_reason": "Наданий текст не містить анотації чи результатів дослідження, оскільки є лише назвою джерела та рецензією без анотації.",
+  "glossary": [
+   {
+    "term": "Amphibians",
+    "note": "Клас хребетних тварин, до якого належать жаби, тритони та саламандри."
+   },
+   {
+    "term": "Herpetological",
+    "note": "Стосується герпетології — розділу зоології, що вивчає земноводних та плазунів."
+   }
+  ]
+ },
+ "6bd70a8f82": {
+  "title": "Phylogenomics and the origins of sharks",
+  "abstract": "Genomes can drastically modify hypotheses about the relationships of species. Despite the growing availability of non-model organism genome sequences, historically contentious portions of the Tree of Life remain untested using genomic data. Here, we infer the phylogeny of sharks, skates, rays and chimaeras by using different genomic marker types from 48 chondrichthyan genome assemblies. Although phylogenetic relationships are largely consistent across analyses, different molecular markers yield conflicting results about shark monophyly. Protein-coding genes support shark monophyly, whereas ultraconserved elements suggest that the frilled and cow sharks (Hexanchiformes), which retain the ancestral jaw structure of cartilaginous fishes, are the sister lineage of all other sharks and rays. We estimate that the appearance of many major lineages of living cartilaginous fishes coincided with the transformation of marine ecosystems during the middle Mesozoic Era. Consequently, our results suggest that despite uncertainty around whether sharks are monophyletic, consensus can still be reached about major evolutionary events in this iconic vertebrate lineage.",
+  "journal": "Biology Letters",
+  "date": "2026-12-01",
+  "doi": "10.1098/rsbl.2026.0381",
+  "url": "https://doi.org/10.1098/rsbl.2026.0381",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://royalsocietypublishing.org/rsbl/article-pdf/doi/10.1098/rsbl.2026.0381/6181495/rsbl.2026.0381.pdf",
+  "pdf_url": "https://royalsocietypublishing.org/rsbl/article-pdf/doi/10.1098/rsbl.2026.0381/6181495/rsbl.2026.0381.pdf",
+  "id": "6bd70a8f82",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomics",
+   "phylogeny",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує філогенію акул, скатів, рохлів та химер за допомогою геномних даних із 48 збірок геномів хрящових риб. Автори виявили, що різні молекулярні маркери дають суперечливі результати щодо монофілії акул, проте поява багатьох основних ліній збігається з трансформацією морських екосистем у середньому мезозої.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі геномних даних із 48 збірок геномів хрящових риб.",
+  "glossary": [
+   {
+    "term": "Філогенія",
+    "note": "Еволюційна історія та родинні зв'язки між групами організмів."
+   },
+   {
+    "term": "Монофілія",
+    "note": "Походження групи організмів від єдиного загального предка."
+   },
+   {
+    "term": "Ультраконсервативні елементи",
+    "note": "ДНК-послідовності, які залишаються майже незмінними у різних видів протягом еволюції."
+   }
+  ]
+ },
+ "f75ade82ab": {
+  "title": "Linking individual animal behaviour to ecosystem functions and nature’s contributions to people",
+  "abstract": "Intraspecific variation generates substantial behavioural differences among individuals within animal populations. Understanding how this variation scales up to animal-mediated ecosystem functions is key to predicting how changes in animal behaviour affect ecosystem functioning and human well-being. We present a conceptual framework that identifies pathways through which individual behavioural differences modulate ecosystem functions and nature's contributions to people. Central to this framework are link functions that translate individual behaviour into relative contributions to ecosystem functions and the regulation and supply of nature's contributions to people. By moving beyond species-level averages, our framework offers a mechanistic perspective on the functional consequences of individual behavioural variation and their implications for conservation and management.",
+  "journal": "Trends in Ecology & Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.tree.2026.11.006",
+  "url": "https://doi.org/10.1016/j.tree.2026.11.006",
+  "kind": "review",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.tree.2026.11.006",
+  "pdf_url": "",
+  "id": "f75ade82ab",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behaviour"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається те, як внутрішньовидова варіативність поведінки тварин впливає на екосистемні функції та внесок природи в життя людей. Автори пропонують концептуальну систему, яка допомагає зрозуміти наслідки індивідуальних поведінкових відмінностей для збереження природи та управління нею.",
+  "study_type": "Огляд (рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Це рецензований огляд наукової літератури, що пропонує концептуальну систему без емпіричних даних конкретного дослідження.",
+  "glossary": [
+   {
+    "term": "Внутрішньовидова варіативність",
+    "note": "Наявність відмінностей між особинами в межах одного біологічного виду."
+   },
+   {
+    "term": "Екосистемні функції",
+    "note": "Процеси та властивості екосистем, що забезпечують їхню життєдіяльність."
+   }
+  ]
  }
 }

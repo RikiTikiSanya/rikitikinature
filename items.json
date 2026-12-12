@@ -7661,5 +7661,122 @@
     "note": "Наукова назва виду амфібій, відомого як південна коров'яча жаба."
    }
   ]
+ },
+ "9eb42914e1": {
+  "title": "Convergence to Many‐To‐Many Mapping: Testing Ecomorphological Signals in Anuran Skull Shape",
+  "abstract": "Since the first tetrapod moved out of water, amphibians have experienced selection to adapt to a wide range of habitats. Among the different groups of amphibians, anurans (frogs and toads) were the most successful in conquering almost all possible microhabitats, despite having a conservative Bauplan. This paradox suggests that anuran cranial morphospace may require more than one hypothesis to explain its relationship with ecology. We hypothesized that anuran cranial morphospace pattern reflects several explanatory relationships, including ecomorphological convergence, many-to-one mapping (multiple morphologies achieving similar ecological performance), one-to-many mapping (single morphologies enabling diverse ecological roles), and many-to-many mapping (multidimensional relationships). To investigate this, we combined the high-resolution X-ray micro-computed tomography and 3D geometric morphometric techniques to obtain three-dimensional skull data from 156 anuran species, spanning 39 families. We classified the anurans into seven microhabitat categories (aquatic, semi-aquatic, terrestrial, arboreal, semi-arboreal, fossorial, and semi-fossorial). We identified several distinct and co-occurring relationships between cranial shape and microhabitat. Headfirst-burrowing fossorial specialists (Nasikabatrachus sahyadrensis and Hemisus guineensis) occupied a shared, extreme region of phylomorphospace, consistent with ecomorphological convergence and strong ecomorphological signal. Aquatic species occupied divergent regions, consistent with many-to-one mapping and weaker ecomorphological signals. Terrestrial, arboreal, semi-arboreal, and semi-aquatic species showed the weakest ecomorphological signal, consistent with many-to-many mapping, emphasizing the multidimensional complexity of their microhabitats and associated functional adaptations. These results show that the cranial ecomorphospace of anurans is structured unevenly with varying degrees of ecomorphological signal. This heterogeneity raises the question of whether the anuran Bauplan is truly as conserved as traditionally assumed or whether this reflects limitations in ecomorphological resolution and taxonomic sampling.",
+  "journal": "Journal of Morphology",
+  "date": "2026-12-01",
+  "doi": "10.1002/jmor.70204",
+  "url": "https://doi.org/10.1002/jmor.70204",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jmor.70204",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jmor.70204",
+  "id": "9eb42914e1",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "amphibians",
+   "frogs",
+   "toads"
+  ],
+  "archive_2026": true,
+  "summary": "У цій рецензованій статті досліджується зв'язок між формою черепа та мікросередовищем існування у 156 видів безхвостих земноводних (ануран). Головний висновок полягає в тому, що черепний екоморфологічний простір ануран структурований нерівномірно та демонструє різні типи зв'язків, від екоморфологічної конвергенції до багатьох-до-багатьох, зі ступенем екоморфологічного сигналу, що варіюється.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на емпіричних даних із високою роздільною здатністю, отриманих для 156 видів ануран із 39 родин за допомогою мікрокомп'ютерної томографії та морфометрії.",
+  "glossary": [
+   {
+    "term": "Bauplan",
+    "note": "Загальний план будови тіла організму, притаманний певній групі."
+   },
+   {
+    "term": "Екоморфологічна конвергенція",
+    "note": "Незалежне виникнення подібних морфологічних ознак у різних видів через схожі екологічні умови."
+   },
+   {
+    "term": "Геометрична морфометрія",
+    "note": "Метод кількісного аналізу геометрії форми об'єктів у тривимірному просторі."
+   }
+  ]
+ },
+ "e2aa6d4819": {
+  "title": "Common hybridization tests are robust to simple bottlenecks and rapid diversification dynamics, but their detection and precision depend on sample size and SNP number",
+  "abstract": "Genomic data have highlighted the central role of hybridization and introgression in speciation, ecological diversification, and local adaptation. However, interpreting genomic signatures of introgression is challenging because other processes may erase, overlap, or amplify these signals. The widely used D-statistic (ABBA-BABA) and f4-ratio use differences in derived allele frequencies among populations to detect and quantify gene flow, respectively. Here, we use coalescent simulations to evaluate how sample size, SNP number, rapid divergence (short phylogenetic branches) and bottleneck severity affects the performance of these statistics. We find that bottlenecks did not increase the false-positive rate relative to the no-bottleneck control; however, bottlenecks preceding gene flow can reduce statistical power to detect introgression. Low SNP numbers (<500,000) provide insufficient power to detect weak introgression signals, suggesting that reduced-representation approaches may fail to detect introgression and that negative results from such datasets should be interpreted cautiously. Rapid divergence increased incomplete lineage sorting (ILS), reflected by increased ABBA/BABA patterns, but did not bias estimates of introgression. Although variation in D-statistics and f4-ratio was small with ≤ 5 samples per species, we recommend sampling at least five individuals to obtain precise estimates of introgression, particularly where accuracy is critical, such as conservation decision-making.",
+  "journal": "Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1093/evolut/qpag212",
+  "url": "https://doi.org/10.1093/evolut/qpag212",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://academic.oup.com/evolut/advance-article-pdf/doi/10.1093/evolut/qpag212/74269282/qpag212.pdf",
+  "pdf_url": "https://academic.oup.com/evolut/advance-article-pdf/doi/10.1093/evolut/qpag212/74269282/qpag212.pdf",
+  "id": "e2aa6d4819",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження оцінює вплив розміру вибірки, кількості однонуклеотидних поліморфізмів (SNP), швидкої дивергенції та екологічних пляшок на ефективність тестів D-статистики та f4-ratio для виявлення гібридизації. Основний висновок полягає в тому, що ці тести є стійкими до простих пляшок і динаміки дивергенції, проте їхня точність і здатність виявляти сигнали безпосередньо залежать від розміру вибірки та кількості SNP.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на методі симуляцій коалесценції для систематичної оцінки впливу різних факторів на статистичні показники гібридизації.",
+  "glossary": [
+   {
+    "term": "D-статистика (ABBA-BABA)",
+    "note": "Метод, який використовує відмінності у частотах похідних алелів між популяціями для виявлення потоку генів."
+   },
+   {
+    "term": "f4-ratio",
+    "note": "Статистичний показник, який використовується для кількісного визначення потоку генів між популяціями."
+   },
+   {
+    "term": "неповне сортування ліній (ILS)",
+    "note": "Явище, за якого генетичні поліморфізми зберігаються протягом кількох видоутворень, що призводить до патернів ABBA/BABA."
+   }
+  ]
+ },
+ "b02120522f": {
+  "title": "Quantitative Analysis of Microdermatoglyphic Features in Shed Snake Skin as a Non‐Invasive Tool for Species Discrimination: A Proof‐of‐Concept Study Using Naja naja and Naja kaouthia",
+  "abstract": "Shed snake skins are often encountered without the corresponding live snake, creating a need for quantitative approaches to extract species‐discriminatory information from this non‐invasive natural resource. This study provides a proof‐of‐concept evaluation of the potential of quantitative microdermatoglyphic traits of shed skin for discriminating between Naja naja and Naja kaouthia. Naturally shed skins from seven individuals per species were observed under light microscopy, and six microdermatoglyphic traits were quantified across 15 predefined scales. Linear mixed‐effects models were used to account for multiple measurements and specimen‐level hierarchical structure while assessing the effects of species, scale position, and species×scale interaction. All six traits varied significantly among scale positions, whereas significant species effects were detected for edge fusiform widest‐part distance, follicle favose perimeter, and follicle favose area; species × scale interactions were detected for follicle favose perimeter and follicle favose area. Coefficient of variation analysis identified relatively stable trait‐scale combinations for subsequent discrimination analyses. Leave‐one‐out cross‐validation at specimen level incorporating training‐fold‐only feature screening and size adjustment achieved 85.7% accuracy with support vector machines (SVM), 78.6% with linear discriminant analysis (LDA), and 71.4% with random forests (RF). LDA and SVM performed significantly above chance at the Exact Binomial and Permutation Tests, whereas RF did not. Body region‐specific classification accuracies were 78.6% (RF) and 85.7% (SVM and LDA) for cranial; 64.3% (RF) and 71.4% (SVM and LDA) for truncular; and 64.3% (RF), 78.6% (SVM) and 85.7% (LDA) for posterior scales. Effect‐size analysis using Hedges' g revealed heterogeneous effect sizes, with the largest positive effects observed for follicle favose perimeter and area at sub‐caudal1, and the largest negative effect for edge fusiform area at the frontal scale. These findings indicate that shed skin microdermatoglyphics contain potentially useful species‐discriminatory information, warranting further validation for application in snake taxonomy, biodiversity assessment, and conservation.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1002/ece3.74708",
+  "url": "https://doi.org/10.1002/ece3.74708",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74708",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74708",
+  "id": "b02120522f",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження оцінює можливість використання кількісних мікродерматогліфічних ознак скинутої зміїної шкіри для розрізнення видів Naja naja та Naja kaouthia. Результати показали, що мікродерматогліфіка скинутої шкіри містить потенційно корисну інформацію для розрізнення видів, досягаючи точності до 85,7% за допомогою методом опорних векторів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження є концептуальним і базується на обмеженій вибірці з семи особин на кожен вид.",
+  "glossary": [
+   {
+    "term": "мікродерматогліфіка",
+    "note": "Вивчення дрібних рельєфних візерунків на поверхні шкіри або луски."
+   },
+   {
+    "term": "метод опорних векторів",
+    "note": "Алгоритм машинного навчання, який використовується для класифікації даних."
+   },
+   {
+    "term": "лінійний дискримінантний аналіз",
+    "note": "Статистичний метод для знаходження лінійної комбінації ознак, що розділяє різні групи."
+   }
+  ]
  }
 }

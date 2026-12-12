@@ -7131,5 +7131,118 @@
     "note": "Стосується товщі води у відкритому океані, поза межами прибережної зони."
    }
   ]
+ },
+ "3a9a5e2c7d": {
+  "title": "Navigational resilience of hatchling sea turtles to natural magnetic field changes",
+  "abstract": "Young loggerhead turtles (Caretta caretta) from Florida, USA, migrate around the Sargasso Sea before returning to the North American coast. During this migration, regional magnetic fields function as navigational markers, eliciting directional swimming that helps turtles advance along the migratory route. Because these responses are functional before turtles enter the sea, they appear to be at least partly inherited. Earth's magnetic field, however, changes over time; thus, turtle populations must somehow accommodate the changing magnetic environment. Here, we compared the responses of turtles tested in 2007 with responses of turtles from the same population tested in 2023. In both years, turtles responded to the magnetic field existing at a location near Puerto Rico by swimming northeast, even though the magnetic field at the location differed between years (46.4° inclination, 39.0 µT intensity in 2007 and 43.4° inclination, 37.4 µT intensity in 2023). Interestingly, when 2023 turtles were exposed to the magnetic field that marked the location in 2007, they swam in a different direction, implying that the 2023 turtles distinguished the 'past' magnetic field from the 'present' field. The results suggest that population responses to magnetic fields can change in as little as 16 years. The mechanism underlying this flexibility remains unknown.",
+  "journal": "Biology Letters",
+  "date": "2026-12-01",
+  "doi": "10.1098/rsbl.2026.0584",
+  "url": "https://doi.org/10.1098/rsbl.2026.0584",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1098/rsbl.2026.0584",
+  "pdf_url": "",
+  "id": "3a9a5e2c7d",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles",
+   "turtle"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується навігаційна стійкість новонароджених морських черепах до природних змін магнітного поля Землі. Порівняння реакцій черепах з однієї популяції у 2007 та 2023 роках показало, що популяційні відповіді на магнітні поля можуть змінюватися всього за 16 років.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Висновок зроблено на основі прямих порівняльних експериментів з живими організмами з однієї популяції, протестованими з інтервалом у 16 років.",
+  "glossary": [
+   {
+    "term": "інклінація",
+    "note": "Кут нахилу силових ліній магнітного поля Землі відносно горизонтальної поверхні."
+   },
+   {
+    "term": "інтенсивність магнітного поля",
+    "note": "Силова міра магнітного поля в певній точці простору."
+   }
+  ]
+ },
+ "af88f8b809": {
+  "title": "Root epidermal cellular patterning diversity emerged independently of plant evolutionary history",
+  "abstract": "The root epidermis forms a vital boundary facilitating nutrient uptake and microbial interactions, with cellular patterning varying widely across plant species. To explore the quantitative relationship between epidermal patterning and evolutionary history, we applied 3D image analysis and spatial network measures to root samples across multiple lineages. We found highly ordered patterning but no correlation between cellular organization and phylogenetic proximity, pointing instead to convergent evolution. Furthermore, computational simulations of tissue damage revealed that highly organized patterns are more resilient to attacks like herbivory. However, this robustness does not correlate with evolutionary time. The lack of quantitative evolutionary traces across epidermal patterning indicates that these configurations are not driven by gradualist evolutionary forces, revealing a previously undescribed plasticity in plant roots. A record of this paper's transparent peer review process is included in the supplemental information.",
+  "journal": "Cell Systems",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.cels.2026.101810",
+  "url": "https://doi.org/10.1016/j.cels.2026.101810",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.cels.2026.101810",
+  "pdf_url": "",
+  "id": "af88f8b809",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic",
+   "convergent evolution"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджено кількісний зв'язок між клітинним візерунком кореневого епідермісу та еволюційною історією рослин за допомогою 3D-аналізу зображень. Автори виявили високоорганізовані візерунки, які не залежать від філогенетичної близькості, що свідчить про конвергентну еволюцію та високу пластичність коренів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на застосуванні 3D-аналізу зображень, мір просторових мереж та комп'ютерного моделювання на зразках коренів різних ліній.",
+  "glossary": [
+   {
+    "term": "епідерміс кореня",
+    "note": "Зовнішній шар клітин кореня, що утворює важливу межу для поживних речовин і взаємодії з мікроорганізмами."
+   },
+   {
+    "term": "філогенетична близькість",
+    "note": "Ступінь еволюційного спорідненості між різними видами рослин."
+   },
+   {
+    "term": "конвергентна еволюція",
+    "note": "Незалежне виникнення схожих ознак у різних видів, не пов'язане з еволюційною історією."
+   }
+  ]
+ },
+ "b12068ebb4": {
+  "title": "Pleistocene Codivergence and Drainage‐Mediated Lineage Boundaries in a Florida Snake Species Complex (Colubridae: Tantilla)",
+  "abstract": "Climatic and geomorphic change can repeatedly fragment and reconnect populations, generating shared episodes of divergence while subsequently reshaping lineage boundaries. The southeastern crowned snakes (Tantilla coronata Baird & Girard, 1853, T. relicta Telford, 1966 and T. oolitica Telford, 1966) are xeric-adapted specialists of typically dry sandy uplands, making them an informative system for testing how repeated changes in xeric-habitat connectivity generated and maintained lineage boundaries across Florida. Here, we use genome-wide ddRADseq data and complementary population- and landscape-genomic analyses to investigate diversification across the complex. We recover geographically structured lineages and find that diversification was temporally clustered, with multiple lineage pairs sharing divergence-time classes rather than representing temporally independent divergence events. Patterns of admixture and effective migration further suggest that subsequent river drainage reorganization differentially reshaped lineage boundaries, leaving some permeable while reinforcing others. Together, these results suggest that processes that generate lineages are not necessarily the same as those maintaining them. More broadly, our results support viewing the Florida peninsula as a continental analogue to island-bank and Pleistocene Aggregate Island Complex systems, where recurrent changes in connectivity generate codivergence across spatially separated populations.",
+  "journal": "Molecular Ecology",
+  "date": "2026-12-01",
+  "doi": "10.1111/mec.70700",
+  "url": "https://doi.org/10.1111/mec.70700",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "b12068ebb4",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake",
+   "snakes"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню диверсифікації та формування меж ліній у комплексів південно-східних коронованих змій роду Tantilla у Флориді. Головний висновок полягає в тому, що періодичні зміни зв'язності ксерофітних середовищ існування призвели до спільної диверсифікації популяцій у плейстоцені, тоді як подальша перебудова річкових систем сформувала сучасні межі між ними.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на геномні дані ddRADseq та комплексний популяційно-ландшафтний аналіз.",
+  "glossary": [
+   {
+    "term": "Codivergence",
+    "note": "Одночасне розходження або еволюційне розділення різних ліній чи видів під впливом спільних екологічних чи географічних чинників."
+   },
+   {
+    "term": "ddRADseq",
+    "note": "Сучасний метод геномного секвенування, який дозволяє аналізувати тисячі маркерів по всьому геному багатьох особин."
+   },
+   {
+    "term": "Admixture",
+    "note": "Схрещування між різними генетичними лініями або популяціями, що призводить до потоку генів між ними."
+   }
+  ]
  }
 }

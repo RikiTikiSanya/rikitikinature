@@ -7778,5 +7778,114 @@
     "note": "Статистичний метод для знаходження лінійної комбінації ознак, що розділяє різні групи."
    }
   ]
+ },
+ "f521ab95ad": {
+  "title": "An Unusual Appetite: First Observation of a Greater Dwarf Lemur (Cheirogaleus major) Consuming a Tree Frog (Boophis albilabris) in the Ankerana Massif, Eastern Madagascar",
+  "abstract": "A growing number of opportunistic cases document animals eating foods unusual for their feeding strategies, raising questions about dietary flexibility and adaptation. Here, we add to this literature by reporting, to the best of our knowledge, the first direct observation of a wild dwarf lemur consuming a vertebrate. Dwarf lemurs, small-bodied primates from Madagascar, are frugivores and primarily forage for a diet of ripe fruit supplemented seasonally with unripe fruits, flowers, and invertebrates. In the core of the rainy season in the Ankerana forest in eastern Madagascar, we observed a greater dwarf lemur (Cheirogaleus major, Cheirogaleidae) consuming a white-lipped bright-eyed frog (Boophis albilabris, Mantellidae). The white-lipped bright-eyed frog is amongst Madagascar's largest arboreal frogs and is a sizable meal for this primate. During our observation, it took the dwarf lemur fully 45 minutes to consume the frog, perhaps due to the sheer size of the frog and because dwarf lemurs lack the teeth or masticatory features to shear muscle and tissue. We subsequently saw a second frog being carried by a dwarf lemur (perhaps the same individual) and the frog was almost entirely enclosed in the lemur's mouth. One possibility is that vertebrate predation in dwarf lemurs is routine but infrequent and has been underreported because it primarily occurs in the rainy season when field research is extraordinarily difficult. If so, this raises the questions of why a dwarf lemur would eat a frog in the first place and how important are the nutrients gained from it.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1002/ece3.74880",
+  "url": "https://doi.org/10.1002/ece3.74880",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74880",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74880",
+  "id": "f521ab95ad",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog",
+   "frogs"
+  ],
+  "archive_2026": true,
+  "summary": "У статті описано перший прямий випадок поїдання хребетної тварини диким карликовим лемуром. Під час сезонних спостережень у Східному Мадагаскарі великий карликовий лемур споживав велику деревоподібну жабу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Висновок ґрунтується на першому прямому польовому спостереженні поїдання хребетної тварини диким карликовим лемуром.",
+  "glossary": [
+   {
+    "term": "Cheirogaleus major",
+    "note": "Наукова назва великого карликового лемура, невеликого примата з Мадагаскару."
+   },
+   {
+    "term": "Boophis albilabris",
+    "note": "Наукова назва білогубої яскравоокої жаби, однієї з найбільших деревних жаб Мадагаскару."
+   },
+   {
+    "term": "фругівори",
+    "note": "Тварини, чий раціон переважно складається з фруктів."
+   }
+  ]
+ },
+ "d89e50f8d8": {
+  "title": "Adaptive Radiation, Incumbency and Local Ecological Context Drive Dietary Niches in New Guinean Rodents",
+  "abstract": "Understanding how dietary niches are structured requires integrating evolutionary history with the ecological context in which resources are used. New Guinean rodents provide a powerful system, comprising two successive native radiations after independent colonisations by Hydromyini (~8.5 Ma) and endemic Rattini (~2 Ma), together with recent human-mediated introductions of Rattus species. We combined 18S rRNA metabarcoding of diet with individual-based ddRAD phylogeny for 819 rodents representing 44 species-level lineages across two altitudinal transects. Dietary composition and diversity were strongly structured by rodent phylogeny. Hydromyini were reconstructed from a predominantly herbivorous ancestor but now span much of the community's dietary space, including plant-dominated, fungus-rich and animal-rich strategies, consistent with diversification under ecological opportunity. Beyond these phylogenetic patterns, diet composition and diversity varied with altitude and between mountain systems, indicating that environmental gradients shaped realised diets alongside evolutionary history. Broad species niches generally reflected broad individual diets rather than strong among-individual specialisation. Within local assemblages, individuals sharing a locality converged toward similar diets, but this convergence was weaker between species than within species, consistent with dietary niche partitioning as a basis for coexistence. Later-arriving endemic Rattini occupied the Hydromyini-dominated dietary landscape through low-overlap fungal specialisation or flexible mixed diets, whereas introduced Rattus primarily used anthropogenic resources in synanthropic habitats. Together, these findings show how dietary niches emerge through interactions across evolutionary and ecological scales: adaptive radiation defines trophic opportunities, environments modulate realised diets, local niche partitioning reinforces dietary differentiation, and incumbency shapes how later colonisers enter established communities. Lastly, our study provides the first dietary data for many New Guinean rodent lineages.",
+  "journal": "Molecular Ecology",
+  "date": "2026-12-01",
+  "doi": "10.1111/mec.70703",
+  "url": "https://doi.org/10.1111/mec.70703",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.70703",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.70703",
+  "id": "d89e50f8d8",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "adaptive radiation",
+   "phylogeny",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає структуру харчових ніш гризунів Нової Гвінеї шляхом об'єднання метабаркодингу дієти та філогенетичного аналізу. Головний висновок полягає в тому, що дієтичні ніші формуються завдяки взаємодії еволюційної історії, екологічних градієнтів, локального поділу ніш та черговості колонізації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на великій вибірці з 819 гризунів, що охоплюють 44 лінії на двох висотних трансектах із застосуванням сучасних молекулярних методів.",
+  "glossary": [
+   {
+    "term": "Метабаркодинг",
+    "note": "Метод швидкого визначення видів за короткими генетичними послідовностями зі зразків середовища."
+   },
+   {
+    "term": "Філогенія",
+    "note": "Еволюційна історія та родинні зв'язки між групами організмів."
+   },
+   {
+    "term": "Адаптивна радіація",
+    "note": "Швидке еволюційне розходження споріднених видів, які пристосовуються до різних екологічних умов."
+   }
+  ]
+ },
+ "3f7e0eb1e3": {
+  "title": "Choanoeca flexa",
+  "abstract": "What is Choanoeca flexa ? Choanoeca flexa is a marine choanoflagellate, one of the closest living relatives of animals ( Figure 1 A,B). C. flexa is a remarkable shapeshifter: it forms multicellular colonies that can reversibly ‘flip’ inside out within seconds through the coordinated contraction of their constituent cells ( Figure 1 C). This striking collective behavior inspired the species name flexa and has since become a central focus of research.",
+  "journal": "Current Biology",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.cub.2026.10.047",
+  "url": "https://doi.org/10.1016/j.cub.2026.10.047",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.cub.2026.10.047",
+  "pdf_url": "",
+  "id": "3f7e0eb1e3",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "collective behavior"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття описує морського хоанофлагелята Choanoeca flexa, який є одним із найближчих живих родичів тварин. Головна знахідка полягає в тому, що цей організм здатний утворювати багатоклітинні колонії, які можуть оборотне вивертатися навиворіт за секунди завдяки скоординованому скороченню клітин.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст є коротким описом організму та його поведінки з обмеженими емпіричними даними в самій цитаті.",
+  "glossary": [
+   {
+    "term": "choanoflagellate",
+    "note": "Це група одноклітинних та колоніальних джгутикових протистів, які є найближчими живими родичами тварин."
+   }
+  ]
  }
 }

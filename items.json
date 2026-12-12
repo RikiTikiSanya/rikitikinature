@@ -7446,5 +7446,112 @@
   "evidence": "",
   "evidence_reason": "",
   "glossary": []
+ },
+ "d677076bf0": {
+  "title": "Predation of blackneck garter snake Thamnophis cyrtopsis by a tarantula Aphonopelma madera in Arizona",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.42",
+  "url": "https://doi.org/10.33256/hb178.42",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.33256/hb178.42",
+  "pdf_url": "",
+  "id": "d677076bf0",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "У статті у виданні Herpetological Bulletin описується випадок полювання тарантула виду Aphonopelma madera на чорношийого підв'язкового змія Thamnophis cyrtopsis в Аризоні. Анотація до роботи відсутня, проте наведено факт взаємодії цих видів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст не містить анотації та надає обмежені відомості про спостереження без детальних експериментальних даних.",
+  "glossary": [
+   {
+    "term": "Thamnophis cyrtopsis",
+    "note": "Вид змій, відомий як чорношийний підв'язковий змій."
+   },
+   {
+    "term": "Aphonopelma madera",
+    "note": "Вид павуків-птахоїдів (тарантулів)."
+   }
+  ]
+ },
+ "81a191e010": {
+  "title": "Genomic Signatures of Positive Selection and Relaxed Selective Constraints Associated With Convergent Dietary Specialisation",
+  "abstract": "Island radiations provide ideal frameworks for studying the molecular basis of convergent evolution. The rapid diversification of Dysdera spiders in the Canary Islands provides a striking example, with repeated dietary shifts towards preference to feed on woodlice, accompanied by morphological, metabolic and behavioural modifications that facilitate the exploitation of this heavy-metal-rich prey. Here, we investigate two independent events of dietary specialisation on different islands. By analysing six high-quality genome assemblies, including three newly generated in this study, we investigate the genomic signals of positive selection and relaxed selection in protein-coding genes, upstream regulatory regions and gene family turnover rates. We detected signatures of positive selection associated with the two specialists, accompanied by a twofold increase in gene loss rates relative to generalist ancestors. Notably, positive selection targeted a smaller set of genes potentially involved in detoxification, likely through heavy metal excretion. In contrast, relaxation of selection affected a broader set of genes associated with functions that may have become dispensable under the new dietary regime. Furthermore, we found contractions in gene families associated with vesicular transport, potentially reflecting a reduced reliance on vesicle-mediated metal accumulation. Overall, our findings suggest that similar ecological pressures can drive parallel, yet non-identical, adaptive and non-adaptive responses, pointing to partially predictable evolutionary trajectories in an island radiation.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1002/ece3.74872",
+  "url": "https://doi.org/10.1002/ece3.74872",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74872",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74872",
+  "id": "81a191e010",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "convergent evolution"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує геномні сигнатури позитивного відбору та послабленого тиску в пауків роду Dysdera на Канарських островах, які спеціалізуються на харчуванні мокрицями. Основна знахідка полягає в тому, що подібні екологічні тиски призводять до паралельних, але не ідентичних адаптивних і неадаптивних відповідей, зокрема збільшення швидкості втрати генів та скорочення певних сімейств генів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі шести високоякісних збірок геномів, включно з трьома новими.",
+  "glossary": [
+   {
+    "term": "Позитивний відбір",
+    "note": "Процес природного добору, який сприяє поширенню вигідних генетичних мутацій."
+   },
+   {
+    "term": "Конвергентна еволюція",
+    "note": "Незалежне виникнення подібних ознак у непов'язаних організмів через схожі умови середовища."
+   },
+   {
+    "term": "Збірка геному",
+    "note": "Процес об'єднання коротких послідовностей ДНК у більш довгі ділянки для відтворення повного геному."
+   }
+  ]
+ },
+ "7b15ee39c0": {
+  "title": "Western Ghats king cobra Ophiophagus kaalinga feeding on non-snake prey – the Indian monitor Varanus bengalensis",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.4344",
+  "url": "https://doi.org/10.33256/hb178.4344",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.33256/hb178.4344",
+  "pdf_url": "",
+  "id": "7b15ee39c0",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "cobra",
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "У рецензованій статті з журналу Herpetological Bulletin описується випадок живлення королівської кобри виду Ophiophagus kaalinga із Західних Гатів незвичною здобиччю. Головною знахідкою є те, що цей вид змій споживав не змію, а індійського варана виду Varanus bengalensis.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Надано лише назву статті без анотації та детального опису методології.",
+  "glossary": [
+   {
+    "term": "Ophiophagus kaalinga",
+    "note": "Вид королівських кобр, поширений у Західних Гатах."
+   },
+   {
+    "term": "Varanus bengalensis",
+    "note": "Вид ящірок, відомий як індійський варан."
+   }
+  ]
  }
 }

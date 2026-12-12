@@ -7352,5 +7352,99 @@
     "note": "Метод кількісного аналізу географічної чи екологічної мінливості форми об'єктів."
    }
   ]
+ },
+ "015c8c562e": {
+  "title": "Describing the Extent of Wildlife Hunting Activity in Three Neglected Areas of Lao PDR",
+  "abstract": "In many rural areas of Lao PDR, wildlife continues to be a crucial source of food and income. Specifically, various species of wildlife or individual animals are frequently traded and can be found for sale along roadsides or in local markets. However, the local community's understanding of threats posed by biodiversity loss remains insufficient. In this study, we aimed to address this issue by surveying illegal hunting of wild animals in three provinces of Lao PDR, focusing on areas where the local population heavily relies on natural resources for their livelihoods. These natural resources are a vital source of income to meet daily household expenditures, potentially shifting hunting from subsistence to commercial purposes. We interviewed 40 hunters and documented wildlife species that were sold at roadside. Each species was categorized according to its conservation status based on the IUCN Red List. We documented 3295 hunted individuals, comprising 2146 birds (36 species), 1081 mammals (15 species), and 68 reptiles (6 species); 12 species accounted for slightly more than two thirds of the individuals. These preliminary findings suggest the potential threat posed by hunting and trade to the conservation of these species. While most species identified in this study currently face low conservation concerns, they could become vulnerable or designated as at-risk species if hunting intensifies with an increasing number of hunters in the future.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1002/ece3.74836",
+  "url": "https://doi.org/10.1002/ece3.74836",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74836",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74836",
+  "id": "015c8c562e",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "reptiles"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню нелегального полювання на диких тварин у трьох провінціях Лаосу, де місцеве населення залежить від природних ресурсів заради їжі та доходу. Автори проінтерв'ювали 40 мисливців та задокументували 3295 вбитих тварин різних видів, які продавалися уздовж доріг. Отримані результати вказують на потенційну загрозу, яку полювання та торгівля становлять для збереження цих видів у майбутньому.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Дослідження базується на попередніх висновках та опитуванні лише 40 мисливців у трьох районах.",
+  "glossary": [
+   {
+    "term": "IUCN Red List",
+    "note": "Всесвітній перелік, який оцінює охоронний статус біологічних видів та їхню загрозу зникнення."
+   }
+  ]
+ },
+ "6a16baba93": {
+  "title": "The most archaic toothed whale from the Southern Hemisphere",
+  "abstract": "The origin of toothed whales (odontocetes) is focused on the Northern Hemisphere, with fossils of the four basalmost families—Xenorophidae, Simocetidae, Agorophiidae, and Patriocetidae—currently limited to north of the equator. 1 1. Velez-Juarbe, J. New heterodont odontocetes from the Oligocene Pysht Formation in Washington State, U.S.A., and a reevaluation of Simocetidae (Cetacea, Odontoceti) PeerJ. 2023; 11 , e15576 Crossref Scopus (9) PubMed Google Scholar A new find from the Oligocene of Aotearoa New Zealand now challenges this pattern and shows that early odontocete evolution occurred on a global scale. Olympicetus kahurangi sp. nov. is the first simocetid from outside the North Pacific. Like other members of the family, it was likely incapable of ultrasonic hearing and corroborates the dual emergence of this ability among basal odontocetes. 2 2. Racicot, R.A. ∙ Boessenecker, R.W. ∙ Darroch, S.A.F. ... Evidence for convergent evolution of ultrasonic hearing in toothed whales (Cetacea: Odontoceti) Biol. Lett. 2019; 15 , 20190083 Crossref Scopus (29) PubMed Google Scholar Previous explanations for the initial diversification of odontocetes and mysticetes (baleen whales), such as the emergence of kelp forests 3 3. Tsai, C.-H. ∙ Goedert, J.L. ∙ Boessenecker, R.W. The oldest mysticete in the Northern Hemisphere Curr. Biol. 2024; 34 :1794-1800.e3 Full Text Full Text (PDF) Scopus (15) PubMed Google Scholar or the Antarctic Circumpolar Current, 4 4. Fordyce, R.E. Whale evolution and Oligocene southern ocean environments Palaeogeogr. Palaeoclimatol. Palaeoecol. 1980; 31 :319-336 Crossref Scopus (105) Google Scholar fail to explain their global fossil record. We suggest that the latter reflects an abrupt reduction of previously extensive shelf habitats during Eocene-Oligocene transition, 5 5. De Lira Mota, M.A. ∙ Dunkley Jones, T. ∙ Sulaiman, N. ... Multi-proxy evidence for sea level fall at the onset of the Eocene-Oligocene transition Nat. Commun. 2023; 14 , 4748 Crossref Scopus (20) PubMed Google Scholar which led to the demise of large archaeocetes and created favorable conditions for smaller-bodied baleen and toothed whales.",
+  "journal": "Current Biology",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.cub.2026.11.034",
+  "url": "https://doi.org/10.1016/j.cub.2026.11.034",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.cub.2026.11.034",
+  "pdf_url": "",
+  "id": "6a16baba93",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "convergent evolution",
+   "fossil record"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене походженню та еволюції зубатих китів, скам'янілості яких раніше знаходили лише в Північній півкулі. Нова знахідка з олігоцену Нової Зеландії доводить, що ранні етапи еволюції зубатих китів відбувалися в глобальному масштабі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Висновок зроблено на основі нової знахідки викопного рештка та аналізу наявних літературних даних.",
+  "glossary": [
+   {
+    "term": "odontocetes",
+    "note": "Зубаті кити, підряд морських ссавців."
+   },
+   {
+    "term": "simocetid",
+    "note": "Представник вимерлої родини зубатих китів Simocetidae."
+   },
+   {
+    "term": "archaeocetes",
+    "note": "Давні вимерлі китоподібні, від яких походять сучасні кити."
+   }
+  ]
+ },
+ "e1b4856ebd": {
+  "title": "New distributional records for the bush frogs Raorchestes barakensis and Raorchestes khonoma in Northeast India",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.3435",
+  "url": "https://doi.org/10.33256/hb178.3435",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.33256/hb178.3435",
+  "pdf_url": "",
+  "id": "e1b4856ebd",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frogs"
+  ],
+  "archive_2026": true,
+  "summary": "",
+  "study_type": "",
+  "evidence": "",
+  "evidence_reason": "",
+  "glossary": []
  }
 }

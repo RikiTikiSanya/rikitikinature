@@ -9463,5 +9463,125 @@
     "note": "Сукупність варіантів генів, успадкованих від неандертальців."
    }
   ]
+ },
+ "3faf93b4ac": {
+  "title": "The dynamic genomic prehistory of glacial western Europe",
+  "abstract": "Southwestern Europe has long been seen as the exemplar of a glacial refugium where humans have continuously survived climatic challenges1. Consequently, the rich archaeological record of southwestern France is key to understanding European population dynamics in the Upper Palaeolithic. Here we present a genomic transect (23-13 thousand years (kyr) BP) that shows the persistence of a Franco-Iberian glacial refugium legacy, but one that is punctuated by pulses of non-local ancestry. The earliest, Badegoulian2, genome contains unexpected Ancient North Eurasian ancestry of Siberian origin during the Last Glacial Maximum and separately provides the earliest evidence of Balko-Italian refugium ancestry. This three-way mix subsequently disappears. However, persistent Franco-Iberian ancestry is later perturbed by two separate influxes of Balko-Italian ancestry, each of which coincides with climate upturns-one during the Middle Magdalenian (around 19.2 kyr BP) and another at around 14.2 kyr BP that was part of a major population turnover at the end of the Upper Palaeolithic. These transient admixtures speak to the long-distance connectivity but ultimate fragility of human populations in glacial Europe. A higher level of Neanderthal ancestry persists in genomes with Franco-Iberian ancestry, suggesting that this refugium avoided a dilution of archaic heritage that affected other ancient Eurasian populations.",
+  "journal": "Nature",
+  "date": "2026-12-02",
+  "doi": "10.1038/s41586-026-11193-0",
+  "url": "https://doi.org/10.1038/s41586-026-11193-0",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41586-026-11193-0.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41586-026-11193-0.pdf",
+  "id": "3faf93b4ac",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "neanderthal",
+   "archaeological",
+   "palaeolithic"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується геномна передісторія льодовикової Західної Європи на основі генетичних даних періоду 23–13 тисячоліть тому. Основним висновком є те, що франко-іберійський льодовиковий рефугіум демонстрував спадковість, яка час від часу переривалася припливами немісцевого походження, пов'язаними зі змінами клімату.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі генетичного трансекту давньої ДНК у хронологічному діапазоні 23–13 тисячоліть тому.",
+  "glossary": [
+   {
+    "term": "Генетичний трансект",
+    "note": "Послідовність генетичних даних, зібраних у різних географічних чи часових точках для вивчення змін популяцій."
+   },
+   {
+    "term": "Рефугіум",
+    "note": "Ділянка земної поверхні, де вид або група видів збереглися під час несприятливого періоду зміни клімату."
+   },
+   {
+    "term": "Популяційний турновер",
+    "note": "Значна заміна однієї групи населення іншою на певній території."
+   }
+  ]
+ },
+ "1f6a00319f": {
+  "title": "Tropical Forest Regeneration Shifts Trait Composition and Increases Functional Redundancy in Frog Communities",
+  "abstract": "Tropical forest regeneration can restore species diversity within a few decades. As species return, the ecological traits represented in communities may also change, affecting how much species differ in their traits, the extent to which they share similar traits, and which traits dominate. Whether these aspects of functional structure change together during this process remains unclear. We studied frog communities across 38 plots spanning active agriculture, 1-37 years of forest regeneration, and old-growth forest in the lowland Chocó of Ecuador. We assessed functional dispersion, functional redundancy, and community-weighted mean traits in relation to vegetation structure (strongly correlated with regeneration age) and surrounding forest cover. Complementary models examined temperature, humidity, and distance to old-growth forest. We found that functional redundancy increased nonlinearly with vegetation structure and was associated with cooler, more humid conditions and greater proximity to old-growth forest in separate models. Functional dispersion showed no significant response to any environmental gradient. Structurally complex plots showed greater representation of direct-developing species, higher fingertip-width-to-hand-length ratios, and lower representation of lentic breeders. Surrounding forest cover showed no detectable association with any of the functional measures, and neither functional dispersion nor redundancy differed significantly from null expectations on average. Our findings suggest that forest regeneration shifts dominant traits and increases functional redundancy without a detectable change in overall functional dispersion. In this forest-rich landscape, functional changes appear to be more closely associated with local vegetation development than with surrounding forest cover.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1002/ece3.74843",
+  "url": "https://doi.org/10.1002/ece3.74843",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74843",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74843",
+  "id": "1f6a00319f",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчало вплив відновлення тропічних лісів на функціональну структуру спільнот жаб у низинному Чоко в Еквадорі. Основний висновок полягає в тому, що регенерація лісу змінює домінуючі ознаки та збільшує функціональну надмірність без помітних змін у загальній функціональній дисперсії.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на емпіричних даних із 38 ділянок і використовує комплексне статистичне моделювання для оцінки екологічних змін.",
+  "glossary": [
+   {
+    "term": "функціональна надмірність",
+    "note": "Ситуація, коли кілька видів у спільноті виконують подібні екологічні ролі."
+   },
+   {
+    "term": "функціональна дисперсія",
+    "note": "Міра того, як екологічні ознаки розподілені всередині спільноти."
+   },
+   {
+    "term": "старовинний ліс",
+    "note": "Первинний ліс, який тривалий час не зазнавав значних антропогенних порушень."
+   }
+  ]
+ },
+ "09fd44cfb3": {
+  "title": "Genomic Islands of Differentiation Are Associated With Introgression and Show Heterogeneous Evolutionary Histories in Red Wood Ants",
+  "abstract": "Genomic divergence between closely related species is often concentrated in discrete regions of the genome, creating a heterogeneous landscape of differentiation. Although divergent selection and variation in recombination landscapes are recognized as key drivers of genomic divergence, the role of historical introgression in shaping these patterns remains largely unexplored. Here, we investigated this question in three naturally hybridizing red wood ant species (Formica rufa, F. polyctena and F. aquilonia). Using whole genome resequencing data from multiple population pairs, we identified 17 genomic regions, distributed across different chromosomes, with elevated genetic divergence between F. rufa and F. polyctena. Phylogenetic analysis of the haplotypes at these regions consistently grouped F. aquilonia with F. polyctena, but revealed substantial heterogeneity in their relative timing of coalescence. This variation was unrelated to the size of the genomic region, f dM values used to quantify introgression, absolute sequence divergence between all species pairs or nucleotide diversity within each species. Our results demonstrate an association between genomic differentiation and introgression in a species complex and reveal heterogeneity in the evolutionary histories of introgressed genomic islands of differentiation. More broadly, our study illustrates how integrating genomic differentiation, introgression, local genealogies and coalescence analyses can help reconstruct the evolutionary origins of genomic islands of differentiation.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1002/ece3.74904",
+  "url": "https://doi.org/10.1002/ece3.74904",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74904",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74904",
+  "id": "09fd44cfb3",
+  "topics": [
+   "Эволюция",
+   "Муравьи"
+  ],
+  "terms": [
+   "phylogenetic",
+   "ants",
+   "ant"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню геномної дивергенції та ролі історичної інтрогресії у трьох природних видів гібридизуючих рудих лісових мурах (Formica rufa, F. polyctena та F. aquilonia). Автори виявили 17 геномних регіонів із підвищеною генетичною дивергенцією, які демонструють гетерогенну еволюційну історію та пов'язані з інтрогресією.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на даних повногеномного ресеквенування багатьох пар популяцій та філогенетичному аналізі гаплотипів.",
+  "glossary": [
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генетичного матеріалу від одного виду до іншого внаслідок схрещування гібридів із батьківськими формами."
+   },
+   {
+    "term": "Геномна дивергенція",
+    "note": "Накопичення генетичних відмінностей між популяціями чи видами з плином часу."
+   },
+   {
+    "term": "Коалесценція",
+    "note": "Процес простежування походження генетичних варіантів назад у часі до їхнього єдиного загального предка."
+   }
+  ]
  }
 }

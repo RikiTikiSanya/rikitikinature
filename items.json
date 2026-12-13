@@ -8263,5 +8263,356 @@
     "note": "Ряд комах, до якого належать метелики та молі."
    }
   ]
+ },
+ "df7fcfe016": {
+  "title": "Doppelgänger frogs reveal separate evolutionary origins",
+  "abstract": "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized branch of evolutionary history and shows how much biodiversity can be overlooked when different animal groups look nearly identical. The study was published in the Biological Journal of the Linnean Society in November 2026.",
+  "journal": "Phys.org · Evolution",
+  "date": "2026-12-13",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+  "id": "df7fcfe016",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frogs"
+  ],
+  "summary": "Дослідники з Школи наук про життя Гавайського університету в Маноа відкрили новий рід деревних жаб. Це відкриття виявило раніше невідому гілку еволюційної історії та показало, скільки біорізноманіття може залишатися непоміченим через схожість зовнішності різних груп тварин.",
+  "study_type": "Наукове дослідження",
+  "evidence": "high",
+  "evidence_reason": "Дослідження було опубліковано в рецензованому науковому журналі Biological Journal of the Linnean Society.",
+  "glossary": [
+   {
+    "term": "Рід",
+    "note": "Таксономічна група, що об'єднує близькоспоріднені види."
+   },
+   {
+    "term": "Таксономічна група",
+    "note": "Група організмів, об'єднаних за ступенем спорідненості та спільними ознаками."
+   }
+  ]
+ },
+ "cd5898e0f0": {
+  "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior",
+  "abstract": "The air must have been laden with flies and the odor of rotting flesh. Here along the drying lakeshore, there was food, but also danger.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-12",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
+  "id": "cd5898e0f0",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "ancient human",
+   "hominin"
+  ],
+  "summary": "У новинній статті розповідається про те, як стародавні родичі людини розробили гігантського слона 2,6 мільйона років тому біля озера. Це дає змогу побачити поведінку гомінінів у минулому.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "Надано лише короткий уривок тексту новини без деталей самого наукового дослідження.",
+  "glossary": [
+   {
+    "term": "гомініни",
+    "note": "Група приматів, до якої належить людина та її вимерлі предки."
+   }
+  ]
+ },
+ "7d68f2d383": {
+  "title": "Grabbing the phylogeny by the horns: incomplete lineage sorting and ancient hybridization created genome-wide discordance in the phylogeny of horned lizards (Phrynosoma)",
+  "abstract": "Inferring accurate phylogenies has become increasingly accessible in an era of genome-wide sequence data. However, properties of DNA sequences and biological processes, such as incomplete lineage sorting and hybridization, still preclude robust phylogenomic inference for many clades. Here we investigated how sequence data type and phylogenetic method impact resolution of challenging phylogenies. We used a diversity of analyses to infer phylogeny and explore the contributions of incomplete lineage sorting and hybridization to phylogenomic discordance, using the horned lizard clade Phrynosoma as a case study. Past analyses had encountered difficulty inferring relationships of several horned lizard species, and the structure of hybridization was not previously tested. We gathered genome-wide data from autosomal exons, sex-linked exons, and ultraconserved elements, which were analyzed using coalescent, site pattern, and network approaches to pinpoint past introgression. Despite finding a relatively robust topology, there was substantial gene tree-species tree discordance on backbone nodes resulting from incomplete lineage sorting and hybridization. We addressed that discordance using topology tests, alternative measures of node support, and full multispecies coalescent analyses, which allowed us to infer ancestral hybridization between species and partially address a recalcitrant relationship resulting from rapid diversification. Interestingly, we found that more informative exons appear to contain more signal respective to past introgression than less informative loci, but less informative loci infer a more congruent species tree in the presence of introgression. Finally, we provided a new divergence time hypotheses for horned lizards that helped evaluate whether inferred hybridization events were likely to have occurred. An approach like the one used here is key for understanding evolutionary history for clades in which multiple biological processes caused phylogenomic incongruence. [phylogenomics, introgression, incomplete lineage sorting, horned lizards, divergence times].",
+  "journal": "Systematic Biology",
+  "date": "2026-12-11",
+  "doi": "10.1093/sysbio/syag094",
+  "url": "https://doi.org/10.1093/sysbio/syag094",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1093/sysbio/syag094",
+  "pdf_url": "",
+  "id": "7d68f2d383",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogeny",
+   "phylogenies",
+   "phylogenomic",
+   "phylogenetic",
+   "phylogenomics",
+   "lizards",
+   "lizard"
+  ],
+  "summary": "Дослідження присвячене вивченню філогенії рогатих ящірок (Phrynosoma) із використанням геномних даних. Основний висновок полягає в тому, що неповноповне сортування ліній та давня гібридизація створили значну дискордантність у геномі цих рептилій.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на зборі геномних даних та використанні різноманітних філогенетичних і мережевих аналізів для вивчення складних еволюційних процесів.",
+  "glossary": [
+   {
+    "term": "Філогенія",
+    "note": "Еволюційна історія та родинні зв'язки між групами організмів."
+   },
+   {
+    "term": "Неповне сортування ліній",
+    "note": "Ситуація, коли генетичні поліморфізми не повністю сортуються між новими видами під час швидкого видоутворення."
+   },
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генів від одного виду до іншого внаслідок гібридизації та зворотного схрещування."
+   }
+  ]
+ },
+ "83a8e9ea0c": {
+  "title": "The hippocampal cognitive map of a natural environment",
+  "abstract": "Decades of hippocampal research have elucidated basic principles of spatial coding. Individual place cells encode discrete locations, and their population activity generates a low-dimensional cognitive map of the environment. However, these principles derive from studies conducted in laboratory settings that do not fully capture the sensory richness of outdoor natural environments. We conducted large-scale wireless hippocampal recordings in rats foraging in indoor and natural outdoor enclosures of matched dimensions. Outdoors, place cells formed more numerous, smaller fields, and population activity distinguished nearby locations more sharply. Hippocampal representations exhibited up to approximately threefold higher dimensionality outdoors, and this difference persisted after controlling for behavioral variation. Higher dimensionality was accompanied by stronger mixed selectivity in single neurons and with more diverse cell assembly dynamics. A firing-rate model reproduced differences in place cell properties and population dimensionality by varying the dimensionality, spatial correlation length and behavioral sampling of sensory inputs in the environment. These findings indicate that canonical principles of place cell coding and the structure of hippocampal cognitive maps significantly differ in natural environments, and provide a mechanistic explanation for how sensory input structure and its interaction with behavior could expand representational dimensionality.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-11",
+  "doi": "10.64898/2026.12.10.771988",
+  "url": "https://doi.org/10.64898/2026.12.10.771988",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.771988v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.771988v1.full.pdf",
+  "id": "83a8e9ea0c",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "Дослідження порівнює нейронну активність гіпокампа у пацюків, які перебували в лабораторних та природних умовах схожого розміру. Основний результат полягає в тому, що на відкритому повітрі клітини місця формують більшу кількість менших полів, а просторові мапи демонструють вищу розмірність та складнішу динаміку порівняно з лабораторним середовищем.",
+  "study_type": "Препринт",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, який ще не пройшов незалежну перевірку науковою спільнотою.",
+  "glossary": [
+   {
+    "term": "клітини місця",
+    "note": "Нейрони у гіпокампі, які активізуються, коли тварина перебуває в певному місці навколишнього середовища."
+   },
+   {
+    "term": "гіпокамп",
+    "note": "Область мозку, яка відіграє важливу роль у пам'яті та просторовій орієнтації."
+   }
+  ]
+ },
+ "35ca05fb9e": {
+  "title": "Physicochemical correlates of ionic inhibition for Acidithiobacillus ferrooxidans grown on ferrous iron",
+  "abstract": "Acidophilic extremophiles inhabit natural environments with high concentrations of some dissolved metals. The breadth and physiological basis of this ionic tolerance are not completely understood. Consequently, biotechnologies that use these microorganisms cannot yet be designed for environments that contain high concentrations of other dissolved metals. We examined the apparent tolerance of Acidithiobacillus ferrooxidans ATCC 23270 to 51 inorganic salts when Fe2+ was used as an energy substrate under aerobic conditions at pH 1.8. Of these tests, half-maximal inhibitory concentrations were estimated within the tested range for 38 salt and pH conditions. Among cations, lower inhibitory concentrations were associated with a higher covalent index and a more positive reduction potential and, after omission of Ag+, with a lower first hydrolysis constant and a less soluble metal sulfide, consistent with binding of soft cations to sulfur-donor ligands and of charge-dense cations to oxygen-donor ligands. These findings raise the possibility that adaptations enabling Fe2+-based respiration under acidic conditions could also protect against uncommon or foreign ions while creating vulnerabilities to others. Resolving how and why extracellular chemistry, metal transport, and respiratory proteins influence these vulnerabilities could help predict tolerance and potentially expand the use of acidophiles for processing industrial streams.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-11",
+  "doi": "10.64898/2026.12.10.772762",
+  "url": "https://doi.org/10.64898/2026.12.10.772762",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772762v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772762v1.full.pdf",
+  "id": "35ca05fb9e",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "extremophiles"
+  ],
+  "summary": "Дослідження присвячене вивченню стійкості ацидофільної бактерії Acidithiobacillus ferrooxidans до 51 неорганічної солі під час росту на залізі за умов pH 1.8. Автори виявили, що інгібувальна дія катіонів пов'язана з їхніми фізико-хімічними характеристиками, такими як ковалентний індекс та потенціал відновлення.",
+  "study_type": "Препринт",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, що описує лабораторні дослідження на одному штамі бактерій.",
+  "glossary": [
+   {
+    "term": "Acidithiobacillus ferrooxidans",
+    "note": "Вид ацидофільних бактерій, здатних окиснювати залізо."
+   },
+   {
+    "term": "Ацидофільні екстремофіли",
+    "note": "Організми, які виживають у надзвичайно кислих середовищах."
+   }
+  ]
+ },
+ "8a7f0ef9b1": {
+  "title": "Multivariate local probability, Bronze Age axeheads, and archaeological provenance",
+  "abstract": "We introduce a formal, reproducible approach to provenance modeling based on the combination of multiple, local trait probability surfaces. Motivation and a clear example is provided by an unusually large, typologically rich, georeferenced dataset of British Bronze Age axeheads with acknowledged potential to say a great deal about prehistoric social organization. Methodological challenges such as spatial biases in the overall dataset, mixtures of continuous and discrete traits, physically missing or otherwise unknown observations, and interdependent traits are all given both theoretical and practical attention. The substantive results support and extend existing understandings of Bronze Age metalwork, emphasizing an episode of enormous regional differentiation in axe-making traditions across Britain. They also demonstrate a highly transferable approach, not only for archaeology but also for many other application domains.",
+  "journal": "Science Advances",
+  "date": "2026-12-11",
+  "doi": "10.1126/sciadv.aej4208",
+  "url": "https://doi.org/10.1126/sciadv.aej4208",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1126/sciadv.aej4208",
+  "pdf_url": "",
+  "id": "8a7f0ef9b1",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "bronze age",
+   "archaeological",
+   "prehistoric",
+   "archaeology"
+  ],
+  "summary": "У статті представлено формальний та відтворюваний підхід до моделювання походження, заснований на поєднанні кількох локальних поверхонь імовірності ознак. Основні результати підтверджують і розширюють наявні уявлення про бронзові вироби, наголошуючи на періоді величезної регіональної диференціації традицій виготовлення сокир у Британії.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на надзвичайно великому, типологічно багатому та геоприв'язаному наборі даних.",
+  "glossary": [
+   {
+    "term": "Провенієнція",
+    "note": "Походження або історія володіння та місця створення археологічного предмета."
+   },
+   {
+    "term": "Геоприв'язаний набір даних",
+    "note": "Сукупність інформації, яка прив'язана до конкретних географічних координат на карті."
+   }
+  ]
+ },
+ "a25d327571": {
+  "title": "Wild worms reveal how collective behavior evolves",
+  "abstract": "Many animals gather into groups: European starlings form huge flocks in the sky, while army ants march by the thousands across the forest floor. But within each species, not all animals group the same way. The question then becomes: How did these differences come about? In other words, what is the mechanism of evolution in the collective behavior of a species?",
+  "journal": "Phys.org · Evolution",
+  "date": "2026-12-11",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-wild-worms-reveal-behavior-evolves.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-wild-worms-reveal-behavior-evolves.html",
+  "id": "a25d327571",
+  "topics": [
+   "Муравьи",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "army ants",
+   "collective behavior"
+  ],
+  "summary": "Багато тварин об'єднуються в групи, проте навіть у межах одного виду особини поводяться по-різному. У тексті ставиться питання про механізм еволюції такої колективної поведінки та те, як виникли ці відмінності.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "Текст є лише анонсом проблеми і не містить результатів наукового дослідження чи даних.",
+  "glossary": [
+   {
+    "term": "колективна поведінка",
+    "note": "Дії тварин у групах, таких як зграї або колонії."
+   },
+   {
+    "term": "еволюція",
+    "note": "Процес розвитку та зміни живих організмів із часом."
+   }
+  ]
+ },
+ "117105b194": {
+  "title": "Queen's University Biological Station: experimental biology across temperate lakes, wetlands, meadows and forests",
+  "abstract": "Much of what we know about animal organismal biology comes from laboratory studies of captive-reared animals. Yet ecologically relevant mechanisms are typically only expressed by free-living animals responding to environmental and ecological changes in the wild. Field stations help bridge this conceptual gap by making it possible to run controlled experiments without removing animals from the ecological context that shapes their biology. Here, we focus on the Queen's University Biological Station (QUBS) - a temperate inland field station in eastern Ontario, Canada - to illustrate how field stations enhance field-relevant experimental biology. Founded in 1945 on the shores of Lake Opinicon, and now spanning more than 3400 hectares of lakes, wetlands, meadows and forests within the UNESCO Frontenac Arch Biosphere Reserve, QUBS provides long-term access to wild populations across a wide range of taxa. We organize our Perspective around research domains, drawing case studies from insects, fish, amphibians, reptiles, birds and mammals. The research areas that we highlight include behaviour and reproductive endocrinology, energetics, metabolism and stress physiology, sensory physiology and conservation physiology. Across these themes, a unifying feature is that this work has been made possible at QUBS by the proximity of laboratories, expansive aquatic and terrestrial study sites, long-term monitoring and a multi-institutional research community. We argue that inland field stations such as QUBS are indispensable for integrating laboratory and field approaches, and that sustaining them is increasingly urgent as climate and land-use change reshape temperate ecosystems.",
+  "journal": "Journal of Experimental Biology",
+  "date": "2026-12-11",
+  "doi": "10.1242/jeb.253454",
+  "url": "https://doi.org/10.1242/jeb.253454",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "117105b194",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "amphibians",
+   "reptiles"
+  ],
+  "summary": "У статті розповідається про Біологічну станцію Університету Королеви (QUBS), розташовану в Канаді, та її роль у проведенні експериментальних досліджень тварин у природному середовищі. Головний висновок полягає в тому, що польові станції є незамінними для поєднання лабораторних і польових методів вивчення біології тварин в умовах змін клімату та землекористування.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Стаття є оглядовою (Perspective) і базується на описі діяльності та кейсах однієї польової станції без суворих кількісних мета-аналізів.",
+  "glossary": [
+   {
+    "term": "репродуктивна ендокринологія",
+    "note": "Розділ науки, що вивчає гормональну регуляцію розмноження організмів."
+   },
+   {
+    "term": "фізіологія збереження",
+    "note": "Галузь фізіології, яка застосовує фізіологічні концепції та інструменти для вирішення проблем охорони природи."
+   }
+  ]
+ },
+ "56c64f503b": {
+  "title": "Caught red-handed! Neanderthals processed animal hides with red ocher at least 51,000 years ago",
+  "abstract": "At least 51,000 years ago, Neanderthals in what is now northern Germany were already using red ocher to process animal hides. This is shown by the discovery and analysis of three bone tools from the archaeological site of Salzgitter-Lebenstedt by an international research team led by Professor Sabine Gaudzinski-Windheuser of the Institute of Ancient Studies at Johannes Gutenberg University Mainz (JGU), who is also director of the MONREPOS Archaeological Research Center and Museum for Human Behavioral Evolution in Neuwied, an institution of the Leibniz-Zentrum für Archäologie (LEIZA) in Mainz, Germany.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-09",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-caught-red-neanderthals-animal-ocher.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-caught-red-neanderthals-animal-ocher.html",
+  "id": "56c64f503b",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "neanderthals",
+   "archaeological"
+  ],
+  "summary": "Міжнародна дослідницька група під керівництвом професорки Сабіне Годзінські-Віндхойзер проаналізувала кістяні знахідки з археологічної пам'ятки Зальцгіттер-Лебенштедт у Німеччині. Дослідження показало, що щонайменше 51 000 років тому неандертальці використовували червону охру для обробки шкур тварин.",
+  "study_type": "Археологічне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Висновок зроблено на основі відкриття та аналізу трьох кістяних інструментів з археологічної пам'ятки.",
+  "glossary": [
+   {
+    "term": "червона охра",
+    "note": "Природний мінеральний пігмент червонуватого кольору, який використовували стародавні люди."
+   },
+   {
+    "term": "неандертальці",
+    "note": "Вимерлий вид або підвид людей, які жили в Євразії до появи сучасних людей."
+   }
+  ]
+ },
+ "9669eae4d7": {
+  "title": "Evidence for natural selection shaping the evolution of collective behavior among global Caenorhabditis elegans populations",
+  "abstract": "Animal behavior can diverge in natural populations in response to different environmental conditions, but if and how natural selection also shapes the evolution of collective behavior in groups of animals remains underexplored. With their cosmopolitan distribution and known collective behaviors, wild populations of Caenorhabditis elegans provide a powerful system to address how collective behavior could evolve across natural habitats on a global scale. We screened a panel of 194 genetically diverse C. elegans strains sampled from around the world, conducting aggregation behavior experiments and analysis to quantify natural variation among these populations. We found substantial variation in the spatial magnitude and the temporal dynamics of aggregation across strains, which were significantly explained by the elevation of the source habitats. Accounting for genetic and geographic similarity among populations further supported a role of selection on aggregation. Furthermore, the two behavioral traits are highly heritable, and genome-wide association studies (GWAS) revealed a quantitative trait locus (QTL) containing several candidate genes associated with oxygen response and foraging behaviors. Our results showcase C. elegans aggregation as a collective behavior that has diverged globally across elevational gradients and support that natural selection has shaped the evolution of this collective behavior.",
+  "journal": "Science Advances",
+  "date": "2026-12-11",
+  "doi": "10.1126/sciadv.aeg7656",
+  "url": "https://doi.org/10.1126/sciadv.aeg7656",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1126/sciadv.aeg7656",
+  "pdf_url": "",
+  "id": "9669eae4d7",
+  "topics": [
+   "Эволюция",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "natural selection",
+   "collective behavior",
+   "animal behavior",
+   "collective behaviors",
+   "foraging"
+  ],
+  "summary": "Дослідження вивчає еволюцію колективної поведінки у диких популяціях нематод Caenorhabditis elegans з усього світу. Вчені з'ясували, що варіації у поведінці агрегації значною мірою пояснюються висотою над рівнем моря їхніх природних середовищ існування, що свідчить про вплив природного добору.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження ґрунтується на масштабному аналізі 194 генетично різноманітних штамів, поведінкових експериментах та повногеномних асоціативних дослідженнях (GWAS).",
+  "glossary": [
+   {
+    "term": "Caenorhabditis elegans",
+    "note": "Вид дрібних нематод (круглі черви), які широко використовуються як модельний організм у біологічних дослідженнях."
+   },
+   {
+    "term": "Повногеномні асоціативні дослідження (GWAS)",
+    "note": "Метод пошуку зв'язків між генетичними варіаціями та певними ознаками чи поведінкою на рівні всього геному."
+   },
+   {
+    "term": "Локус кількісних ознак (QTL)",
+    "note": "Ділянка ДНК, яка пов'язана з певною кількісною ознакою чи поведінкою організму."
+   }
+  ]
  }
 }

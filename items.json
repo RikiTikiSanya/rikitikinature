@@ -9244,5 +9244,113 @@
     "note": "Процес утворення нових біологічних видів."
    }
   ]
+ },
+ "fc74f6cba5": {
+  "title": "Winterville Mounds instrument reconstruction, experimental modeling, and composition project",
+  "abstract": "Winterville Mounds was one of the largest mound and plaza centers of the late-Mississippian Period (1200–1600 CE). Today, half of the original 23 mounds remain, and archaeology has revealed important information about the life ways of this and sister sites in the period immediately preceding European contact. What it has not revealed, so far, is any information about the music made there. This paper chronicles an attempt to remedy this lack with a multi-disciplinary approach involving the replication of Mississippian soundmakers, including a duct flute, clay drum, cane rasp, and gourd rattle, put to use by a Native American composer, drawing on indigenous material, to write, play, and record music for the museum on site. Documented in this article are the reasons for these instrument choices, the pre-Columbian and historic uses of those instruments, along with information concerning the contemporary instrument makers contracted with to create the instruments, the processes they used in construction, the music made on them, and what informed those composition decisions. Ultimately, this project was impacted by the Covid 19 shutdown, and inter-tribal concerns that cast a shadow over the discoveries and advancement of knowledge learned about Mississippian instruments and music.",
+  "journal": "Journal of Music Archaeology",
+  "date": "2026-12-02",
+  "doi": "10.1553/jma-004-09",
+  "url": "https://doi.org/10.1553/jma-004-09",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/77/47",
+  "pdf_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/77/47",
+  "id": "fc74f6cba5",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті описано міждисциплінарний проєкт із відтворення музичних інструментів періоду пізнього Міссісіпі на основі археологічних пам'яток Вінтервілл-Маундз. Спроба створити і записати музику за участю корінного американського композитора зіткнулася з перешкодами через пандемію COVID-19 та міжплемінні питання.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Описано реальний проєкт та емпіричний досвід створення інструментів, але результати та знахідки частково постраждали через зупинку роботи та обставини.",
+  "glossary": [
+   {
+    "term": "Winterville Mounds",
+    "note": "Великий комплекс курганів і плац-центрів пізньо-міссісіпського періоду."
+   },
+   {
+    "term": "Mississippian Period",
+    "note": "Історичний період у Північній Америці, що тривав з 1200 по 1600 роки нашої ери."
+   }
+  ]
+ },
+ "b3cae04458": {
+  "title": "Predation of a land planarian by the ground robber frog Serranobatrachus insignitus in Colombia",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.40",
+  "url": "https://doi.org/10.33256/hb178.40",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.33256/hb178.40",
+  "pdf_url": "",
+  "id": "b3cae04458",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття у виданні Herpetological Bulletin описує випадок хижацтва, за якого наземна планкія була з'їдена жабою Serranobatrachus insignitus в Колумбії. Анотація до тексту відсутня.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Доступний лише заголовок статті без анотації та повного тексту.",
+  "glossary": [
+   {
+    "term": "land planarian",
+    "note": "Наземний плаский черв'як."
+   },
+   {
+    "term": "ground robber frog",
+    "note": "Вид жаби."
+   }
+  ]
+ },
+ "2139dc6e7e": {
+  "title": "Relative Contributions of Ecological and Non‐Ecological Drivers to Evolutionary Radiation in the New Caledonian Endemic Genus Acropogon (Malvaceae)",
+  "abstract": "Evolutionary radiation is a key process in generating biodiversity. Traditionally, radiations have been interpreted as the result of rapid ecological speciation associated with ecological opportunity, referred to as adaptive radiation. However, repeated geographic isolation without ecological divergence may also drive evolutionary radiation. Consequently, the drivers of evolutionary radiation remain incompletely understood, and a comprehensive reconstruction of spatiotemporal diversification dynamics and their underlying mechanisms is required. Here, we investigate the New Caledonian endemic plant genus Acropogon (Malvaceae), comprising 27 species characterized by ecological diversity and limited dispersal ability, to assess the relative contributions of geographic and ecological processes to diversification. Phylogenomic analyses indicate that Acropogon underwent rapid early diversification following its origin in the Miocene, whereas diversification rates have slowed since the end of the Pliocene, consistent with a diversity-dependent diversification model. Integration of morphological, ecological and distributional data suggests that early divergence was driven by both geographic and ecological processes, including biome shifts, geographic isolation and differentiation in microhabitat and pollination niches. In contrast, shifts in substrate type were largely anagenetic and occurred predominantly during the later phase of diversification slowdown. These results indicate that the radiation of Acropogon was shaped by multiple interacting processes across spatiotemporal scales, combining elements of both adaptive and non-adaptive radiation. These findings highlight the limitations of a simple dichotomy between these two modes, and underscore the importance of integrative phylogenomic approaches for understanding diversification in ancient island systems.",
+  "journal": "Molecular Ecology",
+  "date": "2026-12-01",
+  "doi": "10.1111/mec.70691",
+  "url": "https://doi.org/10.1111/mec.70691",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "2139dc6e7e",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation",
+   "adaptive radiation",
+   "phylogenomic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню рушійних сил еволюційної радіації у ендемічному роді рослин Нової Каледонії Acropogon (Malvaceae). Автори виявили, що рання диверсифікація роду зумовлювалася поєднанням географічних та екологічних процесів, тоді як пізніше сповільнення темпів відповідало моделі, залежній від різноманітності.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на філогномічний аналіз та інтеграцію морфологічних, екологічних даних і даних поширення для 27 видів роду Acropogon.",
+  "glossary": [
+   {
+    "term": "Еволюційна радіація",
+    "note": "Швидке утворення багатьох нових видів з єдиного предкового предка через адаптацію до різних умов."
+   },
+   {
+    "term": "Філогномічний аналіз",
+    "note": "Метод дослідження еволюційних зв'язків між організмами на основі їхнього геному."
+   },
+   {
+    "term": "Анагенез",
+    "note": "Еволюційні зміни всередині однієї лінії без поділу на нові види."
+   }
+  ]
  }
 }

@@ -9137,5 +9137,112 @@
     "note": "Видоутворення урану, тобто розподіл цього елемента за різними хімічними формами у середовищі."
    }
   ]
+ },
+ "b0ac380cb5": {
+  "title": "Idiophones from the Caucasian collection of the Natural History Museum Vienna",
+  "abstract": "The article attempts to introduce into scientific circulation metal idiophones – bells and pellet bells – from the Caucasian Collection of the Natural History Museum Vienna. The provenance of these artefacts is associated with the mountainous regions of the Central Caucasus. Representing a substantial corpus of varied material spanning a millennium, from the Pre-Scythian period to the Scythian and the Sarmatian periods, these objects offer invaluable insights for researchers in the field of music archaeology. To our knowledge, acoustic data on bells and crotals from the Caucasus region has not yet been systematically collected or published. The analyses presented here therefore represent a significant advancement in the study of pre-Scythian, Scythian, and Sarmatian musical instruments and sounds.",
+  "journal": "Journal of Music Archaeology",
+  "date": "2026-12-02",
+  "doi": "10.1553/jma-004-02",
+  "url": "https://doi.org/10.1553/jma-004-02",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/74/42",
+  "pdf_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/74/42",
+  "id": "b0ac380cb5",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено металеві ідіофони (дзвіночки та бубонці) із кавказької колекції Природничого музею Відня. Ці артефакти походять із гірських районів Центрального Кавказу та охоплюють період від передскіфського до сарматського часу. Автори вперше вводять до наукового обігу акустичні дані таких музичних інструментів із цього регіону.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Стаття описує введення в науковий обіг артефактів та їхній аналіз, проте не містить повних результатів масштабного експериментального дослідження.",
+  "glossary": [
+   {
+    "term": "Ідіофони",
+    "note": "Музичні інструменти, джерелом звуку яких є матеріал самого корпусу."
+   },
+   {
+    "term": "Пелет-белли",
+    "note": "Кулясті дзвіночки або бубонці, усередині яких міститься вільний ударний елемент."
+   }
+  ]
+ },
+ "e7cbf45248": {
+  "title": "Frequency of malformations in the populations of two tree frog species along a land-use gradient in southern Brazil",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.67",
+  "url": "https://doi.org/10.33256/hb178.67",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.33256/hb178.67",
+  "pdf_url": "",
+  "id": "e7cbf45248",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття досліджує частоту аномалій у популяціях двох видів деревних жаб вздовж градієнту землекористування на півдні Бразилії. Анотація до статті відсутня, тому конкретні головні висновки у тексті не наведені.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "У наданому тексті відсутні дані анотації та результати дослідження.",
+  "glossary": [
+   {
+    "term": "malformations",
+    "note": "Вроджені вади розвитку або аномалії будови тіла тварин."
+   },
+   {
+    "term": "land-use gradient",
+    "note": "Зміна характеру використання земель людиною на певній території."
+   }
+  ]
+ },
+ "e6c1de7c0d": {
+  "title": "Evolution: Drifting toward diversity",
+  "abstract": "A new study on island kingfishers reveals that genetic drift, rather than selection, drives rapid plumage colour evolution. Reduced genomic diversity in small populations is associated with plumage divergence and speciation, directly linking neutral demographic processes to macroevolutionary diversity.",
+  "journal": "Current Biology",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.cub.2026.10.022",
+  "url": "https://doi.org/10.1016/j.cub.2026.10.022",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.cub.2026.10.022",
+  "pdf_url": "",
+  "id": "e6c1de7c0d",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation",
+   "macroevolutionary"
+  ],
+  "archive_2026": true,
+  "summary": "У новому дослідженні острівних рибалочків вивчається еволюція забарвлення їхнього оперення. Головний висновок полягає в тому, що швидка еволюція забарвлення зумовлена генетичним дрейфом, а не природним добором.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження спирається на нові дані щодо острівних рибалочків, але текст містить обмежену інформацію про масштаби вибірки.",
+  "glossary": [
+   {
+    "term": "генетичний дрейф",
+    "note": "Зміна частоти алелів у популяції через випадкові події, а не через природний добір."
+   },
+   {
+    "term": "макроеволюція",
+    "note": "Еволюційні процеси, що призводять до виникнення нових таксонів вище рівня виду."
+   },
+   {
+    "term": "видоутворення",
+    "note": "Процес утворення нових біологічних видів."
+   }
+  ]
  }
 }

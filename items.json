@@ -8035,5 +8035,118 @@
     "note": "Метод аналізу експресії генів на рівні окремих клітин."
    }
   ]
+ },
+ "38a3785b6a": {
+  "title": "The Wildlife‐Vehicles Collision Is Also a Threat to Biodiversity in Urban Environments",
+  "abstract": "Urban green areas support biodiversity but face anthropogenic pressures from transport infrastructure. Understanding the patterns of wildlife‐vehicle collisions in this context is essential for assessing impacts on urban fauna. Therefore, we assessed the taxonomic, temporal, and spatial patterns of wildlife roadkill along roads within an urban landscape containing protected areas in Curitiba, southern Brazil. We examined variation among vertebrate taxa, seasons, and monitoring years, as well as spatial clustering and hotspot overlap among taxa and seasons. From March 2023 to February 2025, a 5.1 km route was surveyed on foot over 59 survey days by two to four trained observers. We calculated observed roadkill rates and fitted negative binomial generalized linear mixed models to test the effects of taxon, year, season, and the taxon‐by‐season interaction. Spatial clustering and hotspots were assessed using two‐dimensional Ripley's K and hotspot analyses. We recorded 235 wildlife carcasses: 89 amphibians, 67 mammals, 52 birds, and 27 reptiles, corresponding to an overall observed roadkill rate of 0.881 roadkill/km/day. Roadkill rates were higher for amphibians, birds, and mammals than for reptiles, but did not differ between monitoring years. Seasonal variation was taxon‐specific: amphibian roadkill rates were higher in spring than in summer and fall, whereas no seasonal differences were detected for the other taxa. Significant spatial clustering was detected for all vertebrates combined across the entire study period, as well as for amphibians, birds, and mammals, but not for reptiles. Hotspots overlapped only partially between pooled and taxon‐specific analyses, whereas most seasonal hotspots coincided with those identified for the corresponding taxa over the full study period. Our findings show that even short urban road sections near protected areas can concentrate substantial wildlife mortality and that pooled analyses may mask taxon‐specific patterns. Mitigation should therefore prioritize recurrent hotspots while considering the affected taxa, seasonal variation, and local landscape characteristics.",
+  "journal": "Ethology",
+  "date": "2026-12-02",
+  "doi": "10.1111/eth.70134",
+  "url": "https://doi.org/10.1111/eth.70134",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eth.70134",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eth.70134",
+  "id": "38a3785b6a",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "amphibians",
+   "reptiles",
+   "amphibian"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджено закономірності зіткнень диких тварин з транспортними засобами в міському ландшафті Куритиби (Південна Бразилія). Дослідження показало, що навіть короткі ділянки міських доріг поблизу охоронюваних територій можуть призводити до значної смертності тварин, причому показники різняться залежно від таксону та сезону.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на емпіричних даних, зібраних протягом тривалого періоду часу з використанням стандартизованих польових методів та статистичного моделювання.",
+  "glossary": [
+   {
+    "term": "таксон",
+    "note": "Група організмів, об'єднана за спільними ознаками в класифікації тварин чи рослин."
+   },
+   {
+    "term": "гарячі точки",
+    "note": "Ділянки місцевості з найбільшою концентрацією випадків загибелі тварин на дорогах."
+   }
+  ]
+ },
+ "9eed864544": {
+  "title": "Phylogenomics and Fossilized Birth-Death Dating Reveals Extensive Post-Cretaceous Worldwide Diversification of Cicadidae (Hemiptera, Auchenorrhyncha)",
+  "abstract": "The Cretaceous-Paleogene (K-Pg) mass extinction resulted in a massive turnover in biodiversity. The oldest fossils of the globally-distributed insect family Cicadidae date to the Paleocene, suggesting that this family diversified after the K-Pg boundary. We analyzed 490 nuclear Anchored Hybrid Enrichment loci as well as mitochondrial genomes for the Cicadidae, sampling all five subfamilies and 82% of tribes, using concatenated maximum-likelihood and multi-species coalescent approaches to resolve the phylogenetic relationships of Cicadidae subfamilies. We estimated divergence times of Cicadidae lineages using a fossilized birth-death model augmented into the multispecies coalescent with 44 fossil taxa. We estimated a Cretaceous origin for Cicadidae with four of the five subfamilies diversifying shortly after the K-Pg extinction event. Our fossilized birth-death tip-dating approach improved the precision of age estimates for many cicada clades compared to dates based on node-calibration from previous studies. Our results augment insight into how the K-Pg mass extinction shaped present-day diversity.",
+  "journal": "Systematic Biology",
+  "date": "2026-12-02",
+  "doi": "10.1093/sysbio/syag090",
+  "url": "https://doi.org/10.1093/sysbio/syag090",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2025/11/10/2025.11.08.687401.full.pdf",
+  "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2025/11/10/2025.11.08.687401.full.pdf",
+  "id": "9eed864544",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomics",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "Масове вимирання на межі крейдового та палеогенового періодів призвело до значних змін біорізноманіття. Дослідження показує, що сімейство цикад (Cicadidae) виникло в крейдяному періоді, а чотири з п'яти його підродини диверсифікувалися невдовзі після цієї події вимирання по всьому світу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі 490 ядерних локусів, мітохондріальних геномів та викопних таксонів із застосуванням сучасних філогенетичних моделей.",
+  "glossary": [
+   {
+    "term": "Філогенуміка",
+    "note": "Метод дослідження еволюційних зв'язків між організмами на основі їхніх геномів."
+   },
+   {
+    "term": "Мультипопуляційний коалесцентний метод",
+    "note": "Статистичний підхід для реконструкції еволюційних дерев за багатьма генетичними локусами."
+   },
+   {
+    "term": "Диверсифікація",
+    "note": "Процес еволюційного розгалуження та збільшення кількості нових видів."
+   }
+  ]
+ },
+ "ba3f27b39f": {
+  "title": "Flow–polarity decoupling and overall mobility enhancement in dense bacterial active fluids with mesoscale order",
+  "abstract": "Active fluids consisting of living cells or synthetic microswimmers display rich emergent behavior and nonequilibrium mechanical properties, which not only shed light on various biological processes but also inform the engineering of autonomous fluidics and self-driven materials. The individual behavior of microswimmers and their interaction with self-generated mesoscale solvent flows underlie the emergent properties of active fluids. Here we studied the microscopic dynamics in dense 3D bacterial active fluids by simultaneous imaging of cell body, flagella, and flow field. A surprising finding is that the polarity of cells was randomly distributed in mesoscale flow regimes, and yet the system displays mesoscale order in the self-generated solvent flows. Despite the apparent flow-polarity decoupling, the motion of cells relative to local solvent flows predominantly navigated upstream, with the self-advection speed overall enhanced by a flow-controlled constant. Numerical modeling with full hydrodynamic interactions reveals that the observed flow-polarity decoupling arises from the breakdown of the commonly held force-dipole assumption for anisotropic microswimmers: in the presence of flow gradient and near-field hydrodynamic interactions, the direction of total active forcing exerted by a swimming bacterium to the surrounding fluid no longer aligns with its polarity. The simulations suggest that near-field interactions serve as a new type of emergent, configuration-dependent active forcing, which profoundly impact self-organization and transport in dense bacterial suspensions. Taken together, our work establishes fundamental knowledge for faithfully understanding the collective behavior of dense polar active fluids.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-12-02",
+  "doi": "10.1073/pnas.2615960123",
+  "url": "https://doi.org/10.1073/pnas.2615960123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1073/pnas.2615960123",
+  "pdf_url": "",
+  "id": "ba3f27b39f",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "collective behavior"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджено мікроскопічну динаміку в щільних тривимірних бактеріальних активних рідинах шляхом одночасного зображення тіла клітин, джгутиків та поля потоку. Головною знахідкою є те, що полярність клітин виявилася випадково розподіленою в мезомасштабних режимах потоку, тоді як сама система демонструє мезомасштабний порядок у самостворених потоках розчинника.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на експериментальні методи сумісного зображення та чисельне моделювання з повними гідродинамічними взаємодіями.",
+  "glossary": [
+   {
+    "term": "активні рідини",
+    "note": "Середовища, що складаються з живих клітин або синтетичних мікроплавців, які демонструють нові нерівноважні властивості."
+   },
+   {
+    "term": "мезомасштабний порядок",
+    "note": "Упорядкованість у системі на масштабах, більших за окрему клітину, але менших за макроскопічний об'єм."
+   },
+   {
+    "term": "гідродинамічні взаємодії",
+    "note": "Взаємодії між рухомими об'єктами через середовище (розчинник), у якому вони переміщуються."
+   }
+  ]
  }
 }

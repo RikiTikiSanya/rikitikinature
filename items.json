@@ -8733,5 +8733,83 @@
     "note": "Тип будови організму, що визначається сукупністю його зовнішніх і внутрішніх морфологічних ознак."
    }
   ]
+ },
+ "6b5f5add2c": {
+  "title": "When, How, and Where: Reproductive Biology of the Threatened South American Horned Frog (Ceratophrys ornata)",
+  "abstract": "Understanding the reproductive biology of species is essential for evaluating their responses to environmental change, yet this aspect remains poorly known for many amphibians of conservation concern. This study addresses the reproductive biology of the threatened Horned Frog (Ceratophrys ornata), including calling phenology, reproductive activity, larval development, and breeding microhabitat. To achieve this, we employed multiple techniques, including direct observations, auditory surveys, capture–mark–recapture, and telemetry, over three breeding seasons (2019–2022) in a priority area for the conservation of the species in central Argentina. Ceratophrys ornata exhibits an annual and seasonal (spring/summer) breeding pattern, with an average of two explosive events per season. Reproductive activity is influenced by accumulated rainfall (>55 mm over 5 days) and high relative humidity (∼99%). We described the amplexus as “neck amplexus” and estimated the average development time to Gosner stage 46 at 60 days. High larval mortality and low recruitment suggest that shortened hydroperiods, exacerbated by prolonged droughts and wetland alterations, may threaten the reproductive success of the species. The breeding microhabitat was located in shallow temporary ponds with intermediate-height vegetation composed of psammophilous grassland species. We present the first study conducted on wild populations of C. ornata, providing fundamental evidence to evaluate threats and inform conservation strategies.",
+  "journal": "Ichthyology & Herpetology",
+  "date": "2026-12-02",
+  "doi": "10.1643/h2025101",
+  "url": "https://doi.org/10.1643/h2025101",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "6b5f5add2c",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog",
+   "amphibians"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене репродуктивній біології вразливої південноамериканської рогатки (Ceratophrys ornata) в центральній Аргентині. Автори з'ясували, що вид демонструє щорічний сезонний цикл розмноження, який залежить від опадів та вологості, а також стикається з високою смертністю личинок через пересихання водойм.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на польових даних, зібраних за допомогою безпосередніх спостережень, аудіообліків, мічення-повторного відловлювання та телеметрії протягом трьох сезонів розмноження.",
+  "glossary": [
+   {
+    "term": "Фенология",
+    "note": "Наука про сезонні явища в житті тварин і рослин, зокрема часові рамки їхньої активності."
+   },
+   {
+    "term": "Амплексус",
+    "note": "Тип статевого сполучення у земноводних, під час якого самець охоплює самку."
+   },
+   {
+    "term": "Гідроперіод",
+    "note": "Тривалість часу, протягом якого тимчасова водойма заповнена водою."
+   }
+  ]
+ },
+ "5cadf1f682": {
+  "title": "An Allele-Specific Expression Atlas across Ancestries and Tissues Provides New Insights into Adaptive Evolution of Cattle",
+  "abstract": "The global dispersal of cattle alongside human populations has exposed them to diverse environments, from high altitudes to tropical regions. Although cattle adaptation has been widely studied at the genomic level, evolutionary shifts in gene expression remain challenging to characterize. Here, we systematically analyzed whole-genome sequencing and RNA-seq data from seven tissues across 16 Bovini breeds spanning a broad altitudinal gradient (268-4,346 m) and generated an allele-specific expression (ASE) map for the genus Bos. Integration with population-genetic analyses showed that ASE enrichment in candidate selection regions was population-comparison dependent, with detectable enrichment largely restricted to the South Asian indicine (SAI)-East Asian indicine (EAI) comparison and more apparent under stringent outlier thresholds. Further integration with local ancestry analysis revealed haplotype-level expression imbalance in 254 genes putatively introgressed from yak or gayal. Functional annotation of population differentiation-associated ASE variants highlighted candidate cis-regulatory variants, including rs523612015 in the MRPL54 3' UTR, for which dual-luciferase assays showed that bta-miR-2885 reduced reporter activity of the zebu-derived C allele. Integrating phenotypic data, we identified 13 phenotype-associated ASE variants and assessed their associations with four environmental variables. Among these, rs379850294 was located in a muscle-specific YBX3 promoter within a differentiated region between SAI and EAI cattle, and its alleles showed significantly different reporter activities. Our results highlight links between cis-regulatory variation and cattle adaptation and provide a resource for studying the evolutionary biology of gene regulation.",
+  "journal": "Molecular Biology and Evolution",
+  "date": "2026-12-02",
+  "doi": "10.1093/molbev/msag294",
+  "url": "https://doi.org/10.1093/molbev/msag294",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag294/74332674/msag294.pdf",
+  "pdf_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag294/74332674/msag294.pdf",
+  "id": "5cadf1f682",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "adaptive evolution",
+   "evolutionary biology"
+  ],
+  "archive_2026": true,
+  "summary": "У цій роботі проаналізовано дані повногеномного секвенування та RNA-seq для 16 порід великої рогатої худоби, щоб створити карту алель-специфічної експресії (ASE) та дослідити адаптивну еволюцію. Дослідження виявило зв'язки між цис-регуляторною варіацією та адаптацією худоби до різних умов довкілля.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на систематичному аналізі великих масивів даних повногеномного секвенування та RNA-seq із залученням популяційно-генетичних методів та функціональної анотації.",
+  "glossary": [
+   {
+    "term": "Алель-специфічна експресія (ASE)",
+    "note": "Явище, за якого дві копії гена від різних батьків експресуються з різною інтенсивністю."
+   },
+   {
+    "term": "Цис-регуляторні варіанти",
+    "note": "Ділянки ДНК неподалік від гена, які контролюють рівень його активності."
+   },
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генетичного матеріалу від одного виду до іншого в результаті схрещування."
+   }
+  ]
  }
 }

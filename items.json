@@ -3573,46 +3573,6 @@
    }
   ]
  },
- "5707748a41": {
-  "title": "Philosophers of Science Facilitated Intellectual Exchange Between Developmental Approaches in Ethology and Evolutionary Biology",
-  "abstract": "Developmental processes have often been granted a secondary role in ethology and evolutionary biology. Yet, in ethology, developmental psychobiology was established as an alternative to the instinct concept, emphasizing the importance of environmental influences for the development of species‐typical behavior. Similarly, in evolutionary biology, the extended evolutionary synthesis rejects gene‐centric perspectives to recognize a crucial role of development for adaptation and diversification. In this paper, we study the connections between these developmentalist perspectives. We focus specifically on West and King's ontogenetic niche concept and its relationship to the constructive development principle of the extended evolutionary synthesis. Using tools from computational history and philosophy of science, we provide evidence that the philosophical tradition of developmental systems theory mediated the transfer of the ontogenetic niche concept into evolutionary biology. We conclude with reflections about the role of philosophers of science as bridge‐builders between research fields and perspectives.",
-  "journal": "Ethology",
-  "date": "2026-10-28",
-  "doi": "10.1111/eth.70125",
-  "url": "https://doi.org/10.1111/eth.70125",
-  "kind": "article",
-  "open": true,
-  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eth.70125",
-  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eth.70125",
-  "id": "5707748a41",
-  "topics": [
-   "Эволюция",
-   "Поведенческая биология"
-  ],
-  "terms": [
-   "evolutionary biology",
-   "ethology"
-  ],
-  "archive_2026": true,
-  "summary": "У статті досліджується зв'язок між підходами розвитку в етології та еволюційній біології. Головна знахідка полягає в тому, що філософська традиція теорії систем розвитку сприяла перенесенню концепції онтогенетичної ніші в еволюційну біологію.",
-  "study_type": "Рецензована стаття",
-  "evidence": "moderate",
-  "evidence_reason": "Дослідження спирається на інструменти обчислювальної історії та філософії науки для аналізу зв'язків між науковими концепціями.",
-  "glossary": [
-   {
-    "term": "етологія",
-    "note": "Наука про поведінку тварин в їхньому природному середовищі існування."
-   },
-   {
-    "term": "онтогенетична ніша",
-    "note": "Сукупність екологічних та соціальних умов, необхідних для розвитку організму."
-   },
-   {
-    "term": "теорія систем розвитку",
-    "note": "Філософський підхід, який розглядає розвиток організму як результат взаємодії багатьох факторів, а не лише генів."
-   }
-  ]
- },
  "ae0acdca7f": {
   "title": "Chemical speciation disparity underlies apparent preferential bioaccumulation of anthropogenic radioiodine in marine ecosystems",
   "abstract": "Marine organisms strongly bioaccumulate iodine, making radioiodine transfer through food webs important for radiological risk assessment. Localized studies have reported higher 129I/127I atom ratios in marine biota than in seawater, suggesting apparent preferential accumulation of anthropogenic radioiodine over natural stable iodine. However, its broader occurrence and underlying mechanism remain unclear. Combining large-scale biological 129I/127I signatures with North Pacific seawater speciation data, we show that this enrichment spans multiple regions and is better explained by isotopic disequilibrium among seawater iodine species than by internal biological redistribution or trophic transfer. Major anthropogenic releases introduce radioiodine mainly as iodide, whereas stable iodine in open-ocean waters is dominated by iodate. Biological preference for iodide may link animal signatures more closely to iodide than to total iodine. Under nuclear accident scenarios, a chemical speciation-based calculation indicates that food chain models ignoring iodine speciation may underestimate radioiodine activity concentrations in marine animals by several-fold, up to approximately tenfold.",
@@ -4818,44 +4778,6 @@
    {
     "term": "Геометрична морфометрія",
     "note": "Метод кількісного аналізу форм біологічних об'єктів на основі просторових координат точок."
-   }
-  ]
- },
- "fd98d49ed7": {
-  "title": "Plasticity associated with adoption of social roles in clown anemonefish",
-  "abstract": "Central questions of animal behavior are how individual phenotypes shape and how individual phenotypes are shaped by dominance hierarchies. Using clownfish (Amphiprion percula) as a model system, we investigated how individuals strategically modify their phenotype during hierarchy formation. We tested the overarching hypothesis that interactions among size- and age-matched rivals will lead to the emergence of social roles (dominant, subordinate, solitary), accompanied by divergence in four aspects of individual phenotypes: growth, feeding behavior, agonistic behaviors (aggression, submission), and gene expression. To test this, we created 30 replicates of juvenile clownfish, each comprising a size-matched pair housed together, and a solitary size-matched individual housed separately. Our results show that an individual's social context shapes its growth trajectory through coordinated changes in feeding behavior, agonistic behaviors, and gene expression. Individuals emerging as dominant within pairs grew twice as much compared to those emerging as subordinates, while subordinate and solitary individuals showed comparable growth. Initially, paired individuals consumed more food per capita than solitary individuals, but this difference declined as size hierarchies became established. Agonistic behaviors also decreased over time among paired individuals as size differences emerged. Transcriptomic analyses revealed upregulation of conserved vertebrate growth pathways and ossification-related genes, and downregulation of satiety-associated genes, in dominant individuals compared to subordinates and solitaries. Here, we identify associations between changes in gene expression, growth, and feeding behavior regulation that reinforce social role differentiation during dominance hierarchy formation in clownfish. Our findings lay the foundation for a broader framework to explore the mechanisms underpinning strategic growth in social vertebrates.",
-  "journal": "eLife",
-  "date": "2026-10-28",
-  "doi": "10.7554/elife.109871.3",
-  "url": "https://doi.org/10.7554/elife.109871.3",
-  "kind": "article",
-  "open": true,
-  "oa_url": "https://doi.org/10.7554/elife.109871.3",
-  "pdf_url": "",
-  "id": "fd98d49ed7",
-  "topics": [
-   "Поведенческая биология"
-  ],
-  "terms": [
-   "animal behavior"
-  ],
-  "archive_2026": true,
-  "summary": "Дослідження вивчає, як клоунові анемонові риби стратегічно змінюють свої фенотипи під час формування ієрархій домінування. Основний результат полягає в тому, що соціальний контекст формує траєкторію росту особин через узгоджені зміни в харчуванні, агоністичній поведінці та експресії генів.",
-  "study_type": "Рецензована стаття",
-  "evidence": "high",
-  "evidence_reason": "Дослідження базується на контрольованому експерименті з 30 репліками та транскриптомному аналізі.",
-  "glossary": [
-   {
-    "term": "агоністична поведінка",
-    "note": "Будь-яка поведінка, пов'язана з боротьбою, агресією чи підкоренням між тваринами."
-   },
-   {
-    "term": "транскриптомний аналіз",
-    "note": "Дослідження сукупності всіх молекул РНК для визначення активності генів у клітинах чи тканинах."
-   },
-   {
-    "term": "осифікація",
-    "note": "Процес утворення та розвитку кісткової тканини."
    }
   ]
  },
@@ -7993,6 +7915,124 @@
    {
     "term": "Екосистемні функції",
     "note": "Процеси та властивості екосистем, що забезпечують їхню життєдіяльність."
+   }
+  ]
+ },
+ "5e7b669f00": {
+  "title": "Comparative domain analysis of vertebrate proteomes identifies a conserved core domain signature spanning non-teleost fish, amphibians, and reptiles",
+  "abstract": "Traditional phylogenetic analyses rely on sequence divergence to infer evolutionary relationships among species. Here, we take a novel approach by examining proteomes encoded in vertebrate genomes and quantifying the incidence of protein domains across species. Using these domain counts, we reconstruct species similarities and identify four major vertebrate clusters: teleost fish, birds, mammals, and a heterogeneous group comprising non-teleost fish, amphibians, and reptiles. This latter group, whose members share a common ancestor dating to the Silurian, appears to have retained a comparatively conserved Pfam-domain repertoire characterized by reduced rates of domain gain and loss relative to birds, mammals, and ray-finned fish. Per-family ancestral reconstruction across the vertebrate phylogeny indicates that this shared composition arises predominantly from retention of ancestral copy numbers rather than from independent acquisition in separate lineages. In contrast, the radiations of ray-finned fish, birds, and mammals have produced markedly divergent proteomes. Functional analysis of lineage-specific domain turnover revealed clade-specific evolutionary trajectories involving transcriptional, developmental, reproductive, sensory, and metabolic processes. Together, these findings provide a novel, complementary, domain-centric perspective on vertebrate genome evolution and reveal large-scale patterns of domain conservation and diversification across vertebrate lineages.",
+  "journal": "Journal of Evolutionary Biology",
+  "date": "2026-12-02",
+  "doi": "10.1093/jeb/voag136",
+  "url": "https://doi.org/10.1093/jeb/voag136",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://academic.oup.com/jeb/advance-article-pdf/doi/10.1093/jeb/voag136/74365422/voag136.pdf",
+  "pdf_url": "https://academic.oup.com/jeb/advance-article-pdf/doi/10.1093/jeb/voag136/74365422/voag136.pdf",
+  "id": "5e7b669f00",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "phylogeny",
+   "amphibians",
+   "reptiles"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує протеоми хребетних через кількісний підхід до білкових доменів для вивчення еволюційних зв'язків. Головний висновок полягає в тому, що нетелеостні риби, амфібії та рептилії утворюють гетерогенну групу зі збереженим консервативним набором доменів, тоді як лучепері риби, птахи та ссавці мають більш дивергентні протеоми.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Стаття опублікована в науковому журналі та базується на систематичному аналізі протеомів хребетних.",
+  "glossary": [
+   {
+    "term": "Протеом",
+    "note": "Повна сукупність білків, які експресуються клітиною або організмом."
+   },
+   {
+    "term": "Домен",
+    "note": "Консервативна структурна та функціональна частина білкової молекули."
+   },
+   {
+    "term": "Телеостні риби",
+    "note": "Кісткові риби, що складають більшість сучасних видів риб."
+   }
+  ]
+ },
+ "977e74bf6d": {
+  "title": "Inhibition of parasympathetic activity reduces maximum performance of dive duration and depth in loggerhead sea turtles in their natural environments",
+  "abstract": "Marine air-breathing vertebrates have adapted to enable prolonged and deep dives. A key physiological adaptation for diving is the autonomic cardiovascular adjustments, or dive response. Experiments in captive aquatic mammals and birds have demonstrated that the dive response, including bradycardia and peripheral vasoconstriction, restricts blood flow to peripheral tissues like skeletal muscles and the digestive system to conserve blood oxygen for essential organs during diving. Under natural conditions, the cardiovascular system is hypothesized to regulate blood flow, including to active muscles, to optimize the use of oxygen stores and enhance diving ability; however, no direct evidence has been reported. To assess the significance of diving bradycardia in loggerhead sea turtles (Carretta caretta) in their natural environment, we compared heart rate changes in untreated turtles with those in which bradycardia was inhibited by administering atropine, a parasympathetic blocker. We found that inhibiting parasympathetic activity suppressed depth-associated diving bradycardia and cardiac arrhythmias. Furthermore, parasympathetic inhibition reduced both maximum dive duration and maximum dive depth. These results provide the first field evidence to support the long-standing hypothesis that parasympathetic regulation of heart rate contributes to performing prolonged and deep dives in breath-holding divers.",
+  "journal": "Proceedings of the Royal Society B Biological Sciences",
+  "date": "2026-12-02",
+  "doi": "10.1098/rspb.2026.1905",
+  "url": "https://doi.org/10.1098/rspb.2026.1905",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://royalsocietypublishing.org/rspb/article-pdf/doi/10.1098/rspb.2026.1905/6182149/rspb.2026.1905.pdf",
+  "pdf_url": "https://royalsocietypublishing.org/rspb/article-pdf/doi/10.1098/rspb.2026.1905/6182149/rspb.2026.1905.pdf",
+  "id": "977e74bf6d",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчало значення парасимпатичної регуляції серцевого ритму для нирцевої здатності логегердів у їхньому природному середовищі. Вчені виявили, що інгібування парасимпатичної активності за допомогою атропіну знижує максимальну тривалість та глибину занурень черепах.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Висновок зроблено на основі польового експерименту з порівнянням показників нелікованих черепах та черепах із заблокованою парасимпатичною активністю.",
+  "glossary": [
+   {
+    "term": "брадикардія",
+    "note": "Уповільнення частоти серцевих скорочень."
+   },
+   {
+    "term": "периферична вазоконстрикція",
+    "note": "Звуження кровоносних судин у периферичних тканинах для збереження кисню."
+   },
+   {
+    "term": "атропін",
+    "note": "Речовина-блокатор парасимпатичної нервової системи."
+   }
+  ]
+ },
+ "d4ab6fb3ec": {
+  "title": "Germline stem cell isolation, lineage tracing, and aging in a protochordate",
+  "abstract": "Germline stem cells (GSCs), the source of gametes, are the only stem cells capable of passing genes to future generations making them cellular units of natural selection. Yet, factors regulating their fitness, and thus governing GSC competition, which exist in both protochordates and mammals, remain poorly understood. We study how aging affects GSC fitness in the protochordate Botryllus schlosseri , an evolutionary crosspoint between invertebrates and vertebrates. GSCs were isolated using flow cytometry and characterized by single-cell RNA sequencing, supported by a new PacBio genome assembly. GSC transplantation assays confirmed their function, further validated through a transgenerational lineage tracing strategy combining membrane-labeling dyes and single-cell transcriptomic analysis. Leveraging our method to isolate them, we uncover significant age-related changes in GSCs, while spermatids and sperm show minimal differences, suggesting that reproductive aging is influenced primarily by GSCs rather than by gametes. Reduced expression of markers like DDX4 and PIWIL1 in aged GSCs mirrors trends in mammalian datasets, suggesting conserved age-associated molecular changes in GSCs across chordate evolution. This study provides new techniques that lay the foundation to investigate further drivers of GSC fitness and highlights fertility-related genes as promising targets for therapies to preserve reproductive health.",
+  "journal": "Nature Communications",
+  "date": "2026-12-02",
+  "doi": "10.1038/s41467-026-80401-2",
+  "url": "https://doi.org/10.1038/s41467-026-80401-2",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-80401-2_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-80401-2_reference.pdf",
+  "id": "d4ab6fb3ec",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection"
+  ],
+  "archive_2026": true,
+  "summary": "У дослідженні вивчається вплив старіння на придатність стовбурових клітин статевої лінії (GSCs) у протохордових Botryllus schlosseri за допомогою проточної цитометрії, секвенування та трансплантації. Основний висновок полягає в тому, що старіння репродуктивної функції визначається переважно самими GSCs, а не гаметами, причому вікові зміни молекулярних маркерів є консервативними в еволюції хордових.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження використовує комплексний підхід, що включає секвенування одноклітинної РНК, нове збирання геному, аналізи трансплантації та транскриптомний аналіз для підтвердження висновків.",
+  "glossary": [
+   {
+    "term": "Стовбурові клітини статевої лінії (GSCs)",
+    "note": "Клітини-джерела гамет, здатні передавати гени майбутнім поколінням."
+   },
+   {
+    "term": "Протохордові",
+    "note": "Група примітивних хордових тварин, що є еволюційним перехрестям між безхребетними та хребетними."
+   },
+   {
+    "term": "Секвенування одноклітинної РНК",
+    "note": "Метод аналізу експресії генів на рівні окремих клітин."
    }
   ]
  }

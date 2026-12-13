@@ -9035,5 +9035,107 @@
     "note": "Вид риб (Gasterosteus aculeatus), який використовувався у цьому науковому дослідженні."
    }
   ]
+ },
+ "74822a54ca": {
+  "title": "Experimental reconstruction of duct panpipes from Late Antiquity",
+  "abstract": "The investigation consists of the functional reconstruction of the pan flutes of the Royal Ontario Museum (inv. 910.152.24) and the Reiss-Engelhorn-Museen in Mannheim (inv. Ag 12) and extends to the formulation of a reconstructive hypothesis for a polycalamus flute supplied by an air reservoir (bag) and bellows. This operation establishes a protocol of experimental archaeology in which the making of artefacts becomes a concrete instrument of historical and acoustic inquiry. My contribution assesses the hypotheses formulated in the preceding essay by Nico Staiti in this volume, which precedes this text and extends the inquiry to the construction techniques and the tools employed, testing the soundness of those hypotheses and transforming theoretical abstraction into constructive practice, which has produced functioning objects useful for scientific analysis.",
+  "journal": "Journal of Music Archaeology",
+  "date": "2026-12-02",
+  "doi": "10.1553/jma-004-05",
+  "url": "https://doi.org/10.1553/jma-004-05",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/83/43",
+  "pdf_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/83/43",
+  "id": "74822a54ca",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене функціональній реконструкції панфлейт із Королівського музею Онтаріо та музеїв Райсс-Енгельхорн у Мангеймі, а також формуванню гіпотези щодо багатотрубкової флейти з повітряним резервуаром і міхами. Створені робочі об'єкти дозволили перевірити гіпотези щодо будівельних технік та перетворити теоретичні припущення на практичний науковий інструмент.",
+  "study_type": "Експериментальна археологія",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження включає експериментальну реконструкцію та перевірку гіпотез за допомогою створення працюючих об'єктів для аналізу.",
+  "glossary": [
+   {
+    "term": "Полікаламна флейта",
+    "note": "Багатотрубковий музичний інструмент, подібний до флейти Пана."
+   },
+   {
+    "term": "Експериментальна археологія",
+    "note": "Науковий метод, що полягає у відтворенні давніх артефактів для перевірки історичних і акустичних гіпотез."
+   }
+  ]
+ },
+ "9ca8d09d3c": {
+  "title": "Hypomelanism in common frog Rana temporaria tadpoles",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.39",
+  "url": "https://doi.org/10.33256/hb178.39",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-178-winter-2026/4722-14-hypomelanism-in-common-frog-i-rana-temporaria-i-tadpoles/file",
+  "pdf_url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-178-winter-2026/4722-14-hypomelanism-in-common-frog-i-rana-temporaria-i-tadpoles/file",
+  "id": "9ca8d09d3c",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog"
+  ],
+  "archive_2026": true,
+  "summary": "Це рецензована стаття з журналу Herpetological Bulletin, присвячена гіпомеланізму у плісняків звичайної жаби (Rana temporaria). У тексті відсутній реферат, тому конкретні висновки дослідження не наводяться.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Доступна лише назва статті без тексту анотації чи результатів дослідження.",
+  "glossary": [
+   {
+    "term": "Гіпомеланізм",
+    "note": "Стан, що характеризується зниженим рівнем меланіну або його відсутністю в організмі."
+   },
+   {
+    "term": "Rana temporaria",
+    "note": "Наукова назва жаби звичайної."
+   }
+  ]
+ },
+ "d36793af30": {
+  "title": "Dual-adaptive COFs break uranium speciation barrier in complex waters",
+  "abstract": "",
+  "journal": "Science China Chemistry",
+  "date": "2026-12-01",
+  "doi": "10.1007/s11426-026-4040-1",
+  "url": "https://doi.org/10.1007/s11426-026-4040-1",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "d36793af30",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation"
+  ],
+  "archive_2026": true,
+  "summary": "У статті з джерела Science China Chemistry розглядається тема використання двоядоадаптивних ковалентних органічних каркасів (COF) для подолання бар'єру видоутворення урану у складних водних середовищах. Основні результати у наданому тексті не описані через відсутність анотації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Наданий текст не містить анотації чи детальних результатів дослідження.",
+  "glossary": [
+   {
+    "term": "COFs",
+    "note": "Ковалентні органічні каркаси, що є пористими полімерними матеріалами з упорядкованою структурою."
+   },
+   {
+    "term": "Uranium speciation",
+    "note": "Видоутворення урану, тобто розподіл цього елемента за різними хімічними формами у середовищі."
+   }
+  ]
  }
 }

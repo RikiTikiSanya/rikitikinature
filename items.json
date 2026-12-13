@@ -8148,5 +8148,120 @@
     "note": "Взаємодії між рухомими об'єктами через середовище (розчинник), у якому вони переміщуються."
    }
   ]
+ },
+ "fcd0f60fae": {
+  "title": "Activation of sleep’s ultradian oscillator by melatonin",
+  "abstract": "An ultradian sleep rhythm-in which two contrasting electrophysiological states alternate-is, in the Australian lizard Pogona vitticeps, controlled by bilaterally coupled oscillator circuits with central-pattern-generator-like dynamics1. Because the dynamics of activation and inactivation of this ultradian rhythm are aligned with the typical circadian variations of melatonin blood concentration in vertebrates, we hypothesized that melatonin, produced principally by the pineal, plays a role in activating Pogona's ultradian rhythm's neural oscillator circuit(s). Here we show that pinealectomy greatly reduced daytime behavioural activity in Pogona but did not affect the circadian alternation of activity and rest, even in continuous darkness. The ultradian rhythm normally observed during sleep, however, disappeared. Acute injection of melatonin in awake pinealectomized animals triggered, in minutes, an ultradian electrophysiological rhythm lasting many hours, with features similar to those observed during natural sleep. Injected melatonin could trigger this rhythm at circadian times when the animal was either awake or asleep, but not if ambient light was present. Finally, the animal's behavioural state during a melatonin-evoked ultradian rhythm was not always that of natural sleep. If evoked at times when the animal was normally awake, the rhythm occurred in an otherwise alert and erect animal, whose eyes opened and closed in phase with the electrophysiological rhythm. Therefore, in Pogona, melatonin plays a critical role in the production of the ultradian electrophysiological sleep rhythm but does not cause behavioural sleep.",
+  "journal": "Nature",
+  "date": "2026-12-02",
+  "doi": "10.1038/s41586-026-11363-0",
+  "url": "https://doi.org/10.1038/s41586-026-11363-0",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41586-026-11363-0.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41586-026-11363-0.pdf",
+  "id": "fcd0f60fae",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "lizard"
+  ],
+  "archive_2026": true,
+  "summary": "У дослідженні вивчалося регулювання ультрадіанного ритму сну у ящірки Pogona vitticeps та можлива роль мелатоніну в цьому процесі. Вчені з'ясували, що видалення шишкоподібної залози (пінеалектомія) знижує денну активність і змушує зникати ультрадіанний ритм сну, а гостро введення мелатоніну відновлює цей електрофізіологічний ритм, хоча й не спричиняє повної поведінкової зміни сну.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження містить прямі експериментальні дані щодо впливу пінеалектомії та введення мелатоніну на нейронні ритми тварин.",
+  "glossary": [
+   {
+    "term": "ультрадіанний ритм",
+    "note": "Біологічний ритм, період якого повторюється частіше ніж один раз на добу."
+   },
+   {
+    "term": "пінеалектомія",
+    "note": "Хірургічне видалення шишкоподібної залози (пінеального органу)."
+   },
+   {
+    "term": "електрофізіологічний",
+    "note": "Стосується електричних процесів та активності в живих тканинах, зокрема в нервовій системі."
+   }
+  ]
+ },
+ "cc5f1afc9a": {
+  "title": "Rapid speciation characterized by incomplete lineage sorting in the globally distributed bacterium Sulfitobacter",
+  "abstract": "Incomplete lineage sorting (ILS), where ancestral polymorphisms persist through rapid speciation, is a hallmark of eukaryotic radiations but undocumented in prokaryotes. We report rapid diversification characterized by extensive ILS in the globally distributed marine bacterium Sulfitobacter, analyzing 74 strains from 16 oceanic regions and 15 ecosystem types. Genomic analysis resolved over ten genetically monomorphic clades sharing near‑uniform whole‑genome divergence (average nucleotide identity at approximately 95%). However, individual genes and even adjacent nucleotide sites support conflicting phylogenetic relationships among clades. The median length of nearly‑identical sequence blocks supporting alternative topologies is less than 50 base pairs, shorter than typical adaptive cassettes. This within‑gene, site‑level discordance provides a diagnostic signature of ancestral polymorphism retention following rapid fragmentation, instead of sweeps of gene-sized adaptive cassettes. Demographic inference places this radiation on a timescale of tens of millennia, 100‑ to 1,000‑fold faster than eukaryotic ILS, and traces the clades to a hyper‑polymorphic, highly recombining ancestor. Simulations without involving adaptive selection show that transient mutation surges or population bottlenecks alone can generate this pattern. By bridging eukaryotic and prokaryotic speciation paradigms, we show that rapid, neutral diversification can generate extensive ILS in bacteria, broadening bacterial speciation processes to include neutral demographic history alongside adaptive selection.",
+  "journal": "Nature Communications",
+  "date": "2026-12-02",
+  "doi": "10.1038/s41467-026-79425-5",
+  "url": "https://doi.org/10.1038/s41467-026-79425-5",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-79425-5.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-79425-5.pdf",
+  "id": "cc5f1afc9a",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене швидкому видоутворенню глобально пошиρεної морської бактерії Sulfitobacter за допомогою аналізу 74 штамів. Головна знахідка полягає в тому, що геномний аналіз виявив неповне сортування ліній (ILS), що свідчить про нейтральну диверсифікацію у прокаріотів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на детальному аналізі 74 штамів з 16 океанічних регіонів і 15 типів екосистем із застосуванням геномного аналізу та демографічного моделювання.",
+  "glossary": [
+   {
+    "term": "Неповне сортування ліній (ILS)",
+    "note": "Ситуація, коли предкові поліморфізми зберігаються під час швидкого видоутворення."
+   },
+   {
+    "term": "Середня ідентичність нуклеотидів",
+    "note": "Показник генетичної схожості між цілими геномами різних організмів."
+   },
+   {
+    "term": "Демографічне моделювання",
+    "note": "Метод реконструкції історичних змін популяцій на основі генетичних даних."
+   }
+  ]
+ },
+ "00b111fb10": {
+  "title": "An epigenetic ageing clock in butterflies",
+  "abstract": "In studies of ageing in mammals, it has become evident that epigenetic markers can accurately predict age. Much less is known about epigenetic ageing in other animals, such as insects, but it is possible that most animals show signals of epigenetic ageing. The prospect of measuring chronological age using epigenetic markers is exciting not only for understanding the molecular processes of ageing but also because it allows previously infeasible ecological inferences, such as correlating age with behavioural observations or adding a temporal dimension to spatial movement. Here, we present the first epigenetic clock in Lepidoptera, estimated for the painted lady butterfly (Vanessa cardui). We show that DNA methylation levels can be used to predict chronological age in this species, even when adult lifespans are on the scale of days rather than years. The inferred epigenetic ageing clock is highly accurate for laboratory-raised butterflies, with an error of 4.2 days, and age-predictive genes show a clustered genomic distribution. We also show that the epigenetic clock allows useful age predictions of wild-caught butterflies. This, in turn, allows ecological inferences, such as flight distances during the trans-Saharan migrations undertaken by this migratory species, which we estimate to take 2.1-8.0 days. Our findings provide a first blueprint for how molecular ageing tools can advance the study of insect behavioural ecology.",
+  "journal": "Proceedings of the Royal Society B Biological Sciences",
+  "date": "2026-12-02",
+  "doi": "10.1098/rspb.2026.1679",
+  "url": "https://doi.org/10.1098/rspb.2026.1679",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://royalsocietypublishing.org/rspb/article-pdf/doi/10.1098/rspb.2026.1679/6182135/rspb.2026.1679.pdf",
+  "pdf_url": "https://royalsocietypublishing.org/rspb/article-pdf/doi/10.1098/rspb.2026.1679/6182135/rspb.2026.1679.pdf",
+  "id": "00b111fb10",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "behavioural ecology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує створення першого епігенетичного годинника для лускокрилих на прикладі метелика ванеса кардуї. Автори виявили, що рівні метилювання ДНК можуть точно передбачати хронологічний вік метеликів, що дозволяє робити екологічні висновки щодо їх міграцій.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження опубліковане у рецензованому науковому журналі та містить емпіричні дані про створення епігенетичного годинника з низькою похибкою вимірювання віку.",
+  "glossary": [
+   {
+    "term": "Епігенетичні маркери",
+    "note": "Зміни в ДНК або пов'язаних з нею білках, які впливають на активність генів без зміни самої послідовності ДНК."
+   },
+   {
+    "term": "Метилювання ДНК",
+    "note": "Біохімічний процес додавання метильних груп до молекули ДНК, який часто використовується для визначення біологічного віку."
+   },
+   {
+    "term": "Лускокрилі (Lepidoptera)",
+    "note": "Ряд комах, до якого належать метелики та молі."
+   }
+  ]
  }
 }

@@ -8614,5 +8614,124 @@
     "note": "Ділянка ДНК, яка пов'язана з певною кількісною ознакою чи поведінкою організму."
    }
   ]
+ },
+ "3bdca41568": {
+  "title": "Pools Versus Riffles: Water Turbulence Explains Habitat Preferences of Larvae of Two Appalachian Salamander Species",
+  "abstract": "Understanding how species segregate in the natural environment has long been a major focus of ecological research. The segregation of metamorphosed, stream-dwelling salamanders of the family Plethodontidae has been studied for decades, whereas relatively little attention has been paid to their aquatic larvae. We investigated habitat segregation between the larvae of two species abundant in the southern Appalachians, the Southern Black-bellied Salamander (Desmognathus amphileucus) and the Red Salamander (Pseudotriton ruber), whose larvae are similar in size and development times. Within six headwater streams, the larvae of the two species were almost exclusively restricted to riffles and pools, respectively. In laboratory-based trials, D. amphileucus larvae in the absence of P. ruber larvae preferred turbulent water near an air-stone bubbler, whereas P. ruber in the absence of D. amphileucus preferred quiet areas well away from the air stone. When both species were tested together, individual D. amphileucus sometimes fled from P. ruber, but in those cases P. ruber did not replace D. amphileucus in the turbulent zone. Because habitat preference matched the pattern we observed within streams, we concluded that segregation is the result of preference for turbulent versus quiet water rather than from interspecific interaction. This interpretation makes sense in light of differences in gill structure: those of D. amphileucus are small and white while those of P. ruber are large and red, suggesting copious amounts of blood flow. The consequential greater reliance on cutaneous respiration by larval D. amphileucus likely results in the buildup of hypoxic boundary layers, which turbulent water effectively disrupts. Although biotic factors such as interspecific competition have frequently been cited to explain habitat segregation among similar species, our results add to a growing recognition of the importance of abiotic factors as drivers that may, in some cases, be more important than biotic ones.",
+  "journal": "Ichthyology & Herpetology",
+  "date": "2026-12-02",
+  "doi": "10.1643/h2026010",
+  "url": "https://doi.org/10.1643/h2026010",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "3bdca41568",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "salamander",
+   "salamanders"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає розподіл середовищ існування личинок двох видів саламандр у південних Аппалачах. Основний висновок полягає в тому, що їхня сегрегація зумовлена вродженою перевагою турбулентної чи спокійної води через відмінності в диханні, а не міжвидовою взаємодією.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Висновки базуються на поєднанні польових спостережень у шести струмках та лабораторних експериментів.",
+  "glossary": [
+   {
+    "term": "Плетидові (Plethodontidae)",
+    "note": "Родина саламандр, до якої належать досліджувані види."
+   },
+   {
+    "term": "Шкірне дихання (cutaneous respiration)",
+    "note": "Процес газообміну через шкіру організму."
+   },
+   {
+    "term": "Гіпоксичний (hypoxic)",
+    "note": "Стан із низьким рівнем кисню."
+   }
+  ]
+ },
+ "b5e0423a8c": {
+  "title": "Probabilistic dietary exposure modeling and health risk assessment of heavy metals via the fodder-cattle-human continuum in Bangladesh",
+  "abstract": "This cross-sectional study evaluated the occurrence, spatial distribution, apparent simulated concentration ratios, and human health risks of six heavy metals (Cr, Cu, Cd, Pb, As, and Hg) across the fodder-cattle-human continuum in Bangladesh. Samples of beef (n = 76), raw milk (n = 76), commercial cattle feed (n = 40), and fodder (n = 88) were collected from eight sites in industrial and non-industrial zones and analyzed by atomic absorption spectrometry. Probabilistic Monte Carlo simulations (20,000 iterations) estimated daily intake, target hazard quotients (THQ), cumulative hazard index (HI), and lifetime carcinogenic risk (CR) for adult, child (30 kg), and younger-child (20 kg) receptors. Copper was the dominant contaminant in every matrix, with the highest mean concentrations in beef (103.9 mg kg ⁻ ¹ dry weight) and milk (13.7 mg L ⁻ ¹ whole milk), lead was elevated in industrial zones and chromium in non-industrial zones. Arsenic showed the highest apparent simulated concentration ratio, for the feed-to-beef combination; for arsenic, cadmium, and mercury, commercial feed showed a higher ratio into beef than fodder, whereas the reverse held for chromium, copper, and lead. These ratios use independent matrix-level distributions, not paired measurements; milk/source quotients have units kg dry matter L ⁻ ¹ and cannot establish transfer. Median cumulative HI and median single-metal THQ remained below 1 for all receptor and food scenarios, while upper-tail (95th percentile) estimates approached or exceeded 1, driven mainly by arsenic for beef and by copper for milk. Under the conservative assumption that total arsenic behaves as inorganic arsenic, the modeled upper-bound median lifetime cancer risk from adult beef (2.1 × 10 ⁻ 4, dry-weight basis) exceeded the 10 ⁻ 4 benchmark, falling to 5.7 × 10 ⁻ 5 after a moisture-corrected fresh-weight conversion. These screening-level findings support moisture-corrected exposure assessment, arsenic speciation, and feed-quality monitoring rather than definitive causal or national conclusions.",
+  "journal": "PLoS ONE",
+  "date": "2026-12-02",
+  "doi": "10.1371/journal.pone.0351529",
+  "url": "https://doi.org/10.1371/journal.pone.0351529",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0351529&type=printable",
+  "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0351529&type=printable",
+  "id": "b5e0423a8c",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation"
+  ],
+  "archive_2026": true,
+  "summary": "Це перехресне дослідження оцінювало вміст шести важких металів у ланцюзі «корм-велика рогата худоба-людина» в Бангладеш та пов'язані з цим ризики для здоров'я. Медіанні показники кумулятивного ризику залишалися нижче одиниці для всіх сценаріїв, проте верхні межі оцінок наближалися до одиниці або перевищували її, переважно через наявність миш'яку в яловичині та міді в молоці.",
+  "study_type": "Перехресне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на реальних зразках та симуляціях Монте-Карло, але має обмеження через скринінговий характер та використання незалежних розподілів замість парних вимірювань.",
+  "glossary": [
+   {
+    "term": "Симуляції Монте-Карло",
+    "note": "Обчислювальний метод моделювання, який використовує випадкову вибірку для оцінки ймовірності різних результатів."
+   },
+   {
+    "term": "Цільовий коефіцієнт небезпеки",
+    "note": "Показник, що використовується для оцінки потенційного ризику неканцерогенних наслідків для здоров'я від впливу однієї речовини."
+   },
+   {
+    "term": "Атомно-абсорбційна спектрометрія",
+    "note": "Метод хімічного аналізу, який використовується для визначення концентрації конкретних елементів у зразках."
+   }
+  ]
+ },
+ "b591460db5": {
+  "title": "Late Middle Pleistocene hominin mandibles from East Asia: morphological diversity and implications for Denisovans",
+  "abstract": "Morphological diversity and taxonomy of Late Middle Pleistocene hominins in East Asia remain controversial. This study presents the first systematic comparative analysis of four mandibles from this period-Hualongdong 6, Xiahe 1, Penghu 1 and Xujiayao 14-using multivariate non-metric traits and three-dimensional geometric morphometrics. These specimens are compared with Pleistocene archaic Homo and modern human samples from Asia, Europe and Africa to clarify their morphological affinities and evolutionary relationships. Results reveal two distinct morphotypes. Hualongdong 6 exhibits a mosaic pattern, combining primitive traits with incipient modern-like symphyseal features. After accounting for ontogenetic effects, this configuration suggests a potential transitional role towards Homo sapiens. By contrast, Xiahe 1 and Penghu 1 (and Xujiayao 14) are characterized by a low, robust corpus, primitive symphysis and a ramus with some Neanderthal-like features. Notably, while Xiahe 1 and Penghu 1 have been molecularly identified as Denisovans, their mandibular morphology lacks clear autapomorphic traits or unique combinations distinguishing them as a separate morphotaxon. These findings highlight morphological diversity in East Asian Late Middle Pleistocene hominins and underscore the challenge of reconciling molecular taxa with fossil morphotypes, emphasizing the need for integrated approaches in human evolutionary studies.",
+  "journal": "Proceedings of the Royal Society B Biological Sciences",
+  "date": "2026-12-02",
+  "doi": "10.1098/rspb.2026.1954",
+  "url": "https://doi.org/10.1098/rspb.2026.1954",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://royalsocietypublishing.org/rspb/article-pdf/doi/10.1098/rspb.2026.1954/6180118/rspb.2026.1954.pdf",
+  "pdf_url": "https://royalsocietypublishing.org/rspb/article-pdf/doi/10.1098/rspb.2026.1954/6180118/rspb.2026.1954.pdf",
+  "id": "b591460db5",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominin",
+   "denisovans",
+   "hominins",
+   "homo sapiens",
+   "neanderthal"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує чотири нижні щелепи гомінінів пізнього середнього плейстоцену з Східної Азії за допомогою багатомірного аналізу та тривимірної геометричної морфометрії. Результати виявили два різних морфотипи, що свідчить про морфологічне різноманіття та складність узгодження молекулярних таксонів з викопними формами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на первинному систематичному порівняльному аналізі чотирьох конкретних зразків гомінінів з використанням стандартних наукових методів.",
+  "glossary": [
+   {
+    "term": "Морфометрія",
+    "note": "Метод кількісного вимірювання форми та розмірів біологічних об'єктів."
+   },
+   {
+    "term": "Автопоморфні ознаки",
+    "note": "Унікальні еволюційні риси, притаманні лише одній конкретній групі."
+   },
+   {
+    "term": "Морфотип",
+    "note": "Тип будови організму, що визначається сукупністю його зовнішніх і внутрішніх морфологічних ознак."
+   }
+  ]
  }
 }

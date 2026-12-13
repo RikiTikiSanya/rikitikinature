@@ -8811,5 +8811,117 @@
     "note": "Перенесення генетичного матеріалу від одного виду до іншого в результаті схрещування."
    }
   ]
+ },
+ "71c7615f97": {
+  "title": "When should science act on an interstellar anomaly?",
+  "abstract": "An unusual interstellar object may warrant further observation even when there is little evidence that it is artificial. The challenge is deciding which observations are worth pursuing, how much to invest in them and when to stop. We argue that the Loeb Scale can help guide these decisions, provided its levels are understood as provisional assessments rather than estimates of the probability of extraterrestrial technology. Candidate technosignature status may justify targeted follow-up when new observations could distinguish competing explanations and the expected scientific value warrants the cost. This requires testable predictions and retrodictions, attention to natural explanations not yet considered and recognition of the risks of false alarms. We place this argument in the broader history and philosophy of scientific anomalies and relate it to existing assessment frameworks in Search for Extraterrestrial Intelligence (SETI) and astrobiology. The cases of 1I/‘Oumuamua, 2I/Borisov and 3I/ATLAS illustrate why classifications and research priorities must remain open to revision. Candidate status is a reason to seek better evidence while it can still be obtained, not a conclusion about an object’s origin.",
+  "journal": "International Journal of Astrobiology",
+  "date": "2026-12-02",
+  "doi": "10.1017/s1473550426100457",
+  "url": "https://doi.org/10.1017/s1473550426100457",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/03EF2C480628139CE645D1DF753ABEF2/S1473550426100457a.pdf/div-class-title-when-should-science-act-on-an-interstellar-anomaly-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/03EF2C480628139CE645D1DF753ABEF2/S1473550426100457a.pdf/div-class-title-when-should-science-act-on-an-interstellar-anomaly-div.pdf",
+  "id": "71c7615f97",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "technosignature",
+   "seti",
+   "astrobiology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається проблема прийняття рішень щодо спостереження незвичайних міжзоряних об'єктів за відсутності доказів їх штучного походження. Автори стверджують, що шкала Леоба може спрямовувати такі рішення, якщо її рівні сприймаються як попередні оцінки, а не як імовірність існування позаземних технологій.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст є філософським та теоретичним обговоренням без нових емпіричних даних чи експериментальних вимірювань.",
+  "glossary": [
+   {
+    "term": "Техносигнатура",
+    "note": "Ознаки або докази наявності технологій позаземного походження."
+   },
+   {
+    "term": "Міжзоряний об'єкт",
+    "note": "Об'єкт у космічному просторі, який не належить до жодної зоряної системи."
+   }
+  ]
+ },
+ "6f2989a036": {
+  "title": "Human‐Mediated Dispersal Induces a Viable Reptile Hybrid Population: Caught in the Act",
+  "abstract": "Unintentional species translocations can trigger hybridization with evolutionary and conservation consequences. The very onset of such processes has rarely been documented. The recent discovery of a novel Cryptoblepharus skink population on the oceanic island of Tromelin prompted investigation into its origins and genetic identity. Population genomic analyses reveal that this lineage arose from immediate hybridization between two otherwise vicariant species, C. bitaeniatus and C. caudatus. Both species were likely introduced in very small numbers during supply rotations of the logistics vessel Marion Dufresne in 2009, 2011, and 2019. Genomic evidence indicates the establishment of a viable, self-sustaining hybrid population characterized by near-equal ancestry proportions, strong founder effects, and genetic divergence from both parental taxa. The emergence of this independent hybrid lineage in an isolated environment offers proof-of-principle for human-mediated insular hybridization, distinct from the common scenario of an invading genome introgressing into a resident species. These findings provide a rare window into the early stages of anthropogenic processes reshaping the genomic composition of founder populations.",
+  "journal": "Molecular Ecology",
+  "date": "2026-12-01",
+  "doi": "10.1111/mec.70680",
+  "url": "https://doi.org/10.1111/mec.70680",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.70680",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.70680",
+  "id": "6f2989a036",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "reptile"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує походження нової популяції сцинків роду Cryptoblepharus на океанічному острові Тромелен. Генетичний аналіз показав, що вона виникла внаслідок гібридизації двох видів, випадково завезених людиною через логістичні судна. Було зафіксовано формування життєздатної гібридної популяції в ізольованому середовищі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Висновки базуються на популяційних геномних аналізах, які виявили походження лінії та наявність рівних часток предків.",
+  "glossary": [
+   {
+    "term": "Гібридизація",
+    "note": "Процес схрещування представників різних видів, що призводить до появи нащадків із мішаними генетичними ознаками."
+   },
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генетичного матеріалу від одного виду до іншого внаслідок схрещування гібридів із батьківськими формами."
+   },
+   {
+    "term": "Ефект засновника",
+    "note": "Зменшення генетичної різноманітності, що виникає під час утворення нової популяції невеликою кількістю особин."
+   }
+  ]
+ },
+ "cfb28c5996": {
+  "title": "Genomic hallmarks of parasexual reproduction in three hybrid groups of the human pathogen Cryptococcus neoformans",
+  "abstract": "Hybridization is a major driver of fungal evolution, yet knowledge of the molecular mechanisms underpinning hybridization and its genomic impact remains limited. Here, we analyze 197 Cryptococcus neoformans genomic sequences, including 13 strains from our collection, identifying three genetically clustered and distinct hybrid groups (H1, H2, and H3), each with unique parental origins and ecological associations. Using phylogenomics, population structure analyses, and long-read genome assemblies, we identified hybrid genomes with chromosome-wide loss of heterozygosity (LOH), inheritance of large intact parental haplotype blocks and widespread aneuploidy within and across genomes. These patterns are also observed when progeny were generated with spo11Δ parents, indicating these features are a result of a meiosis-independent process such as parasex. This is further underscored by the identification of haploid and near-haploid recombinants in both spo11Δ mutant progeny and reanalyzed wild-type hybrid progeny. We hypothesize these haploid and near-haploid recombinants are generated through ploidy reduction via independent chromosome assortment because of concerted chromosomal loss, which is a key feature of the parasexual cycle. Phenotypic assays demonstrated that several hybrid isolates have diverse growth and virulence patterns, underscoring functional consequences of genome plasticity. Together, our work suggests a nonmeiotic reproductive process contributes to shape the genotypic and phenotypic diversity of C. neoformans.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-12-01",
+  "doi": "10.1073/pnas.2619010123",
+  "url": "https://doi.org/10.1073/pnas.2619010123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2619010123",
+  "pdf_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2619010123",
+  "id": "cfb28c5996",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomics"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує геноми гібридних груп людського патогена Cryptococcus neoformans для вивчення механізмів їх еволюції. Основна знахідка полягає в тому, що нестатевий (парасексуальний) процес формує генотипне та фенотипне різноманіття цього патогена.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі великої вибірки із 197 геномних послідовностей та використанні філогеноміки, аналізу популяційної структури і фенотипічних тестів.",
+  "glossary": [
+   {
+    "term": "Loss of heterozygosity",
+    "note": "Втрата гетерозиготності, тобто стану, коли різні алелі певного гена втрачаються на рівні хромосом."
+   },
+   {
+    "term": "Aneuploidy",
+    "note": "Анеуплоїдія, що означає наявність ненормальної кількості хромосом у клітині."
+   },
+   {
+    "term": "Parasex",
+    "note": "Парасексуальний цикл, тобто процес утворення рекомбінантних клітин без класичного мейозу."
+   }
+  ]
  }
 }

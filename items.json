@@ -9352,5 +9352,116 @@
     "note": "Еволюційні зміни всередині однієї лінії без поділу на нові види."
    }
   ]
+ },
+ "68be85e71b": {
+  "title": "Observations on the egg clutches of the Castle Rock night frog Nyctibatrachus petraeus from the Western Ghats of India",
+  "abstract": "",
+  "journal": "Herpetological Bulletin",
+  "date": "2026-12-01",
+  "doi": "10.33256/hb178.810",
+  "url": "https://doi.org/10.33256/hb178.810",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.33256/hb178.810",
+  "pdf_url": "",
+  "id": "68be85e71b",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття містить спостереження за кладками яєць нічної жаби Castle Rock (Nyctibatrachus petraeus) із Західних Гат у Індії. У тексті та заголовок не наводять конкретних висновків щодо головної знахідки через відсутність анотації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Доступний лише заголовок статті, а анотація та текст відсутні.",
+  "glossary": [
+   {
+    "term": "Nyctibatrachus petraeus",
+    "note": "Вид нічних жаб, відомий як нічна жаба Castle Rock."
+   },
+   {
+    "term": "Західні Гати",
+    "note": "Гірська система на заході Індії."
+   }
+  ]
+ },
+ "624bcfbdb7": {
+  "title": "Quaternary Glaciations as Potential Drivers of Homoploid Hybrid Speciation: Genomic Evidence From a Diploid Woody Genus",
+  "abstract": "The Anderson-Stebbins hypothesis posits that glacial climatic stress may facilitate hybrid speciation by promoting secondary contact, reducing parental fitness and opening unoccupied niches for hybrid establishment. However, the traditional paradigm views glacial cycles primarily as drivers of population fragmentation and allopatric divergence, with hybridization occurring mainly during interglacial range shifts. Using woody diploid Eriobotrya taxa (Rosaceae) distributed across the tropical-subtropical transition zone of Southeast China as a model, we integrate population genomics, demographic modelling, ecological projections and chromosome-level structural analyses to evaluate the Anderson-Stebbins framework. We inferred four hybridization events broadly associated with Quaternary glacial intervals: one ancient event around Marine Isotope Stage 8 (MIS 8, ~300 ka), two independent events during MIS 3 (~48 ka), and more recent admixture spanning the Last Glacial Maximum and adjacent periods (~12-27 ka). Glacial sea-level regressions exposed land bridges that may have facilitated lineage contact, while associated habitat changes could have favoured hybrid persistence. Genomic ancestry and collinearity analyses identified four parental ancestry blocks and chromosomal inversions potentially associated with reproductive isolation in stabilized hybrid lineages. Importantly, these hybrid lineages show fixed inheritance of loci (PHL1-SPX) associated with phosphorus-stress responses, suggesting potential hybridization-mediated adaptation in coastal habitats. This study provides phylogenomic evidence consistent with the Anderson-Stebbins hypothesis, suggesting that glacial climatic stress could have promoted hybrid speciation. It offers a testable framework for understanding how climatic oscillations may shape biodiversity in transitional zones.",
+  "journal": "Molecular Ecology",
+  "date": "2026-12-01",
+  "doi": "10.1111/mec.70693",
+  "url": "https://doi.org/10.1111/mec.70693",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "624bcfbdb7",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation",
+   "phylogenomic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження оцінює гіпотезу Андерсона-Стеббінса про те, що четвертинні льодовикові періоди могли сприяти гомоплоїдному гібридному видоутворенню. Використовуючи геномні та екологічні дані деревних таксонів Eriobotrya, автори виявили чотири події гібридизації, пов'язані з льодовиковими інтервалами, які супроводжувалися адаптацією до стресу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження інтегрує популяційну геноміку, демографічне моделювання, екологічні проєкції та хромосомний аналіз на основі модельної групи рослин.",
+  "glossary": [
+   {
+    "term": "Гомоплоїдне гібридне видоутворення",
+    "note": "Утворення нового виду шляхом гібридизації без зміни кількості наборів хромосом."
+   },
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генів від одного виду до іншого через схрещування гібридів із батьківськими формами."
+   },
+   {
+    "term": "Макроізотопна стадія (MIS)",
+    "note": "Періоди глобального клімату, що визначаються за співвідношенням ізотопів кисню у глибоководних осадових породах."
+   }
+  ]
+ },
+ "bfe1c03187": {
+  "title": "Deep ancestry and heterogeneous demographic histories of Orang Asli revealed by whole-genome sequencing",
+  "abstract": "Indigenous populations in Southeast Asia are critical to understand human genetic diversity but remain largely understudied. We analyzed 50 genomes from five Orang Asli populations in Peninsular Malaysia, revealing pronounced genetic substructure that partially corresponds to linguistic and cultural classifications. Semang Bateq retain a deeply divergent and homogeneous ancestry component, whereas Semang Mendriq and non-Semang groups show variable admixture with mainland and island Southeast Asian lineages. Demographic inference indicates long-term small effective population sizes and divergent histories of isolation and admixture. We identified novel and potentially deleterious variants, including globally rare but locally enriched alleles in medically relevant genes (e.g., CDYL). Selection scans highlighted differentiated candidates linked to cardiovascular function (PPAP2B-PRKAA2), thermoregulation (TMPRSS11F), and immune response, including an adaptive Neanderthal-derived haplotype at DAB1; the TMPRSS11F signal may reflect convergent tropical adaptations. These findings refine Southeast Asian demographic models and underscore the evolutionary and biomedical value of Indigenous genomics.",
+  "journal": "Cell Reports",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.celrep.2026.118465",
+  "url": "https://doi.org/10.1016/j.celrep.2026.118465",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.celrep.2026.118465",
+  "pdf_url": "",
+  "id": "bfe1c03187",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "neanderthal"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує геноми п'яти популяцій оранг-аслі на півострові Малайзія для вивчення їхньої генетичної різноманітності. Основним висновком є те, що ці групи мають виражену генетичну підструктуру, тривалий невеликий ефективний розмір популяції та різноманітну історію ізоляції й змішування.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на повному секвенуванні 50 геномів корінних популяцій із використанням сучасних демографічних та еволюційних аналізів.",
+  "glossary": [
+   {
+    "term": "Повногеномне секвенування",
+    "note": "Метод лабораторного дослідження, що дозволяє визначити повну послідовність ДНК організму."
+   },
+   {
+    "term": "Адмікстура",
+    "note": "Змішування генетичного матеріалу між різними популяціями в результаті схрещування."
+   },
+   {
+    "term": "Неандертальський гаплотип",
+    "note": "Сукупність варіантів генів, успадкованих від неандертальців."
+   }
+  ]
  }
 }

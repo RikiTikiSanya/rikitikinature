@@ -10567,5 +10567,79 @@
     "note": "Штучні оази, створені або значно розширені внаслідок цілеспрямованої діяльності людини."
    }
   ]
+ },
+ "772ff5f5d4": {
+  "title": "Insights into mobility and recruitment among individuals from the Military Hospital of the Castle of São Jorge, Lisbon (17th–18th centuries)",
+  "abstract": "The Military Hospital of the Castle of São Jorge, Lisbon, operated between the late sixteenth century and 1755 and formed part of a wider network of military hospitals established during the Iberian Union and the Portuguese Restoration War. Archaeological excavations at Rua do Recolhimento 7/9 uncovered a cemetery associated with the hospital that was used between the seventeenth and eighteenth centuries. Historical records (parish and hospital records) indicate that the institution treated a diverse population, including soldiers, sailors, prisoners, civilians, and individuals connected to overseas circulation. This study integrates archaeological, osteological, historical, genetic, and strontium isotope data to investigate mobility and population diversity within the cemetery assemblage. Strontium isotope ratios ( 87 Sr/ 86 Sr) were analysed in 61 dental enamel samples from 37 individuals. Mitochondrial DNA analysis was also conducted on two individuals. The isotopic results revealed substantial variability ( 87 Sr/ 86 Sr = 0.70840–0.72105), suggesting that many individuals spent their childhood outside the Lisbon area. The results are consistent with a highly mobile population shaped by military recruitment and potentially by maritime circulation. One individual was assigned to mitochondrial haplogroup L2b1a, commonly associated with West African populations, supporting the population diversity historically documented in early modern Lisbon. Overall, the combined evidence indicates that the cemetery population was heterogeneous and closely linked to the military, maritime, and imperial networks of early modern Lisbon.",
+  "journal": "Journal of Archaeological Science Reports",
+  "date": "2026-12-03",
+  "doi": "10.1016/j.jasrep.2026.106188",
+  "url": "https://doi.org/10.1016/j.jasrep.2026.106188",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006231/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006231/pdf",
+  "id": "772ff5f5d4",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "excavations"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню мобільності та різноманітності людей, похованих на кладовищі Військового шпиталю замку Святого Георгія в Лісабоні (XVII–XVIII століття). Головний висновок полягає в тому, що поєднання археологічних, ізотопних та генетичних даних свідчить про високу мобільність і гетерогенність населення, значна частина якого провела дитинство за межами Лісабона та була пов'язана з військовими і морськими мережами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження інтегрує археологічні, остеологічні, історичні, генетичні та стронцій-ізотопні дані для аналізу великої вибірки зразків.",
+  "glossary": [
+   {
+    "term": "Стронцій-ізотопний аналіз",
+    "note": "Метод дослідження співвідношення ізотопів стронцію в зубній емалі, що допомагає визначити географічне походження та міграцію людей у дитячому віці."
+   },
+   {
+    "term": "Мітохондріальна ДНК",
+    "note": "ДНК, що передається по материнській лінії і використовується для вивчення генеалогічних зв'язків та походження популяцій."
+   },
+   {
+    "term": "Гаплогрупа",
+    "note": "Група подібних гаплотипів, які мають спільне генетичне походження по одній із ліній спадковості."
+   }
+  ]
+ },
+ "9b938ac605": {
+  "title": "A Field Guide and Geoforensic Sampling Design for Archaeological Resource Crime Investigation, White Mountain Apache Tribe Land, USA",
+  "abstract": "Looting, grave robbing, and other unauthorized archaeological resource site alterations degrade communal, scientific, educational, and environmental values. Archaeologists are ethically obligated to counter such harms. Geoarchaeologists command forensic tools for comparing sediments from archaeological-resource crime scenes to sediments from persons, objects, and equipment of interest in investigations. Confident attributions of sediments to their geographic sources can help to determine who was involved and when, where, how, and how much alteration occurred. Such attributions rely on sediment sampling designs and specimen collection protocols tailored to specific archaeological site types and to human and nonhuman agents of sediment transport and transformation. The design and implementation of geoforensic sediment collection on White Mountain Apache Tribe land illustrates many of the factors to be considered in sampling and some of the benefits of building a jurisdiction-specific sediment “atlas.” Geoforensic tools are available to assist in just adjudication of archaeological resource crimes, in appropriate damage remediation, and in forceful deterrence of further unauthorized alterations.",
+  "journal": "Advances in Archaeological Practice",
+  "date": "2026-12-03",
+  "doi": "10.1017/aap.2026.10182",
+  "url": "https://doi.org/10.1017/aap.2026.10182",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D8E1886AFAE4BB1BF9A234CDCA6DA634/S232637682610182Xa.pdf/div-class-title-a-field-guide-and-geoforensic-sampling-design-for-archaeological-resource-crime-investigation-white-mountain-apache-tribe-land-usa-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D8E1886AFAE4BB1BF9A234CDCA6DA634/S232637682610182Xa.pdf/div-class-title-a-field-guide-and-geoforensic-sampling-design-for-archaeological-resource-crime-investigation-white-mountain-apache-tribe-land-usa-div.pdf",
+  "id": "9b938ac605",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "archaeologists"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається застосування геофорезичних методів відбору зразків осадових порід для розслідування злочинів проти археологічних ресурсів на землі індіанського племені Вайт-Маунтін-Апачі в США. Дослідження показує, що точне визначення географічного походження осаду допомагає встановити деталі правопорушень та сприяє їх розслідуванню.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Надано загальний опис методології та прикладу застосування без детальних кількісних результатів тестування.",
+  "glossary": [
+   {
+    "term": "Геоархеологія",
+    "note": "Науковий напрямок, що використовує методи наук про Землю для вирішення археологічних завдань."
+   },
+   {
+    "term": "Геофорезика",
+    "note": "Галузь, що застосовує геологічні дані та методи для криміналістичних розслідувань."
+   }
+  ]
  }
 }

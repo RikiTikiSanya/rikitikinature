@@ -10641,5 +10641,81 @@
     "note": "Галузь, що застосовує геологічні дані та методи для криміналістичних розслідувань."
    }
   ]
+ },
+ "692fba1f7d": {
+  "title": "From Stone to Data: A Framework-Oriented Review of Computer Vision Techniques for Digitization and Preservation of Indian Temple Heritage",
+  "abstract": "Computer vision is increasingly used to document, analyse and conserve archaeological monuments, yet existing reviews tend to catalogue algorithms rather than examine how well they serve archaeological questions. This structured critical review addresses that gap for Indian temple heritage, whose inscriptions, sculptural programmes, architectural elements and settings pose distinct problems of scale, surface weathering and access. It asks which techniques have been applied at each stage of the heritage image-analysis pipeline and to which heritage objects; what patterns, trade-offs and contradictions emerge when their reported results are compared; and how far these techniques meet the needs of Indian temple heritage. Fifty-five studies published between 2015 and 2025 on pre-processing, segmentation and analysis (recognition, classification and identification) were selected against explicit criteria and coded for heritage object, data modality, method, dataset and reported results. They were synthesised into a task-oriented Stone-to-Data framework that links each heritage object to its acquisition modality, processing chain, data conditions and required expert involvement. The synthesis identifies tendencies that hold under particular conditions rather than general rules. In the studies that vary them, data conditions (training-set size, pre-training domain, field versus curated imagery) often change reported performance as much as or more than the choice of architecture. Hybrid pipelines that combine classical and learning-based steps frequently outperform single methods, particularly when labelled data are limited. The highest accuracies are mostly reported on small, curated datasets, so headline results are rarely comparable. Classical and semi-automatic methods remain competitive where data are scarce or interpretability matters. Within the reviewed corpus, Indian research concentrates on inscription enhancement and recognition and on the identification of well-known monuments, and three studies segment the architectural elements of temples, two from 2D photographs and one from 3D point clouds. No study of sculptural-panel segmentation, deterioration mapping or subsurface recording of Indian temples was found. Worked examples show how the framework can guide the choice of a workflow, and the paper closes with a research agenda prioritised by dependency, size of the gap and strength of the transferable evidence.",
+  "journal": "Journal of Computer Applications in Archaeology",
+  "date": "2026-12-03",
+  "doi": "10.5334/jcaa.271",
+  "url": "https://doi.org/10.5334/jcaa.271",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journal.caa-international.org/articles/271/files/6b1163194fb13.pdf",
+  "pdf_url": "https://journal.caa-international.org/articles/271/files/6b1163194fb13.pdf",
+  "id": "692fba1f7d",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття розглядає застосування комп'ютерного зору для оцифрування та збереження архітектурної спадщини індійських храмів. Автори виявили, що умови даних часто впливають на результати так само або сильніше, ніж вибір архітектури, а гібридні конвеєри часто перевершують окремі методи.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Огляд базується на систематичному відборі та кодуванні п'ятдесяти п'яти досліджень, опублікованих у період з 2015 по 2025 рік за чіткими критеріями.",
+  "glossary": [
+   {
+    "term": "Комп'ютерний зір",
+    "note": "Сфера штучного інтелекту, яка дозволяє комп'ютерам отримувати корисну інформацію з цифрових зображень або відео."
+   },
+   {
+    "term": "Сегментація",
+    "note": "Процес поділу цифрового зображення на кілька частин для полегшення його аналізу."
+   },
+   {
+    "term": "Модальність даних",
+    "note": "Формат або тип даних, що використовуються для аналізу, наприклад, 2D-фотографії чи 3D-хмари точок."
+   }
+  ]
+ },
+ "1208d2696d": {
+  "title": "Interpreting molecular fire proxies in tropical peatlands: insights from a 10,000-year anhydrosugar record from Central Cameroon",
+  "abstract": "Complex interactions between climate, vegetation, and human activities govern fire regimes in tropical forests. However, long-term reconstructions remain scarce, particularly in Central Africa. We present a 10,000-year record of anhydrosugars (levoglucosan, mannosan, and galactosan), molecular proxies for low-temperature biomass burning, from the Ngaoundaba peat bog (North Cameroon) located at the humid–dry savanna boundary. By combining anhydrosugar quantification with pollen and geochemical data, we investigate the drivers of Holocene fire dynamics in this transition zone. Anhydrosugar concentrations remained low throughout the African Humid Period (AHP; ∼9.7–5.7 ka cal. BP), reflecting limited on-peat fuel availability under sustained wet conditions and peatland flooding. A brief levoglucosan peak between 9 and 8.5 ka cal. BP, unaccompanied by other isomers, likely reflects burning of palm-dominated vegetation during a short dry interval. After the AHP, reduced precipitation and the expansion of grasses and sedges on the peat surface coincided with increased anhydrosugar concentrations, suggesting that local peatland vegetation amplified the regional fire signal. The levoglucosan/(mannosan + galactosan) ratio showed limited diagnostic value for vegetation-type reconstruction, highlighting the need for caution in using it as a standalone proxy. Comparison with regional archaeological and paleofire records suggests limited human influence on fire activity at Ngaoundaba. Although direct evidence of local human impact is lacking, elevated anhydrosugar concentrations around 3.5 ka cal. BP coincides with the regional emergence of Nok populations, suggesting a possible early, localized anthropogenic contribution. These results demonstrate the sensitivity of anhydrosugar records to climate and peatland vegetation changes while emphasizing the need to account for peatland-specific confounding factors when interpreting molecular paleofire proxies.",
+  "journal": "Quaternary Science Reviews",
+  "date": "2026-12-03",
+  "doi": "10.1016/j.quascirev.2026.110389",
+  "url": "https://doi.org/10.1016/j.quascirev.2026.110389",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0277379126005986/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0277379126005986/pdf",
+  "id": "1208d2696d",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує 10 000-річний запис ангідроцукрів у торфовищі Центрального Камеруну задля вивчення динаміки пожеж у голоцені. Головний висновок полягає в тому, що на пожежну активність у цій зоні суттєво впливали зміни клімату та локальної рослинності торфовищ, тоді як прямий антропогенний вплив був обмеженим.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Оцінка ґрунтується на детальному кількісному аналізі ангідроцукрів у поєднанні з пилковими та геохімічними даними за тривалий період.",
+  "glossary": [
+   {
+    "term": "Ангідроцукри",
+    "note": "Молекулярні маркери (такі як левоглюкозан), що утворюються внаслідок низькотемпературного горіння біомаси."
+   },
+   {
+    "term": "Пилок",
+    "note": "Мікроскопічні рештки рослин, які використовуються для ретроспективної реконструкції рослинності та клімату."
+   },
+   {
+    "term": "Геохімічні дані",
+    "note": "Результати вивчення хімічного складу відкладень для розуміння умов навколишнього середовища в минулому."
+   }
+  ]
  }
 }

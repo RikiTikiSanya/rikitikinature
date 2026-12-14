@@ -10454,5 +10454,41 @@
     "note": "Кісткова структура черепа, що оточує середнє та внутрішнє вухо і пов'язана зі слухом."
    }
   ]
+ },
+ "14c08a3eea": {
+  "title": "Toward a Mutually Beneficial Model of Undergraduate Mentorship in Archaeology",
+  "abstract": "Mentorship and practical research experience are essential in recruiting, training, and retaining archaeology undergraduate students of diverse backgrounds, enabling them to realistically consider future graduate studies and careers as archaeologists. Though mentorship can be a deeply rewarding experience for faculty as well, most academic institutions do not formally recognize undergraduate mentorship in faculty tenure and promotion evaluations. Institutions that do grant some credit to faculty engaging in undergraduate mentorship categorize these activities as “service,” the least valued aspect of an academic’s workload. This can make engaging in undergraduate mentorship challenging. Here, I discuss two case studies from my own experience mentoring students in the context of (1) an archaeological field school in Minnesota that I co-taught from 2021 to 2023 at a small liberal arts college and (2) an ongoing biogeochemical laboratory-based project investigating migration and the emergence of the state in Late Formative southern Mexico at an R1 university. Approaching this discussion through the lens of racialized equity labor, I highlight the benefits and challenges I’ve encountered in each of these contexts to demonstrate the mutually beneficial nature of undergraduate mentorship for an early career scholar at both teaching- and research-focused institutions.",
+  "journal": "Advances in Archaeological Practice",
+  "date": "2026-12-01",
+  "doi": "10.1017/aap.2026.10197",
+  "url": "https://doi.org/10.1017/aap.2026.10197",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/000ECC9C79760FF8E1FAAB93C6648AEC/S2326376826101971a.pdf/div-class-title-toward-a-mutually-beneficial-model-of-undergraduate-mentorship-in-archaeology-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/000ECC9C79760FF8E1FAAB93C6648AEC/S2326376826101971a.pdf/div-class-title-toward-a-mutually-beneficial-model-of-undergraduate-mentorship-in-archaeology-div.pdf",
+  "id": "14c08a3eea",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology",
+   "archaeologists",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті обговорюється наставництво над студентами-бакалаврами з археології на основі двох власних кейсів автора у викладанні та лабораторних дослідженнях. Автор демонструє взаємну вигоду такого наставництва через призму расово обумовленої праці задля рівності у закладах із різним фокусом на викладання та дослідження.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Стаття базується на особистих кейсах автора та якісному обговоренні без широких кількісних чи експериментальних даних.",
+  "glossary": [
+   {
+    "term": "Biogeochemical",
+    "note": "Стосується біогеохімії, що вивчає хімічні процеси в живій природі."
+   },
+   {
+    "term": "Tenure and promotion",
+    "note": "Система довічного призначення на посаду та підвищення викладачів у вишах."
+   }
+  ]
  }
 }

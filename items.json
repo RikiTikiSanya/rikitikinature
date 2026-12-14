@@ -10490,5 +10490,82 @@
     "note": "Система довічного призначення на посаду та підвищення викладачів у вишах."
    }
   ]
+ },
+ "5f604a0a31": {
+  "title": "Between the Sea and the Forest: Exploitation of Animal Resources in the Almirantazgo Sound (Tierra del Fuego, Chile)",
+  "abstract": "The Seno Almirantazgo 4 (SA4) archaeological site, located on the southern coast of the Almirantazgo Sound, Tierra del Fuego (Chile), provides new evidence for the integrated exploitation of terrestrial and marine resources during the Late Holocene in the southernmost regions of South America. A total of 282 avian and mammalian remains were analyzed to reconstruct hunting practices, carcass processing, and patterns of site use. Guanaco remains are present throughout the stratigraphic sequence and include both juvenile and adult individuals, while seabird, penguin, pinniped, and dolphin remains attest to the systematic exploitation of coastal resources. Cut marks, percussion fractures, thermal alterations, and a specialized bone tool manufactured from a guanaco femur demonstrate intensive carcass processing and the coexistence of technological traditions associated with both terrestrial and coastal adaptations. Mortality profiles and the ecological characteristics of key taxa suggest recurrent occupations spanning multiple seasons. The continuous association of guanaco with marine resources challenges rigid dichotomies between terrestrial and maritime economies previously proposed for other Fuegian contexts. Combined with the geographical setting of the site and the potential role of the Río Azopardo as a seasonal constraint on mobility, the faunal evidence suggests flexible patterns of resource procurement shaped by changing environmental conditions and landscape connectivity. Together, these findings underscore the role of the Almirantazgo Sound as a dynamic ecotonal landscape, where ecological complementarity, mobility, and social networks shaped adaptive strategies in subantarctic environments.",
+  "journal": "The Journal of Island and Coastal Archaeology",
+  "date": "2026-12-03",
+  "doi": "10.1080/15564894.2026.2752504",
+  "url": "https://doi.org/10.1080/15564894.2026.2752504",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "5f604a0a31",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Археологічний об'єкт Сено Альмірантаско 4 у Чилі надає нові дані щодо використання тваринних ресурсів у пізньому голоцені. Аналіз залишків птахів і ссавців свідчить про систематичну експлуатацію як наземних, так і морських ресурсів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на детальному аналізі 282 залишків птахів і ссавців із використанням археологічних та екологічних даних.",
+  "glossary": [
+   {
+    "term": "Гуанако",
+    "note": "Дикий парнокопитний ссавець родини верблюдових, чиї рештки постійно знаходять у стратиграфічній послідовності."
+   },
+   {
+    "term": "Пінніпеди",
+    "note": "Група напівводних ссавців, таких як тюлені, чиї залишки вказують на експлуатацію прибережних ресурсів."
+   },
+   {
+    "term": "Екотонний ландшафт",
+    "note": "Перехідна зона між різними екосистемами, у цьому випадку між морським середовищем і лісом."
+   }
+  ]
+ },
+ "1899f54571": {
+  "title": "Anthropogenic Tarim Oases expansion beyond hydroclimate constraints enabled prosperity of the Silk Roads",
+  "abstract": "Oases function as critical socio-ecological ecotopes sustaining the boom-and-bust dynamics of human civilizations in arid regions. Situated at the major crossroads of ancient trans-Eurasian exchange, the hyperarid Tarim Basin provides an ideal natural laboratory for exploring long-term climate–oasis–society co-evolution. However, the evolutionary history of the Tarim Oases and the relative roles of hydroclimatic and anthropogenic drivers remain poorly understood. Here, we reconstruct oasis dynamics over the past 15,000 years using 202 direct OSL/radiocarbon dates, identifying three phases of oasis expansion at 15,000–12,500, 9000–5500, and 3000–1000 BP. By integrating palaeoclimatic, archeological and historical data, we demonstrate that human activities have amplified oasis development despite constrained runoff since ~3000 BP, particularly through intensified irrigated agriculture and sociopolitical organization, triggering the expansion of artificial oases and forming favorable environmental conditions for the flourishing of the Silk Roads. Subsequent aridification and societal collapse likely contributed to oasis contraction after ~1000 BP.",
+  "journal": "Nature Communications",
+  "date": "2026-12-03",
+  "doi": "10.1038/s41467-026-80011-y",
+  "url": "https://doi.org/10.1038/s41467-026-80011-y",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-80011-y_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-80011-y_reference.pdf",
+  "id": "1899f54571",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "radiocarbon",
+   "archeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує еволюцію оаз Таримського басейну за останні 15 000 років на основі датування та інтеграції палеокліматичних і археологічних даних. Головний висновок полягає в тому, що приблизно з 3000 років тому антропогенна діяльність, зокрема іригаційне землеробство, зумовила розширення оаз всупереч обмеженому стоку, що сприяло розквіту Шовкового шляху.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на значний масив із 202 прямих датування методом OSL та радіовуглецевого аналізу в поєднанні з палеокліматичними, археологічними та історичними даними.",
+  "glossary": [
+   {
+    "term": "OSL/радіовуглецеві дати",
+    "note": "Методи визначення віку археологічних та геологічних зразків за допомогою люмінесценції та розпаду ізотопів вуглецю."
+   },
+   {
+    "term": "Гідрокліматичні чинники",
+    "note": "Фактори, пов'язані з водним балансом і кліматом регіону, такі як кількість опадів та стоку."
+   },
+   {
+    "term": "Антропогенні оази",
+    "note": "Штучні оази, створені або значно розширені внаслідок цілеспрямованої діяльності людини."
+   }
+  ]
  }
 }

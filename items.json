@@ -9583,5 +9583,111 @@
     "note": "Процес простежування походження генетичних варіантів назад у часі до їхнього єдиного загального предка."
    }
   ]
+ },
+ "ac79eb5b92": {
+  "title": "The Archaeology of Roman Pilgrimage: The Road Less Traveled",
+  "abstract": "This paper sets the scene for a special section on “The archaeology of Roman pilgrimage.” It confronts two foundational questions: first, what do we really mean when we talk about pilgrimage in the Roman period, and second, how can different types of archaeological evidence contribute to discussions of Roman pilgrimage?",
+  "journal": "Journal of Roman Archaeology",
+  "date": "2026-12-03",
+  "doi": "10.1017/s1047759426101135",
+  "url": "https://doi.org/10.1017/s1047759426101135",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/456F9AC08C74492B3098E465254E8285/S1047759426101135a.pdf/div-class-title-the-archaeology-of-roman-pilgrimage-the-road-less-traveled-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/456F9AC08C74492B3098E465254E8285/S1047759426101135a.pdf/div-class-title-the-archaeology-of-roman-pilgrimage-the-road-less-traveled-div.pdf",
+  "id": "ac79eb5b92",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Ця стаття є вступом до спеціального розділу, присвяченого археології римського паломництва. У ній розглядаються базові питання про те, що саме означає паломництво в римський період та як різні види археологічних свідчень можуть сприяти його вивченню. Автор ставить ці питання, але чітких висновків у тексті не наведено.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст є вступною статтею до спеціального розділу і не містить емпіричних даних чи аналізу доказів.",
+  "glossary": [
+   {
+    "term": "Паломництво",
+    "note": "Подорож до священних місць із релігійною метою."
+   },
+   {
+    "term": "Археологічні свідчення",
+    "note": "Матеріальні залишки та артефакти минулого, що використовуються для вивчення історії."
+   }
+  ]
+ },
+ "fff69269b3": {
+  "title": "Final Report of the MEPAG Search for Life Mission Science Analysis Group (SFL-SAG)",
+  "abstract": "The search for life elsewhere has always been a primary driver for humankind's exploration of the Solar System. Mars has been a primary target in the search for evidence of extraterrestrial life because it is known to have hosted long-lived bodies of liquid water in its past. In addition, it possesses many of the other requirements for habitability, including carbon, hydrogen, nitrogen, oxygen, phosphorus, sulfur elements, redox couples, and physical and other chemical conditions potentially supportive of life, even if only transiently. Even in the last few million years, obliquity changes may have allowed for near-surface habitable conditions, and such conditions may persist in localized regions in the present-day subsurface. The Committee on the Planetary Science and Astrobiology Decadal Survey, in the recently released Decadal Strategy, Origins, Worlds, and Life (OWL), prioritized the next medium-class Mars mission, which would seek extant life and assess modern habitability and climate evolution on Mars, through examination of mid-latitude ice. The Mars Life Explorer mission concept was developed for OWL and specifies a landing latitude at ∼45°N, the lowest latitude at which easily accessible ice deposits on Mars are believed to provide a recent subsurface habitat for life and preserve a record of recent climate change. The purpose of the Search for Life Mission Science Analysis Group (SFL-SAG) was to refine the recommendation for a \"Search for Life\" Mars mission in the Decadal Survey by identifying the specific science and technology needs for a mission to an ice-rich, mid-latitude site. The SAG was tasked with working to identify mission elements that would offer the most conclusive answers so far to the question \"Are we alone?\".",
+  "journal": "Astrobiology",
+  "date": "2026-12-01",
+  "doi": "10.1177/15311074261484868",
+  "url": "https://doi.org/10.1177/15311074261484868",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/15311074261484868",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/15311074261484868",
+  "id": "fff69269b3",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "search for life",
+   "extraterrestrial life",
+   "habitability",
+   "astrobiology"
+  ],
+  "archive_2026": true,
+  "summary": "У звіті обговорюється пошук позаземного життя на Марсі та розглядається місія Mars Life Explorer для дослідження льоду в середніх широтах. Головною метою було уточнити потреби в науці та технологіях для такої місії задля пошуку сучасного життя і оцінки придатності для життя.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Текст описує місійні концепції та аналітичні висновки робочої групи без наведення результатів нових лабораторних експериментів чи прямих вимірювань.",
+  "glossary": [
+   {
+    "term": "обліквіті",
+    "note": "Кут нахилу осі обертання планети до площини її орбіти."
+   },
+   {
+    "term": "редокс-пари",
+    "note": "Хімічні сполуки, які беруть участь у реакціях окиснення і відновлення та можуть служити джерелом енергії для живих організмів."
+   }
+  ]
+ },
+ "deb25fb66d": {
+  "title": "The Lescano archaeological complex: a Chimú agricultural landscape in the Chicama Valley, north coast of Peru",
+  "abstract": "The Lescano archaeological complex on the northern Peruvian coast preserves an agricultural landscape of the Chimú society (AD 1100–1470). A recent survey using modern digital technologies provides more accurate, systematic documentation to aid in the interpretation of this important archaeological landscape.",
+  "journal": "Antiquity",
+  "date": "2026-12-03",
+  "doi": "10.15184/aqy.2026.10490",
+  "url": "https://doi.org/10.15184/aqy.2026.10490",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E435626B70A0B315B95BA184ABCE824F/S0003598X26104906a.pdf/div-class-title-the-lescano-archaeological-complex-a-chimu-agricultural-landscape-in-the-chicama-valley-north-coast-of-peru-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E435626B70A0B315B95BA184ABCE824F/S0003598X26104906a.pdf/div-class-title-the-lescano-archaeological-complex-a-chimu-agricultural-landscape-in-the-chicama-valley-north-coast-of-peru-div.pdf",
+  "id": "deb25fb66d",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Археологічний комплекс Лескано на північному узбережжі Перу зберігає сільськогосподарський ландшафт суспільства Чіму, що датується 1100–1470 роками нашої ери. Нещодавнє опитування з використанням сучасних цифрових технологій забезпечує більш точну та систематичну документацію для допомоги в інтерпретації цього важливого археологічного ландшафту.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "У тексті згадується нещодавнє опитування з використанням сучасних цифрових технологій, але відсутні детальні кількісні дані про результати дослідження.",
+  "glossary": [
+   {
+    "term": "Археологічний комплекс",
+    "note": "Сукупність пов'язаних між собою давніх пам'яток або споруд, досліджуваних археологами."
+   },
+   {
+    "term": "Чіму",
+    "note": "Історичне суспільство або цивілізація на північному узбережжі Перу, що існувала у 1100–1470 роках нашої ери."
+   }
+  ]
  }
 }

@@ -10717,5 +10717,80 @@
     "note": "Результати вивчення хімічного складу відкладень для розуміння умов навколишнього середовища в минулому."
    }
   ]
+ },
+ "ea0caedc5c": {
+  "title": "Ground‐Truthing Magnetic Prospection at an Eneolithic Funnel Beaker Culture Settlement of Orły 4 (Rzeszów Foothills, Southeastern Poland)",
+  "abstract": "Magnetic prospection is widely used to investigate prehistoric settlements, but its effectiveness depends partly on the properties and postdepositional history of archaeological fills. This study examines magnetic survey results from the Eneolithic Funnel Beaker Culture settlement at Orły 4 in the Rzeszów Foothills, southeastern Poland. High‐resolution magnetic survey was followed by targeted excavation, AMS radiocarbon dating and qualitative HCl (aq) testing. Most positive single‐pole anomalies targeted by excavation corresponded to FBC settlement pits. However, two closely situated pits produced very different magnetic responses. Pit No. 1/2024 was recorded as a strong anomaly and contained a dark, humic fill, whereas Pit No. 8/2024, despite its large size and rich archaeological assemblage, produced only a weak response. Its fill was weakly humic and showed extensive secondary carbonate precipitation. This contrast shows that postdepositional changes can strongly affect the magnetic visibility of archaeological features. Magnetic survey may therefore underestimate feature density even under favourable loess conditions and reveal only the minimum detectable component of a settlement.",
+  "journal": "Archaeological Prospection",
+  "date": "2026-12-03",
+  "doi": "10.1002/arp.70074",
+  "url": "https://doi.org/10.1002/arp.70074",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/arp.70074",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/arp.70074",
+  "id": "ea0caedc5c",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "prehistoric",
+   "archaeological",
+   "excavation",
+   "radiocarbon"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує результати магнітної розвідки на енеолітичному поселенні культури лійкоподібних посудин Орли 4 у південно-східній Польщі за допомогою розкопок та аналізів. Головна знахідка полягає в тому, що післядепозиційні зміни, зокрема вторинне випадання карбонатів, можуть сильно зменшувати магнітну видимість археологічних об'єктів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Висновок базується на поєднанні високороздільної магнітної зйомки, цільових розкопок, радіовуглецевого датування AMS та якісного тестування соляною кислотою.",
+  "glossary": [
+   {
+    "term": "Магнітна розвідка",
+    "note": "Метод геофізичних досліджень, який використовується для виявлення аномалій магнітного поля, пов'язаних з археологічними об'єктами."
+   },
+   {
+    "term": "АМS радіовуглецеве датування",
+    "note": "Метод визначення віку органічних залишків за допомогою прискорювальної мас-спектрометрії."
+   },
+   {
+    "term": "Післядепозиційна історія",
+    "note": "Сукупність процесів, які відбулися з археологічними об'єктами в ґрунті після їхнього поховання."
+   }
+  ]
+ },
+ "815473daf3": {
+  "title": "A novel analytical method for the characterization of ancient wine biomarkers in archaeological pottery",
+  "abstract": "Identifying wine residues in archaeological materials presents significant analytical challenges because of their low abundance, chemical degradation, and contamination during sample collection. Furthermore, conventional biomarkers such as tartaric and syringic acids are ubiquitous in nature and therefore have limited specificity. This study introduces a novel liquid chromatography tandem mass spectrometry (LC–MS/MS) methodological framework optimized for the detection of anthocyanin-derived pyranoanthocyanins, namely vitisin A and vitisin B, as molecular indicators of grape wine fermentation. Reference compounds were synthesized from malvidin-3- O -glucoside (Mv3G; oenin) and yeast-derived metabolites, purified by preparative high-performance liquid chromatography (HPLC), and characterized through tandem mass spectrometry. The method was tested against modern reference wines, with recovery from spiked ceramic powder with red wine exceeding 80%. Vitisins were detected in aged red wine but not in aged white wine, consistent with the enological literature on their formation from grape anthocyanins. Analysis of archaeological ceramic samples revealed traces of vitisin A in Roman Imperial Period amphorae and of vitisin B in Sassanian–Early Islamic Period torpedo jars. The method presented here identifies ancient wine residues in archaeological pottery through characteristic molecular markers, without relying on non-specific markers such as tartaric and syringic acids.",
+  "journal": "Scientific Reports",
+  "date": "2026-12-02",
+  "doi": "10.1038/s41598-026-81478-x",
+  "url": "https://doi.org/10.1038/s41598-026-81478-x",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-81478-x_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-81478-x_reference.pdf",
+  "id": "815473daf3",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує новий метод рідинної хроматографії у поєднанні з тандемною мас-спектрометрією для ідентифікації залишків вина в археологічному посуді. Головним відкриттям є те, що виявлення специфічних сполук піраноантоціанів (вітизину А і вітизину В) дозволяє надійно визначати сліди стародавнього виноробства без використання неспецифічних маркерів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Метод був протестований на сучасних еталонних винах із високим ступенем вилучення та успішно застосований до археологічних керамічних зразків різних історичних періодів.",
+  "glossary": [
+   {
+    "term": "Рідинна хроматографія у поєднанні з тандемною мас-спектрометрією",
+    "note": "Аналітичний метод, який розділяє суміші речовин та ідентифікує їх за масою та структурою молекул."
+   },
+   {
+    "term": "Піраноантоціани",
+    "note": "Стійкі пігменти, що утворюються під час ферментації виноградного вина та слугують його молекулярними маркерами."
+   }
+  ]
  }
 }

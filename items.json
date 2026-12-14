@@ -10149,5 +10149,118 @@
     "note": "Статистична міра того, як часто певні варіанти геномів успадковуються разом, що може вказувати на тип розмноження організму."
    }
   ]
+ },
+ "08abb0638c": {
+  "title": "Corethrella camposi sp. nov., a new frog-biting midge (Diptera: Corethrellidae) from Panama",
+  "abstract": "The frog-biting midge family Corethrellidae is represented by the single genus Corethrella Coquillett, whose hematophagous females are uniquely attracted to the advertisement calls of their anuran hosts. Although Panama is recognized as a hotspot for Neotropical corethrellid diversity and has been the focus of numerous ecological studies, many regions and forest strata in this country remain undersampled. In this study, we surveyed the diversity and abundance of frog-biting midges in Gamboa (Panama) by comparing understory (0.5 m) and canopy (18 m) strata. Specimen collection was conducted using modified CDC miniature light traps broadcasting frog calls (hereafter, frog-call traps). In particular, the calls of two common local treefrogs, Boana rosenbergi and Scinax boulengeri, that naturally call across forest heights were used in the traps. A total of 262 female specimens representing 11 species were collected. Herein, we describe Corethrella camposi Corrêa & Pinho sp. nov. based on female specimens. Additionally, Corethrella amazonica Lane, 1939 and Corethrella ramentum Borkent, 2008 are recorded from Panama for the first time. Our trapping approach revealed that calls broadcast in the understory attracted a higher number of flies than the canopy, accounting for 74.43% of the total catch, with Corethrella aurita and Corethrella ranapungens dominating both strata. These findings expand the known Panamanian corethrellid fauna to 23 species, emphasizing that even well-studied Neotropical areas still harbor substantial undocumented biodiversity.",
+  "journal": "Zootaxa",
+  "date": "2026-12-03",
+  "doi": "10.11646/zootaxa.5911.3.7",
+  "url": "https://doi.org/10.11646/zootaxa.5911.3.7",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "08abb0638c",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog"
+  ],
+  "archive_2026": true,
+  "summary": "У статті описується новий вид мошок-кусак жаб Corethrella camposi sp. nov. із Панами та вперше наводяться два інших види для цієї країни. Дослідження також показало, що пастки зі звуками жаб у підліску приваблюють більше комах, ніж у кронах дерев.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на зборі та аналізі 262 екземплярів мошок за допомогою спеціальних пасток у Панамі.",
+  "glossary": [
+   {
+    "term": "Corethrellidae",
+    "note": "Родина двокрилих комах, самиці яких живляться кров'ю жаб."
+   },
+   {
+    "term": "Гематофагові",
+    "note": "Організми, що живляться кров'ю."
+   },
+   {
+    "term": "Анурани",
+    "note": "Ряд безхвостих земноводних, таких як жаби та ропухи."
+   }
+  ]
+ },
+ "155dd49997": {
+  "title": "From the Clinical to the Paleoneurological: Can Cranio‐Cervical Parameters Predict Brain Vascularization?",
+  "abstract": "OBJECTIVES: In the absence of soft tissues, palaeoneurological predictions of brain perfusion in fossil hominins rely on a comprehensive understanding of the relationship between skeletal morphology and the vascular system in extant humans. Both major cerebral arteries, namely the internal carotid (ICA) and vertebral arteries (VA), are transmitted by bony channels, namely the carotid canals (CC) and transverse foramina (TF). We sought to quantify dimensional correspondence between the ICA and CC and between the VA and TF in extant humans, as well as whether other anthropometric and demographic factors significantly determine dimensions of these four structures. MATERIALS AND METHODS: Using retrospective CT data from a large adult sample (N = 153) lacking neurovascular pathology for whom age, sex, height, bodyweight, and endocranial volume were known, the cross-sectional areas (CSA) of the ICA lumen, CC, VA lumen, and TF were measured bilaterally using the Phillips IntelliSpace Cardiovascular platform. RESULTS: Significant positive correlations were found between the CSAs of both the ICA lumen and CC and the VA lumen and TF, with respective mean occupation ratios of 46.6% and 40.1%. In linear mixed effects models seeking the strongest determinants of ICA and VA lumen CSAs, the inclusion of anthropometric and demographic variables only minorly improved model predictive capacity beyond what was possible using CC and TF CSA alone. DISCUSSION: Our results justify estimation of hominin cerebral arterial dimensions and in turn brain perfusion using solely cranio-cervical parameters in palaeontological contexts where information such as age, sex, asymmetry, body size, and endocranial volume is unavailable or estimated.",
+  "journal": "American Journal of Biological Anthropology",
+  "date": "2026-12-01",
+  "doi": "10.1002/ajpa.70418",
+  "url": "https://doi.org/10.1002/ajpa.70418",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajpa.70418",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajpa.70418",
+  "id": "155dd49997",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominins",
+   "hominin"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження вивчає зв'язок між скелетною морфологією та судинною системою у сучасних людей для оцінки перфузії мозку у викопних гомінінів. Головний висновок полягає в тому, що розміри внутрішньої сонної та хребетної артерій можна прогнозувати за допомогою кісткових каналів без необхідності знати антропометричні чи демографічні показники.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на ретроспективних даних КТ великої вибірки дорослих (N = 153) із вимірюванням площ поперечного перерізу.",
+  "glossary": [
+   {
+    "term": "палеоневрологія",
+    "note": "Наука, що вивчає еволюцію мозку та нервової системи за викопними рештками черепа."
+   },
+   {
+    "term": "внутрішня сонна артерія",
+    "note": "Головна судина, що постачає кров до головного мозку."
+   },
+   {
+    "term": "ендокраніальний об'єм",
+    "note": "Об'єм внутрішньої порожнини черепа, який використовують для оцінки розміру мозку."
+   }
+  ]
+ },
+ "b42f8cc345": {
+  "title": "No Smoke Without Fire: A Review of the Refuse Destructors at the Water Street Depot, Manchester",
+  "abstract": "Refuse destructors were among the most significant technological responses to the sanitation challenges created by the rapid expansion of industrial towns and cities during the 19th century. Introduced in the wake of the Public Health Act of 1875, destructors transformed municipal waste management by combining the incineration of refuse with the recovery of heat for steam-powered industrial processes. Archaeological excavations undertaken in 2022 at Manchester Corporation's former Water Street Depot revealed surviving elements of an early centre for the development of refuse destructors. Integrating archaeological evidence with archival records and contemporary technical literature, this article examines the innovative and iterative technological responses developed to address the growing volume of waste generated by Manchester’s expanding population from the 1870s onwards. It also highlights the important contribution of Manchester-based engineers, particularly Henry Whiley, to the refinement of refuse-destructor technology and demonstrates the value of archaeology in investigating this neglected class of industrial monument.",
+  "journal": "Industrial Archaeology Review",
+  "date": "2026-12-01",
+  "doi": "10.1080/03090728.2026.2751809",
+  "url": "https://doi.org/10.1080/03090728.2026.2751809",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/03090728.2026.2751809?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/03090728.2026.2751809?needAccess=true",
+  "id": "b42f8cc345",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "excavations",
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається еволюція сміттєспалювальних печей (рефуз-деструкторів) на депо Вотер-стріт у Манчестері, які були відповіддю на санітарні виклики XIX століття. Головною знахідкою є виявлення збережених елементів раннього центру розробки таких печей під час археологічних розкопок 2022 року.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на інтеграції археологічних розкопок 2022 року з архівними записами та сучасною технічною літературою.",
+  "glossary": [
+   {
+    "term": "Рефуз-деструктори",
+    "note": "Спеціальні печі для спалювання комунальних відходів та утилізації тепла."
+   },
+   {
+    "term": "Промислова археологія",
+    "note": "Вивчення матеріальних залишків промислової епохи за допомогою археологічних методів."
+   }
+  ]
  }
 }

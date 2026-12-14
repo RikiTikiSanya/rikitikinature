@@ -10792,5 +10792,79 @@
     "note": "Стійкі пігменти, що утворюються під час ферментації виноградного вина та слугують його молекулярними маркерами."
    }
   ]
+ },
+ "f2214f3dff": {
+  "title": "Archaeological Evidence of an Iron Foundry and Cotton Mill Sharing a Steam-Powered System in Preston, Lancashire",
+  "abstract": "While the iron foundries and textile mills of the 19th century embodied different industrial processes, their operations shared a fundamental requirement: power for operating machinery. The development and application of steam-power systems in foundries and textile mills have long been studied by industrial archaeologists. While there has been little rationale to approach them together, excavations conducted by the University of Salford at Tithebarn Street in Preston in 2024 uncovered surprising evidence: an iron foundry and cotton-spinning mill sharing a single steam-power system. This article investigates how this system was established and adapted in pace with mutual and divergent developments across the iron-working and textile industries throughout the mid- to late 19th century.",
+  "journal": "Industrial Archaeology Review",
+  "date": "2026-12-02",
+  "doi": "10.1080/03090728.2026.2760678",
+  "url": "https://doi.org/10.1080/03090728.2026.2760678",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/03090728.2026.2760678?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/03090728.2026.2760678?needAccess=true",
+  "id": "f2214f3dff",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "archaeologists",
+   "excavations"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджуються залізні ливарні та текстильні фабрики XIX століття, які зазвичай вивчаються окремо через різні виробничі процеси. Головною знахідкою є результати розкопок Університету Солфорда у Престоні 2024 року, які виявили докази спільного використання єдиної парової системи ливарним заводом та прядильною фабрикою.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Оцінка висока, оскільки стаття базується на прямих археологічних розкопках, проведених у 2024 році.",
+  "glossary": [
+   {
+    "term": "парова система",
+    "note": "Система виробництва та передачі енергії за допомогою пари для роботи промислових машин."
+   },
+   {
+    "term": "промислова археологія",
+    "note": "Галузь археології, що вивчає матеріальні залишки промислової епохи."
+   }
+  ]
+ },
+ "978a2904ac": {
+  "title": "Weakly supervised mapping of archaeological features in aerial and LiDAR imagery",
+  "abstract": "Aerial and airborne remote sensing support archaeological prospection through cropmarks, soilmarks, and subtle topographic anomalies, yet these manifestations vary across sensors, landscapes, and acquisition conditions. Pixel-level annotation is expensive, while mapped feature boundaries represent interpretations of indirect evidence. We propose Archaeological Evidence Field Transport (AEFT), a weakly supervised framework that infers a shared archaeological evidence field from image tags, points, approximate boxes, and sparse traces. Rather than converting these observations into hard pseudo-masks, AEFTuses measure-constrained anisotropic transport, class-conditional morphology, non-negative positive–unlabelled risk, and an unrolled variational solver to integrate heterogeneous supervision. Evaluation on Archaeoscape, Chactun, Veluwe, and Historic England aerial-mapping data yields mIoU values of \\(66.7\\!\\pm \\!0.5\\) , \\(65.6\\!\\pm \\!0.5\\) , \\(61.6\\!\\pm \\!0.6\\) , and \\(56.9\\!\\pm \\!0.7\\) , respectively. On Archaeoscape, macro class IoU increases from 59.4 to 63.2, and expected calibration error decreases from 4.6% to 2.9%. Additional analyses examine weak-annotation type, annotation budget, feature classes, component ablation, and geographic transfer. The benchmark employs weak cues derived from existing interpretive reference annotations; results quantify agreement with mapped archaeological evidence, without establishing independent subsurface confirmation. AEFT provides evidence and uncertainty maps for prioritising archaeological survey and further investigation.",
+  "journal": "Scientific Reports",
+  "date": "2026-12-02",
+  "doi": "10.1038/s41598-026-82915-7",
+  "url": "https://doi.org/10.1038/s41598-026-82915-7",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-82915-7_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-82915-7_reference.pdf",
+  "id": "978a2904ac",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті пропонується фреймворк Archaeological Evidence Field Transport (AEFT) для слабо контрольованого картографування археологічних об'єктів за аерозольними та LiDAR-зображеннями. Оцінювання на чотирьох наборів даних показало значення mIoU від 56.9 до 66.7, а також зменшення похибки калібрування на даних Archaeoscape з 4.6% до 2.9%.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Результати ґрунтуються на узгодженості з наявними інтерпретаційними контрольними анотаціями без незалежного підтвердження під поверхнею.",
+  "glossary": [
+   {
+    "term": "LiDAR",
+    "note": "Метод дистанційного зондування, що використовує світло для вимірювання відстаней та створення точних топографічних моделей."
+   },
+   {
+    "term": "mIoU",
+    "note": "Метрика якості сегментації зображень, що обчислює середнє значення перетину над об'єднанням для класів."
+   },
+   {
+    "term": "анізотропний транспорт",
+    "note": "Математичний підхід, що враховує спрямованість процесів чи властивостей при перенесенні даних."
+   }
+  ]
  }
 }

@@ -9689,5 +9689,110 @@
     "note": "Історичне суспільство або цивілізація на північному узбережжі Перу, що існувала у 1100–1470 роках нашої ери."
    }
   ]
+ },
+ "15502e5d2f": {
+  "title": "A trove of antiviral TRIM family E3 ligases in reptiles",
+  "abstract": "Scaled reptiles (squamates) naturally encounter orthoflaviviruses and in some cases robustly resist infection. To identify antiviral defenses encoded in reptile genomes, we screened a green iguana complementary DNA library and discovered a reptilian tripartite motif (TRIM)-family E3 ubiquitin ligase that reduces dengue virus replication ~10,000-fold in human cells. Experimental evolution identified the orthoflavivirus capsid as a key determinant of harbingerTRIM-mediated restriction, revealing a convergence of TRIMs on viral capsids as targets during viral infections. HarbingerTRIM is situated near an endogenized Harbinger transposon in various copy numbers in squamate genomes. Analysis of a sampling of reptile harbingerTRIM variants revealed distinct antiviral properties, highlighting the immune diversity present in nonmammal animal genomes as a largely untapped reservoir of antiviral defenses.",
+  "journal": "Science",
+  "date": "2026-12-03",
+  "doi": "10.1126/science.adz8341",
+  "url": "https://doi.org/10.1126/science.adz8341",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1126/science.adz8341",
+  "pdf_url": "",
+  "id": "15502e5d2f",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "reptiles",
+   "squamates",
+   "reptile",
+   "iguana",
+   "squamate"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню антивірусних захисних механізмів у геномах лускатих рептилій проти ортофлавірусів. Вчесні виявили у зеленої ігуани E3 убиквітинлігазу родини TRIM, яка значно знижує реплікацію вірусу денге в людських клітинах.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження опубліковане у престижному науковому журналі Science та містить експериментальні дані скринінгу і валідації.",
+  "glossary": [
+   {
+    "term": "E3 убиквітинлігаза",
+    "note": "Фермент, який маркує білки спеціальною міткою для їх подальшої зміни або знищення в клітині."
+   },
+   {
+    "term": "Ортофлавірус",
+    "note": "Рід вірусів, до якого належить зокрема вірус денге."
+   }
+  ]
+ },
+ "346ca47a73": {
+  "title": "Deliberate translocation of two wallaby species to Wallacea 42,000 years ago",
+  "abstract": "How early humans successfully colonized remote oceanic islands remains a central question in human evolution. The islands of southern Wallacea required repeated crossings of deep-water barriers and offered limited terrestrial resources. We report abundant remains of two wallaby species (Notamacropus agilis and Thylogale sp.) from Elivavan rock-shelter on Fordata Island (Tanimbar) securely dated to about 42,000 years ago and associated with the earliest human occupation of the island. These taxa are endemic to Sahul and are poor over-water dispersers, making natural colonization improbable. Their presence suggests deliberate human-mediated translocation of multiple species across more than 100 kilometers of open sea. These findings further imply that early Homo sapiens transported fauna to colonized islands, suggesting forethought and active ecological modification during their initial expansion through Island Southeast Asia.",
+  "journal": "Science",
+  "date": "2026-12-03",
+  "doi": "10.1126/science.aeh5214",
+  "url": "https://doi.org/10.1126/science.aeh5214",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.science.org/doi/pdf/10.1126/science.aeh5214?download=true",
+  "pdf_url": "https://www.science.org/doi/pdf/10.1126/science.aeh5214?download=true",
+  "id": "346ca47a73",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "early humans",
+   "human evolution",
+   "homo sapiens"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене колонізації віддалених океанічних островів ранніми людьми. Головною знахідкою є виявлення залишків двох видів валабі на острові Фордата віком близько 42 000 років, що вказує на навмисне перевезення тварин людьми через відкрите море.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на значній кількості залишків валабі, які мають надійне датування близько 42 000 років тому та пов'язані з найдавнішим поселенням людей на острові.",
+  "glossary": [
+   {
+    "term": "Транслокація",
+    "note": "Навмисне переміщення живих організмів людьми на нові території."
+   },
+   {
+    "term": "Ендеміки",
+    "note": "Види тварин або рослин, які поширені лише на певній обмеженій території."
+   }
+  ]
+ },
+ "f6621ca38a": {
+  "title": "Mapping the Archaeology of Dynamic Coastlines for Priority Research: An Indigenous Organization’s “Traffic-Light” Methodology for Tracking Rapidly Shifting Coastlines in GunaiKurnai Country, SE Australia",
+  "abstract": "Across the world, the coast contains numerous archaeological sites whose survival is threatened by dynamic shorelines endangered by sea-level rise, storms, and human activities. In southeastern Australia, the GunaiKurnai Land and Waters Aboriginal Corporation, representing the First Nations clans of GunaiKurnai Country, together with university researchers, have developed a traffic-light system to help monitor the ancestral sites and landforms that are most at risk of damage and in most urgent need of research. Here we show how this globally applicable traffic-light system is created and how it works, using the estuarine Nooramunga Marine and Coastal Park and adjacent Ninety Mile Beach as a case study.",
+  "journal": "The Journal of Island and Coastal Archaeology",
+  "date": "2026-12-01",
+  "doi": "10.1080/15564894.2026.2749802",
+  "url": "https://doi.org/10.1080/15564894.2026.2749802",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/15564894.2026.2749802?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/15564894.2026.2749802?needAccess=true",
+  "id": "f6621ca38a",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розповідається про те, як корінна організація GunaiKurnai спільно з дослідниками розробила «світлофорну» систему для моніторингу та визначення пріоритетів у дослідженнях археологічних пам'яток на узбережжі південно-східної Австралії, яке потерпає від зміни рівня моря, штормів та діяльності людини. Як кейс-дослідження автори використали естуарій Nooramunga Marine and Coastal Park та сусідній пляж Ninety Mile Beach.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Наведено загальний опис розробки та роботи методології на одному кейс-дослідженні без ширшого кількісного чи експериментального підтвердження.",
+  "glossary": [
+   {
+    "term": "Естуарій",
+    "note": "Це устье річки, що розширюється у бік моря та зазнає впливу морських припливів."
+   }
+  ]
  }
 }

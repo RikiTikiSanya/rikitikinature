@@ -10345,5 +10345,114 @@
     "note": "Вивчення викопного пилку та спор для реконструювання давніх кліматичних умов і рослинності."
    }
   ]
+ },
+ "8fb39d5236": {
+  "title": "Transposable Elements as Drivers of Adaptation in Drosophila",
+  "abstract": "Transposable elements (TEs), once regarded as \"selfish DNA\", are increasingly recognized as contributors to genome evolution through their ability to amplify, generate structural variation, and affect gene function. In this review, we examine how TEs contribute to adaptation in Drosophila , a genus that serves as an outstanding model given its remarkable ecological diversity and variation in genomic TE content across species. We focus on four key aspects: (i) the evolutionary dynamics of TE landscapes as a source of natural genetic variation; (ii) environmental conditions mediating TE activation; (iii) TE-mediated transcriptomic and phenotypic plasticity, through interactions with their genomic vicinity, whereby TEs function as environmentally responsive regulatory modules; and (iv) the fixation of adaptive TE insertions that may increase fitness and become integrated into host function. Overall, recent studies bring together a substantial body of evidence that TEs are associated with environmentally responsive activity, regulatory rewiring, and coding and structural variants upon which natural selection can act. While most environmentally induced TE effects are transient, a small fraction of adaptive insertions may become functionally integrated into host genomes over evolutionary time. Future integration of evolutionary genomics, functional genetics, and ecology will be essential to deepen our understanding of the molecular mechanisms by which TEs drive adaptation.",
+  "journal": "Current Opinion in Insect Science",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.cois.2026.101676",
+  "url": "https://doi.org/10.1016/j.cois.2026.101676",
+  "kind": "review",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.cois.2026.101676",
+  "pdf_url": "",
+  "id": "8fb39d5236",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection"
+  ],
+  "archive_2026": true,
+  "summary": "У цьому огляді розглядається роль мобільних генетичних елементів як рушіїв адаптації у представників роду Drosophila. Основний висновок полягає в тому, що ці елементи створюють генетичну варіативність і слугують регуляторними модулями, на які діє природний добір.",
+  "study_type": "Огляд",
+  "evidence": "high",
+  "evidence_reason": "Огляд узагальнює значну кількість наявних наукових доказів щодо ролі мобільних елементів в адаптації.",
+  "glossary": [
+   {
+    "term": "Transposable elements",
+    "note": "Послідовності ДНК, здатні переміщуватися та копіюватися всередині геному."
+   },
+   {
+    "term": "Transcriptomic plasticity",
+    "note": "Здатність транскрирому змінюватися у відповідь на вплив довкілля."
+   }
+  ]
+ },
+ "eb9be85656": {
+  "title": "Mapping a changing landscape: metrics, participation and community archaeology in Scotland, 2000-2023",
+  "abstract": "The delivery of community archaeology in Scotland has expanded significantly since the early twenty-first century, shaped by professionalization, national strategies and new funding structures. However, the field lacks baseline metrics for comparative and longitudinal analysis, limiting evaluation of initiatives such as Scotland's Archaeology Strategy. This article addresses this gap through analysis of 894 activities recorded in Outreach in Scottish Archaeology (OScA), a national dataset compiled from Discovery and Excavation in Scotland publications (2000-2023). Findings demonstrate sustained growth in public participation, with peaks linked to nationwide initiatives. Growth is closely associated with institutional and lottery-funded initiatives, while opportunities remain geographically uneven and lower in areas of higher deprivation. Activities are predominantly organized through institutional and third-sector frameworks rather than community-led initiatives. Continued reliance on public and lottery funding, alongside inconsistent project reporting, presents challenges for longitudinal evaluation. This study establishes a national baseline and methodological model for analysing participation, governance and strategy.",
+  "journal": "Journal of Community Archaeology & Heritage",
+  "date": "2026-12-01",
+  "doi": "10.1080/20518196.2026.2764021",
+  "url": "https://doi.org/10.1080/20518196.2026.2764021",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/20518196.2026.2764021?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/20518196.2026.2764021?needAccess=true",
+  "id": "eb9be85656",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology",
+   "excavation"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується розвиток громадської археології в Шотландії у 2000-2023 роках на основі аналізу 894 заходів із національного набору даних. Головний висновок полягає в тому, що спостерігалося стійке зростання громадської участі, яке тісно пов'язане з інституційним та лотерейним фінансуванням, проте можливості залишаються географічно нерівномірними.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на кількісний аналіз великого набору даних із 894 зафіксованих заходів.",
+  "glossary": [
+   {
+    "term": "Громадська археологія",
+    "note": "Напрямок археології, що залучає широку громадськість до участі у дослідницьких проєктах та збереженні спадщини."
+   },
+   {
+    "term": "Лонгітюдний аналіз",
+    "note": "Метод дослідження, за якого одні й ті самі об'єкти вивчаються протягом тривалого періоду часу."
+   }
+  ]
+ },
+ "07eee7da1c": {
+  "title": "A new, rare species of short-eared gerbil (Desmodillus, Gerbillinae, Muridae, Rodentia) from the Plio-Pleistocene hominin-bearing karst caves of South Africa",
+  "abstract": "Analysis of a new micromammal assemblage from recent excavations at Kromdraai Unit P has led to the identification of Desmodillus stoetzeli sp. nov., a new species of short-eared gerbil (Gerbillinae, Muridae) from the Plio-Pleistocene hominin-bearing karst caves of South Africa. Our study shows that this species is also present at Makapansgat Limeworks, where specimens had been erroneously referred to as Taterillus sp. While the dental morphology of the new species closely resembles Taterillus , it is distinguished by the specific anatomy of the palatal foramina and other cranio-dental features that instead align it with Desmodillus. Morphologically and chronologically, Desmodillus stoetzeli fills the gap between the Mio–Pliocene boundary occupying Desmodillus magnus and the extant Desmodillus auricularis , representing a transitional evolutionary stage characterized by intermediate size, a simplified alveolar formula, and elongated, slender molars. This species serves as a biochronological marker for South African karst cave depositional units predating 1.4 Mya; its absence from Cooper’s Cave Member D, where it is replaced by the extant Desmodillus auricularis , indicates a distribution restricted to earlier intervals. The evolutionary trajectory of the Desmodillus lineage reveals a distinct trend toward dental microdonty, which we hypothesize may have resulted from cranial spatial constraints following the hypertrophy of the tympanic bulla (a specialized adaptation for predator detection in arid environments). This discovery enhances our understanding of southern African paleobiodiversity and provides new insights into the ecological specialization and niche partitioning between Desmodillus and Gerbilliscus that shaped micromammal communities during the Plio-Pleistocene.",
+  "journal": "L Anthropologie",
+  "date": "2026-10-30",
+  "doi": "10.1016/j.anthro.2026.103540",
+  "url": "https://doi.org/10.1016/j.anthro.2026.103540",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.anthro.2026.103540",
+  "pdf_url": "",
+  "id": "07eee7da1c",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "hominin",
+   "excavations"
+  ],
+  "archive_2026": true,
+  "summary": "Аналіз мікромамаліїв із карстових печер у Південній Африці дозволив ідентифікувати новий вид коротковухого піщанка Desmodillus stoetzeli sp. nov. Цей вимерлий вид заповнює еволюційний проміжок між давнішими та сучасними формами і є біохронологічним маркером для відкладень віком понад 1,4 мільйона років.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на детальний морфологічний аналіз нового мікромамалійного комплексу з розкопок у Кромдрааї та Макапансгаті.",
+  "glossary": [
+   {
+    "term": "Desmodillus",
+    "note": "Рід гризунів із підродини піщанкових, до якого належить новий описаний вид."
+   },
+   {
+    "term": "Біохронологічний маркер",
+    "note": "Вид або група організмів, за допомогою яких визначають відносний вік геологічних шарів."
+   },
+   {
+    "term": "Тимпанічна була",
+    "note": "Кісткова структура черепа, що оточує середнє та внутрішнє вухо і пов'язана зі слухом."
+   }
+  ]
  }
 }

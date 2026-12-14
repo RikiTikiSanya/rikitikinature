@@ -9794,5 +9794,360 @@
     "note": "Це устье річки, що розширюється у бік моря та зазнає впливу морських припливів."
    }
   ]
+ },
+ "d8b5dfa0bb": {
+  "title": "Inferring robust gene expression variation in eukaryotic metatranscriptomes",
+  "abstract": "Metatranscriptomes, sequences of the expressed genes of a community, have great potential to profile the responses of microbial eukaryotes to their environment. However, converting metatranscriptomic sequencing reads into reliable estimates of expression variation remains challenging. Three main challenges stand out. First, changes in species abundance are conflated with changes in gene expression regulation. Second, community sequencing data is compositional and, furthermore, may not accurately reflect the community due to sample preparation and sequencing biases. Third, genes evolve at different rates, meaning that sequences from conserved genes may crossmap to closely-related taxa, whereas sequence homology to distantly-related genes may be difficult to identify. These three problems are compounded by the fact that the majority of protist species remain unsequenced, leading to gaps in reference databases used for sequence mapping. Here we propose a framework to quantify and resolve these problems for two common types of analyses: taxon-centric analysis, which identifies differentially expressed genes across the transcriptome of a species of interest, and a gene-centric analysis, which identifies changes in expression of a gene of interest across the sampled eukaryotic community. For the taxon-centric analysis, we quantify crossmapping of conserved gene sequences in the target species versus sister species and outgroups to determine the taxonomic resolution of each gene. We also suggest detection thresholds for when a species is suffciently abundant in a sample to distinguish signal from noise. For the gene-centric analysis, we place assembled sequences on curated reference phylogenies and apply placement factorization to identify subtrees with significant variation in gene expression in response to environmental gradients. For both analyses, we adopt techniques designed for compositional data, and we adjust for changes in species abundance using two alternative proxies: the expression of a set of housekeeping genes, or abundance estimated from metagenomic data from the same set of samples. We integrate these analyses into a reproducible workflow accompanied by practical recommendations for analysing gene expression in metatranscriptomic datasets.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-13",
+  "doi": "10.64898/2026.12.11.773202",
+  "url": "https://doi.org/10.64898/2026.12.11.773202",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773202v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773202v1.full.pdf",
+  "id": "d8b5dfa0bb",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenies"
+  ],
+  "summary": "У роботі розглядаються проблеми перетворення метатранскриптомних послідовностей на надійні оцінки варіабельності експресії генів у еукаріотичних спільнотах. Автори пропонують новий підхід для розв'язання проблем, пов'язаних зі змінами чисельності видів, композиційністю даних та еволюційною швидкістю генів, для таксон-центричного та ген-центричного аналізів.",
+  "study_type": "Препринт",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, який пропонує новий теоретичний підхід без остаточних експериментальних результатів рецензованого дослідження.",
+  "glossary": [
+   {
+    "term": "Метатранскриптом",
+    "note": "Сукупність усіх експресованих генів мікробної спільноти, отримана за допомогою секвенування."
+   },
+   {
+    "term": "Кросмапінг",
+    "note": "Помилкове зіставлення послідовностей через їхню схожість із генами інших таксонів."
+   },
+   {
+    "term": "Філогенія",
+    "note": "Еволюційна історія та спорідненість між різними біологічними видами."
+   }
+  ]
+ },
+ "8221e6c908": {
+  "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+  "abstract": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+  "journal": "ScienceDaily · Ancient DNA",
+  "date": "2026-12-13",
+  "doi": "",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+  "id": "8221e6c908",
+  "topics": [
+   "Герпетология",
+   "Археология"
+  ],
+  "terms": [
+   "reptiles",
+   "prehistoric"
+  ],
+  "summary": "У новій статті повідомляється про вивчення скам'янілого блювотиння доісторичних морських рептилій. Дослідження показало, що плезіозаври, ймовірно, полювали на глибокій воді, а потім пливли ближче до берега, щоб позбутися неперетравлених решток їжі.",
+  "study_type": "Новина науки",
+  "evidence": "low",
+  "evidence_reason": "Надано лише короткий загальний опис новини без деталей наукової методики чи посилань на рецензоване дослідження.",
+  "glossary": [
+   {
+    "term": "Плезіозаври",
+    "note": "Вимерлі морські рептилії мезозойської ери з довгими шиями та ластами замість кінцівок."
+   }
+  ]
+ },
+ "c3b8bbd87a": {
+  "title": "Archaic Origins of Mesoamerican Agricultural Systems: Insights into a Deep Paleoethnobotanical Record from San Andrés, Mexico",
+  "abstract": "The Archaic through Middle Formative periods were critical times in the evolution of Mesoamerican agricultural systems, but few sites present the chronological depth in association with well-preserved archaeobotanical data that record long-term processes. These conditions do exist at the San Andrés site, located 7 km northeast of the Olmec center of La Venta. Analysis of paleobotanical cores coupled with deep archaeological excavations has generated the necessary data to document the environmental and agricultural changes that occurred during the time period from 5300 to 350 BC. Botanical remains were preserved from decomposition by waterlogged conditions, resulting in the survival of numerous ancient macroremains—an uncommon phenomenon in the seasonally wet-and-dry Neotropics. The research objective of this project was to derive fundamental insights into the emergence of the ancient Olmec from a society largely based on foraging to one that was more dependent on domesticated plants. A key point of discussion in this paper addresses the debate over the role of maize (Zea mays) in the evolution of Mesoamerican agricultural systems. The availability of multifaceted maize data, encompassing pollen, phytoliths, starch grains, isotopes, and rare cobs, offers unique relevant information. Our research demonstrates that by Middle Archaic times, inhabitants of the region were committed to the production of maize and other crops, and by the Late Archaic period, land clearance, likely for agricultural production, dominated the landscape. Manioc (Manihot esculenta) probably constituted a major adjutant to the diet beginning in the Middle Archaic period, along with wild tubers. Other early domesticates, including squash (Cucurbita sp.), sunflower (Helianthus annuus), bottle gourd (Lagenaria siceraria), cotton (Gossypium sp.), chili pepper (Capsicum annuum), cacao (Theobroma cacao), vanilla (Vanilla planifolia), and beans (Phaseolus sp.), coalesced into a signature Mesoamerican subsistence system by the Early Formative period.",
+  "journal": "Journal of Archaeological Research",
+  "date": "2026-12-12",
+  "doi": "10.1007/s10814-026-09232-5",
+  "url": "https://doi.org/10.1007/s10814-026-09232-5",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s10814-026-09232-5.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10814-026-09232-5.pdf",
+  "id": "c3b8bbd87a",
+  "topics": [
+   "Поведенческая биология",
+   "Археология"
+  ],
+  "terms": [
+   "foraging",
+   "archaeological",
+   "excavations"
+  ],
+  "summary": "У статті досліджуються еволюція мезоамериканських сільськогосподарських систем та перехід давніх суспільств від збиральництва до залежності від окультурених рослин на основі археоботанічних даних з пам'ятки Сан-Андрес у Мексиці. Дослідження показує, що мешканці регіону вирощували кукурудзу вже в Середньоархаїчний період, а до раннього формативого періоду сформувалася типова мезоамериканська система харчування.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі добре збережених палеоботанічних зразків і глибоких археологічних розкопок із хронологічною глибиною з періоду від 5300 до 350 рр. до н. е.",
+  "glossary": [
+   {
+    "term": "Палеоетноботаніка",
+    "note": "Наукова дисципліна, що вивчає використання рослин давніми людьми на основі решток із археологічних розкопок."
+   },
+   {
+    "term": "Фітоліти",
+    "note": "Мікроскопічні крем'янисті утворення всередині рослинних клітин, які зберігаються в ґрунті й допомагають ідентифікувати давні види рослин."
+   },
+   {
+    "term": "Макрорештки",
+    "note": "Великі залишки рослин (наприклад, качани, насіння), які можна побачити без мікроскопа та які збереглися завдяки затопленим умовам."
+   }
+  ]
+ },
+ "a7e827c1ad": {
+  "title": "Exploring links between demography, climate change, and agro-pastoral economies in Neolithic Dalmatia",
+  "abstract": "Identifying the prime movers of demographic variability during the Neolithic is essential for understanding how early farming systems developed and transformed across Europe. In this study, we investigate the Neolithic demographic history of Dalmatia, Croatia (6000–4000 BCE) by comparing population reconstructions with paleoclimatic simulations and zooarchaeological datasets. Using a suite of established and emerging radiocarbon-based methods, we document a punctuated population history characterized by repeated boom–bust cycles and spatial reorganizations. Paleoclimate simulations from the TraCE-21ka dataset show temperature is only weakly correlated with demographic intensity, suggesting that climate was not the primary driver of population change. To contextualize demographic trends, we evaluated faunal assemblages from 21 sites spanning the Early, Middle, and Late Neolithic. While overall taxonomic diversity remained stable, significant shifts in herd composition occurred. These changes, in concert with the emergence of ceramic technologies linked to milk and fermented dairy processing, indicate a restructuring of subsistence practice. Such changes may have altered life-history parameters by improving weaning resources, shortening interbirth intervals, and lowering childhood mortality, thereby contributing to the Neolithic demographic transition independent of climatic forcing. By integrating radiocarbon-based demographic models with environmental and zooarchaeological evidence, we show that Neolithic demographic change in Dalmatia was driven chiefly by evolving subsistence intensification, innovation, and potential life-history consequences rather than exogenous climate variation.",
+  "journal": "Quaternary Science Reviews",
+  "date": "2026-12-12",
+  "doi": "10.1016/j.quascirev.2026.110403",
+  "url": "https://doi.org/10.1016/j.quascirev.2026.110403",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0277379126006128/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0277379126006128/pdf",
+  "id": "a7e827c1ad",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "neolithic",
+   "radiocarbon"
+  ],
+  "summary": "Дослідження присвячене демографічній історії неолітичної Далмації (Хорватія) у період 6000–4000 рр. до н.е. шляхом зіставлення реконструкцій чисельності населення з палеокліматичними та зооархеологічними даними. Головний висновок полягає в тому, що демографічні зміни зумовлювалися переважно інтенсифікацією господарства та інноваціями, а не кліматичними коливаннями.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на інтеграції радіовуглецевих методів демографічного моделювання, палеокліматичних симуляцій та аналізу фауністичних комплексів із 21 пам'ятки.",
+  "glossary": [
+   {
+    "term": "Зооархеологічні дані",
+    "note": "Матеріали тваринного походження з археологічних розкопок, що використовуються для реконструкції давнього господарства та раціону."
+   },
+   {
+    "term": "Радіовуглецеві методи",
+    "note": "Наукові підходи для визначення віку органічних залишків за допомогою вимірювання ізотопів вуглецю."
+   },
+   {
+    "term": "Палеокліматичні симуляції",
+    "note": "Комп'ютерне моделювання кліматичних умов минулого на основі наукових даних."
+   }
+  ]
+ },
+ "7831ac7863": {
+  "title": "Nonlinear public goods promote the evolution of lower relatedness",
+  "abstract": "Cooperation is thought to depend on relatedness, and once it has evolved, selection is expected to maintain the relatedness that supports it. Yet many groups are less related than they could be: social insect queens mate with many males, and groups of microbes are often founded by several lineages. Here I show that cooperation itself can favour the evolution of lower relatedness. The benefit of most public goods, from enzymes secreted by microbes to the collective tasks of insect colonies, depends nonlinearly on the number of producers. I let relatedness evolve, through the number of individuals that found a group, together with the production of such a good by genetically distinct producers and non-producers. As in any groups formed at random, the two types coexist stably only where the expected benefit of a group is concave, each additional producer adding less than the previous one. There, adding a founder pays: it brings each group closer to the population average, which under concavity raises the expected benefit. In sexual populations, more founders are therefore favoured at almost every stable mixture. In families, where the mother contributes half of every member's genes, additional mates are favoured for goods with diminishing returns, and for threshold goods when production is cheap; in asexual populations, lower relatedness is favoured only when the good is harmful in excess. A cost for each additional founder stops the decline at an intermediate level; without it, in large groups, relatedness falls until cooperation collapses: an evolutionary suicide. The relatedness of a group can thus be eroded by the very cooperation it sustains.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-12",
+  "doi": "10.64898/2026.12.09.772697",
+  "url": "https://doi.org/10.64898/2026.12.09.772697",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772697v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772697v1.full.pdf",
+  "id": "7831ac7863",
+  "topics": [
+   "Муравьи"
+  ],
+  "terms": [
+   "social insect"
+  ],
+  "summary": "Дослідження розглядає зв'язок між кооперацією та спорідненістю в групах живих організмів. Головний висновок полягає в тому, що нелінійні суспільні блага можуть сприяти еволюції нижчої спорідненості, оскільки додавання засновників групи може підвищувати очікувану вигоду.",
+  "study_type": "Препринт",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, який описує теоретичну модель без експериментального підтвердження на живих організмах у цьому тексті.",
+  "glossary": [
+   {
+    "term": "спорідненість",
+    "note": "Міра генетичної близькості між особами в популяції чи групі."
+   },
+   {
+    "term": "суспільні блага",
+    "note": "Ресурси або послуги, вироблені одними особами, від яких отримують користь усі члени групи."
+   },
+   {
+    "term": "нелінійні суспільні блага",
+    "note": "Блага, чия користь залежить від кількості виробників не пропорційно, а зі змінною ефективністю."
+   }
+  ]
+ },
+ "8a874939fd": {
+  "title": "Evolution of Age-Related Brain Iron Accumulation: Exploring a Potential Factor in Human-Specific Vulnerability in Neurodegeneration",
+  "abstract": "No other species, including non-human great apes, suffers from neurodegeneration and related cognitive decline to the extent seen in humans. There is increasing evidence that this is not solely due to our longer lifespan but that additional factors render the human brain more vulnerable to degeneration. A major risk factor for human neurodegenerative diseases including most prevalent Alzheimer's and Parkinson's diseases is \"brain rusting\" - the age-related accumulation of iron promoting oxidative stress. Subcortical regions accumulate disproportionately high levels of iron in humans, making them particularly vulnerable. It has not previously been studied whether increased subcortical iron accumulation is a feature of the large, metabolically active human brain or is shared with other hominids. To answer this question, we compared the regional patterns and lifespan dynamics of subcortical iron accumulation in humans and chimpanzees combining ultra-high-field quantitative MRI with X-ray fluorescence microscopy in ethically sourced post mortem chimpanzee brains. We observed human-like inter-regional distribution of subcortical iron in our closest living relatives, differing from more distantly related primates. However, iron accumulation rates differed significantly between humans and chimpanzees: in humans, iron levels increased more rapidly with age, resulting in higher concentrations earlier in adulthood. Sex-specific analysis revealed a strong difference between species: female chimpanzees showed higher iron levels than males, a difference not detected in humans. These findings suggest that accelerated subcortical iron accumulation may be an evolutionarily recent feature of human brain aging and that the human brain may experience greater lifetime exposure to iron-mediated oxidative stress, potentially increasing its vulnerability to neurodegeneration.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-12",
+  "doi": "10.64898/2026.12.11.772613",
+  "url": "https://doi.org/10.64898/2026.12.11.772613",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772613v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772613v1.full.pdf",
+  "id": "8a874939fd",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominids"
+  ],
+  "summary": "Дослідження порівнює вікове накопичення заліза в підкіркових областях мозку людей і шимпанзе за допомогою МРТ та рентгенівської флуоресцентної мікроскопії. Головний висновок полягає в тому, що у людей залізо накопичується значно швидше та раніше впродовж дорослого життя, що може підвищувати вразливість до нейродегенерації.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, результати якого потребують подальшої перевірки науковою спільнотою.",
+  "glossary": [
+   {
+    "term": "нейродегенерація",
+    "note": "Процес поступового руйнування нервових клітин, що призводить до погіршення когнітивних функцій."
+   },
+   {
+    "term": "окисний стрес",
+    "note": "Пошкодження клітин внаслідок надмірного накопичення вільних радикалів, якому сприяє залізо."
+   },
+   {
+    "term": "субкортикальні регіони",
+    "note": "Глибинні структури головного мозку, розташовані під новою корою."
+   }
+  ]
+ },
+ "7d7705ee55": {
+  "title": "Phylogenetic, biochemical, and functional evidence for the ancestral origin and widespread distribution of caprolactam biodegradation in the environment",
+  "abstract": "Caprolactam is an abundant anthropogenic pollutant from nylon 6 manufacturing that is reported to be readily biodegradable. Yet, despite its recent, and ongoing introduction into the biosphere little is known about the extent and natural capability for caprolactam degradation. Recently, Paenarthrobacter sp. CAP02 was isolated from a landfill in Madison, WI and found to use caprolactam as a sole carbon and nitrogen source. Proteomics showed that the apparent caprolactam catabolic pathway was the same as in Pseudomonas jessenii strain GO3, the only literature-reported pathway, despite the evolutionary divergence of the two bacteria. In vitro enzyme assays validated the activities of the first two enzymes in the pathway--a caprolactamase (CapAB) and a 6-aminohexanoic acid aminotransferase (6AT)--and confirmed the activity of CapAB with caprolactam was strongly simulated by bicarbonate. 1H and 13C nuclear magnetic resonance showed that CapAB hydrolyzed additional substrates including the natural metabolite N-methylhydantoin, providing insights into the ancestral origin of reaction. Using a filtering bioinformatic approach for caprolactamase gene annotation, we identified over 1,000 bicistronic putative caprolactamase genes in 860 microorganisms from 3 kingdoms, revealing a phylogenetically broad distribution in nature. Phylogenetic analysis of CapAB and related protein sequences revealed an early divergence between caprolactamase clades, indicating diverse functional origins of different caprolactamases. These findings may explain the microbial biodegradability of this anthropogenic pollutant and deliver an improved understanding of caprolactam biodegradation from metabolic, enzymatic, and evolutionary perspectives.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-13",
+  "doi": "10.64898/2026.12.11.773215",
+  "url": "https://doi.org/10.64898/2026.12.11.773215",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773215v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773215v1.full.pdf",
+  "id": "7d7705ee55",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic",
+   "phylogenetically"
+  ],
+  "summary": "Дослідження присвячене вивченню здатності мікроорганізмів до біологічного розкладання капролактаму — антропогенного забруднювача, пов'язаного з виробництвом нейлону 6. Автори з'ясували, що здатність розкладати капролактаму є еволюційно давньою та широко поширеною у природі серед різних організмів.",
+  "study_type": "Препринт",
+  "evidence": "moderate",
+  "evidence_reason": "Це нерецензований препринт, який хоча й містить експериментальні дані та біоінформатичний аналіз, ще не пройшов незалежну наукову рецензію.",
+  "glossary": [
+   {
+    "term": "Капролактамаза",
+    "note": "Фермент (CapAB), який каталізує гідроліз капролактаму під час його біологічного розкладання."
+   },
+   {
+    "term": "Біоінформатичний підхід",
+    "note": "Метод комп'ютерного аналізу біологічних даних, який використовувався для пошуку й анотації генів у базах даних."
+   },
+   {
+    "term": "Ядерний магнітний резонанс",
+    "note": "Аналітичний метод (1H і 13C ЯМР), що дозволяє досліджувати хімічну структуру речовин та процес гідролізу субстратів."
+   }
+  ]
+ },
+ "18c8426a65": {
+  "title": "Working face water inflow prediction in Gaojiabao Coal Mine using accumulated task reptile",
+  "abstract": "Accurate prediction of working face water inflow is important for drainage planning and water-hazard prevention. However, limited historical observations and differences in inflow characteristics make it difficult to apply models trained on existing working faces to another face. This study proposes Accumulated Task Reptile (ATR), which accumulates parameter changes from multiple source tasks within each epoch before performing a unified pull-back, producing an initialization for direct prediction without target-face parameter optimization. Records from three working faces in Gaojiabao Coal Mine were analyzed, with face3403 and face3407 treated in turn as prediction targets. Four source-informed learning strategies were evaluated through direct prediction and configurations incorporating early target-face observations. Under direct prediction, ATR achieved the highest overall Nash–Sutcliffe efficiency on both targets, reaching 0.729 and 0.624; the corresponding Day-1 values were 0.851 and 0.760. ATR also showed the lowest variability across five random seeds. Incorporating early observations produced method- and face-dependent results. Distributional analysis identified differences among working faces and between early and subsequent observations. Parameter-space analysis showed that ATR produced a flatter, less perturbation-sensitive initialization than standard Reptile. These results support the application of ATR to working face water inflow prediction and drainage planning in Gaojiabao Coal Mine.",
+  "journal": "Scientific Reports",
+  "date": "2026-12-12",
+  "doi": "10.1038/s41598-026-81432-x",
+  "url": "https://doi.org/10.1038/s41598-026-81432-x",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1038/s41598-026-81432-x",
+  "pdf_url": "",
+  "id": "18c8426a65",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "reptile"
+  ],
+  "summary": "Дослідження присвячене прогнозуванню притоку води в межах виймальної дільниці на вугільній шахті «Гаоцзябао» за допомогою нового методу Accumulated Task Reptile (ATR). Головний результат полягає в тому, що ATR забезпечив найвищу загальну ефективність прогнозування та найменшу варіативність серед вивчених стратегій завдяки стабільній ініціалізації параметрів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на даних лише трьох виймальних дільниць однієї шахти.",
+  "glossary": [
+   {
+    "term": "Nash–Sutcliffe efficiency",
+    "note": "Статистичний критерій, який використовується для оцінки точності гідрологічних моделей."
+   },
+   {
+    "term": "Reptile",
+    "note": "Алгоритм метанавчання, який адаптує модель для швидкого вирішення нових завдань."
+   }
+  ]
+ },
+ "2b0bfd993b": {
+  "title": "Individuals make the difference: How animal behavior shapes nature",
+  "abstract": "A new article led by Senckenberg researchers and the Swiss Ornithological Institute shows how individual behavioral differences among animals of the same species influence ecological processes.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-11",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-individuals-difference-animal-behavior-nature.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-individuals-difference-animal-behavior-nature.html",
+  "id": "2b0bfd993b",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavior"
+  ],
+  "summary": "У новій статті дослідники з Зенкенберга та Швейцаرського орнітологічного інституту показали, як відмінності в поведінці окремих тварин одного виду впливають на екологічні процеси. Це дослідження підкреслює важливість індивідуальних особливостей у природі.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "Це коротке повідомлення про нову статтю без деталей методології та емпіричних даних.",
+  "glossary": [
+   {
+    "term": "екологічні процеси",
+    "note": "Це взаємодія живих організмів та їхнього середовища існування."
+   }
+  ]
+ },
+ "cc085a810f": {
+  "title": "Host diversity shapes rice blast populations: the case study of Yuanyang Terraces",
+  "abstract": "In a context where pathogen emergence threatens global food security, crop resistance to pathogens is crucial for preventing and controlling epidemics. Agrosystems with high intraspecific cultivated diversity are expected to better mitigate infectious diseases compared with homogeneous ones. However, the long-term impact of cultivated genotypic heterogeneity on pathogen populations is still under debate. The 1,300-year-old traditional agrosystem of the Yuanyang Terraces (YYT) in China exhibits an outstanding level of rice diversity. The rice blast fungus Pyricularia oryzae has been recorded in the area, making this area ideal for studying the impact of long term heterogeneous cultivation on plant-pathogen coevolution. In this study, we analysed 94 P. oryzae genomes from the YYT and compared them to 198 genomes representative of the worldwide diversity. We report elevated levels of genomic diversity of P. oryzae in the YYT. Whereas the worldwide diversity of this species is organized in four lineages, we detected seven lineages within the YYT, four of which are restricted to this area. The sampling dates of the YYT isolates (2009 to 2017) provided sufficient temporal signal to date nodes of the phylogenetic tree of isolates. Two events of local emergence arose several centuries ago, but probably later than the origin of the YYT themselves: one giving rise to a monophyletic group of three endemic lineages found on indica landraces, the other giving rice to an endemic lineage restricted to japonica landraces. We also detected more recent introductions of isolates assigned to worldwide lineages. Linkage disequilibrium analyses and in vitro cross experiments suggest that P. oryzae reproduces asexually in the YYT. These results are compatible with the hypothesis that elevated intraspecific crop diversity maintained on the long term in the YYT has promoted the emergence and maintenance of a highly diverse, locally adapted pathogen population.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-13",
+  "doi": "10.64898/2026.06.16.726802",
+  "url": "https://doi.org/10.64898/2026.06.16.726802",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.06.16.726802v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.16.726802v2.full.pdf",
+  "id": "cc085a810f",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic"
+  ],
+  "summary": "Дослідження присвячене вивченню впливу довготривалого високого різноманіття сортів рису на популяції гриба Pyricularia oryzae у традиційній агроекосистемі Терас Юаньян у Китаї. Автори проаналізували геноми патогена та виявили підвищений рівень його геномного різноманіття, включаючи кілька локальних ліній, які сформувалися в цьому регіоні.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "high",
+  "evidence_reason": "Високий рівень доказовості ґрунтується на детальному геномному аналізі великої вибірки із 94 геномів із регіону досліджень та порівнянні їх зі 198 геномами світового різноманіття.",
+  "glossary": [
+   {
+    "term": "Pyricularia oryzae",
+    "note": "Грибковий патоген, що викликає хворобу рису під назвою «рисовий пірикуляріоз»."
+   },
+   {
+    "term": "Лінії (lineages)",
+    "note": "Групи організмів, що мають спільне походження та відрізняються за генетичними характеристиками."
+   },
+   {
+    "term": "Знам'яне рівноваги зчеплення (linkage disequilibrium)",
+    "note": "Статистична міра того, як часто певні варіанти геномів успадковуються разом, що може вказувати на тип розмноження організму."
+   }
+  ]
  }
 }

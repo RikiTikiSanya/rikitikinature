@@ -10262,5 +10262,88 @@
     "note": "Вивчення матеріальних залишків промислової епохи за допомогою археологічних методів."
    }
   ]
+ },
+ "ab70ef6c0b": {
+  "title": "Measuring technological complexity in the lithic industries of northern Australia: a network-based approach",
+  "abstract": "• Network analysis separates lithic richness, integration and reduction investment. • Madjedbebe lithic complexity is pulsed, multidimensional and situational. • Phases 2 and 4 show broad tool and raw-material repertoires. • Phase 7 shows lower richness but higher density and reduction intensity. • Technological organisation reflects mobility, risk and Arnhem Land land use. Technological complexity is widely discussed in archaeology, but it is often unclear what is being measured. In lithic studies, complexity may refer to tool-type diversity, raw material range, reduction intensity, curation, or the way these dimensions are organised together. This paper examines these relationships using the ~65,000-year sequence from Madjedbebe, northern Australia. Tool forms and raw materials are modelled as linked networks, allowing technological richness, tool–material integration, and reduction investment to be compared through time. The results show that lithic complexity at Madjedbebe did not increase steadily. Instead, different aspects of complexity appeared in pulses. Earlier and relatively drier phases show broader tool and raw material repertoires, consistent with wider procurement and provisioning ranges where non-local stone is present, and with flexible technological organisation. Later Holocene assemblages contain fewer categories overall but show higher bipartite density and much greater reduction intensity, indicating a more tightly connected and intensively maintained toolkit. Wetter or more locally focused phases are generally characterised by narrower raw material use and more expedient technologies. These patterns suggest that lithic complexity was shaped by procurement and mobility, raw material access, environmental risk, and land-use organisation, rather than by time, population size, or occupation intensity alone.",
+  "journal": "Journal of Archaeological Science Reports",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.jasrep.2026.106046",
+  "url": "https://doi.org/10.1016/j.jasrep.2026.106046",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.jasrep.2026.106046",
+  "pdf_url": "",
+  "id": "ab70ef6c0b",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується технологічна складність кам'яних індустрій пам'ятки Маджедбебе на півночі Австралії за допомогою мережевого аналізу. Основний висновок полягає в тому, що складність не зростала поступово, а виявлялася у вигляді імпульсів залежно від мобільності, ризиків та використання земель.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на детальний аналіз послідовності артефактів віком близько 65 000 років із застосуванням мережевого моделювання.",
+  "glossary": [
+   {
+    "term": "кам'яна індустрія",
+    "note": "Сукупність кам'яних знарядь праці та відходів їхнього виробництва, залишених стародавніми людьми."
+   },
+   {
+    "term": "редукція",
+    "note": "Процес обробки та зменшення розмірів каменя для виготовлення знарядь."
+   },
+   {
+    "term": "біпартитна щільність",
+    "note": "Показник зв'язности у мережевому аналізі між різними категоріями елементів, такими як типи знарядь і сировина."
+   }
+  ]
+ },
+ "70ecfebbe7": {
+  "title": "A Tide in the Affairs Of Men: A Middle and Upper Palaeolithic occupation at Plicina Slatine on the submerged continental shelf of the Adriatic, Kaštela Bay, Croatia",
+  "abstract": "We report here analyses from a newly detected submerged archaeological site in Kaštela Bay, on the Dalmatian coastline of the Republic of Croatia. The site, hereafter known as Plićina Slatine (Slatine shallow), is located on a bathymetric high in approximately 13-15 metres of water. Multi-method synthetic survey and excavation were carried out in May of 2024 and July of 2025, including seismic survey, hand-fan testing, coring, and excavation of three excavation units using water jet dredge. Seismic survey results indicate that this bathymetric high is likely located along a tectonic fault that may represent a travertine deposit. Seismic stratigraphic interpretation suggests that two sedimentary units outcrop near the shallowest portion of the location, exposing sediments yielding lithic materials consistent with both Middle and Upper Palaeolithic technocomplexes. Coring has rendered evidence for a parasequence documenting what appears to be a cycle of marine transgression followed by regression, during which time the strata containing archaeological materials were subaerially exposed and available for use and occupation by hominins. Palynological analysis of samples taken from just below the archaeological strata has rendered preliminary results indicating a colder, drier climate just before the onset of the marine regression that exposed this location. Taken together, these multiple lines of evidence indicate the presence of a multi-component open-air archaeological site that was occupied by at least two hominin species, though current evidence cannot elucidate whether these occupations overlapped. Nevertheless, Plićina Slatine is highly significant in that it represents the first targeted, multi-method archaeological prospection effort in submerged landscapes along this coastline to successfully locate, excavate, and analyse submerged archaeological deposits left behind by both Neanderthal and Anatomically Modern Humans (AMH) on the Great Adriatic Plain. Moreover, the site represents the first submerged archaeological deposits associated with Upper Palaeolithic AMH populations in the region.",
+  "journal": "Internet Archaeology",
+  "date": "2026-12-01",
+  "doi": "10.11141/ia.71.18",
+  "url": "https://doi.org/10.11141/ia.71.18",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://intarch.ac.uk/journal/issue71/18/ia.71.18.pdf",
+  "pdf_url": "https://intarch.ac.uk/journal/issue71/18/ia.71.18.pdf",
+  "id": "70ecfebbe7",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "hominins",
+   "hominin",
+   "neanderthal",
+   "palaeolithic",
+   "archaeological",
+   "excavation",
+   "excavate"
+  ],
+  "archive_2026": true,
+  "summary": "У статті повідомляється про відкриття та дослідження нової зануреної археологічної пам'ятки Плічіна Слатіне в затоці Каштела в Хорватії. Головною знахідкою є виявлення тут багатокомпонентної стоянки просто неба з матеріалами як середнього, так і верхнього палеоліту на затопленому континентальному шельфі Адріатичного моря.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на комплексних методах, включаючи сейсмічну розвідку, буріння, відбір кернів та розкопки у 2024 і 2025 роках.",
+  "glossary": [
+   {
+    "term": "Технокомплекс",
+    "note": "Сукупність кам'яних знарядь та технологій їх виготовлення, характерних для певного періоду та культури."
+   },
+   {
+    "term": "Травертин",
+    "note": "Прісноводний вапняк, який утворюється внаслідок виділення карбонату кальцію з води."
+   },
+   {
+    "term": "Палінологічний аналіз",
+    "note": "Вивчення викопного пилку та спор для реконструювання давніх кліматичних умов і рослинності."
+   }
+  ]
  }
 }

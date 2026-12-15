@@ -10929,5 +10929,76 @@
     "note": "Археологічні дослідження прибережних зон."
    }
   ]
+ },
+ "f19c6d0f91": {
+  "title": "Depth-dependent root exudation strategy for bedrock phosphorus acquisition and uplift by sagebrush",
+  "abstract": "Deep rooting by woody plants into fractured bedrock is common in many terrestrial environments, providing access to water and nutrients at depth that can sustain nutrient availability for the whole ecosystem. Despite extensive studies focusing on plant nutrient acquisition driven by shallow roots, the potential and mechanisms for nutrient uptake by deep roots, particularly in fractured bedrock, are very poorly understood. Here, we present geochemical analyses, root exudate and tissue metabolomics, and bacterial and fungal community profiling of the sagebrush rhizosphere, which reveal distinct patterns of root-associated phosphorus (P) cycling across shallow soil and deep saprolite layers. Geochemical analyses show a gradient in P speciation and availability from bedrock to soil, which is enhanced beneath sagebrush. Bedrock P transformation and elevated P availability are associated with deep rhizosphere and accompanied by iron mineral transformation. Root exudate composition differs significantly with depth, with deep roots exuding higher abundances of phenolic secondary metabolites, whereas shallow roots exude relatively more carbohydrates. Microbial community analyses show higher relative abundances of arbuscular mycorrhizal fungi and lower relative abundances of saprotrophs in the deep rhizosphere. Together, these observations suggest that sagebrush uses distinct root exudation strategies for P mobilization and acquisition across depths. In the deep rhizosphere, organic acids enhance apatite mineral weathering and catechol-containing coumarins mobilize P by weakening iron-phosphorus associations. In shallow soil, organic P turnover is likely stimulated by saprotrophs and supported by carbohydrate exudation. Such depth-dependent rhizosphere strategies may have developed to access bedrock P across widespread woody ecosystems.",
+  "journal": "Science Advances",
+  "date": "2026-12-04",
+  "doi": "10.1126/sciadv.aei2100",
+  "url": "https://doi.org/10.1126/sciadv.aei2100",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aei2100?download=true",
+  "pdf_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aei2100?download=true",
+  "id": "f19c6d0f91",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню стратегій поглинання фосфору кущами полину з глибоких шарів тріщинуватої корінної породи. Автори з'ясували, що рослина використовує різні стратегії кореневих виділень залежно від глибини: глибокі корені виділяють більше фенольних сполук для вивільнення фосфору з мінералів, тоді як мілкі корені виділяють переважно вуглеводи.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на комплексних геохімічних аналізах, метаболоміці тканин і кореневих виділень, а також на профілюванні бактеріальних і грибкових спільнот ризосфери.",
+  "glossary": [
+   {
+    "term": "Сапроліт",
+    "note": "Це зруйнована та вивітрена гірська порода, що утворилася на місці залягання під ґрунтом."
+   },
+   {
+    "term": "Ризосфера",
+    "note": "Це вузька зона ґрунту, яка зазнає безпосереднього впливу кореневих виділень рослин та мікробіому."
+   },
+   {
+    "term": "Метаболоміка",
+    "note": "Це науковий метод дослідження повного набору дрібних молекул метаболітів у біологічних зразках."
+   }
+  ]
+ },
+ "9118bf24a5": {
+  "title": "Living Amongst the Archaeology: A Case Study in the Practice of Imperialist Archaeology in British Mandate Palestine",
+  "abstract": "Histories of how archaeology developed as a deeply colonial and imperial discipline are an important part of heritage justice in relation to the history of archaeology. Whilst issues of archaeological labour, restitution and repatriation and more direct forms of engagement in archaeology are important, so too is the impact of archaeology on those who were not directly involved, such as those who lived in and around excavations and areas deemed to be of archaeological importance. Excavations at Ashkelon—conducted under the auspices of the British Department of Antiquities between 1920–1921—took place on the agricultural land surrounding the village of Al Jura and were by and large something imposed upon the residents. Central to this paper is the story of Ahmed Ibn Ismail Basallah, a local landowner whose property was expropriated under British antiquities law to facilitate excavation, his case offers an example of how local residents could experience archaeology as an intrusion. Due to conflicts between local more informal systems of land ownership and layers of Ottoman and then British bureaucracy he became embroiled in a prolonged battle to prove ownership of the land, and to claim the compensation he was due, a situation which caused him considerable stress and financial difficulty. Basallah’s case demonstrates how the perception of this as archaeological land which was the site of excavation, and which would become the land of the open-air museum, was prioritised over the perception of this as the land which a family had farmed for generations.",
+  "journal": "Bulletin of the History of Archaeology",
+  "date": "2026-12-04",
+  "doi": "10.5334/bha-757",
+  "url": "https://doi.org/10.5334/bha-757",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.5334/bha-757",
+  "pdf_url": "",
+  "id": "9118bf24a5",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology",
+   "archaeological",
+   "excavations",
+   "excavation"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується те, як імперіалістична археологія в Палестині під британським мандатом впливала на місцевих жителів, які не брали участі в розкопках. Головним прикладом є справа місцевого землевласника Ахмеда Ібна Ісмаїла Басаллаха, чию землю конфіскували для розкопок в Ашкелоні, що призвело до тривалих бюрократичних конфліктів, фінансових труднощів та стресу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Текст спирається на конкретний історичний кейс експропріації землі та боротьби за компенсацію під час розкопок британського Департаменту старожитностей.",
+  "glossary": [
+   {
+    "term": "Реституція та репатріація",
+    "note": "Повернення культурних цінностей або артефактів до їхніх країн чи спільнот походження."
+   }
+  ]
  }
 }

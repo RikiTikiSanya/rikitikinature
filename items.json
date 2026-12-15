@@ -10857,5 +10857,77 @@
     "note": "Надзвичайно посушливий клімат з дуже низькою кількістю опадів."
    }
   ]
+ },
+ "8f1cc3a372": {
+  "title": "Population genomics reveals lineage-dependent resistance-virulence convergence in Klebsiella pneumoniae",
+  "abstract": "Klebsiella pneumoniae is an important global pathogen in which antimicrobial resistance (AMR) and hypervirulence are increasingly observed within the same genetic backgrounds. However, the population structure underlying resistance-virulence convergence and its relationship with mobile genetic elements and CRISPR-Cas diversity remain incompletely characterized. Here, we performed a population-scale comparative genomic analysis of 3,443 high-quality K. pneumoniae genomes using standardized virulence scoring, recombination-filtered phylogenomics, hierarchical population structure analysis, AMR profiling, plasmidome reconstruction, CRISPR-Cas characterization, pan-genome analysis, and temporal reconstruction. Core genome analysis identified 59,226 high-confidence SNP loci and revealed distinct evolutionary trajectories between hypervirulent (hvKp) and classical (cKp) populations. HvKp was enriched for restricted KL1/KL2 and O1/O2 backgrounds and carried a lower median AMR burden than cKp (4 versus 11 genes; p < 0.0001). RhierBAPS analysis resolved 17 primary and 31 secondary genetic clusters, demonstrating strong lineage and geographic structuring of virulence and resistance. Overall, 2,213 genomes (64.3%) carried at least one high-priority AMR determinant, including 582/980 (59.4%) hvKp genomes, with convergent hvKp genomes concentrated particularly in India and Saudi Arabia. Plasmidome analysis revealed extensive mobilome diversity dominated by IncF and IncHI replicons and widespread conjugative elements. CRISPR-Cas architecture was associated with differences in AMR burden, although these relationships occurred within a strongly structured population and did not establish an independent or causal effect of CRISPR-Cas on resistance acquisition. Collectively, these findings show that resistance-virulence convergence is strongly lineage-dependent and occurs within genomic backgrounds characterized by distinct plasmidome composition and CRISPR-Cas architecture, while the observed CRISPR-AMR relationship does not establish a direct causal role for CRISPR-Cas in resistance acquisition.",
+  "journal": "Scientific Reports",
+  "date": "2026-12-04",
+  "doi": "10.1038/s41598-026-71648-2",
+  "url": "https://doi.org/10.1038/s41598-026-71648-2",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-71648-2_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-71648-2_reference.pdf",
+  "id": "8f1cc3a372",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomics"
+  ],
+  "archive_2026": true,
+  "summary": "У цій роботі проведено популяційно-геномний аналіз 3 443 геномів бактерії Klebsiella pneumoniae для вивчення поєднання стійкості до протимікробних препаратів та гіпервірулентності. Дослідження показало, що конвергенція резистентності та вірулентності тісно залежить від ліній і зосереджена переважно в певних генетичних фондах.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на масштабному порівняльному геномному аналізі 3 443 високоякісних геномів за допомогою стандартизованих методик.",
+  "glossary": [
+   {
+    "term": "Популяційна геноміка",
+    "note": "Розділ науки, що вивчає геномну варіабельність та еволюцію у популяціях організмів."
+   },
+   {
+    "term": "Мобільні генетичні елементи",
+    "note": "Спадкові елементи, здатні переміщатися всередині геному або між клітинами."
+   },
+   {
+    "term": "CRISPR-Cas",
+    "note": "Система адаптивного імунітету у прокаріотів, що захищає від чужорідних нуклеїнових кислот."
+   }
+  ]
+ },
+ "9a0912f9bd": {
+  "title": "A high-resolution relative sea level record from Nora (southern Sardinia): Implications for coastal archaeology and Mediterranean sea-level reconstructions",
+  "abstract": "",
+  "journal": "Quaternary Science Reviews",
+  "date": "2026-12-04",
+  "doi": "10.1016/j.quascirev.2026.110406",
+  "url": "https://doi.org/10.1016/j.quascirev.2026.110406",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "9a0912f9bd",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття описує високоточний запис відносного рівня моря з Нори на півдні Сардинії. У тексті та назві не наведено даних про основні висновки чи деталі дослідження.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Надано лише назву статті без анотації та будь-яких емпіричних даних чи висновків.",
+  "glossary": [
+   {
+    "term": "relative sea level record",
+    "note": "Запис змін рівня моря відносно певної точки на суходолі."
+   },
+   {
+    "term": "coastal archaeology",
+    "note": "Археологічні дослідження прибережних зон."
+   }
+  ]
  }
 }

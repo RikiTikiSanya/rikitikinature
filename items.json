@@ -11416,5 +11416,74 @@
     "note": "Історичне інформаційне моделювання будівель, що об'єднує дані про культурну спадщину у цифровому середовищі."
    }
   ]
+ },
+ "b50502d33c": {
+  "title": "Similar Recipe, Different Shores: Cetina Pottery across the Adriatic-Ionian Region",
+  "abstract": "This paper presents the first petrographic analysis of a distinctive ceramic tradition widely distributed across the eastern Adriatic and the Ionian Sea during the second half of the third millennium BC and commonly referred to as Cetina pottery. The spread of this ceramic tradition reflects broad patterns of connectivity extending from Dalmatia, where the tradition originated, into the central Mediterranean and linking the Balkans with mainland Greece and Italy. Particular attention is here given to the relationship between Dalmatia and the Peloponnese, through a comparative analysis of 47 samples from assemblages associated with the Cetina ceramic tradition in these two key regions. The combined evaluation of archaeological evidence and petrographic data suggests that Cetina pottery recovered in the Peloponnese reflects the movement of small groups from Dalmatia, whose presence and sustained interactions with local communities fostered technological and stylistic exchanges among different communities of potters.",
+  "journal": "Journal of Mediterranean Archaeology",
+  "date": "2026-12-04",
+  "doi": "10.1558/jma.39528",
+  "url": "https://doi.org/10.1558/jma.39528",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journal.equinoxpub.com/JMA/article/download/39528/38208",
+  "pdf_url": "https://journal.equinoxpub.com/JMA/article/download/39528/38208",
+  "id": "b50502d33c",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У цій статті представлено перший петрографічний аналіз керамічної традиції Цетина, поширеної на сході Адріатичного та в Іонійському морях у другій половині третього тисячоліття до нашої ери. Комплексна оцінка археологічних даних і петрографічних результатів вказує на те, що знахідки цієї кераміки на Пелопоннесі відображають переміщення невеликих груп із Далмації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження ґрунтується на порівняльному аналізі 47 зразків кераміки із двох ключових регіонів.",
+  "glossary": [
+   {
+    "term": "петрографічний аналіз",
+    "note": "Науковий метод дослідження мінерального та гірського складу кераміки чи порід за допомогою мікроскопа."
+   }
+  ]
+ },
+ "9749d4d821": {
+  "title": "The Return of the Marshes: Spatial Modelling of Settlement Dynamics and Hydraulic Equilibria in the Lucca Plain (Italy, First–Sixth Centuries AD)",
+  "abstract": "The floodplain surrounding the Roman city of Lucca (northern Tuscany, Italy) offers a case study in the long-term durability and eventual failure of an intensively managed agricultural landscape. This paper examines the transformation of the plain between the first and sixth centuries AD, asking whether the patterns of settlement abandonment and persistence documented in the archaeological record were randomly distributed or systematically structured by hydrogeological susceptibility, how environmental and socio-economic pressures interacted in driving rural contraction and whether environmental risk was reduced or instead redistributed across the landscape as the system came under stress. Combining a GIS-based model of flood susceptibility, legacy excavation data and palaeoenvironmental evidence with Monte Carlo simulation and point process modelling, the analysis shows that the relationship between settlement and flood-prone land reversed over time. In the first century AD, sites preferentially occupied high-susceptibility areas, a pattern sustained by active hydraulic management; from the fourth century AD onwards, however, settlement increasingly avoided these same areas, as the contraction of maintenance allowed the structural fragility of the lowlands to reassert itself. Read through the framework of socio-ecological resilience, these dynamics suggest that the plain’s apparent recovery was achieved less through the restoration of system-wide resilience than through its uneven redistribution, with vulnerability displaced onto the lowland sectors and those least able to withstand it. The study contributes to broader debates on resilience and human–environment interaction in late antique rural societies.",
+  "journal": "Journal of Mediterranean Archaeology",
+  "date": "2026-12-04",
+  "doi": "10.1558/jma.39529",
+  "url": "https://doi.org/10.1558/jma.39529",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journal.equinoxpub.com/JMA/article/download/39529/38207",
+  "pdf_url": "https://journal.equinoxpub.com/JMA/article/download/39529/38207",
+  "id": "9749d4d821",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "excavation"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується трансформація сільськогосподарського ландшафту навколо римського міста Лукка в Італії між першим та шостим століттями нашої ери. Головна знахідка полягає в тому, що з четвертого століття поселення почали уникати схильних до повеней територій через скорочення обслуговування гідротехнічних систем, а вразливість ландшафту була не усунена, а перерозподілена на низинні сектори.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на поєднанні ГІС-моделювання схильності до повеней, даних розкопок, палеоекологічних доказів, симуляції Монте-Карло та моделювання точкових процесів.",
+  "glossary": [
+   {
+    "term": "ГІС-моделювання",
+    "note": "Метод аналізу та обробки просторових даних за допомогою геоінформаційних систем."
+   },
+   {
+    "term": "Симуляція Монте-Карло",
+    "note": "Обчислювальний метод, який використовує випадкову вибірку для моделювання ймовірнісних процесів."
+   },
+   {
+    "term": "Палеоекологічні докази",
+    "note": "Дані про стан навколишнього середовища в минулі геологічні епохи."
+   }
+  ]
  }
 }

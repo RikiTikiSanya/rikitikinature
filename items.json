@@ -11485,5 +11485,80 @@
     "note": "Дані про стан навколишнього середовища в минулі геологічні епохи."
    }
   ]
+ },
+ "994066b0e8": {
+  "title": "Threads Across the Waves: Tracing a Shared Maritime Textile Culture in the Bronze Age Eastern Mediterranean",
+  "abstract": "This paper examines the reciprocal relationship between textile production, maritime infrastructure and the connective role of island and coastal communities in the Bronze Age eastern Mediterranean. Specifically, it focuses on the spread of discoid loom weights, a type originating in Crete, to explore how the warp-weighted loom became entangled with wider changes in seafaring and maritime connectivity. Well suited to producing dense plain fabrics and especially sailcloth, this loom configuration highlights the close link between textile manufacture and the growth of maritime networks. Sails, furthermore, had social and symbolic value, shaping maritime identities as well as meeting practical needs. Evidence from Aegean, Cypriot and Levantine contexts shows that this process was driven by local decision making, resource management and seaborne interaction, with certain island and coastal areas emerging as strategic nodes. The study concludes that the technological and productive choices of these communities actively contributed to the formation of a shared maritime textile culture across the eastern Mediterranean.",
+  "journal": "Journal of Mediterranean Archaeology",
+  "date": "2026-12-04",
+  "doi": "10.1558/jma.36770",
+  "url": "https://doi.org/10.1558/jma.36770",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journal.equinoxpub.com/JMA/article/download/36770/38206",
+  "pdf_url": "https://journal.equinoxpub.com/JMA/article/download/36770/38206",
+  "id": "994066b0e8",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "bronze age"
+  ],
+  "archive_2026": true,
+  "summary": "У цій статті досліджується взаємозв'язок між виробництвом текстилю, морською інфраструктурою та роллю острівних і прибережних спільнот у східному Середземномор'ї доби бронзи. Основна увага приділяється поширенню дископодібних тягарців для ткацьких верстатів, що демонструє формування спільної морської текстильної культури в регіоні.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження спирається на археологічні свідчення з егейського, кіпрського та левантійського контекстів.",
+  "glossary": [
+   {
+    "term": "ткацький верстат із вертикальними нитками осно́ви",
+    "note": "Тип ткацького верстата, добре пристосований для виробництва щільних простих тканин і вітрил."
+   },
+   {
+    "term": "дископодібні тягарці для ткацьких верстатів",
+    "note": "Вироби, що походять з Криту і поширилися в контексті морської зв'язковості."
+   }
+  ]
+ },
+ "83478e7373": {
+  "title": "Environmental DNA Uncovers Hidden Associations With Termites in Mysterious Socially Parasitic Beetles",
+  "abstract": "Arthropods that depend on superorganismal hosts, such as ants and termites, represent remarkable examples of social parasitism, exhibiting specialized evolutionary adaptations under unique selective pressures. They provide valuable systems for studying interspecific interactions and evolutionary innovation, making it important to elucidate and characterize their ecology. However, the ecology of most social parasites remains poorly understood. During a faunistic survey in Namibia, we collected Arielina peringueyi, a little‐known member of the predatory chafers (Cremastocheilini). Although this tribe is typically associated with social insects, the life history of A. peringueyi is unknown. We hypothesized that environmental DNA (eDNA) from the beetle's body surface could reveal hidden host associations. eDNA metabarcoding of a partial cytochrome c oxidase subunit I (COI) fragment recovered from body‐surface washes detected 40 molecular operational taxonomic units (MOTUs) assigned to Insecta, among which the termite Macrotermes natalensis was suggested as a putative host candidate. Phylogenetic analyses and haplotype networks showed that the recovered amplicon sequence variants (ASVs) are consistent with M. natalensis haplotypes documented in southern Africa. Geographic records further revealed broad distributional overlap between the two species across southern Africa, supporting the plausibility of a host–parasite relationship. These findings highlight the potential of body‐surface eDNA metabarcoding to prioritize candidate hosts for targeted field validation in cryptic social parasites.",
+  "journal": "Ecology and Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1002/ece3.74839",
+  "url": "https://doi.org/10.1002/ece3.74839",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1002/ece3.74839",
+  "pdf_url": "",
+  "id": "83478e7373",
+  "topics": [
+   "Эволюция",
+   "Муравьи"
+  ],
+  "terms": [
+   "phylogenetic",
+   "ants",
+   "social insects"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню маловідомого виду жуків Arielina peringueyi, які належать до хижих хрущиків та можуть бути соціальними паразитами. За допомогою метабаркодингу екологічної ДНК з поверхні тіла жуків вдалося виявити генетичні сліди терміта Macrotermes natalensis, що вказує на їхній потенційний зв'язок як хазяїна і паразита.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "ДНК-аналіз та географічний перетин вказують на кандидата в хазяїни, але це потребує польової перевірки.",
+  "glossary": [
+   {
+    "term": "Соціальний паразитизм",
+    "note": "Явище, коли один вид організмів залежить від супер-організмів на кшталт мурах чи термітів для свого виживання."
+   },
+   {
+    "term": "Метабаркодинг екологічної ДНК",
+    "note": "Метод масового секвенування ДНК для ідентифікації видів з різних зразків довкілля чи поверхні тіла."
+   },
+   {
+    "term": "Філогенетичний аналіз",
+    "note": "Дослідження еволюційних зв'язків між різними біологічними видами."
+   }
+  ]
  }
 }

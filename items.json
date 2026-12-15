@@ -11633,5 +11633,74 @@
     "note": "Зміни у кістках під впливом високих температур."
    }
   ]
+ },
+ "a9898c8f60": {
+  "title": "The Titanic Steel Works, Ancoats: Documentary and Archaeological Evidence for Late 19th-Century Experiments in Steel Casting",
+  "abstract": "An archaeological investigation undertaken in Manchester’s Ancoats district in 2022 revealed evidence for a little-known episode in the city’s industrial history: the Titanic Steel Works, founded in 1885 by Joseph Elton Bott and Samuel John Hackney. Documentary sources imply that the partners developed an experimental steel-casting process that combined innovative furnace technology with the production of high-quality castings in green-sand moulds. Contemporary accounts linked the works to the manufacture of so-called ‘titanic steel’, a material associated with earlier experiments involving titanium-bearing ores. Although the precise metallurgical characteristics of this material remain uncertain, patents and technical literature indicate that Bott and his associates were exploring the use of titanium compounds in steelmaking and metal purification. Archaeological excavation recovered a few moulding and casting-related artefacts, while scientific analysis produced tentative evidence for titanium-bearing residues. Together, the documentary and archaeological evidence sheds new light on a neglected chapter in late 19th-century steelmaking innovation and highlights the significance of Bott and Hackney’s work.",
+  "journal": "Industrial Archaeology Review",
+  "date": "2026-12-04",
+  "doi": "10.1080/03090728.2026.2759407",
+  "url": "https://doi.org/10.1080/03090728.2026.2759407",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "a9898c8f60",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "excavation"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується діяльність сталеливарного заводу Titanic Steel Works, заснованого у Манчестері у 1885 році Джозефом Елтоном Ботом та Самюелем Джоном Хекні. Археологічні розкопки та письмові джерела підтверджують експерименти з використанням титанових сполук у виробництві сталі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Археологічні розкопки виявили лише кілька артефактів, а науковий аналіз надав лише попередні докази наявності залишків титану.",
+  "glossary": [
+   {
+    "term": "зелено-піщані форми",
+    "note": "Форми з вологого піску, які використовувалися для лиття металу."
+   },
+   {
+    "term": "титаноносні руди",
+    "note": "Руди, що містять у своєму складі титан."
+   }
+  ]
+ },
+ "0a5e17ca42": {
+  "title": "Vigilar las huacas: trayectorias de vida, prácticas cotidianas y sentidos de lugar en Lima",
+  "abstract": "This article examines how archaeological-site security guards’ life trajectories relate to their everyday work and to the meanings they attach to the places they protect. It draws on ethnographic research carried out in 2022 with 25 male daytime guards at 12 archaeological sites in the Lima region, using interviews, informal conversations, observation, and participant drawings. Findings suggest that previous experiences inform how guards understand their occupation, while everyday work at archaeological sites can foster new knowledge and appreciation of heritage. Five participants reported having served in the Peruvian Army, but only one explicitly linked that experience to protecting archaeological heritage as part of the nation. The article argues that archaeological-site guarding constitutes a situated form of work in which biographies, working conditions, and spatial experiences interact in different ways, without implying a linear transfer of military dispositions or a uniform attachment to heritage sites.",
+  "journal": "Anthropologica",
+  "date": "2026-12-04",
+  "doi": "10.18800/anthropologica.202602.007",
+  "url": "https://doi.org/10.18800/anthropologica.202602.007",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://revistas.pucp.edu.pe/index.php/anthropologica/article/download/34992/29796",
+  "pdf_url": "https://revistas.pucp.edu.pe/index.php/anthropologica/article/download/34992/29796",
+  "id": "0a5e17ca42",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується те, як життєві траєкторії охоронців археологічних пам'яток повсякденно впливають на їхню роботу та ставлення до цих місць. На основі етнографічного дослідження встановлено, що попередній досвід і повсякденна робота формують розуміння та цінування спадщини без єдиного шаблону.",
+  "study_type": "Етнографічне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження спирається на якісні етнографічні дані, зібрані серед 25 учасників у регіоні Ліма.",
+  "glossary": [
+   {
+    "term": "уаки (huacas)",
+    "note": "Археологічні пам'ятки та священні місця в андському регіоні."
+   },
+   {
+    "term": "етнографічне дослідження",
+    "note": "Метод наукового вивчення життя людей та їхньої культури через безпосереднє спостереження та спілкування."
+   }
+  ]
  }
 }

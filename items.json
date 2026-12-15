@@ -11560,5 +11560,78 @@
     "note": "Дослідження еволюційних зв'язків між різними біологічними видами."
    }
   ]
+ },
+ "026e7625ef": {
+  "title": "Metallurgy of the dead: Ores and slags in Late Bronze Age burials of the Ural-Volga Region",
+  "abstract": "",
+  "journal": "Archaeological and Anthropological Sciences",
+  "date": "2026-12-04",
+  "doi": "10.1007/s12520-026-02620-4",
+  "url": "https://doi.org/10.1007/s12520-026-02620-4",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "026e7625ef",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "bronze age",
+   "burials"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття присвячена металургії мертвих, зокрема рукам та шлакам у похованнях пізньої бронзової доби Урало-Возького регіону. У тексті відсутня анотація, тому конкретні головні висновки не наведені.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Анотація та текст дослідження відсутні, що унеможливлює оцінку результатів.",
+  "glossary": [
+   {
+    "term": "Металургія",
+    "note": "Галузь науки і техніки, що займається видобуванням металів з руд."
+   },
+   {
+    "term": "Шлак",
+    "note": "Побічний продукт, що утворюється під час плавки руди чи обробки металів."
+   }
+  ]
+ },
+ "9c37cac7c8": {
+  "title": "Reconstructing subsistence strategies in the Gravettian of El Cierro Cave (Ribadesella, Asturias, Spain)",
+  "abstract": "El Cierro Cave (Ribadesella, Asturias, northern Spain) preserves one of the most complete Upper Palaeolithic stratigraphic sequences in the Cantabrian region. This paper presents the zooarchaeological and taphonomic analysis of the Gravettian levels Cierro J2 and Cierro J1, dated to ca. 30–29 ka and 26.8–26 ka cal BP, respectively. The analysed assemblages consist exclusively of vertebrate remains and are dominated by mammals, whereas fish and birds are less represented. Both levels are characterised by high degrees of bone fragmentation and low taxonomic identifiability, which limit the recognition of diagnostic anthropogenic surface modifications. Despite these constraints, taphonomic evidence indicates human involvement in the accumulation and processing of part of the faunal assemblage. Red deer constitutes the only taxon that can be securely attributed to human consumption in both Gravettian levels. Other ungulates, birds and fish are represented by limited samples and show scarce evidence of anthropogenic modification. Thermoalteration is the most frequent anthropogenic modification documented and mainly affects highly fragmented and largely indeterminable bone remains. The predominance of dark, grey and white colourations suggests exposure to high temperatures or prolonged combustion, pointing to the use of bone as fuel and refuse disposal, whereas evidence compatible with meat roasting is rare. Overall, the faunal assemblages from Cierro J2 and Cierro J1 are characterised by low numbers of identified individuals, limited taxonomic diversity and scarce evidence of carcass processing, consistent with short‑term and low‑intensity Gravettian occupations focused primarily on large mammal exploitation. Comparison with other Cantabrian Gravettian sites places El Cierro within a broader regional pattern shaped by strong taphonomic constraints.",
+  "journal": "Archaeological and Anthropological Sciences",
+  "date": "2026-12-04",
+  "doi": "10.1007/s12520-026-02621-3",
+  "url": "https://doi.org/10.1007/s12520-026-02621-3",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s12520-026-02621-3.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12520-026-02621-3.pdf",
+  "id": "9c37cac7c8",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "palaeolithic"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено зооархеологічний та тафономічний аналіз граветських рівнів печери Ель-Сьєрро на півночі Іспанії. Головною знахідкою є те, що фауністичні комплекси характеризуються високим ступенем фрагментації кісток та вказують на короткочасні поселення з акцентом на використання великих ссавців як палива та утилізацію відходів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Докази антропогенної модифікації обмежені через високу фрагментацію кісток та низьку таксономічну ідентифікованість.",
+  "glossary": [
+   {
+    "term": "Зооархеологічний аналіз",
+    "note": "Вивчення залишків тварин, знайдених під час археологічних розкопок."
+   },
+   {
+    "term": "Тафономічний аналіз",
+    "note": "Дослідження того, як органічні рештки потрапляли до поховання та змінювалися з часом."
+   },
+   {
+    "term": "Термоальтерація",
+    "note": "Зміни у кістках під впливом високих температур."
+   }
+  ]
  }
 }

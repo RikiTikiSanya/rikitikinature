@@ -12408,5 +12408,116 @@
     "note": "Камені-основи, з яких сколювали менші шматки (відколи) для створення знарядь."
    }
   ]
+ },
+ "420c587dee": {
+  "title": "Moon position predicts nocturnal perch height in a predominantly diurnal snake",
+  "abstract": "Natural nocturnal illumination can shape animal behaviour, yet little is known about whether predominantly diurnal reptiles respond to lunar conditions while resting. We analysed 344 nocturnal perch observations from 253 individually identified Chironius flavolineatus across 55 sampling nights in the Atlantic Forest of northeastern Brazil. We tested whether perch height was associated with Moon position relative to the horizon and, separately, with modelled potential moonlight intensity. After accounting for time of night, seasonality, body size, sex, repeated individuals and sampling night, snakes were found at perches approximately 14% lower when the Moon was above the horizon. This association remained negative after controlling for sampling year, in within-night comparisons and across leave-one-night-out analyses, although its estimated magnitude varied among years. By contrast, perch height showed no detectable relationship with modelled potential moonlight intensity when the Moon was above the horizon. These findings indicate that nocturnal resting-site use in a predominantly diurnal snake is associated with lunar position, but do not establish a direct response to moonlight intensity. Our study highlights nocturnal resting behaviour as an important, yet understudied component of reptile ecology and illustrates the value of investigating lunar conditions beyond the active period of diurnal species.",
+  "journal": "Royal Society Open Science",
+  "date": "2026-12-01",
+  "doi": "10.1098/rsos.262210",
+  "url": "https://doi.org/10.1098/rsos.262210",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1098/rsos.262210",
+  "pdf_url": "",
+  "id": "420c587dee",
+  "topics": [
+   "Герпетология",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "snake",
+   "reptiles",
+   "snakes",
+   "reptile",
+   "animal behaviour"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує зв'язок між місячними умовами та висотою нічного відпочинку денної змії Chironius flavolineatus у Бразилії. Вчені виявили, що змії розташовуються нижче на гілках, коли Місяць перебуває над горизонтом, при цьому прямий зв'язок із інтенсивністю місячного світла не встановлено.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження ґрунтується на детальному аналізі 344 нічних спостережень за 253 індивідуально ідентифікованими особинами з урахуванням багатьох статистичних факторів.",
+  "glossary": [
+   {
+    "term": "Chironius flavolineatus",
+    "note": "Вид переважно денних змій, який використовувався для дослідження нічної поведінки."
+   },
+   {
+    "term": "Atlantic Forest",
+    "note": "Регіон Атлантичного лісу на північному сході Бразилії, де проводилося польове дослідження."
+   }
+  ]
+ },
+ "2f81662120": {
+  "title": "Flipons, repeat RNAs and intrinsically disordered regions enable the rapid two-dimensional search of large genomes through the holographic hashing of condensate surfaces",
+  "abstract": "Questions arise about how well early bacterial models of gene regulation generalize to eukaryotes and whether metazoan repetitive sequences are merely genomic spandrels. The repeat RNAs play multiple roles in the cell through sequence-specific interactions with proteins and other RNAs. Other repeat subsets, called flipons, reversibly adopt non-B-DNA conformations under physiological conditions. Still other low-complexity sequences encode intrinsically disordered regions (IDRs) of proteins, promoting the formation of membraneless condensates with specific cellular functions. Here, it is proposed that metazoan repeats enable a fast readout of genetic information by facilitating massively parallel searches of large genomes, far exceeding what diffusion alone can achieve. The locally transcribed repeats and flipon subsets seed condensates that display information about local DNA microstates on their surfaces, creating a two-dimensional holographic hash of their contents. The hash enables transcription factors (TFs) to rapidly discover critical cognate binding sites, facilitating rapid cellular responses to perturbation. The information is partly encoded by the small outward-facing RNA bases colouring the condensate surfaces, with constant updates by both outward- and inward-directed processes. The rewrites augment the phenotypic variability on which natural selection acts. Applying the principle of least action to the Lagrangian demonstrates that this strategy minimizes search times across arbitrary volumes.",
+  "journal": "Royal Society Open Science",
+  "date": "2026-12-01",
+  "doi": "10.1098/rsos.261335",
+  "url": "https://doi.org/10.1098/rsos.261335",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1098/rsos.261335",
+  "pdf_url": "",
+  "id": "2f81662120",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається питання про те, як повторювані послідовності та інші елементи еукаріотів беруть участь у регуляції генів. Основний висновок полягає в тому, що ці елементи утворюють безмембранні конденсати з поверхневими голографічними хешами, які дозволяють транскрипційним факторам швидко знаходити сайти зв'язування і мінімізувати час пошуку по геному.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Стаття пропонує теоретичну концепцію та математичне моделювання без надання нових ембричних чи експериментальних даних.",
+  "glossary": [
+   {
+    "term": "Flipons",
+    "note": "Ділянки ДНК, які за фізіологічних умов здатні зворотно змінювати свою конформацію на не-B-форми."
+   },
+   {
+    "term": "Intrinsically disordered regions (IDRs)",
+    "note": "Послідовності білків з низькою складністю, які не мають фіксованої тривимірної структури."
+   },
+   {
+    "term": "Membraneless condensates",
+    "note": "Клітинні утворення без мембран, що формуються за участі специфічних білків та нуклеїнових кислот."
+   }
+  ]
+ },
+ "9faf1f1dd3": {
+  "title": "Exploring the Roles of Temperature and Competition in Fennoscandic Holocene Plant Communities Using Dynamic Sedimentary Ancient DNA Models",
+  "abstract": "Ecosystems are constantly responding to shifting environmental conditions, and the observed structure of ecological communities at any given discrete observation timepoint is part of a larger dynamic response. However, we lack long-term time series of ecosystem responses allowing understanding of the processes driving community dynamics. Sedimentary ancient DNA (sedaDNA) offers novel opportunities to link empirical data with ecological processes, providing near continuous records of plant and animal community changes over millennia. Here, we analyzed metabarcoding data from 10 lakes from Northern Fennoscandia, characterizing plant and mammal communities at a temporal resolution of 100 years over several millennia. We used sedaDNA data to test how biotic processes, including temperature-dependent plant growth, competition, shading, and herbivory, may have driven the dynamics of Fennoscandic Holocene plant communities since the Last Glacial Maximum. We compared the explanatory power of ordinary differential equation-based models simulating community changes and including these processes. The fit of the models improved with the consideration of temperature-dependent densification and biotic interactions, most notably shading. When considering individual taxa, the importance of shading and herbivory was greatest for the dwarf shrubs, while tree and shrub taxa were more often best predicted by models without competition. Our study demonstrates how using sedaDNA time series together with process-based inverse modelling can uncover the mechanisms of species response to climate change, offering potential for more realistic predictions.",
+  "journal": "Molecular Ecology",
+  "date": "2026-12-01",
+  "doi": "10.1111/mec.70704",
+  "url": "https://doi.org/10.1111/mec.70704",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.70704",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.70704",
+  "id": "9faf1f1dd3",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "ancient dna"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує дані осадової давньої ДНК з 10 озер Північної Фенноскандії для вивчення динаміки рослинних спільнот голоцену. Основний висновок полягає в тому, що врахування температурно-залежної щільності та біотичних взаємодій, зокрема затінення, покращує моделювання змін екосистем.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на емпіричному аналізі метабаркодингу даних осадової давньої ДНК з 10 озер та використанні моделей на основі звичайних диференціальних рівнянь.",
+  "glossary": [
+   {
+    "term": "Осадова давня ДНК (sedaDNA)",
+    "note": "Генетичний матеріал організмів, що зберігся в осадових породах і використовується для реконструкції минулих екосистем."
+   },
+   {
+    "term": "Метабаркодинг",
+    "note": "Метод швидкого визначення видів за допомогою масового секвенування ДНК з екологічних зразків."
+   }
+  ]
  }
 }

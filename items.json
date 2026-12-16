@@ -12046,5 +12046,367 @@
     "note": "Наукова дисципліна, що займається вивченням музичних інструментів."
    }
   ]
+ },
+ "63a6190542": {
+  "title": "Seagrass meadows rebound when given a break from turtle grazing",
+  "abstract": "New research from Edith Cowan University (ECU) has shown the remarkable recovery potential of seagrass meadows when given a reprieve from turtle grazing.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-16",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html",
+  "id": "63a6190542",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtle"
+  ],
+  "summary": "Нове дослідження Університету Едіт Кован (ECU) показує потенціал відновлення луків морської трави. Це відбувається, коли вони отримують перерву від випасу черепах.",
+  "study_type": "наукове дослідження",
+  "evidence": "low",
+  "evidence_reason": "У тексті наведено лише загальне твердження про результати дослідження без деталей методології та числових даних.",
+  "glossary": [
+   {
+    "term": "seagrass meadows",
+    "note": "Це підводні екосистеми, утворені рослинами, схожими на траву, які ростуть у мілководних морських районах."
+   }
+  ]
+ },
+ "c0cead0538": {
+  "title": "Genomic Epidemiology of Klebsiella pneumoniae Species Complex from Neonatal Bloodstream Infection in Ghana and Nigeria",
+  "abstract": "Neonatal sepsis remains a major cause of morbidity and mortality particularly in low- and middle-income countries. Klebsiella species are leading causes, yet genomic epidemiological data from West Africa remain limited, constraining efforts to inform maternal vaccine development. Blood and cerebrospinal fluid Klebsiella isolates recovered from neonates during routine microbiological investigation between 1st September 2024 and 28th February 2026 at 14 sentinel hospitals across Nigeria (n=9) and Ghana (n=5) underwent whole-genome sequencing with species identification, multilocus sequence typing using Kleborate and phylogenetic analysis performed to assess population structure and clustering. Of 123 isolates, K. pneumoniae predominated (105/123, 85.4%) followed by K. quasipneumoniae (14/123, 11.4%). The remaining isolates comprised K. aerogenes (n=1), K. variicola (n=1) and K. quasivariicola (n=2). Among 120 Klebsiella pneumoniae species complex genomes that passed quality control, 46 sequence types (STs) were identified. ST36 was most frequent (n=17), followed by ST39 and ST530 (n=8 each). Nine STs were shared between countries including global clones, ST147, ST307, ST17, ST15. Resistant determinants were frequent including those associated with gentamicin (aac(3)-IIa, aac(3)-Iid, armA, rmtB) (86/120, 71.7%), amikacin (aph(3')-VI, aac(6')-Ib-cr, armA, rmtB) (72/120, 60.0%), extended-spectrum beta-lactamases (blaCTX-M-15, blaSHV-12) (109/120, 90.8%), and carbapenemases (blaNDM-5, blaNDM-1, blaOXA-232, blaOXA-181) (10/120, 8.3%). Twelve genomic clusters spanning 11 STs comprised 49 isolates (40.8%) from seven sites. Neonatal bloodstream-associated Klebsiella species in Nigeria and Ghana showed substantial genomic diversity, predominantly comprising sentinel-specific lineages. Genomic clustering suggests localized transmission or persistence of related strains, supporting strengthened infection prevention and environmental surveillance to investigate potential transmission pathways.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-15",
+  "doi": "10.64898/2026.12.14.773930",
+  "url": "https://doi.org/10.64898/2026.12.14.773930",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773930v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773930v1.full.pdf",
+  "id": "c0cead0538",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic"
+  ],
+  "summary": "У препринті досліджено геномну епідеміологію комплексу видів Klebsiella pneumoniae, виділених у новонароджених із крові та спинномозкової рідини в Нігерії та Гані. Основним висновком є те, що ізоляти демонструють значне геномне різноманіття з переважанням K. pneumoniae та наявністю генетичних детермінант стійкості до антибіотиків.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, який ще не пройшов незалежну перевірку науковою спільнотою.",
+  "glossary": [
+   {
+    "term": "Мультилокусне секвенування (multilocus sequence typing)",
+    "note": "Метод молекулярного типування для ідентифікації та порівняння штамів бактерій за послідовностями певних генів."
+   },
+   {
+    "term": "Секвенування нового покоління (whole-genome sequencing)",
+    "note": "Технологія визначення повного нуклеотидного послідовно геному організму."
+   },
+   {
+    "term": "Бета-лактамази розширеного спектра (extended-spectrum beta-lactamases)",
+    "note": "Ферменти, які виробляються бактеріями та забезпечують стійкість до багатьох поширених антибіотиків."
+   }
+  ]
+ },
+ "7ec9c6908e": {
+  "title": "Interspecific variation in reproductive and foraging traits for Norwegian raptors",
+  "abstract": "Arctic and boreal raptor communities are likely to be affected by borealization and other climate change related processes, providing a challenge for ecologists interested in predicting future community structure. However, by combining community assembly theory and species traits, we may be able to better predict future communities. In this study, we analyzed reproductive traits and interspecific variation within those traits in relation to diet specialization for 29 raptor species breeding in Norway, together with two skua species and three corvid species used for comparative taxa. We also examined published functional response parameters and used specialization related foraging parameters in an illustrative predator-prey model. Specialist raptors produced larger mean clutch sizes and wider reported clutch size ranges than generalists. Specialists also had a higher proportion of fledged per clutch, but the difference was not statistically significant. These results suggest a relationship between diet specialization and reproductive traits that was also observed within some taxonomic orders. Specialist owls (Strigiformes) had larger mean clutch sizes and wider clutch ranges than generalist owls. Specialist falcons (Falconiformes) also had wider ranges clutch size ranges than generalist falcons, however their mean clutch sizes did not differ significantly. No clear difference in reproduction was observed for specialist and generalist hawks, kites and eagles (Accipitriformes). Corvids expressed clutch sizes similar to that of specialist raptors while having the lowest proportion of fledged per clutch. Differences in foraging traits between specialists and generalists could be distinguished using functional response curves. In the modeled scenarios, a generalist with lower foraging efficiency could coexist with a resident specialist when it had access to prey unavailable to the specialist. The combined empirical and theoretical findings in this study suggest that diet specialization is associated with reproductive traits and may influence the conditions under which predator species invade and coexist.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-15",
+  "doi": "10.64898/2026.06.28.734957",
+  "url": "https://doi.org/10.64898/2026.06.28.734957",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.06.28.734957v5.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.28.734957v5.full.pdf",
+  "id": "7ec9c6908e",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "У цьому дослідженні проаналізовано репродуктивні ознаки та харчову спеціалізацію 29 видів хижих птахів у Норвегії, а також порівняльних таксонів. Дослідження показало, що хижаки-спеціалісти відкладають більші та більш варіативні кладки яєць порівняно з генералістами.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на емпіричних даних щодо 29 видів хижих птахів та теоретичному моделюванні, проте це неопублікований препринт.",
+  "glossary": [
+   {
+    "term": "бореалізація",
+    "note": "Процес зміщення бореальних екосистем у регіони з іншими кліматичними умовами внаслідок зміни клімату."
+   },
+   {
+    "term": "функціональна відповідь",
+    "note": "Зміна кількості спожитої здобичі хижаком залежно від щільності популяції цієї здобичі."
+   },
+   {
+    "term": "спеціалізація за раціоном",
+    "note": "Схильність виду харчуватися обмеженим спектром здобичі."
+   }
+  ]
+ },
+ "23d6c29334": {
+  "title": "Underground scans suggest Pompeii's first excavated villa is larger than previously thought",
+  "abstract": "Nearly 250 years after it was reburied, the first site excavated at Pompeii is revealing new secrets. An international team of archaeologists has found evidence that \"Villa Cicero\" is larger and more complex than previously thought, with additional structures and potentially undiscovered artwork.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-15",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-underground-scans-pompeii-excavated-villa.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-underground-scans-pompeii-excavated-villa.html",
+  "id": "23d6c29334",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "excavated",
+   "archaeologists"
+  ],
+  "summary": "Майже через 250 років після повторного поховання перше розкопане в Помпеях місце відкриває нові таємниці. Міжнародна команда археологів з'ясувала, що вілла Ціцерона є більшою та складнішою, ніж вважалося раніше, і містить додаткові будівлі та потенційно невиявлені твори мистецтва.",
+  "study_type": "Археологічне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на підземних скануваннях та виявлених доказах щодо розміру вілли.",
+  "glossary": [
+   {
+    "term": "Villa Cicero",
+    "note": "Перший розкопаний та згодом повторно похований об'єкт у Помпеях."
+   }
+  ]
+ },
+ "86b1fee5be": {
+  "title": "Dynamical Stability and Habitability in the GJ 3293 System",
+  "abstract": "Orbital stability is an important factor in determining planetary habitability, as it plays a major role in terrestrial planet climate evolution and their overall survival within the system. GJ 3293 is a nearby M-dwarf hosting four known companions. Radial velocity measurements provide minimum planetary mass estimates, where the true mass is a function of the orbital inclination. In this work, we perform a stability analysis of the system, identifying stable inclinations, viable masses, and regions where additional terrestrial planets may persist. Our analysis uncovers two dynamically stable configurations at inclinations of 81 degrees and 88 degrees, corresponding to true masses of $7.695 M_\\oplus$ and $7.605 M_\\oplus$ for habitable zone (HZ) planet GJ 3293 d, respectively. Applying multiple independent mass-radius relationships to these masses results in radius estimates ranging from $1.710 R_\\oplus$ to $2.676 R_\\oplus$, consistent with a terrestrial composition, though a volatile-rich composition cannot be ruled out. Injection-recovery simulations, performed using both minimum mass architecture and simulated true mass configurations, largely exclude the presence of additional Earth-mass planets in the HZ of the system. However, stable regions emerge beyond $0.8$ au. As a Habitable Worlds Observatory Preliminary Input Catalog (HPIC) system, GJ 3293 illustrates the importance of dynamical vetting for potential Habitable Worlds Observatory targets. Finally, we encourage the use of dynamical vetting procedures such as ours to aid in the identification of exoplanetary systems that may host stable orbits for potentially habitable worlds.",
+  "journal": "arXiv (препринт)",
+  "date": "2026-12-14",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.23232v1",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "http://arxiv.org/pdf/2612.23232v1",
+  "pdf_url": "http://arxiv.org/pdf/2612.23232v1",
+  "id": "86b1fee5be",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "habitability",
+   "habitable zone"
+  ],
+  "summary": "Дослідження присвячене аналізу орбітальної стабільності планетної системи біля зорі M-карлики GJ 3293. Автори визначають стабільні нахили та істинні маси для планет, зокрема для планети в зоні придатній для життя, а також оцінюють можливість існування додаткових планет.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, який базується на моделюванні та розрахунках без остаточної перевірки рецензентами.",
+  "glossary": [
+   {
+    "term": "M-карлик",
+    "note": "Маломасивна та холодна зоря спектрального класу M."
+   },
+   {
+    "term": "Радіальна швидкість",
+    "note": "Метод вимірювання руху зорі для виявлення гравітаційного впливу невидимих планет."
+   },
+   {
+    "term": "Динамічна стабільність",
+    "note": "Здатність планетної системи зберігати свої орбіти незмінними та безпечними протягом тривалого часу."
+   }
+  ]
+ },
+ "fd333ee133": {
+  "title": "Terrestrial animal behavioral responses to seismic frequencies and anthropogenic seismic noise",
+  "abstract": "Ground-borne (seismic) vibrations are an important sensory modality for many terrestrial animals, shaping many ecological interactions. Human activities generate widespread anthropogenic seismic noise, and although seismology provides detailed characterizations of these vibration sources, greater integration between animal vibration sensitivity and seismological approaches is needed to understand the ecological consequences. In this Perspective, we synthesize anthropogenic seismic noise characterizations with evidence of vibrational sensitivity across taxa, focusing on studies that quantify frequency ranges. Evidence from amphibians, arthropods, reptiles, mammals, and birds indicates that overlap in frequencies could disrupt communication, movement, reproduction, and predator-prey interactions. We highlight opportunities to broaden taxonomic and geographic scope, incorporate amplitude and temporal dependency alongside frequency information, and combine playback experiments with multimodal sensing to better assess effects on fitness and survival near human activities. To facilitate this, we argue for stronger integration between ecology and seismology.",
+  "journal": "Communications Biology",
+  "date": "2026-12-14",
+  "doi": "10.1038/s42003-026-11406-2",
+  "url": "https://doi.org/10.1038/s42003-026-11406-2",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s42003-026-11406-2.pdf",
+  "pdf_url": "https://www.nature.com/articles/s42003-026-11406-2.pdf",
+  "id": "fd333ee133",
+  "topics": [
+   "Герпетология",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "amphibians",
+   "reptiles",
+   "animal behavioral"
+  ],
+  "summary": "У цій статті розглядається вплив техногенних сейсмічних шумів на поведінку наземних тварин. Головний висновок полягає в тому, що збіг частот антропогенних вібрацій та чутливості тварин різних таксонів може порушувати їхнє спілкування, пересування, розмноження та взаємодію хижак-жертва.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Автори синтезують наявні дані щодо чутливості до вібрацій у різних таксонах без проведення нового експериментального дослідження.",
+  "glossary": [
+   {
+    "term": "Сейсмічні вібрації",
+    "note": "Коливання, що поширюються через ґрунт і слугують важливою сенсорною модальністю для багатьох наземних тварин."
+   },
+   {
+    "term": "Антропогенний сейсмічний шум",
+    "note": "Шум та вібрації земної поверхні, що створюються в результаті людської діяльності."
+   },
+   {
+    "term": "Мультимодальне сенсування",
+    "note": "Одночасне вимірювання чи сприйняття кількох різних типів сенсорних сигналів або подразників."
+   }
+  ]
+ },
+ "ae94794f20": {
+  "title": "The phylogenetic affinities of Chaetognathifera and a new method to assess the robustness of macrosyntenic results",
+  "abstract": "Chaetognathifera, a superphylum comprising Syndermata (Rotifera including Acanthocephala), Micrognathozoa, Gnathostomulida and Chaetognatha, is generally recovered as the sister clade to all other Lophotrochozoa. However, within this group two key phylogenetic questions remain. The first is whether Gnathostomulida or Chaetognatha represent the sister group to Syndermata+Micrognathozoa. The second is the position of the Acanthocephala within Syndermata. Here, we present a phylogenetic and macrosyntenic study of Chaetognathifera with genomic representation from Gnathostomulida, Chaetognatha and Syndermata (including Acanthocephala). For this, we also developed a new jackknifing procedure to assess the robustness of linkage groups inferred by macrosyntenic analyses. We found Gnathostomulida as sister to Syndermata+Micrognathozoa, and Acanthocephala as a derived clade within Syndermata (though the internal relationships of Syndermata remain challenging), corroborated through a variety of gene selection and analysis methodologies. However, we found that macrosynteny was not informative with regards to either question. No linkage groups were robustly recovered across all 3 chaetognathiferan phyla, and no bilaterian ancestral linkage groups could be robustly recovered, indicating that independent chromosomal rearrangements occurred across the superphylum. We strongly suggest that studies of macrosynteny should consider whether linkage groups can be robustly inferred, and present a script to assess this, which can be found at: https://github.com/JFFleming/MacrosyntenicJackknife",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-15",
+  "doi": "10.64898/2026.06.08.730799",
+  "url": "https://doi.org/10.64898/2026.06.08.730799",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.06.08.730799v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.08.730799v2.full.pdf",
+  "id": "ae94794f20",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic"
+  ],
+  "summary": "Дослідження присвячене філогенетичним зв'язкам у межах супертипу Chaetognathifera та оцінці надійності макросинтенних результатів. Автори з'ясували, що Gnathostomulida є сестринською групою до Syndermata+Micrognathozoa, а Acanthocephala утворюють похідну кладну всередині Syndermata, тоді як макросинтенія виявилася неінформативною для вирішення цих питань.",
+  "study_type": "Філогенетичне та макросинтенне дослідження",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, результати якого потребують подальшої перевірки в науковій спільноті.",
+  "glossary": [
+   {
+    "term": "Chaetognathifera",
+    "note": "Супертип тварин, що включає Syndermata, Micrognathozoa, Gnathostomulida та Chaetognatha."
+   },
+   {
+    "term": "Макросинтенія",
+    "note": "Аналіз збереження порядку генів на хромосомах між різними видами."
+   },
+   {
+    "term": "Філогенетика",
+    "note": "Розділ біології, що вивчає еволюційну спорідненість між різними організмами."
+   }
+  ]
+ },
+ "ccffec7c91": {
+  "title": "Paleogenomic insights into Roman Dacia on the edge of the Empire",
+  "abstract": "The Roman province of Dacia was characterized by substantial demographic and cultural connectivity, yet genome-wide data from Roman-period communities remain scarce. We analyzed ancient DNA from 34 individuals from the Apulum-Dealul Furcilor (ADF) necropolis, 14 of whom yielded sufficient genome-wide data for population-genetic analyses. Multiple approaches reveal substantial genetic heterogeneity within the ADF assemblage and within both female and male subsets. When analyzed as pooled subsets, females and males exhibit differentiated allele-sharing patterns supported by multiple analyses. However, individual-level and sensitivity analyses reveal substantial within-subset variation and demonstrate that the magnitude of these differences is sensitive to sample composition. Together, these findings highlight genetic heterogeneity and sex-associated differences in allele sharing within a Roman frontier funerary assemblage, providing a genomic perspective on demographic complexity in a region characterized by historically documented mobility and population interactions.",
+  "journal": "Cell Reports",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.celrep.2026.118367",
+  "url": "https://doi.org/10.1016/j.celrep.2026.118367",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.celrep.2026.118367",
+  "pdf_url": "",
+  "id": "ccffec7c91",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "ancient dna"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує давню ДНК 34 осіб з римського некрополя Апулум-Деаул Фурчілор у провінції Дакія. Головна знахідка полягає у виявленні значної генетичної гетерогенності та відмінностей у розподілі алелів між чоловіками й жінками всередині цієї спільноти.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на аналізі давньої ДНК 34 осіб, з яких лише 14 дали достатньо даних для популяційно-генетичного аналізу.",
+  "glossary": [
+   {
+    "term": "Палеогеноміка",
+    "note": "Науковий напрямок, що досліджує генетичний матеріал давніх організмів за їхніми рештками."
+   },
+   {
+    "term": "Популяційна генетика",
+    "note": "Розділ генетики, що вивчає генетичну структуру популяцій та її зміни з часом."
+   },
+   {
+    "term": "Некрополь",
+    "note": "Велике давнє кладовище або місце поховання."
+   }
+  ]
+ },
+ "afa1c65604": {
+  "title": "Organic Haze Formation in Planetary Atmospheres",
+  "abstract": "Organic hazes formed by atmospheric chemistry influence the climate, composition, habitability, prebiotic chemistry, and observations of planetary atmospheres. Previous reviews have covered haze chemistry in Titan-like, methane-rich atmospheres. However, numerous planetary atmospheres contain gases with oxygen and sulfur heteroatoms, and their incorporation into, and impact on, organic haze has only recently been investigated and remains unrepresented in models. In this article, we review laboratory experiments of haze formation, including oxygen- and sulfur-containing precursors in Solar System- and exoplanet-analog atmospheres. We discuss how the presence of these heteroatoms influences the production, composition, and physical properties of particles. Oxygenated precursors facilitate oxygen incorporation into particles, and at low carbon-to-oxygen ratios oxygen precursors inhibit organic haze formation. Trace amounts of sulfur gases enhance organic haze, and diverse organosulfur molecules are produced that alter the physical properties of the haze. Together, the studies discussed herein demonstrate that Titan models are insufficient to describe the organic haze produced in diverse atmospheres.",
+  "journal": "Annual Review of Physical Chemistry",
+  "date": "2026-11-20",
+  "doi": "10.1146/annurev-physchem-090425-023147",
+  "url": "https://doi.org/10.1146/annurev-physchem-090425-023147",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "afa1c65604",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "habitability",
+   "prebiotic"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається утворення органічного серпанку в атмосфері планет за допомогою лабораторних експериментів із прекурсорами, що містять кисень і сірку. Автори показують, що гетероатоми впливають на властивості часток, а моделі лише для супутника Титан є недостатніми для опису різних атмосфер.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Стаття є оглядом лабораторних експериментів та досліджень щодо утворення органічного серпанку в атмосфері планет.",
+  "glossary": [
+   {
+    "term": "Органічний серпанок",
+    "note": "Аерозольні частинки, утворені внаслідок атмосферної хімії, які впливають на клімат та склад планет."
+   },
+   {
+    "term": "Гетероатоми",
+    "note": "Атоми в органічних молекулах, відмінні від вуглецю та водню, такі як кисень і сірка."
+   },
+   {
+    "term": "Прекурсори",
+    "note": "Вихідні хімічні речовини, які беруть участь у реакціях утворення нових сполук або часток."
+   }
+  ]
+ },
+ "03d4ca10d4": {
+  "title": "An experimental assessment of Oldowan-like and early acheulean-like flake morphology suggests core reduction is a plausible hypothesis for biface innovation",
+  "abstract": "The Acheulean is defined by its enigmatic large bifacial implements—bifaces—which, in eastern Africa, are usually produced on large flake blanks. These are largely absent in preceding Oldowan core-and-flake assemblages. Use-wear studies confirm biface use in butchery and woodworking later in the Acheulean, but similar investigations from its early range have produced inconsistent results. An alternative proposal is that bifaces evolved as specialised core forms that are particularly efficient sources of flakes, but this lacks formal testing. This study starts to explore this gap by comparing the morphology of experimental flakes struck from different core reduction strategies on both cobble and large flake blanks—including Early Acheulean handaxe-like and Oldowan-like forms—to evaluate cutting edge production. The results suggest that flakes struck from large flake blanks under archaeologically-informed constraints produce a greater amount of cutting edge relative to the size of the core at the point of release, with handaxe-like manufacture minimising the tradeoffs associated with large flake blanks. We argue that the use of bifaces as cores is currently a plausible hypothesis for their innovation in the archaeological record, with the choice of different core forms governed by variables related to resource exploitation, landscape use, and mobility.",
+  "journal": "Scientific Reports",
+  "date": "2026-12-01",
+  "doi": "10.1038/s41598-026-80876-5",
+  "url": "https://doi.org/10.1038/s41598-026-80876-5",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-80876-5_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-80876-5_reference.pdf",
+  "id": "03d4ca10d4",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeologically",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження порівнює морфологію експериментальних відколів, отриманих за допомогою різних стратегій скорочення ядрищ, включаючи форми, подібні до ранньоашельських та олдувайських. Результати показують, що виготовлення рубилоподібних виробів мінімізує компроміси, пов'язані з використанням великих заготовок-відколів, що робить гіпотезу про використання біфасів як ядрищ правдоподібною.",
+  "study_type": "Експериментальне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження ґрунтується на порівнянні морфології експериментальних відколів, проте потребує подальших перевірок на археологічних даних.",
+  "glossary": [
+   {
+    "term": "Біфаси",
+    "note": "Великі двосторонньо оброблені кам'яні знаряддя, що характерні для ашельської культури."
+   },
+   {
+    "term": "Олдувайські",
+    "note": "Належать до найдавнішої археологічної культури виготовлення кам'яних знарядь, що передує ашельській."
+   },
+   {
+    "term": "Ядрища",
+    "note": "Камені-основи, з яких сколювали менші шматки (відколи) для створення знарядь."
+   }
+  ]
  }
 }

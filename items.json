@@ -12519,5 +12519,122 @@
     "note": "Метод швидкого визначення видів за допомогою масового секвенування ДНК з екологічних зразків."
    }
   ]
+ },
+ "39f7d7bb15": {
+  "title": "Epizootic Tipping Points: Environmental Viral Feedbacks Predict Amphibian Die‐Offs",
+  "abstract": "Virulent pathogens often circulate in wildlife populations without causing mass mortality, but what distinguishes outbreaks that escalate to die-offs remains poorly understood. We tracked ranavirus epizootics across 40 wood frog breeding ponds over 3 years, where infection was widespread but die-offs occurred in only 13 of 102 pond-years. Models based on viral state received greater support than abiotic and host conditions for subsequent infection prevalence, viral load, and environmental viral concentration (eDNA). Infection prevalence predicted later eDNA concentration throughout epizootics, consistent with continued shedding from infected hosts. In contrast, relationships between eDNA concentration and subsequent infection prevalence and viral load were strongly attenuated when die-off-onset visits were excluded. Dynamic viral trajectories distinguished die-off from non-die-off pond-years more clearly than static pond and host features. Our results point toward a phase-dependent feedback in which pathogen accumulation in the shared environment contributes to the escalation from widespread infection to mass mortality.",
+  "journal": "Ecology Letters",
+  "date": "2026-12-01",
+  "doi": "10.1111/ele.70503",
+  "url": "https://doi.org/10.1111/ele.70503",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/03/27/2026.03.24.714032.full.pdf",
+  "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/03/27/2026.03.24.714032.full.pdf",
+  "id": "39f7d7bb15",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "amphibian",
+   "frog"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню епізоотій ранавірусу у ставках для розмноження лісових жаб упродовж трьох років. Головний висновок полягає в тому, що динамічне накопичення патогена у спільному навколишньому середовищі зумовлює перехід від поширеної інфекції до масової загибелі тварин.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на польовому спостереженні за 40 ставками упродовж 3 років та використанні статистичних моделей.",
+  "glossary": [
+   {
+    "term": "ранавирус",
+    "note": "Тип вірусу, який здатний викликати інфекційні спалахи та загибель земноводних."
+   },
+   {
+    "term": "епізоотія",
+    "note": "Широке поширення інфекційної хвороби серед однієї або кількох видів тварин."
+   },
+   {
+    "term": "eDNA (екологічна ДНК)",
+    "note": "ДНК, яку організми залишають у навколишньому середовищі (наприклад, у воді), що дозволяє виявляти їхню присутність."
+   }
+  ]
+ },
+ "9d0ae5ccc0": {
+  "title": "Assessing Bronze Age Ritual Practices Through Plant Remains: The Sanctuary of Apollo of Abai at Kalapodi (Central Greece)",
+  "abstract": "Archaeobotanical studies in Greece have been a valuable source of information on the plant subsistence and economy from the Upper Paleolithic onwards. Although most assemblages derive from non-ritual contexts, excavations of sanctuaries and temples, complemented with the analysis of textual evidence, help us to reconstruct processes of ritual activities that took place in these particular spaces, which often involve plants and food remains. Despite the development of bioarchaeological studies on ritual sites, early cultic practices, especially communal feasting and offering remain widely unknown. In this context, this paper offers a unique opportunity to investigate the nature and the role of crops in the Late Helladic III sanctuary of Kalapodi, in Central Greece. The analysis of the plant remains recovered in the South Temple 3 of the site revealed large and pure assemblage of crops dominated by barley and lentil, followed by broad bean, bitter vetch, and poppy. This assemblage, deriving from a temple dedicated to Artemis and part of a larger sanctuary complex, contrasts with previous results obtained by H. Kroll in the North Temple devoted to the main deity of the sanctuary, Apollo of Abai. Our results suggest that different crops were associated with specific deities or distinct attendees.",
+  "journal": "Environmental Archaeology",
+  "date": "2026-12-01",
+  "doi": "10.1080/14614103.2026.2746773",
+  "url": "https://doi.org/10.1080/14614103.2026.2746773",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/14614103.2026.2746773?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/14614103.2026.2746773?needAccess=true",
+  "id": "9d0ae5ccc0",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "bronze age",
+   "paleolithic",
+   "excavations"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження аналізує рослинні рештки з пізньоеллладського святилища в Калаподі для реконструкції ритуальних практик епохи бронзи. Аналіз виявив велике скупчення ячменю та сочевиці у Південному храмі, що відрізняється від результатів у Північному храмі та свідчить про зв'язок різних культур із певними божествами.",
+  "study_type": "Археоботанічне дослідження",
+  "evidence": "high",
+  "evidence_reason": "Висновок базується на безпосередньому археоботанічному аналізі рослинних решток, виявлених під час розкопок храму.",
+  "glossary": [
+   {
+    "term": "Археоботаніка",
+    "note": "Наукова дисципліна, що вивчає рослинні залишки з археологічних розкопок для реконструкції взаємозв'язку між людьми та рослинами в минулому."
+   },
+   {
+    "term": "Пізньоелладський період",
+    "note": "Археологічний епохальний період бронзової доби на материковій Греції."
+   }
+  ]
+ },
+ "45ade8a53d": {
+  "title": "Peptides at Vesicle and Mineral Prebiotic Interfaces",
+  "abstract": "The origin of life likely involved a complex interplay between organic molecules and mineral surfaces, yet the molecular details of these interactions remain poorly understood. Over recent decades, considerable research has focused on the individual roles of key biomolecules-such as RNA, lipids, and proteins-in early abiogenesis. As the emergence of life likely involved networks of molecular interactions that collectively shaped early functional assemblies, we focused our study on examination of the ability of peptides-arguably one of the most abundant early polymers-to interact with mineral surfaces and lipid vesicles, which served as proxies for prebiotic interfaces and compartments, respectively. Using peptide libraries constructed from either prebiotically plausible or contemporary amino acids, we demonstrated that while acidic residues drive peptide binding to mineral surfaces (such as to fluorapatite surfaces, studied here), the inclusion of arginine-a basic residue that may have been accessible in specific prebiotic environments-can synergistically enhance the mobilization of bioavailable phosphate from geological reservoirs. Furthermore, we observed a functional divergence in vesicle interactions: While prebiotic alphabets promoted dynamic membrane behaviors such as budding, libraries with \"late\" canonical amino acids helped preserve vesicle integrity against salt-induced collapse. Our findings support the hypothesis that interactions with peptides can elicit changes in both prebiotically relevant minerals and vesicles, which underscores the importance of studying these features as components of a system. Key Words: Origins of life-Peptides-Minerals-Vesicles-Prebiotic compartments-Amino acid alphabet evolution. Astrobiology xx, xxx-xxx.",
+  "journal": "Astrobiology",
+  "date": "2026-11-02",
+  "doi": "10.1177/15311074261502813",
+  "url": "https://doi.org/10.1177/15311074261502813",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1101/2025.06.13.659467",
+  "pdf_url": "",
+  "id": "45ade8a53d",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "prebiotic",
+   "origin of life",
+   "abiogenesis",
+   "prebiotically",
+   "astrobiology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене взаємодії пептидів із мінеральними поверхнями та ліпідними везикулами як моделями пребіотичних інтерфейсів і компартментів. Автори виявили, що кислі залишки забезпечують зв'язування з мінералами, аргінін посилює вивільнення фосфату, а різні набори амінокислот по-різному впливають на поведінку везикул.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження демонструє експериментальні результати щодо взаємодії пептидів з мінералами та везикулами, але базується на лабораторних моделях пребіотичних умов.",
+  "glossary": [
+   {
+    "term": "Везикули",
+    "note": "Крихітні мішечки, утворені ліпідними мембранами, які служили прототипами клітин у добі походження життя."
+   },
+   {
+    "term": "Абіогенез",
+    "note": "Природний процес виникнення живого з неживої матерії."
+   },
+   {
+    "term": "Флюорапатит",
+    "note": "Мінерал, поверхню якого досліджували у зв'язку з пептидами."
+   }
+  ]
  }
 }

@@ -11588,5 +11588,463 @@
     "note": "Метод наукового вивчення життя людей та їхньої культури через безпосереднє спостереження та спілкування."
    }
   ]
+ },
+ "8455b3f20d": {
+  "title": "Natural selection and life history shape the evolution of the vertebrate mutation spectrum",
+  "abstract": "Germline mutation rates vary surprisingly little across vertebrates, but the mutation spectrum differs from species to species. Close relatives have more similar spectra than distant ones, suggesting that DNA damage and repair processes evolve over time, but the molecular and evolutionary causes of this divergence are largely unknown. Here, we use heterozygous sites in 529 vertebrate genomes to show that the mutation spectrum is shaped by both natural selection and life history. Because effective population size determines how effectively selection can overcome genetic drift, we measured how the spectrum covaries with genetic diversity. Across vertebrate orders, genomes with higher diversity contain proportionally more transitions, fewer CA and CG transversions, and consistent shifts in mutational context dependence that are difficult to explain as consequences of GC-biased gene conversion or background selection. Most strikingly, each 10-fold increase in diversity is associated with a 2.5-fold reduction in the relative mutation rates of replication slippage hotspots. When selection is effective, mutation spectra appear to converge toward a shared optimum; when selection is weaker, spectra diverge and acquire features characteristic of defective repair. Generation time and other life-history traits do not explain this effect, but they leave signatures of their own, and larger-bodied species carry proportionately fewer mutations attributable to oxidative damage. Overall, these results suggest that the vertebrate germline mutation spectrum records life history as well as how effectively natural selection has honed DNA replication and repair.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-15",
+  "doi": "10.64898/2026.12.12.773582",
+  "url": "https://doi.org/10.64898/2026.12.12.773582",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773582v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773582v1.full.pdf",
+  "id": "8455b3f20d",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection"
+  ],
+  "summary": "У цьому дослідженні проаналізовано гетерозиготні сайти у 529 геномах хребетних, щоб з'ясувати причини відмінностей у їхніх спектрах мутацій. Автори виявили, що спектр мутацій формується під впливом природного добору та історії життя організмів.",
+  "study_type": "Препринт",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на аналізі великої кількості геномів (529), проте це препринт, який ще не пройшов незалежне рецензування.",
+  "glossary": [
+   {
+    "term": "Мутаційний спектр",
+    "note": "Відносне співвідношення різних типів мутацій у геномі."
+   },
+   {
+    "term": "Гетерозиготні сайти",
+    "note": "Ділянки ДНК, де хромосоми від батька і матері мають різні варіанти нуклеотидів."
+   },
+   {
+    "term": "Генетичний дрейф",
+    "note": "Випадкова зміна частот генетичних варіантів у популяції з покоління в покоління."
+   }
+  ]
+ },
+ "ba5146ea7f": {
+  "title": "Dentistry, violence, proteins and species interbreeding—here are 2026's biggest discoveries in human evolution",
+  "abstract": "Picture a group of Neanderthals in the foothills of what's now known as northern Iraq. One readies a spear and throws. It travels through another Neanderthal's chest and out the back of their shoulder.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-15",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-dentistry-violence-proteins-species-interbreeding.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-dentistry-violence-proteins-species-interbreeding.html",
+  "id": "ba5146ea7f",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "human evolution",
+   "neanderthals",
+   "neanderthal"
+  ],
+  "summary": "У статті розповідається про дослідження людської еволюції у 2026 році. Наводиться приклад із неандертальцями у передгір'ї сучасного північного Іраку та киданням списа.",
+  "study_type": "Новина археології",
+  "evidence": "low",
+  "evidence_reason": "У тексті наведено лише гіпотетичний опис події без посилань на конкретні наукові дослідження.",
+  "glossary": [
+   {
+    "term": "Неандертальці",
+    "note": "Вимерлий вид або підвид людей, що населяв Євразію."
+   }
+  ]
+ },
+ "b9da25ba7f": {
+  "title": "On type specimens of three African anurans (genera Hyperolius, Breviceps, and Hemisus) collected by Ferdinand Krauss in Natal, described by Wilhelm Rapp, and recovered in the Zoological collections of the Tübingen University and in the herpetological collections of the State Museum of Natural History Stuttgart",
+  "abstract": "Wilhelm Rapp described three anuran species in 1842 without, however, designating a type specimen. The specimens were brought from the Natal region of South Africa by Ferdinand Friedrich Krauss and were first catalogued at the Königliches Naturalienkabinett Stuttgart. Recently, when checking the catalogue of amphibians of the Zoological Collection of the University of Tübingen, two Rapp species, Breviceps verrucosus and Hemisus guttatus, surfaced. These specimens are to be considered holotypes by monotypy. We give a brief overview of the history of the collection of anurans in the first half of the 19th century in the south of Africa and briefly summarize the vitae and achievements of Ferdinand Krauss and Wilhelm Rapp, followed by a re-description of the holotypes of Breviceps verrucosus and Hemisus guttatus, and ending with a discussion on the taxonomic implications.",
+  "journal": "Zootaxa",
+  "date": "2026-12-15",
+  "doi": "10.11646/zootaxa.5919.1.6",
+  "url": "https://doi.org/10.11646/zootaxa.5919.1.6",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "b9da25ba7f",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "herpetological",
+   "amphibians"
+  ],
+  "summary": "У статті розповідається про три види безхвостих амфібій з Африки, описаних Вільгельмом Раппом у 1842 році на основі матеріалів Фердінанда Краусса. Нещодавно в колекції Тюбінгенського університету було знайдено голотипи видів Breviceps verrucosus і Hemisus guttatus. Автори наводять історичний огляд, біографії дослідників, переопис голотипів та обговорюють таксономічні наслідки.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Текст чітко описує знахідку історичних голотипів та їхній переопис із посиланням на конкретні музейні колекції.",
+  "glossary": [
+   {
+    "term": "голотип",
+    "note": "Один конкретний екземпляр тварини чи рослини, за яким був офіційно описаний новий вид."
+   },
+   {
+    "term": "таксономія",
+    "note": "Наука про класифікацію та опис біологічних видів."
+   },
+   {
+    "term": "анурани",
+    "note": "Ряд земноводних тварин, що включає жаб і ропух (безхвості амфібії)."
+   }
+  ]
+ },
+ "78760fa9c9": {
+  "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+  "abstract": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
+  "journal": "ScienceDaily · Evolution",
+  "date": "2026-12-15",
+  "doi": "",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+  "id": "78760fa9c9",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "prehistoric"
+  ],
+  "summary": "Вчені підтвердили, що доісторичний хижак завдовжки в метр був найбільшим скорпіоном, який коли-небудь існував на Землі. Ця величезна істота мешкала 415 мільйонів років тому, ще до появи дерев, і, судячи з викопних решток, могла пересуватися між водою та суходолом.",
+  "study_type": "Новина / прес-реліз",
+  "evidence": "moderate",
+  "evidence_reason": "Текст повідомляє про підтвердження вченими викопних решток без посилань на конкретну наукову публікацію чи деталі дослідження.",
+  "glossary": [
+   {
+    "term": "Викопні рештки",
+    "note": "Залишки або сліди древніх організмів, збережені у гірських породах."
+   }
+  ]
+ },
+ "819c420f92": {
+  "title": "Tracking major evolutionary transitions to superorganismality",
+  "abstract": "How do higher-level units of selection evolve, when formerly autonomous lower-level units give up independent reproduction during major evolutionary transitions (METs)? Using comparative developmental transcriptomics across termites with diverse social systems, we resolved a 40-year-old debate on termite social evolution and reconstructed a stepwise history of METs from totipotent workers, which retain full reproductive potential, through repeated, independent evolution of pluripotent workers with reduced reproductive potential to unipotent, sterile workers. An ancestral developmental gene regulatory network (GRN) underlying hemimetabolous insect development, centred on juvenile hormone, ecdysone and TGF-{beta} signalling, was co-opted during social transitions. Totipotent workers with linear development evolved through extension of an ancestral early juvenile stage. Repeated transitions to pluripotent workers, associated with bifurcated development into apterous worker and nymphal dispersal pathways, were driven by heterochronic shifts of linear development GRN expression to earlier stages. In the final step, a conserved endocrine GRN for adult differentiation was co-opted during the evolution of unipotent workers, irreversibly transforming them into colony-level soma. These findings highlight parallels between superorganismal evolution in social insects and organismal evolution in metazoans",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-15",
+  "doi": "10.64898/2026.08.23.746534",
+  "url": "https://doi.org/10.64898/2026.08.23.746534",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.08.23.746534v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.23.746534v2.full.pdf",
+  "id": "819c420f92",
+  "topics": [
+   "Муравьи"
+  ],
+  "terms": [
+   "social insects"
+  ],
+  "summary": "Дослідження присвячене еволюції вищих рівнів відбору та тому, як раніше автономні організми відмовляються від незалежного розмноження. За допомогою порівняльної транскриптоміки термітів вчені реконструювали поетапну історію таких переходів від робітників із повним репродуктивним потенціалом до стерильних робітників.",
+  "study_type": "препринт (не рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Це нерецензований препринт, що використовує порівняльний аналіз транскриптомів термітів для вивчення соціальної еволюції.",
+  "glossary": [
+   {
+    "term": "транскриптоміка розвитку",
+    "note": "Вивчення сукупності всіх молекул РНК, які активні в організмі під час його розвитку."
+   },
+   {
+    "term": "генна регуляторна мережа",
+    "note": "Система взаємодій між генами та регуляторними молекулами, яка керує розвитком організму."
+   },
+   {
+    "term": "гетерохронні зрушення",
+    "note": "Еволюційні зміни у часі або швидкості появи певних ознак під час розвитку організму."
+   }
+  ]
+ },
+ "21cccf90bf": {
+  "title": "Stepping stone to amino acids discovered on Titan",
+  "abstract": "For the first time, astronomers have detected the prebiotic molecule methanimine in the atmosphere of Titan using the Atacama Large Millimeter/submillimeter Array (ALMA). The results have been published in The Astrophysical Journal Letters. Molecules like this were predicted to exist on Titan but not identified—until now. This reinforces the idea of a chemical environment on Titan where abiotic synthesis of organics essential for life—including amino acids and nucleotide bases—may naturally occur.",
+  "journal": "Phys.org · Astrobiology",
+  "date": "2026-12-15",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+  "id": "21cccf90bf",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "prebiotic"
+  ],
+  "summary": "Астрономи вперше виявили пребіотичну молекулу метинімін в атмосфері супутника Сатурна Титана за допомогою комплексу радіотелескопів ALMA. Результати дослідження підтверджують можливість того, що в хімічному середовищі Титана можуть природним шляхом утворюватися органічні речовини, необхідні для життя.",
+  "study_type": "Астрономічне дослідження",
+  "evidence": "high",
+  "evidence_reason": "Відкриття було здійснено за допомогою передових астрономічних спостережень на ALMA та опубліковане у науковому журналі The Astrophysical Journal Letters.",
+  "glossary": [
+   {
+    "term": "Метинімін",
+    "note": "Пребіотична молекула, яку вперше виявили в атмосфері Титана."
+   },
+   {
+    "term": "Абіогенний синтез",
+    "note": "Природне утворення органічних сполук без участі живих організмів."
+   }
+  ]
+ },
+ "3eaf1b19d6": {
+  "title": "Foraging in the Fur: Grooming Movements in Rhesus Macaques Co-opted from Feeding Movements",
+  "abstract": "Abstract Catarrhine primates exhibit a wide range of skilled hand movements, including those used for foraging and grooming, and their evolution attracts ongoing attention. Competing hypotheses are that skilled hand movements evolved for feeding, or that the hand movements of various behaviors evolved independently. The present study addressed these questions by asking whether the movements of grooming of rhesus macaques (Macaca mulatta) are co-opted from feeding movements. We video-recorded free-ranging rhesus macaques in the Cayo Santiago colony of the Caribbean Primate Research Center (CPRC), University of Puerto Rico. Allogrooming (grooming a conspecific), self-grooming, and rhythmic scratching with a hand or foot were compared with a common foraging behavior, geophagy, mining and eating soil. Allogrooming, self-grooming, and foraging occurred in visually mediated bouts that featured numerous comb and brush hand movements directed toward searching for a target in the fur or soil. Once located, the target was grasped between the thumb and index finger in a pincer grip to be placed in the mouth - or less often bitted or licked from the fur. Hand movements were generally directed toward the actor but were also influenced by object-surface features, including fur direction during grooming and the rocks and debris covering soil targets during geophagy. The grooming movements of comb, brush, and grasp were recognizably those used during foraging. Rhythmic scratching with a hand or foot was not visually guided but did employ a comb movement of the digits of the hand or foot. Thus, with the exception of the rhythmicity of scratching, the hand movements of grooming are fundamentally foraging movements. It is proposed that grooming movements are coopted from oromanual feeding movements in macaques, a relationship that may be widespread in other species.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-14",
+  "doi": "10.64898/2026.10.26.761929",
+  "url": "https://doi.org/10.64898/2026.10.26.761929",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.761929v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.761929v2.full.pdf",
+  "id": "3eaf1b19d6",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "Дослідження вивчало походження вправних рухів рук резус-макак під час грумінгу шляхом порівняння їх із харчовою поведінкою (фуражуванням). Головний висновок полягає в тому, що рухи рук під час грумінгу (окрім ритмічного чухання) запозичені з оромануальних рухів харчування.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це не рецензований препринт із обмеженою вибіркою спостережень за однією популяцією тварин.",
+  "glossary": [
+   {
+    "term": "Фуражування",
+    "note": "Пошук та збирання їжі тваринами."
+   },
+   {
+    "term": "Аллогрумінг",
+    "note": "Догляд за шерстю іншої особини свого виду."
+   },
+   {
+    "term": "Геофагія",
+    "note": "Поїдання землі або ґрунту тваринами."
+   }
+  ]
+ },
+ "b4a2496c44": {
+  "title": "Predicting evolutionary shifts driven by demographic stochasticity",
+  "abstract": "Demographic stochasticity can systematically alter natural selection and hence evolutionary outcomes. However, predicting these evolutionary changes analytically remains challenging. Here, we use a linear noise approximation to a stochastic resident environment to obtain an expression for the conditional growth rate of a rare mutant, which we then use to analytically predict the direction and approximate magnitude of stochastic shifts in evolutionary singular strategies. The predicted shift comprises a first-moment contribution associated with the displacement of the stationary resident population mean from its deterministic ecological equilibrium, and a second-moment contribution associated with the interaction between the covariance of the resident fluctuations and the curvature of the mutant growth rate. These contributions can either reinforce or oppose each other, so the magnitude of stochastic fluctuations alone does not determine the direction of the evolutionary response. We demonstrate our method using a consumer--resource model, showing how and why demographic stochasticity can predictably shift selection towards lower or higher consumption rates, with larger departures from the deterministic model at smaller population sizes. Numerical estimates of stochastic singular strategies show strong agreement with the predicted direction and magnitude of these shifts across a broad range of parameters, while stochastic evolutionary simulations support their predicted dependence on population size and the slope of the deterministic selection gradient.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-15",
+  "doi": "10.64898/2026.12.14.773944",
+  "url": "https://doi.org/10.64898/2026.12.14.773944",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773944v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773944v1.full.pdf",
+  "id": "b4a2496c44",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "natural selection"
+  ],
+  "summary": "Демографічна стохастичність може суттєво змінювати природний добір та еволюційні результати, проте аналітично прогнозувати ці зміни складно. Автори використовують лінійне шумове наближення, щоб отримати вираз для умовного темпу росту рідкісного мутанта і передбачити напрямок та величину еволюційних зсувів. Чисельні оцінки та еволюційні симуляції підтвердили надійність запропонованого методу в моделі «споживач-ресурс».",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Це нерецензований препринт, який демонструє метод на основі моделі та підтверджує його чисельними оцінками й симуляціями.",
+  "glossary": [
+   {
+    "term": "Демографічна стохастичность",
+    "note": "Випадкові коливання чисельності популяції, спричинені індивідуальними відмінностями у народжуваності та смертності."
+   },
+   {
+    "term": "Лінійне шумове наближення",
+    "note": "Математичний метод для аналізу флуктуацій навколо детермінованої рівноваги у стохастичних системах."
+   }
+  ]
+ },
+ "58ee108145": {
+  "title": "Intraannual dietary variability in early hominins",
+  "abstract": "The consumption of C 4 resources by early hominins is a major ecological divergence from other African apes. How the diets of hominin individuals vary within and between years is essential to understanding their ecology and how diet relates to morphological and environmental change. Here, we use new carbon isotope data from laser ablation stable isotope analysis and mathematical inversion modeling to investigate how diets vary within the lives of early Pliocene to early Pleistocene hominins from the Turkana Basin, northern Kenya, including Australopithecus anamensis, mid-Pliocene hominins from Lothagam and Lomekwi, Paranthropus aethiopicus, Paranthropus boisei, and Homo, and compare their diets to P. robustus and A. africanus hominin individuals from South Africa. Repeated and substantial intra- and interannual shifts in the proportions of C 4 -based foods are a common feature of early hominin diets as early as ca. 4.1 Ma. Such dietary variability coincides with the appearance of morphological features for heavier chewing and habitual bipedalism at the origin of Australopithecus, and with the evolution of increasingly robust masticatory features in other australopiths, including early Paranthropus. In contrast, P. boisei individuals consume a highly consistent, C 4 -dominated diet over seasons and years, indicating a key aspect of its ecological specialization, unlike the flexible foraging strategy of early Homo, which may have played a role in its extinction. Individual and seasonal dietary flexibility likely played a key role in the ecological strategies of early hominins evolving in seasonal ecosystems, and in the partitioning C 4 resources among diverse communities of hominins and other mammals.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-12-14",
+  "doi": "10.1073/pnas.2617141123",
+  "url": "https://doi.org/10.1073/pnas.2617141123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1073/pnas.2617141123",
+  "pdf_url": "",
+  "id": "58ee108145",
+  "topics": [
+   "Антропогенез",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "hominins",
+   "hominin",
+   "australopithecus",
+   "paranthropus",
+   "foraging"
+  ],
+  "summary": "Дослідження аналізує внутрішньорічну та міжрічну мінливість раціону ранніх гомінінів за допомогою даних про ізотопи вуглецю. Основним висновком є те, що багаторазові та суттєві зміни в споживанні їжі з рослин C4 були загальною рисою для більшості ранніх гомінінів, тоді як P. boisei мав дуже стабільний раціон, що відрізняло його від гнучкої стратегії інших.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на нових даних аналізу стабільних ізотопів та математичному моделюванні.",
+  "glossary": [
+   {
+    "term": "Гомініни",
+    "note": "Триба приматів, яка включає сучасних людей та їхніх вимерлих предків."
+   },
+   {
+    "term": "Лазерна абляція",
+    "note": "Метод локального аналізу складу матеріалу за допомогою лазерного випромінювання."
+   },
+   {
+    "term": "Математичне інверсійне моделювання",
+    "note": "Метод розрахунку первинних параметрів системи на основі наявних вимірюваних даних."
+   }
+  ]
+ },
+ "553a17565f": {
+  "title": "Observations on Surgical Anesthesia of Common Snapping Turtles (Chelydra serpentina) Using Dexmedetomidine, Ketamine, and Sevoflurane",
+  "abstract": "Common snapping turtles (Chelydra serpentina) are the largest non-marine turtle species in the northern United States and Canada. For the present study, a general anesthetic protocol was investigated during intracoelomic implantation of acoustic transmitters. Five male and five non-gravid female turtles were collected in Wareham, MA, USA, between May and July 2025. They were anesthetized the following day for surgery, then released at their original capture location on the day after surgery. Venous blood samples were collected immediately after capture (T1), just prior to and just after anesthesia (T2 and T3), and just prior to release (T4). Turtles received preoperative analgesia (2 mg/kg ketoprofen IM and 0.5 mg/kg morphine IM) in the tail base. Anesthesia was induced with 0.05 mg/kg dexmedetomidine and 5 mg/kg ketamine IV via the dorsal midline caudal (tail) vein. Turtles were ventilated with compressed air at 4 breaths/min, maximum airway pressure of 10 cm H2O, gas flow of 1 L/min, and sevoflurane to effect. Atipamezole (0.5 mg/kg) was administered postoperatively to reverse the effects of dexmedetomidine. If needed, additional medications (naloxone, atropine, epinephrine, doxapram) or Governing Vessel 26 acupuncture were used to facilitate recovery. Depth of anesthesia was assessed every 10 min using a scoring rubric that included nine physical parameters. Venous blood data and heart rates were clinically acceptable in comparison with previous physiologic studies of this species. Immediately after capture (T1), turtles were affected by mild, but significant, relative metabolic acidosis. No significant differences between pre- and postoperative blood data (T2 vs. T3) were observed. Surgical anesthesia was successfully induced in all turtles, and all turtles successfully recovered, with median (range) intubation to extubation interval of 83 (60–147) min.",
+  "journal": "Journal of Herpetological Medicine and Surgery",
+  "date": "2026-12-14",
+  "doi": "10.5818/jhms-d-26-00028",
+  "url": "https://doi.org/10.5818/jhms-d-26-00028",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "553a17565f",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtles",
+   "turtle"
+  ],
+  "summary": "Дослідження описує протокол загальної анестезії із застосуванням дексмедетомідину, кетаміну та севофлурану під час хірургічного впровадження акустичних передавачів у звичайних кайманових черепах. Успішно індуковано та відновлено анестезію у всіх десяти особин без значних відмінностей між до- та післяопераційними показниками крові.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Дослідження включає лише десять особин без контрольної групи, що обмежує силу доказової бази.",
+  "glossary": [
+   {
+    "term": "Дексмедетомідин",
+    "note": "Препарат, який використовується для седації та знеболювання під час анестезії."
+   },
+   {
+    "term": "Севофлуран",
+    "note": "Інгаляційний анестетик, який застосовують для підтримки загальної анестезії."
+   },
+   {
+    "term": "Інтрацеломічний",
+    "note": "Такий, що вводиться всередину порожнини тіла (целому) тварини."
+   }
+  ]
+ },
+ "4bc3ea612a": {
+  "title": "A decorated antler tube from the Early Bronze Age in Santovka in southwestern Slovakia – A possible whistle? Experimental approaches to the original",
+  "abstract": "This archaeological-musicological study is dedicated to the rare find of a decorated tube made of antler, which was excavated at the Early Bronze Age site of Santovka, in southwestern Slovakia and dating to the Maďarovce culture. Findings indicate that it may have belonged to a metallurgist and may have had a possible shamanic function. The spiral-like decorations on the surface of the tube show similarities to those found in the eastern Mediterranean and Eurasian regions. This paper considers whether the artefact might have been used as a whistle. Numerous experiments using various materials (paper, FIMO, elder wood, antler) were carried out to understand how it was manufactured and how it produces sound.",
+  "journal": "Journal of Music Archaeology",
+  "date": "2026-12-02",
+  "doi": "10.1553/jma-004-01",
+  "url": "https://doi.org/10.1553/jma-004-01",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/78/41",
+  "pdf_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/78/41",
+  "id": "4bc3ea612a",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "bronze age",
+   "archaeological",
+   "excavated"
+  ],
+  "archive_2026": true,
+  "summary": "Ця археолого-музикологічна стаття присвячена рідкісній знахідці декорованої трубки з рогу доби ранньої бронзи з поселення Сантовка у південно-західній Словаччині. Дослідження розглядає технологію виготовлення артефакту та перевіряє за допомогою експериментів гіпотезу про те, чи могла ця річ використовуватися як свисток.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Автори провели численні експерименти з різними матеріалами для перевірки звукових властивостей і виготовлення артефакту.",
+  "glossary": [
+   {
+    "term": "Маďarovce culture",
+    "note": "Археологічна культура доби ранньої бронзи, до якої належить знахідка з Сантовки."
+   }
+  ]
+ },
+ "50c35ecaef": {
+  "title": "Molecule selection under prebiotic conditions",
+  "abstract": "Abiogenesis would have been considerably facilitated if there had been mechanisms for selecting molecules useful for the emergence of life. In this theoretical study, a selection mechanism is considered. It is assumed that in a part of an aquifer, molecules are dragged by an alternating groundwater flow, and the retardation factor oscillates synchronously with the flow. The velocity of a molecule in a porous medium is u = v / R, where v is the water velocity and R ≥ 1 is the retardation factor. Molecules can then, in this part of the aquifer, move on average in the direction opposite to the direction of the average water velocity. Hence, molecules can concentrate in certain regions of the aquifer. The alternating groundwater flow is caused by tides, rains or geysers. The oscillations of the retardation factor are due to oscillations of water composition, temperature or pressure. In this special cyclic environment, a continuous chromatographic process can be performed, and separation methods analogous to diverse kinds of chromatography, but with a molecule concentrating process, can be realized. Depending on the molecule properties and on the aquifer, molecules are concentrated in the aquifer or are thrown out of it. Molecules compete or cooperate in the concentration process. Homochiral molecules, surfactants, complementary molecules and molecules that bind (and unbind) to one another can be preferentially concentrated in certain aquifers.",
+  "journal": "International Journal of Astrobiology",
+  "date": "2026-11-30",
+  "doi": "10.1017/s1473550426100421",
+  "url": "https://doi.org/10.1017/s1473550426100421",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DF290B82CE8BD7D8A12D4C9421A8190A/S1473550426100421a.pdf/div-class-title-molecule-selection-under-prebiotic-conditions-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DF290B82CE8BD7D8A12D4C9421A8190A/S1473550426100421a.pdf/div-class-title-molecule-selection-under-prebiotic-conditions-div.pdf",
+  "id": "50c35ecaef",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "prebiotic",
+   "abiogenesis"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується теоретичний механізм відбору та концентрування молекул за пребіотичних умов у пористому середовищі аквіфера. Головний висновок полягає в тому, що завдяки змінному потоку води та коливанням фактора затримки молекули можуть концентруватися в певних регіонах, причому певні типи молекул концентруються переважно.",
+  "study_type": "Теоретичне дослідження",
+  "evidence": "low",
+  "evidence_reason": "Це суто теоретичне дослідження без експериментальних даних чи спостережень.",
+  "glossary": [
+   {
+    "term": "Абіогенез",
+    "note": "Природне виникнення живого з неживої матерії."
+   },
+   {
+    "term": "Фактор затримки",
+    "note": "Показник, що визначає швидкість руху молекули в пористому середовищі відносно швидкості води."
+   },
+   {
+    "term": "Гомохіральні молекули",
+    "note": "Молекули, що мають однакову просторову орієнтацію (хіральність)."
+   }
+  ]
+ },
+ "f08e9696c7": {
+  "title": "Angular harps across the Northern Aegean: New evidence from Dēmētrias and a reassessment of the Dardanos finds",
+  "abstract": "Prompted by the relatively recent identification of a perforated wooden rod fitted with pins in the storerooms of the National Archaeological Museum in Athens, unearthed in 1917 from a lavishly furnished, probably female burial at Dēmētrias (Magnēsia) and indirectly dated to the third century BCE, the author examines the find for the first time and presents its macroscopic characteristics. Particular attention is paid to its close archaeological parallels among the musical-instrument remains from Dardanos, previously identified as inclined lyre yokes belonging to the so-called “40° angular lyre”. The author argues that instead both sets of remains derive from angular harps, thereby challenging the earlier interpretation of the Dardanos finds as lyre yokes, and contends that the surviving archaeological evidence, considered alongside the available iconography, provides a solid basis for the organological documentation and geometric reconstruction of the original instruments.",
+  "journal": "Journal of Music Archaeology",
+  "date": "2026-12-02",
+  "doi": "10.1553/jma-004-03",
+  "url": "https://doi.org/10.1553/jma-004-03",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/90/40",
+  "pdf_url": "https://jma.vlg.oeaw.ac.at/index.php/jma/article/download/90/40",
+  "id": "f08e9696c7",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological",
+   "burial"
+  ],
+  "archive_2026": true,
+  "summary": "У статті вперше досліджується перфорований дерев'яний стрижень із будівель Національного археологічного музею в Афінах, знайдений у Деметріаді та датуваний III століттям до н. е. Автор порівнює його із залишками з Дарданоса та доводить, що обидві знахідки належали кутовим арфам, а не ярмах ліри, як вважалося раніше.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на аналізі нещодавно ідентифікованих археологічних знахідок та порівнянні їх із наявною іконографією.",
+  "glossary": [
+   {
+    "term": "Кутова арфа",
+    "note": "Тип струнного музичного інструмента давнини."
+   },
+   {
+    "term": "Органологія",
+    "note": "Наукова дисципліна, що займається вивченням музичних інструментів."
+   }
+  ]
  }
 }

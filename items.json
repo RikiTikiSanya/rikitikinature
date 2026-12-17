@@ -12802,5 +12802,318 @@
     "note": "Можливість передати значення понять або явищ з однієї культурної чи концептуальної системи в іншу."
    }
   ]
+ },
+ "308e53b8d3": {
+  "title": "Skin microbiomes in Neotropical lizards reflect local habitat yet are distinct from the environment",
+  "abstract": "Skin-associated microbial communities can affect vertebrate health, but the ecological and evolutionary factors structuring the skin microbiota of several vertebrate taxa are poorly understood. We used 16S rRNA sequencing of skin swabs from seven Neotropical lizard species from Costa Rica and Peru to compare cutaneous microbial communities with those of lizard microhabitats. First, we asked whether skin microbiomes differed from those in the environment. Then, we tested a hypothesis of phylosymbiosis. Finally, we leveraged expanded sampling of one species, Anolis aquaticus, to elucidate fine-scale ecological effects of site, habitat type (primary vs. mixed secondary forests), and geographic distance. Skin and environmental samples differed in microbial composition but not alpha diversity. Sampling site explained more variation in microbial community composition than did whether the microbial community was sampled from a lizard or its microhabitat. We found no significant phylogenetic signal in alpha diversity and only nominal beta diversity signal, which did not remain significant after correcting for multiple testing. In A. aquaticus, both site and habitat type were associated with microbial community composition, while geographic distance, sex, body mass, and snout-vent length were unrelated to skin microbial communities. We also detected significant differences in the abundance of lizard skin microbiome taxa, predicted pathways, and Kegg Orthologs between habitat types. Together, our findings suggest that host ecology powerfully shapes Neotropical lizard skin microbiomes, highlighting the potential vulnerability of lizard health in the face of environmental change.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-16",
+  "doi": "10.64898/2026.12.14.773970",
+  "url": "https://doi.org/10.64898/2026.12.14.773970",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773970v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773970v1.full.pdf",
+  "id": "308e53b8d3",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "lizards",
+   "lizard"
+  ],
+  "summary": "Дослідження вивчає мікробіом шкіри семи видів неотропічних ящірок з Коста-Рики та Перу, порівнюючи його з мікробіомом навколишнього середовища за допомогою секвенування 16S rRNA. Основний висновок полягає в тому, що екологія хазяїна та місце відбору проб потужно формують склад мікробіому шкіри ящірок, який відрізняється від екологічного середовища, тоді як філосимбіоз не виявлено.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, результати якого ще не пройшли незалежну наукову експертизу.",
+  "glossary": [
+   {
+    "term": "16S rRNA секвенування",
+    "note": "Метод молекулярної біології, який використовують для ідентифікації та класифікації бактерій за їхньою РНК."
+   },
+   {
+    "term": "Філосимбіоз",
+    "note": "Еволюційний процес, за якого мікробні спільноти змінюються паралельно з філогенетичним родоводом їхніх хазяїв."
+   },
+   {
+    "term": "Альфа- та бета-дивергенція (альфа- і бета-різноманіття)",
+    "note": "Показники, що описують різноманітність видів усередині однієї спільноти або відмінності між різними спільнотами відповідно."
+   }
+  ]
+ },
+ "2cee2f9467": {
+  "title": "A neuromodulated mixture-of-experts model learns reusable strategies for flexible decision making",
+  "abstract": "As food and predators change with the seasons, animals must decide whether to keep a familiar strategy or switch. In the prefrontal cortex (PFC), neuromodulators such as dopamine regulate these decisions. Whether neuromodulation teaches new strategies or reweights existing ones is unclear. In a Neuromodulated Mixture-of-Experts model (NeMoE), a supervisor's neuromodulator-like signals weight experts, each standing for a neural circuit that learns its own strategy. In a seasonal foraging assay, mice and NeMoE stayed longer at a reward port for large rewards, regardless of shock rate, whereas a recurrent network without neuromodulation always stayed there. NeMoE's experts kept their strategies across seasons while its neuromodulators changed how much each was used. In the medial PFC, activity separated seasons mainly by reward size, like NeMoE's supervisor but not its experts, and dopamine adapted after switches to larger reward, like NeMoE's prediction error. Neuromodulation may thus adapt behavior by reweighting existing strategies.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-16",
+  "doi": "10.64898/2026.12.14.773937",
+  "url": "https://doi.org/10.64898/2026.12.14.773937",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773937v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773937v1.full.pdf",
+  "id": "2cee2f9467",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "Дослідження вивчає, як нейромодулятори у префронтальній корі допомагають тваринам обирати стратегії поведінки в умовах, що змінюються. За допомогою нової моделі (NeMoE) та експериментів на мишах встановлено, що нейромодуляція адаптує поведінку шляхом перерозподілу ваги вже наявних стратегій, а не створення нових.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт на основі моделювання та поведінкового тесту.",
+  "glossary": [
+   {
+    "term": "Neuromodulated Mixture-of-Experts model",
+    "note": "Обчислювальна модель, де сигнали, подібні до нейромодуляторів, керують вибором різних експертних нейромереж."
+   },
+   {
+    "term": "Рекурентна мережа",
+    "note": "Тип штучної нейронної мережі, у якій зв'язки між вузлами утворюють спрямований цикл."
+   }
+  ]
+ },
+ "8e1464194b": {
+  "title": "Post-Mismatch Stalling Suppresses Errors in Nonenzymatic RNA Replication",
+  "abstract": "Nonenzymatic processes are thought to have been crucial for RNA replication during the origin of life. However, all currently known nonenzymatic copying processes have such high rates of misincorporation that the propagation of a ribozyme only 30-50 nt long would have been impossible due to an inevitable error catastrophe. A proposed mechanism to alleviate this problem is post-mismatch stalling, in which a mismatch on a growing primer slows the subsequent incorporation step. We have quantified the stalling effect of RNA mismatches using 2-aminoimidazolium-bridged dinucleotides as substrates for RNA primer extension. To explain the variation in stalling observed for different mismatches, we carried out thermodynamic studies of mismatch destabilization and MD simulations of mismatched base-pair conformation. Mismatched primer-template complexes experience a 4-to-36-fold decrease in the maximum rate of primer extension with 2AI-bridged cytidine dinucleotides. Surprisingly, the U:G wobble pair results in a 3-fold increase in the maximum rate of primer extension. Overall, because of stalling, genomes that are replicated without errors will be completed faster than copies with errors, allowing errors to be diluted out over cycles of replication. We suggest that this effect would have significantly increased the amount of genetic information that could have been propagated within primordial protocells.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-16",
+  "doi": "10.64898/2026.12.15.774282",
+  "url": "https://doi.org/10.64898/2026.12.15.774282",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774282v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774282v1.full.pdf",
+  "id": "8e1464194b",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "origin of life"
+  ],
+  "summary": "Дослідження присвячене вивченню неферментативної реплікації RNA та механізму зупинки після невідповідності (post-mismatch stalling), який зменшує кількість помилок під час копіювання. Автори виявили, що невідповідні пари сповільнюють максимальну швидкість подовження праймера у 4–36 разів, за винятком wobble-пари U:G, яка навпаки прискорює цей процес. Це дозволяє геномам без помилок завершуватися швидше та розбавляти помилки впродовж циклів реплікації.",
+  "study_type": "Препринт",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, що містить лабораторні вимірювання та моделювання для конкретної модельної системи без остаточного підтвердження в біологічних умовах in vivo.",
+  "glossary": [
+   {
+    "term": "Неферментативна реплікація",
+    "note": "Процес копіювання RNA без участі білкових ферментів, який вважається ключовим для походження життя."
+   },
+   {
+    "term": "Подовження праймера",
+    "note": "Хімічний процес додавання нових нуклеотидів до зростаючого ланцюга RNA."
+   },
+   {
+    "term": "Молекулярна динаміка (MD simulations)",
+    "note": "Комп'ютерне моделювання фізичних рухів атомів і молекул для вивчення просторової конформації."
+   }
+  ]
+ },
+ "1f6d138d69": {
+  "title": "Resharpening and recycling flakes as a proxy for Neanderthal mobility in the Quina Mousterian",
+  "abstract": "Traditional studies of Quina Mousterian lithic assemblages, reliant on the analysis of discarded tools, are inherently constrained by the biases of final-stage use behavior. This study offers a methodological refinement by focusing on the by-products of tool maintenance: resharpening and recycling flakes. We argue that these flakes serve as a critical proxy for understanding tool life-history and mobility when the parent scrapers are absent from the assemblage. Their identification, based on technological criteria, is corroborated by an independent measurement separating them from core reduction products of the same layer. Our analysis of 896 flakes from the Quina layer 22 at Chez-Pinaud (France) reveals a cyclical maintenance sequence in which resharpening removals hold the working edge at 45°–57° until it can no longer be restored, at which point a recycling removal creates a new but steeper edge (55.5°–66°) that subsequent resharpening brings back to a working angle. By calculating the Theoretical Thickness of the Quina Scraper (TTQS) from large resharpening and recycling flakes, we then identify a marked offset between the thicknesses inferred for the parent scrapers and those of the scrapers discarded at the site. Because retouch on a Quina scraper retreats toward the point of maximum thickness and reaching it marks exhaustion, thickness behaves conservatively over the working life of these tools, unlike the dimensions of a core; the offset therefore cannot be attributed to on-site reduction alone. It is consistent instead with the selective removal of large, still-serviceable scraper-cores from the occupation. This inference concerns tools made on resharpening and recycling flakes and their parent scrapers rather than the assemblage as a whole. These results indicate that the outgoing component of Middle Palaeolithic lithic economies is accessible through debitage, and not only through what was left behind.",
+  "journal": "PLoS ONE",
+  "date": "2026-12-15",
+  "doi": "10.1371/journal.pone.0364302",
+  "url": "https://doi.org/10.1371/journal.pone.0364302",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1371/journal.pone.0364302",
+  "pdf_url": "",
+  "id": "1f6d138d69",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "neanderthal",
+   "palaeolithic"
+  ],
+  "summary": "Дослідження пропонує метод вивчення мобільності неандертальців за допомогою аналізу лусочок від заточування та вторинної переробки знарядь у мустьєрській культурі типу Кіна. Автори з'ясували, що відмінність між товщиною вихідних скребків та викинутих на стоянці вказує на вивезення придатних знарядь із місця стоянки.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження ґрунтується на детальному аналізі 896 лусочок із конкретного шару археологічної пам'ятки у Франції.",
+  "glossary": [
+   {
+    "term": "Мустьєрська культура Кіна",
+    "note": "Археологічний варіант середнього палеоліту, для якого характерна особлива обробка кам'яних знарядь."
+   },
+   {
+    "term": "Дебітаж",
+    "note": "Сукупність відходів та побічних продуктів виробництва кам'яних знарядь."
+   }
+  ]
+ },
+ "1047a6e98e": {
+  "title": "Earliest evidence for large-scale centralized storage during state formation in China (4000–3800 BP)",
+  "abstract": "Centralized storage is considered a key component of early state formation because it enabled the control and redistribution of staple resources. Yet direct evidence for centralized storage remains rare because stored foods are seldom preserved and storage facilities are often difficult to identify. Here, we investigate plant storage and processing at the Late Longshan site of Shizhuang (4000–3800 BP) in the Central Plains of China, immediately preceding the emergence of the earliest regional state, using residue analyses of starch granules, phytoliths, and fungal remains recovered from architectural floors and ceramic vessels. The results reveal abundant cereal husk phytoliths and starch residues within specialized storage buildings, providing the earliest archaeological evidence for a centralized storage complex in China. Stored resources included millet, rice, Job’s tears, Triticeae, and diverse underground storage organs, including lily bulbs, lotus roots, and snake gourd roots, indicating that centralized storage extended beyond cereal grains. Fermentation-related starch damage, yeasts, and molds recovered from ceramic vessels further indicate on-site production of fermented beverages. The association of brewing with large-scale storage raises the possibility that some accumulated agricultural resources were processed into alcoholic beverages for consumption beyond the site. Together with regional settlement patterns, the architectural and microbotanical evidence identifies Shizhuang as a specialized storage complex potentially supporting regional provisioning under emerging political authorities. These findings suggest that the material and organizational foundations of institutionalized staple finance began to develop before the emergence of China’s earliest states.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "date": "2026-12-15",
+  "doi": "10.1073/pnas.2628636123",
+  "url": "https://doi.org/10.1073/pnas.2628636123",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1073/pnas.2628636123",
+  "pdf_url": "",
+  "id": "1047a6e98e",
+  "topics": [
+   "Герпетология",
+   "Археология"
+  ],
+  "terms": [
+   "snake",
+   "archaeological"
+  ],
+  "summary": "Дослідження присвячене аналізу рослинних залишків на пізньолуншанському сайті Шічжуан у Китаї для вивчення раннього формування держави. Основним відкриттям є виявлення найбільш ранніх археологічних доказів існування великомасштабного централізованого сховища зерна та інших продуктів, що передувало виникненню найдавніших регіональних держав.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на прямому аналізі залишків крохмалю, фітолітів та решток грибків з архітектурних підлог і керамічних судин.",
+  "glossary": [
+   {
+    "term": "Фітоліти",
+    "note": "Мікроскопічні мінеральні відкладення кремнезему, що утворюються всередині рослин і зберігаються в ґрунті."
+   },
+   {
+    "term": "Централізоване сховище",
+    "note": "Спеціалізовані будівлі для зосередження, контролю та перерозподілу основних ресурсів."
+   }
+  ]
+ },
+ "572f9f9984": {
+  "title": "Textile Production and Exchange at Archaic Morgantina: New Evidence from Old Excavations",
+  "abstract": "In the late 1950s and early 1960s, the Princeton Archaeological Expedition at Morgantina excavated the remains of a large Archaic-period settlement in east-central Sicily, publishing their findings in a series of preliminary reports in the American Journal of Archaeology. While these reports eloquently described a thriving urban center with close contacts to coastal Greek cities, as evidenced by the presence of impressive numbers of sixth- and fifth-century BCE imports, they made no mention of the remarkable discovery of more than 1,600 loomweights during the same excavations. In this article, I utilize unpublished field notebooks to recontextualize this unique assemblage of weights and demonstrate that at the moment preceding Morgantina’s destruction in the mid fifth century BCE, its elite devoted considerable resources to the production of fine textiles by specialists working in a cluster of buildings at the heart of the ancient settlement. Based on these results, I highlight the importance of weaving to wealth accumulation at this indigenous center and the key role that fine textiles played in exchanges that brought Greek imports to the site during the Archaic period.",
+  "journal": "American Journal of Archaeology",
+  "date": "2026-12-15",
+  "doi": "10.1086/743589",
+  "url": "https://doi.org/10.1086/743589",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "572f9f9984",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "excavations",
+   "archaeological",
+   "excavated",
+   "archaeology"
+  ],
+  "summary": "У статті досліджується виробництво та обмін текстилю в архаїчній Моргантіні на основі раніше неопублікованих польових записів із розкопок 1950-1960-х років. Головний висновок полягає в тому, що еліта поселення напередодні руйнації в середині V століття до н.е. спрямовувала значні ресурси на виробництво якісних тканин спеціалістами, що відігравало ключову роль у накопиченні багатства та грецькому імпорті.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі великої кількості неопублікованих польових матеріалів та понад 1600 знайдених пряслиць з археологічних розкопок.",
+  "glossary": [
+   {
+    "term": "Ткацький тягарець (loomweight)",
+    "note": "Грузик, який використовували у вертикальних ткацьких верстатах для натягування ниток осно́ви."
+   },
+   {
+    "term": "Архаїчний період (Archaic-period)",
+    "note": "Історичний період у розвитку Стародавньої Греції та Середземномор'я приблизно з VIII по V століття до нашої ери."
+   }
+  ]
+ },
+ "e2c8151d87": {
+  "title": "Vectorised tree search for evolutionary inference of millions of sequences",
+  "abstract": "Phylogenetic trees are central to understanding evolutionary processes in biological datasets. However, tree inference is usually performed by rearranging branches one at a time~\\cite{hordijk2005, kozlov2019}, which is slow for large-scale datasets and prohibitive for measuring confidence with Felsenstein's bootstrap~\\cite{felsenstein1985, demaio2025}. Here we present \\method, an optimisation framework for balanced minimum evolution~\\cite{desper2002} that encodes phylogenies as vectors of integers~\\cite{penn2025phylo2vec} so that many rearrangements are scored in parallel on graphics processing units (GPUs). Searching from local to whole-tree scales, \\method\\ never stores the full distance matrix and remains statistically consistent for nearly tree-like data. On simulated data~\\cite{mirarab2015}, \\method\\ matches the accuracy of state-of-the-art minimum-evolution programs up to four orders of magnitude faster, inferring trees of ten million sequences in under an hour on one GPU. For two million SARS-CoV-2 genomes~\\cite{hunt2026}, the tree took 6 minutes on eight GPUs, and bootstrapping showed that a typical genome sat within small supported clades in most months, but not during the Omicron wave. On 4.2 million small-subunit ribosomal RNA sequences~\\cite{chuvochina2026}, \\method\\ recovered the three domains of life without taxonomic constraints, although this single gene left most relationships among closely related sequences unresolved. Vector encodings of trees therefore make routine inference and its uncertainty possible at the scale of genomic databases.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-16",
+  "doi": "10.64898/2026.12.14.773891",
+  "url": "https://doi.org/10.64898/2026.12.14.773891",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773891v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773891v1.full.pdf",
+  "id": "e2c8151d87",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic",
+   "phylogenies"
+  ],
+  "summary": "У статті представлено оптимізаційний фреймворк для збалансованого мінімального еволюційного виведення філогенетичних дерев, який кодує філогенеї у вигляді векторів цілих чисел і дозволяє оцінювати багато перестановки паралельно на графічних процесорах. Дослідження показало, що цей метод досягає точності сучасних програм мінімальної еволюції на чотири порядки швидше, дозволяючи будувати дерева для мільйонів послідовностей за короткий час.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Дані взято з нерецензованого препринту, що описує результати на моделюванні та великих базах даних.",
+  "glossary": [
+   {
+    "term": "Філогенетичне дерево",
+    "note": "Схемне відображення еволюційних взаємозв'язків між різними біологічними видами або послідовностями."
+   },
+   {
+    "term": "Фелсенстейнів бутстреп",
+    "note": "Статистичний метод для оцінки достовірності та надійності груп у філогенетичних деревах."
+   },
+   {
+    "term": "Мінімальна еволюція",
+    "note": "Критерій побудови філогенетичних дерев на основі пошуку топології з мінімальною загальною довжиною гілок."
+   }
+  ]
+ },
+ "105a29b9ba": {
+  "title": "The rights of the Moon and a ‘planetary turn’ for archaeology",
+  "abstract": "This response looks at the rights of the Moon in the face of proposals for lunar mining and permanent habitation. The Moon can be regarded as a being with agency and ecology, rather than an aggregate of minerals to be exploited. I propose that a ‘planetary turn’ in archaeology, building on Gayatri Spivak’s concept of planetarity and Indigenous philosophies of relationality, could foster aspirations for an other-than-human collaborative approach to heritage on both the Moon and Earth.",
+  "journal": "Australian Archaeology",
+  "date": "2026-12-06",
+  "doi": "10.1080/03122417.2026.2749959",
+  "url": "https://doi.org/10.1080/03122417.2026.2749959",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/03122417.2026.2749959?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/03122417.2026.2749959?needAccess=true",
+  "id": "105a29b9ba",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття розглядає права Місяця на тлі пропозицій щодо видобутку корисних копалин і постійного проживання людей. Автор пропонує «планетарний поворот» в археології для формування іншого, нелюдського підходу до спадщини на Місяці та Землі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст є теоретичною відповіддю та пропозицією автора без емпіричних чи кількісних даних.",
+  "glossary": [
+   {
+    "term": "планетарний поворот",
+    "note": "Концепція в археології, що спирається на ідеї планетарності та корінні філософії для переосмислення спадщини."
+   },
+   {
+    "term": "планетарність",
+    "note": "Концепція Гаятрі Співак, яка використовується для осмислення буття поза межами суто людської перспективи."
+   }
+  ]
+ },
+ "2e0f71c19c": {
+  "title": "The ‘Country turn’ in Australian archaeology and the moral obligation to ‘give back’",
+  "abstract": "",
+  "journal": "Australian Archaeology",
+  "date": "2026-12-06",
+  "doi": "10.1080/03122417.2026.2749961",
+  "url": "https://doi.org/10.1080/03122417.2026.2749961",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/03122417.2026.2749961?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/03122417.2026.2749961?needAccess=true",
+  "id": "2e0f71c19c",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття присвячена «сільському повороту» в австралійській археології та моральному обов'язку «віддавати борги» спільнотам. У наданому тексті відсутній реферат, тому основні висновки не можуть бути описані.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст статті та реферат відсутні, що унеможливлює оцінку наукових доказів.",
+  "glossary": []
  }
 }

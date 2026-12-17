@@ -13115,5 +13115,80 @@
   "evidence": "low",
   "evidence_reason": "Текст статті та реферат відсутні, що унеможливлює оцінку наукових доказів.",
   "glossary": []
+ },
+ "295b2c154a": {
+  "title": "Evaluating Fossil Date Calibrations for Hominin Age Estimation",
+  "abstract": "OBJECTIVES: Bayesian tip-dating has increasingly been used to estimate the ages of fossil taxa, including specimens and lineages with uncertain chronology, yet the reliability of such estimates under sparsely or unevenly dated fossil sampling remains poorly understood. Here, we evaluate how the loss of tip age information affects phylogenetic age estimation using a hominin morphological dataset as an empirical case study. MATERIALS AND METHODS: We analyzed a craniodental character matrix of fossil and extant primates using a fixed tree topology and a relaxed morphological clock framework, with fossil terminal ages represented by conservative minimum ages compiled from the literature. Age information was then withheld under varying holdout treatments to assess how accurately these geological ages could be recovered as tip dates became increasingly sparse. RESULTS: Across analyses, reduced age information caused inferred fossil ages to occupy a narrower temporal range than the geological ages of the sampled taxa. Error was not distributed evenly across taxa but was patterned in part by the temporal structure of the dataset, with taxa in more densely sampled portions of the fossil record generally showing greater stability than more temporally isolated taxa. DISCUSSION: These results show that phylogenetic age estimation is strongly influenced by the amount and distribution of dated-fossil sampling. More broadly, they suggest that even when inferred time trees appear internally coherent, sparse or uneven terminal age information can compress the temporal breadth of the fossil record and alter evolutionary interpretations derived from tip-dated analyses.",
+  "journal": "American Journal of Biological Anthropology",
+  "date": "2026-12-01",
+  "doi": "10.1002/ajpa.70417",
+  "url": "https://doi.org/10.1002/ajpa.70417",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "295b2c154a",
+  "topics": [
+   "Эволюция",
+   "Антропогенез"
+  ],
+  "terms": [
+   "phylogenetic",
+   "fossil record",
+   "hominin"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження оцінює надійність філогенетичного визначення віку викопних таксонів за допомогою методів Bayesian tip-dating на основі гомінінового морфологічного набору даних. Результати показують, що зменшення обсягу інформації про вік викопних решток звужує часовий діапазон та спотворює еволюційні інтерпретації.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на емпіричному аналізі одного набору даних приматів із застосуванням моделювання втрати вікової інформації.",
+  "glossary": [
+   {
+    "term": "Bayesian tip-dating",
+    "note": "Метод статистичного аналізу, який використовує вік викопних зразків на кінцях дерева для оцінки часу еволюційних подій."
+   },
+   {
+    "term": "краніодентальна матриця",
+    "note": "Набір даних про анатомічні характеристики черепа та зубів, що використовується для порівняння видів."
+   }
+  ]
+ },
+ "2defdf52ca": {
+  "title": "Artefact Orientation Patterns in Open-Air Contexts: Fabric Analysis from Amanzi Springs, South Africa",
+  "abstract": "Establishing the contextual integrity of archaeological deposits is essential for evaluating whether artefact assemblages can be reliably used to interpret past human behaviour. Fabric analysis, which examines the three-dimensional orientation of elongated artefacts, provides a useful approach for investigating depositional and post-depositional processes. This study compares artefact fabrics from lithic assemblages at Amanzi Springs Area 7, a stratified spring site in the Eastern Cape Province of South Africa, with those of a deflated surface scatter from an erosional context at the nearby Area 3 spring. Contrary to expectations for in situ deposits, the Area 7 assemblages exhibit predominantly isotropic fabrics, characterised by substantial variation in plunge and generally weak bearing concentration, whereas the Area 3 surface scatter displays a strongly planar fabric with low plunge angles and largely unconcentrated bearings. Spatial analysis further demonstrates that assemblage-level fabric indices can obscure structured intra-assemblage variation. At Area 7, local variation corresponds with spring morphology, erosional contacts, and differences in depositional environments between spring facies, while Area 3 exhibits spatial variation in fabric elongation along the sloping surface. Comparison between Areas 7 and 3 suggests a possible mechanism whereby erosion and deflation may produce planar fabrics by reducing vertical variability without imposing strong horizontal alignment, demonstrating that planar fabrics do not always indicate minimally disturbed archaeological surfaces. These results show that fabric shape alone does not provide a direct measure of archaeological integrity, highlighting the importance of interpreting artefact orientations alongside stratigraphic, sedimentological, and geomorphological evidence.",
+  "journal": "Journal of Paleolithic Archaeology",
+  "date": "2026-12-01",
+  "doi": "10.1007/s41982-026-00282-1",
+  "url": "https://doi.org/10.1007/s41982-026-00282-1",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s41982-026-00282-1.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s41982-026-00282-1.pdf",
+  "id": "2defdf52ca",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Це дослідження аналізує тривимірну орієнтацію артефактів (фабричний аналіз) з археологічних пам'яток Аманзі-Спрінгс у Південній Африці для оцінки цілісності відкладень. Головний висновок полягає в тому, що форма фабрики сама по собі не є прямим мірилом археологічної цілісності, оскільки ерозія може створювати пласкі фабрики, а тому орієнтацію артефактів слід інтерпретувати разом із стратиграфічними даними.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на конкретному порівнянні літичних ансамблів з двох ділянок Аманзі-Спрінгс та просторовому аналізі їхніх фабричних індексів.",
+  "glossary": [
+   {
+    "term": "Фабрічний аналіз",
+    "note": "Метод, який досліджує тривимірну орієнтацію подовжених артефактів для вивчення процесів їхнього відкладення."
+   },
+   {
+    "term": "Літичні ансамблі",
+    "note": "Сукупність кам'яних знарядь та артефактів, знайдених разом під час археологічних розкопок."
+   },
+   {
+    "term": "Стратиграфія",
+    "note": "Наука про послідовність і розташування геологічних або археологічних шарів."
+   }
+  ]
  }
 }

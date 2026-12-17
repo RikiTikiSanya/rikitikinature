@@ -3940,44 +3940,6 @@
    }
   ]
  },
- "328c32af29": {
-  "title": "Flashing light modulates insect behavior in a species-specific manner",
-  "abstract": "Light is a powerful tool to study animal behavior.1-3 In contrast to natural light, almost all artificial light exhibits flicker, but most work on insect behavioral responses to light flicker focuses on flicker perceptual detection. We tested photopreference light-choice behavior across a wide range of Drosophila species in response to rhythmically flickering light using custom FLASH (flickering light of actuatable spectral hues) instrumentation and find species-specific behavioral responses and altered time-of-day-ordered behaviors that are evoked by light frequencies far beyond perceptual flicker frequency. Mutant analysis shows that behavioral responses to FLASH rely on all known classes of phototransduction, including Cryptochrome and Rhodopsin-7 expressed directly in brain neurons and the eyes. FLASH behavioral responses are abolished following ablation of the pigment-dispersing factor (PDF)-positive lateral ventral neuron circadian light input hub and in circadian mutants. These results suggest means for designing ecologically friendly light devices for species-specific insect behavioral control.",
-  "journal": "Current Biology",
-  "date": "2026-11-01",
-  "doi": "10.1016/j.cub.2026.10.072",
-  "url": "https://doi.org/10.1016/j.cub.2026.10.072",
-  "kind": "article",
-  "open": true,
-  "oa_url": "https://doi.org/10.1016/j.cub.2026.10.072",
-  "pdf_url": "",
-  "id": "328c32af29",
-  "topics": [
-   "Поведенческая биология"
-  ],
-  "terms": [
-   "animal behavior"
-  ],
-  "archive_2026": true,
-  "summary": "Дослідження вивчає поведінку різних видів дрозофіл у відповідь на ритмічне мерехтіння світла за допомогою спеціального обладнання. Автори виявили, що мерехтливе світло викликає специфічні для кожного виду поведінкові реакції та змінює поведінку залежно від часу доби, причому ці реакції залежать від фототрансдукції та циркадних систем.",
-  "study_type": "Рецензована стаття",
-  "evidence": "high",
-  "evidence_reason": "Дослідження спирається на експериментальні тести з використанням спеціальної апаратури та аналіз мутантів.",
-  "glossary": [
-   {
-    "term": "фототрансдукція",
-    "note": "Процес перетворення світлової енергії на електричні сигнали нервовою системою."
-   },
-   {
-    "term": "криптохром",
-    "note": "Клас світлочутливих білків, які беруть участь у регуляції циркадних ритмів."
-   },
-   {
-    "term": "родопсин-7",
-    "note": "Світлочутливий білок, який експресується в нейронах головного мозку та очах."
-   }
-  ]
- },
  "6b780251d5": {
   "title": "Great ape evolutionary genomics: demography, adaptation and the power of comparative approaches",
   "abstract": "As our closest living relatives, the non-human great apes contextualise human evolution. They are also keystone species with a fundamental role in their ecosystems, but are endangered. Facilitated by advances in sampling, sequencing, computational processing and analysis, innovations in great ape genomics are occurring fast. Here we discuss the latest advances in our understanding of great ape evolution, focusing on demography and genetic adaptation. Demographic insights have transitioned from broad species and subspecies level patterns to the characterisation of fine-scale population level patterns, highlighting gene flow as an important force and revealing migration corridors and barriers that are sometimes shared across species. Genetic adaptation, previously limited to comparisons across broad phylogenetic groups, can now be identified at the fine geographic and ecological scale, exposing important adaptive differences even among closely related populations. A crucial challenge for the field going forward is how to incorporate insights gained from population genomics into meaningful conservation strategies for wild populations.",
@@ -4056,40 +4018,6 @@
    {
     "term": "Імунофлуоресценція",
     "note": "Метод мікроскопії, який використовує антитіла, сполучені з флуоресцентними мітками, для виявлення певних білків у клітинах."
-   }
-  ]
- },
- "090ace88ce": {
-  "title": "Physics-informed learning for collective behavior prediction",
-  "abstract": "",
-  "journal": "Science China Information Sciences",
-  "date": "2026-11-01",
-  "doi": "10.1007/s11432-026-5236-2",
-  "url": "https://doi.org/10.1007/s11432-026-5236-2",
-  "kind": "article",
-  "open": false,
-  "oa_url": "",
-  "pdf_url": "",
-  "id": "090ace88ce",
-  "topics": [
-   "Поведенческая биология"
-  ],
-  "terms": [
-   "collective behavior"
-  ],
-  "archive_2026": true,
-  "summary": "Ця рецензована стаття має назву «Physics-informed learning for collective behavior prediction» та опублікована в журналі «Science China Information Sciences». У доступному тексті відсутній анотований опис або основні висновки дослідження.",
-  "study_type": "Рецензована стаття",
-  "evidence": "low",
-  "evidence_reason": "Текст статті та анотація відсутні у джерелі.",
-  "glossary": [
-   {
-    "term": "Physics-informed learning",
-    "note": "Метод машинного навчання, який використовує закони фізики для покращення точності прогнозування."
-   },
-   {
-    "term": "Collective behavior prediction",
-    "note": "Прогнозування спільної поведінки багатьох об'єктів або систем."
    }
   ]
  },
@@ -4744,31 +4672,6 @@
    }
   ]
  },
- "752c6fdac6": {
-  "title": "A shared interbacterial membrane underlies mycobacterial cording",
-  "abstract": "Virulent mycobacteria grow into mechanically resilient serpentine cords, yet how individual cells coordinate growth, division, and adhesion to form cords remains unknown. Here, combining live-cell fluorescence microscopy with cryo-electron tomography, we show that snapping division generates a shared interbacterial membrane (IBM) between daughter cells, in which each bacterium contributes one leaflet continuous with the inner leaflet of the mycomembrane. During cord formation, the IBM extends laterally as the daughter cells align along a common axis, restricting the outer mycomembrane leaflet largely to the exterior. The increased IBM interleaflet spacing is consistent with the retention of trehalose mycolates in both leaflets. In Mycobacterium tuberculosis, an interleaflet density is associated with the secretion of phthiocerol dimycocerosate and ESX-1 substrates. Our results reveal a multi-bacterial membrane architecture that provides the structural basis for cording and for collective behaviors, including mechanical stability, molecular exchange, phage resistance, and the sequestration of surface-associated virulence factors within the cord interior.",
-  "journal": "Cell",
-  "date": "2026-11-01",
-  "doi": "10.1016/j.cell.2026.11.002",
-  "url": "https://doi.org/10.1016/j.cell.2026.11.002",
-  "kind": "article",
-  "open": true,
-  "oa_url": "https://doi.org/10.1016/j.cell.2026.11.002",
-  "pdf_url": "",
-  "id": "752c6fdac6",
-  "topics": [
-   "Поведенческая биология"
-  ],
-  "terms": [
-   "collective behaviors"
-  ],
-  "archive_2026": true,
-  "summary": "",
-  "study_type": "",
-  "evidence": "",
-  "evidence_reason": "",
-  "glossary": []
- },
  "370ef79659": {
   "title": "Insights into foot loading in Homo naledi from trabecular and cortical bone architecture",
   "abstract": "Homo naledi is a hominin from the Rising Star Cave system in South Africa that shows a mix of human- and ape-like skeletal features ~ 300,000 years ago. The H. naledi foot shows well-developed arches, an adducted and robust hallux, and an orthogonal ankle joint, but with relatively long, curved toes. Here, we present the first analysis of internal trabecular bone structure and metatarsal cross-sectional geometry (CSG) of the H. naledi foot. Using a whole-bone analysis, we quantify the density and alignment of trabecular bone preserved in the talus and first metatarsal (Mt1). We also quantify CSG and external shaft dimensions across all metatarsals. Compared with humans, African apes, and other hominin fossils, H. naledi exhibits a unique pattern of trabecular density and alignment in the talus and Mt1 base. CSG and external shaft dimensions in H. naledi show greater robusticity in the lateral metatarsals (Mt4–5) than medial ones (Mt2-3), resembling recent humans. These patterns indicate habitual bipedal propulsion with greater ankle and midfoot mobility than in recent humans. Overall, the results show a human-like, extended-limb gait well-suited for uneven terrain and/or climbing, but not habitual running.",
@@ -5108,46 +5011,6 @@
    {
     "term": "Седиментологія",
     "note": "Розділ геології, що вивчає осадові гірські породи та умови їх утворення."
-   }
-  ]
- },
- "f5de61d1aa": {
-  "title": "Late Pleistocene Hominin Tooth From Shizitan, Northern China",
-  "abstract": "OBJECTIVES: The present study reports an upper central incisor (I1) dated to approximately 20,000-21,000 years ago. This finding enriches our knowledge of hominin morphology during the Last Glacial Maximum (LGM) and helps construct the evolutionary sequence of Homo sapiens (H. sapiens) over the past 40,000 years. MATERIALS AND METHODS: We provide a detailed description of both metric and non-metric traits of this incisor and conduct comparative analyses with the samples of mid-Middle Pleistocene H. erectus, Neanderthals, fossil H. sapiens before and after the LGM, and recent H. sapiens. RESULTS: In addition to relatively primitive traits including a prominent lingual basal eminence and trace tuberculum dentale, the Shizitan incisor exhibits more derived traits, such as a flat labial surface and a relatively slender root. In terms of crown dimensions, it is more closely aligned with those of recent H. sapiens from East Asia. DISCUSSION: The mosaic of primitive and derived traits of the Shizitan incisor may indicate a gradual evolution of dental traits in East Asia over the past 40,000 years. In particular, the emergence of derived traits such as the flat labial surface at Shizitan suggests that traits commonly found in recent H. sapiens began to appear during the Last Glacial Maximum (LGM). However, the absence of the double-shoveling of incisors in the Shizitan and Dushan Cave populations suggests that population differentiation may not have emerged until the Holocene.",
-  "journal": "American Journal of Biological Anthropology",
-  "date": "2026-11-01",
-  "doi": "10.1002/ajpa.70402",
-  "url": "https://doi.org/10.1002/ajpa.70402",
-  "kind": "article",
-  "open": false,
-  "oa_url": "",
-  "pdf_url": "",
-  "id": "f5de61d1aa",
-  "topics": [
-   "Антропогенез"
-  ],
-  "terms": [
-   "hominin",
-   "homo sapiens",
-   "neanderthals"
-  ],
-  "archive_2026": true,
-  "summary": "Дослідження описує верхній центральний різець пізнього плейстоцену, датований приблизно 20 000–21 000 роками тому, знайдений у Шизитані, на півночі Китаю. Знахідка демонструє мозаїку примітивних та похідних ознак, що свідчить про поступову еволюцію зубних рис у Східній Азії протягом останніх 40 000 років.",
-  "study_type": "Рецензована стаття",
-  "evidence": "high",
-  "evidence_reason": "Стаття містить детальний опис метрологічних та неметрологічних ознак зуба з порівняльним аналізом і опублікована в профільній науковій літературі.",
-  "glossary": [
-   {
-    "term": "Homo sapiens",
-    "note": "Біологічний вид, до якого належить сучасна людина."
-   },
-   {
-    "term": "Last Glacial Maximum",
-    "note": "Період найшвидшого похолодання в останньому льодовиковому циклі."
-   },
-   {
-    "term": "Homo erectus",
-    "note": "Вимерлий вид людей, що вважається попередником пізніших видів людини."
    }
   ]
  },
@@ -5992,79 +5855,6 @@
    }
   ]
  },
- "b3056b45bb": {
-  "title": "A rarefaction approach to identify local introgression in a three population tree",
-  "abstract": "Patterson's D statistic, also known as the ABBA-BABA statistic, is widely used to detect the presence of archaic genome-wide introgression between two non-sister taxa. Patterson's D counts the imbalance between the number of biallelic sites where either the second and third taxa (ABBA site) share the derived allele or the first and third taxa (BABA site) share the derived allele in a four taxa tree. Here, the fourth taxon acts as an outgroup to determine the ancestral allele. When there is no introgression, these counts are expected to be equal, and a discordance between counts suggests introgression from the third taxon into either the first or second. Patterson's D is limited to the detection of genome-wide introgression and exhibits a high false-positive rate when applied to smaller genomic segments. Here, we present a new method, D STatistic with allelic rarefaction (D*), to address these limitations. D* uses multiple lineages and does not require an outgroup to calculate the imbalance between the number of alleles found exclusively in the second and third taxa and the number of alleles found exclusively in the first and third taxa. D* employs a rarefaction technique to correct for unequal sample size and allows multiallelic sites. We use simulations to show that D* has better precision and recall for detecting introgressed segments of DNA when compared to other methods. We conclude by recovering Denisovan DNA related to immune function in modern-day Papuans.",
-  "journal": "Molecular Biology and Evolution",
-  "date": "2026-11-01",
-  "doi": "10.1093/molbev/msag280",
-  "url": "https://doi.org/10.1093/molbev/msag280",
-  "kind": "article",
-  "open": true,
-  "oa_url": "https://academic.oup.com/mbe/article-pdf/43/11/msag280/73795453/msag280.pdf",
-  "pdf_url": "https://academic.oup.com/mbe/article-pdf/43/11/msag280/73795453/msag280.pdf",
-  "id": "b3056b45bb",
-  "topics": [
-   "Антропогенез"
-  ],
-  "terms": [
-   "denisovan"
-  ],
-  "archive_2026": true,
-  "summary": "У статті представлено новий метод D* з алельним вирідженням (rarefaction) для виявлення локальної інтрогресії у трипопуляційному дереві без потреби в аутгрупі. За допомогою симуляцій автори показали, що цей метод має кращу точність і повноту порівняно з іншими методами, і застосували його для виявлення ДНК денисівців у сучасних папуасів.",
-  "study_type": "Рецензована стаття",
-  "evidence": "high",
-  "evidence_reason": "Дослідження використовує симуляції для підтвердження ефективності нового методу та демонструє його результати на реальних біологічних даних.",
-  "glossary": [
-   {
-    "term": "Інтрогресія",
-    "note": "Перенесення генетичного матеріалу між різними видами або популяціями внаслідок схрещування."
-   },
-   {
-    "term": "Статистика D Паттерсона",
-    "note": "Метод, який використовується для виявлення давньої геномної інтрогресії між двома несестринськими таксонами."
-   },
-   {
-    "term": "Вирідження (rarefaction)",
-    "note": "Метод корекції для вирівнювання нерівних розмірів вибірки."
-   }
-  ]
- },
- "5af29088eb": {
-  "title": "Signs of Eagle Predation on a 22‐ kg Adult Primate",
-  "abstract": "OBJECTIVES: Some researchers have adopted a 20 kg upper limit to avian predation on primates, with no confirmed cases exceeding 13 kg. Here, we report evidence of eagle interactions with adult male olive baboons (Papio anubis) and evaluate the implications for understanding past predation pressures during hominin evolution. MATERIALS AND METHODS: Fieldwork was conducted in Réserve Naturelle et Culturelle d'Ennedi, Chad, in February-March 2025. Surveys of sandstone cliffs and talus deposits yielded cranial and postcranial remains of P. anubis, including proximal femora. We measured the superoinferior breadth of each femoral head to estimate body mass using established cercopithecid regression equations. The remains were examined for taphonomic signatures of eagle predation. RESULTS: Our sample of nine individuals includes eight adult males with a mean estimated body mass of 22.2 ± 3.8 kg. We observed punctured orbits in two males, along with a raked scapula, two telling signs of eagle predation and/or feeding activity. One male was associated with a femur, enabling a body mass estimate of 21.8 kg. Postscript: in June 2026, we recovered the cranium and partial skeleton of an adult male with an estimated body mass of 26.2 kg; and again, we observed evidence of talon punctures and severe raking of the scapulae. DISCUSSION: Our findings are consistent with the depredations of Verreaux's eagles (Aquila verreauxii). If confirmed, the interaction exceeds the primate body-mass threshold deemed susceptible to avian predation, indicating that moderately large primates, including some hominins, may have experienced greater avian predation pressure than previously recognized.",
-  "journal": "American Journal of Biological Anthropology",
-  "date": "2026-11-01",
-  "doi": "10.1002/ajpa.70377",
-  "url": "https://doi.org/10.1002/ajpa.70377",
-  "kind": "article",
-  "open": true,
-  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajpa.70377",
-  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajpa.70377",
-  "id": "5af29088eb",
-  "topics": [
-   "Антропогенез"
-  ],
-  "terms": [
-   "hominin",
-   "hominins"
-  ],
-  "archive_2026": true,
-  "summary": "Дослідження описує залишки дорослих приматів, зокрема саців оливкових бабуїнів, зі слідами нападу орлів у Чаді. Головна знахідка вказує на те, що орли можуть полювати на приматів вагою понад 22 кг, що перевищує попередні межі маси тіла для пташиного хижацтва.",
-  "study_type": "Рецензована стаття",
-  "evidence": "moderate",
-  "evidence_reason": "Наявні сліди від кігтів та пошкодження кісток на декількох особинах свідчать про ймовірне пташине хижацтво.",
-  "glossary": [
-   {
-    "term": "Тафономія",
-    "note": "Науковий розділ, що вивчає процеси походження та збереження решток організмів у викопному стані."
-   },
-   {
-    "term": "Церкопітекоїдні",
-    "note": "Родина приматів, до якої належать мавпи Старого Світу."
-   }
-  ]
- },
  "033dd3aa97": {
   "title": "Geoarchaeological evidence of karst instability at Grotta dei Santi: A multi-scalar perspective on cave microclimate and human occupation dynamics",
   "abstract": "Understanding the drivers of occupation patterns at sheltered sites is of primary importance for reconstructing the behavior of Palaeolithic hunter-gatherers. These patterns are often linked to climate oscillations and related environmental factors, yet they frequently fail to explain the complex depositional and behavioral dynamics observed at the site level. Grotta dei Santi (Tuscany, Italy) is an important Palaeolithic site that exemplifies this mismatch between regional climate trends and local site-scale dynamics. The archaeological record documents a complex pattern of intermittent occupations of the cave by Neanderthal groups followed by their definitive abandonment. Both occupation and abandonment occurred during a period when climate and related ecological drivers (such as prey abundance) had not undergone any significant changes and remained generally favorable for settlement. This paper examines the clastic succession of Grotta dei Santi through high-resolution sedimentological data and a process-based analysis. The results demonstrate that the cave's sedimentary infilling accumulated during three main phases, during which geological processes appear to correspond to frequentation and abandonment of the cave. More specifically, these phases correspond to distinct stages of hydrological activity and depositional settings within the cave, documenting a complex evolution culminating in the development of a subterranean swamp where deposition was primarily driven by sediment-laden flows. This evidence suggests that human presence at the site was conditioned and ultimately halted by the cave system's endogenous hydrological evolution, rather than by regional climate patterns.",
@@ -6185,49 +5975,6 @@
    {
     "term": "Гомініни",
     "note": "Триба приматів, яка включає сучасних людей та їхніх вимерлих предків."
-   }
-  ]
- },
- "19d99acbb0": {
-  "title": "The Dadong Paleolithic Site in Helong, Jilin",
-  "abstract": "Located in the Changbai Mountains of Jilin Province, the Dadong site is the largest open-air late Paleolithic site in northeastern China and the broader Northeast Asian region. Excavations from 2021 to 2024 yielded a total of 19,162 lithic artifacts and animal fossils from a high-resolution stratigraphic sequence spanning 50 to 15 ka BP. The continuous archaeological record spans three phases. Phase I (50–30 ka BP) featured a simple core-and-flake industry associated with large mammal fossils. Phase II (28–24 ka BP) documented the emergence of blade technology and early pressure-flaked microblades, alongside tools such as burins and partially ground stone tools. Phase III (17–15 ka BP) marked the maturation of microblade technology, represented by wedge-shaped microblade cores accompanied by burins, end scrapers, and bifacial points. Dominated by obsidian raw materials, these lithic assemblages establish an uninterrupted Paleolithic cultural sequence. The site provides vital physical evidence—including artificial stone features—for reconstructing how lithic technology transitioned from a small-flake industry to blade and microblade technologies, and how hominins adapted ecologically during the Last Glacial period.",
-  "journal": "Chinese Archaeology",
-  "date": "2026-11-01",
-  "doi": "10.1515/char-2026-0002",
-  "url": "https://doi.org/10.1515/char-2026-0002",
-  "kind": "article",
-  "open": false,
-  "oa_url": "",
-  "pdf_url": "",
-  "id": "19d99acbb0",
-  "topics": [
-   "Антропогенез",
-   "Археология"
-  ],
-  "terms": [
-   "hominins",
-   "paleolithic",
-   "excavations",
-   "archaeological",
-   "stone tools"
-  ],
-  "archive_2026": true,
-  "summary": "У статті описано палеолітичну стоянку Дадун у провінції Цзілінь, яка є найбільшою відкрита стоянкою пізнього палеоліту на північному сході Китаю та ширшому регіоні Північно-Східної Азії. Розкопки 2021-2024 років виявили понад 19 000 артефактів та викопних решток тварин у стратиграфічній послідовності від 50 до 15 тисяч років тому, що демонструє еволюцію кам'яної індустрії.",
-  "study_type": "Рецензована стаття",
-  "evidence": "high",
-  "evidence_reason": "Високий рівень доказовості базується на масштабних розкопках із знахідкою понад 19 000 артефактів у чіткій стратиграфічній послідовності.",
-  "glossary": [
-   {
-    "term": "lithic artifacts",
-    "note": "Штучні вироби з каменю, створені стародавніми людьми."
-   },
-   {
-    "term": "microblade technology",
-    "note": "Технологія виготовлення дрібних кам'яних пластинок, які використовувалися як знаряддя праці."
-   },
-   {
-    "term": "stratigraphic sequence",
-    "note": "Послідовність шарів гірських порід або ґрунту, що допомагає встановити вік знахідок."
    }
   ]
  },

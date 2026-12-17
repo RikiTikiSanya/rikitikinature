@@ -13190,5 +13190,75 @@
     "note": "Наука про послідовність і розташування геологічних або археологічних шарів."
    }
   ]
+ },
+ "33c5c03b33": {
+  "title": "Guide-tree bias of whole-genome alignment can mislead phylogenomic analyses",
+  "abstract": "Whole-genome alignment (WGA) is widely used for genome-scale phylogenetic inference, and most scalable WGA pipelines rely on progressive alignment guided by a pre-specified tree. Among progressive whole-genome aligners, Progressive Cactus is a successful state-of-the-art method. However, analyses of real and simulated avian data indicate that guide-tree choice can influence downstream tree inference; star guide trees do not remove this effect and can exacerbate long-branch attraction artifacts. We have developed a consensus strategy based on the Progressive Cactus framework by generating a small set of alternative guide-tree alignments and retaining only homology relationships consistently recovered across all alignments. In simulation experiments, consensus alignments improve precision, bring inferred site-pattern frequency distributions closer to those of the true alignments, and recover more true splits than single guide-tree alignments. In a real landbird (Telluraves) dataset, we observe a strong bias toward single binary guide trees and long-branch attraction for less resolved trees. While the reconstructed tree still depends on the phylogenetic method and taxon sampling, our consensus alignment has no clear bias. We implemented a hierarchical consensus workflow that only locally resolves uncertainty in the guide tree. Therefore, the computational cost increases only moderately, for example by an estimated 68% for a recently published large-scale alignment of more than 300 modern bird (Neoaves) taxa.",
+  "journal": "Molecular Biology and Evolution",
+  "date": "2026-12-01",
+  "doi": "10.1093/molbev/msag307",
+  "url": "https://doi.org/10.1093/molbev/msag307",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag307/74821276/msag307.pdf",
+  "pdf_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag307/74821276/msag307.pdf",
+  "id": "33c5c03b33",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomic",
+   "phylogenetic"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене впливу дерева-гідів на повногеномне вирівнювання та філогенетичний аналіз. Автори з'ясували, що вибір дерева-гіда може спотворювати результати, і розробили консенсусну стратегію для підвищення точності вирівнювань.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Висновки базуються на результатах моделювання та аналізі реальних даних птахів.",
+  "glossary": [
+   {
+    "term": "Повногеномне вирівнювання",
+    "note": "Метод порівняння повних послідовностей геномів між різними організмами."
+   },
+   {
+    "term": "Філогенетичний аналіз",
+    "note": "Метод реконструкції еволюційних взаємозв'язків між живими організмами."
+   },
+   {
+    "term": "Довгогілкове притягнення",
+    "note": "Філогенетичний артефакт, при якому еволюційно віддалені гілки помилково групуються разом."
+   }
+  ]
+ },
+ "afa1299f4d": {
+  "title": "Funerary Amulets from the Kom el-Hisn Magazine, Heliopolis. An analytical study of their meaning in Ancient Egyptian Religion",
+  "abstract": "The research studies 87 funerary amulets which were discovered in the Saite Heliopolis Cemetery and kept in the Kom el-Hisn Magazine, Mataria-Ain-Shams District of Antiquity (ancient Heliopolis), Cairo. In this work, funerary amulets are defined as any amulet found in graves as part of burial rituals, regardless of whether the owner used it in life. Based on the archaeological analysis concerning materials, colours, placements, and shapes of these funerary amulets, the study suggests that they kept their funerary significance in burial rites despite their small size, simple materials, and absence of inscription; for example, the biological abilities of specific animals may have been enough to activate the magical power of their funerary amulets. Some of these amulets were specifically crafted to ward off dangers and protect the deceased in the journey to the afterlife.",
+  "journal": "The Journal of Egyptian Archaeology",
+  "date": "2026-12-01",
+  "doi": "10.1177/03075133261495099",
+  "url": "https://doi.org/10.1177/03075133261495099",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "afa1299f4d",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "burial",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене 87 похоронним амулетам із Саїського цвинтаря в Геліополі, які зберігаються в сховищі Ком ель-Хісн. Головний висновок полягає в тому, що ці амулети зберігали своє похоронне значення в ритуалах завдяки матеріалам, кольорам, формі та біологічним здібностям тварин, попри малий розмір і відсутність написів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на аналізі конкретної знахідки 87 амулетів із певного цвинтаря та їхніх фізичних характеристик.",
+  "glossary": [
+   {
+    "term": "Похоронні амулети",
+    "note": "Амулети, знайдені в могилах як частина похоронних ритуалів, незалежно від їх використання за життя власника."
+   }
+  ]
  }
 }

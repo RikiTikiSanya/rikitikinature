@@ -12383,5 +12383,424 @@
     "note": "Мінерал, поверхню якого досліджували у зв'язку з пептидами."
    }
   ]
+ },
+ "45d1bd5df6": {
+  "title": "A new troglomorphic species of the genus Tiwaripotamon Bott, 1970 (Decapoda: Brachyura: Potamidae) from the island-isolated limestone/karst caves of Tra Ngo Island, Van Don Archipelago, northern Vietnam",
+  "abstract": "A new troglomorphic species of the long-legged semi-terrestrial potamid genus Tiwaripotamon Bott, 1970 from the Trà Ngọ Island, Vân Đồn Archipelago, referring to the territory of the Cái Lim area of the Bái Tử Long National Park (northern Vietnam) is described based on an integrative approach. The crabs were found inside island-isolated limestone/karst caves and associated freshwater reservoirs, showing some morphological adaptations to a subterranean lifestyle, such as faded coloration and elongated ambulatory legs (particularly the meri and dactyli), although their eyes still remain developed with black cornea. The new species, Tiwaripotamon baitulongensis sp. nov., is morphologically and phylogenetically closely related to T. edostilus Ng & Yeo, 2001, T. pluviosum Do, Shih & Huang, 2016, and T. caeruleum Dang & Do, 2025, but can be distinguished by the coloration, shape and proportions of the carapace and ambulatory legs, the shape of terminal segment of G1 and genetically. These crabs likely represent a case of allopatric (island) isolation/speciation, having diverged from their closest congeners following the post-glacial sea-level rise that separated the Trà Ngọ Island and the Vân Đồn Archipelago from the mainland and nearby Cát Bà Archipelago.",
+  "journal": "Zootaxa",
+  "date": "2026-12-16",
+  "doi": "10.11646/zootaxa.5919.2.3",
+  "url": "https://doi.org/10.11646/zootaxa.5919.2.3",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "45d1bd5df6",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetically",
+   "speciation"
+  ],
+  "summary": "У статті описано новий трогломорфний вид прісноводних крабів роду Tiwaripotamon із вапнякових печер острова Тра-Нго на півночі В'єтнаму. Новий вид виявили за допомогою інтегративного підходу, і він демонструє морфологічні адаптації до підземного способу життя, зокрема видовжені ходильні ноги.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на описі нового біологічного виду із застосуванням інтегративного підходу в рецензованому науковому журналі.",
+  "glossary": [
+   {
+    "term": "Трогломорфний",
+    "note": "Такий, що має морфологічні пристосування до життя у підземних середовищах, наприклад, у печерах."
+   },
+   {
+    "term": "Аллопатричне видоутворення",
+    "note": "Утворення нових видів у результаті географічної ізоляції популяцій одна від одної."
+   },
+   {
+    "term": "Карапакс",
+    "note": "Твердий верхній панцир, який захищає передню частину тіла ракоподібних."
+   }
+  ]
+ },
+ "416c45f61a": {
+  "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+  "abstract": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
+  "journal": "ScienceDaily · Human evolution",
+  "date": "2026-12-16",
+  "doi": "",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+  "id": "416c45f61a",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "ancient humans",
+   "early human",
+   "stone tools"
+  ],
+  "summary": "Вчені з'ясували, що витончені кам'яні знаряддя у центральному Китаї датуються 146 000 років тому. Це відкриття демонструє несподівано високі технологічні здібності давніх людей під час жорстокого льодовикового періоду та ставить під сумнів давні припущення про ранні людські інновації.",
+  "study_type": "Наукова новина",
+  "evidence": "moderate",
+  "evidence_reason": "Текст описує результати наукового відкриття без деталей щодо методології дослідження.",
+  "glossary": []
+ },
+ "4eef2e28e4": {
+  "title": "What can a cartwheeling snake teach us about evolution?",
+  "abstract": "Deep in a national park in Malaysia, a small, brown snake sits among the leaf litter. It's shy and nocturnal, and when it emerges above ground, it lies low—until something touches its back.",
+  "journal": "Phys.org · Evolution",
+  "date": "2026-12-16",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-cartwheeling-snake-evolution.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-cartwheeling-snake-evolution.html",
+  "id": "4eef2e28e4",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake"
+  ],
+  "summary": "У національному парку в Малайзії мешкає невелика коричнева змія, яка веде нічний спосіб життя. Коли до її спини щось торкається, вона реагує певним чином, хоча головних висновків про еволюцію в наданому тексті не наведено.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "Наданий текст є лише коротким анонсом і не містить результатів наукового дослідження.",
+  "glossary": []
+ },
+ "b626de7f01": {
+  "title": "A controlled test of risk-dependent immune investment in a clonal ant",
+  "abstract": "Biological systems often benefit from distributing defences unevenly, concentrating protection where risk is highest. In social insects, this logic has motivated the hypothesis that individuals performing tasks associated with higher pathogen exposure, such as foraging, should invest more in constitutive immune defences. However, testing this hypothesis has been difficult because behavioural roles typically covary with age, genotype and infection history. Here, we exploit the unique biology of the clonal raider ant Ooceraea biroi to test for risk-dependent immune investment under controlled conditions. In this species, genetically identical, age-matched individuals spontaneously diverge in behaviour, generating differences in infection risk while eliminating major confounds. We annotated the O. biroi immune gene repertoire, sequenced the transcriptomes of 77 ants differing in behaviour and combined individual behavioural tracking with transcriptomic, functional and survival-based measures of immunity. Despite clear behavioural specialization, forager-like ants showed no increase in constitutive immune investment across all measures. These results indicate that differences in behaviours associated with infection risk alone are not sufficient to generate prophylactic immune differentiation among individuals, even under conditions that could favour it.",
+  "journal": "Proceedings of the Royal Society B Biological Sciences",
+  "date": "2026-12-16",
+  "doi": "10.1098/rspb.2026.2130",
+  "url": "https://doi.org/10.1098/rspb.2026.2130",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1098/rspb.2026.2130",
+  "pdf_url": "",
+  "id": "b626de7f01",
+  "topics": [
+   "Муравьи",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "ant",
+   "social insects",
+   "ants",
+   "foraging"
+  ],
+  "summary": "У дослідженні перевірялося, чи інвестують клональні мурахи, які виконують більш ризиковані завдання (наприклад, фуражирування), більше у свою імунну систему порівняно з іншими особинами. Всупереч гіпотезі, мурахи з поведінкою фуражирів не показали підвищеного імунного захисту, що вказує на недостатність самої лише різниці в поведінці для імунного диференціювання.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на контрольованих умовах з використанням генетично ідентичних особин, секвенуванні транскриptомів та комбінуванні поведінкового трекінгу з функціональними імунними вимірюваннями.",
+  "glossary": [
+   {
+    "term": "фуражирування",
+    "note": "Пошук та збір їжі тваринами в природному середовищі."
+   },
+   {
+    "term": "транскриптом",
+    "note": "Сукупність усіх молекул РНК, які синтезуються клітиною або організмом у певний момент часу."
+   }
+  ]
+ },
+ "b9e2e738be": {
+  "title": "Archaeologists retrieve and preserve most complete Indigenous pottery vessel ever found in Turks and Caicos",
+  "abstract": "Several years ago, Mark Parrish, a former conch farmer turned ecotourism operator, was exploring a partially submerged cave in the Turks and Caicos in the Caribbean region. He and a friend, John Garvin, were swimming through sunken chambers in the cave, equipped with specialized underwater caving equipment, when they discovered a large clay bowl just below the waterline that had neatly split down the middle.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-16",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-archaeologists-indigenous-pottery-vessel-turks.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-archaeologists-indigenous-pottery-vessel-turks.html",
+  "id": "b9e2e738be",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeologists"
+  ],
+  "summary": "Кілька років тому екотуристи Марк Перріш та Джон Гарвін досліджували затоплену печеру на острові Теркс і Кайкос у Карибському регіоні. Під час занурення вони виявили велику глиняну чашу, яка акуратно розкололася навпіл трохи нижче ватерлінії.",
+  "study_type": "Археологічна знахідка",
+  "evidence": "low",
+  "evidence_reason": "Текст описує поодиноку випадкову знахідку в печері без детального наукового дослідження чи статистичного аналізу.",
+  "glossary": []
+ },
+ "555d9adde0": {
+  "title": "When faced with an unsolvable problem, dogs look to their humans sooner than cats",
+  "abstract": "Many studies have established that cats and dogs can communicate with their owners. However, how and when they do it differ. A new study, published in Applied Animal Behaviour Science, suggests that when cats and dogs can't solve a problem, dogs may seek out human reassurance earlier than cats, but both tend to look to their humans eventually.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-16",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-unsolvable-problem-dogs-humans-sooner.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-unsolvable-problem-dogs-humans-sooner.html",
+  "id": "555d9adde0",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behaviour"
+  ],
+  "summary": "У новому дослідженні порівнювалося спілкування собак і котів із власниками при зіткненні з нерозв'язною проблемою. Результати показують, що собаки можуть шукати підтримки в людини раніше, ніж коти, проте згодом обидва види звертаються до людей.",
+  "study_type": "наукове дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Твердження ґрунтується на одному новому дослідженні, опублікованому в науковому виданні.",
+  "glossary": []
+ },
+ "b513bc0f2e": {
+  "title": "Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint",
+  "abstract": "Light reflected from shimmering seas of exoplanets could signal habitability. Scientists tested the technique by turning the robotic gaze of NASA's OSIRIS-APEX spacecraft to Earth. The results were published in Nature.",
+  "journal": "Phys.org · Astrobiology",
+  "date": "2026-12-16",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
+  "id": "b513bc0f2e",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "habitability"
+  ],
+  "summary": "Вчені випробовували нову методику пошуку морів на екзопланетах за відбитим світлом, спрямувавши космічний апарат NASA OSIRIS-APEX на Землю. Результати дослідження були опубліковані в журналі Nature та показали, що блиск земних океанів може сигналізувати про придатність планети для життя.",
+  "study_type": "Наукове дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження опубліковане в авторитетному науковому журналі Nature та перевірене на реальних даних Землі.",
+  "glossary": [
+   {
+    "term": "екзопланета",
+    "note": "Це планета, яка обертається навколо будь-якої іншої зорі, а не навколо нашого Сонця."
+   },
+   {
+    "term": "придатність для життя",
+    "note": "Це умова, за якої планета здатна підтримувати існування живих організмів."
+   }
+  ]
+ },
+ "ea88bfd717": {
+  "title": "Release of Evolutionary Constraint Contributes to Decapod Carcinization",
+  "abstract": "Carcinization, the convergent evolution of crab-like forms from shrimp-like ancestors, raises the question of how internal organs adapt during repeated morphological transitions. We investigated cardiac remodeling by integrating structural and functional analyses of the decapod heart with molecular and phylogenetic characterization of the giant elastic protein I-connectin in the American lobster and the snow crab. Decapod hearts lack an atrium and instead use an extracardiac, ligament-driven mechanism for ventricular expansion. Physiological measurements confirmed conserved, suction-based diastolic filling, indicating reduced passive stretch demands on myocardial I-connectin. Ultrastructural and molecular data showed that crabs possess longer sarcomeres and a markedly larger I-connectin isoform with an expanded PEVK-1 region. Comparative genomic analyses revealed substantial PEVK-1 length variation across decapod lineages, demonstrating exceptional evolutionary plasticity in myocardial extensibility. These findings identify a biomechanical context that relaxes structural constraints on I-connectin, enabling repeated remodeling of cardiac architecture during carcinization.",
+  "journal": "Molecular Biology and Evolution",
+  "date": "2026-12-15",
+  "doi": "10.1093/molbev/msag322",
+  "url": "https://doi.org/10.1093/molbev/msag322",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1093/molbev/msag322",
+  "pdf_url": "",
+  "id": "ea88bfd717",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "convergent evolution",
+   "phylogenetic"
+  ],
+  "summary": "Дослідження присвячене карцинізації — еволюційному перетворенні форми ракоподібних на крабоподібну з урахуванням перебудови серця. Вчені з'ясували, що зменшення навантаження на серцевий м'яз дозволяє еластичному білку I-коннектину змінюватися, сприяючи еволюції серцевої архітектури.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження поєднує структурні, функціональні, молекулярні, філогенетичні та порівняльно-генівні аналізи.",
+  "glossary": [
+   {
+    "term": "Карцинізація",
+    "note": "Еволюційний процес, під час якого некрабоподібні предки багаторазово перетворюються на форми, подібні до крабів."
+   },
+   {
+    "term": "I-коннектин",
+    "note": "Гігантський еластичний білок, що бере участь у будові міокарда та визначає його здатність до розтягнення."
+   },
+   {
+    "term": "Саркомери",
+    "note": "Структурні одиниці м'язових волокон, довжина яких відрізняється у різних видів ракоподібних."
+   }
+  ]
+ },
+ "cb9f6b6c44": {
+  "title": "For Biological Anthropology, 2025 Marked a Significant Point of Transition",
+  "abstract": "Last year may well have been a watershed moment for biological anthropology and the academy in the United States, and possibly for much of the world. Following on the momentum from previous years, biological anthropologists published an incredible range of high‐quality research that advanced our understanding of human variation (with implications for our health and understanding of the evolutionary past), ecology, primatology, and paleoanthropology. In conjunction with this scientific research, bioanthropologists brought more humanity to the discipline through community engagement, pedagogy, and recommendations from task forces and committees. But as this academic work was published, the societal and political environment in the United States shifted dramatically away from the intellectual trajectory of our discipline. We bring to this year‐in‐review a few vignettes from the history of the American Association of Biological Anthropologists to provide some motivation and hope as the discipline confronts the consequences of this immense societal change.",
+  "journal": "American Anthropologist",
+  "date": "2026-12-15",
+  "doi": "10.1111/aman.70148",
+  "url": "https://doi.org/10.1111/aman.70148",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "cb9f6b6c44",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "paleoanthropology"
+  ],
+  "summary": "У статті обговорюється стан біологічної антропології у США та світі, де дослідники опублікували багато якісних робіт про людську варіативність, екологію, приматологію та палеоантропологію. Водночас суспільний і політичний клімат у США різко змінився, розійшовшись з інтелектуальною траєкторією дисципліни, через що історія Американської асоціації біологічних антропологів наводиться для мотивації та надії.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст є оглядовою статтею та редакційним матеріалом без описаного емпіричного чи експериментального дослідження.",
+  "glossary": [
+   {
+    "term": "палеоантропологія",
+    "note": "Наука, що вивчає викопні залишки та еволюцію давніх людей."
+   },
+   {
+    "term": "приматологія",
+    "note": "Розділ зоології, який вивчає приматів, включаючи їхню поведінку та еволюцію."
+   }
+  ]
+ },
+ "8491517e9a": {
+  "title": "How crocodile tail scales could help monitor environmental stress",
+  "abstract": "Chemical pollution from agriculture and urban development is a concern in aquatic ecosystems on Mexico's Yucatán Peninsula. As a predator at the top of the food chain, Morelet's crocodile (Crocodylus moreletii) is an important indicator species. Although analyses of environmental samples can reveal the extent of pollution, they cannot tell us how it affects the crocodiles living there. An international research team from Japan, Mexico and the U.K. focused on the scutes (scale-like structures) on the tail, from which small tissue samples can be collected without killing the crocodiles. The study was published in Comparative Biochemistry and Physiology Part C: Toxicology & Pharmacology.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-16",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-crocodile-tail-scales-environmental-stress.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-crocodile-tail-scales-environmental-stress.html",
+  "id": "8491517e9a",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "crocodile",
+   "crocodiles"
+  ],
+  "summary": "На півострові Юкатан у Мексиці хімічне забруднення загрожує водним екосистемам, де крокодил Морелета слугує важким індикаторним видом. Міжнародна команда дослідників зосередилася на використанні луски хвоста для збору тканин без умертвіння тварин, щоб оцінити вплив забруднення на живих крокодилів.",
+  "study_type": "Наукове дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження опубліковане у науковому журналі, проте в тексті наведено лише загальний опис методу без детальних кількісних результатів.",
+  "glossary": [
+   {
+    "term": "скюти",
+    "note": "Це схожі на луску структури на шкірі тварин, наприклад на хвості крокодила."
+   },
+   {
+    "term": "індикаторний вид",
+    "note": "Це вид тварин або рослин, за станом якого можна оцінювати екологічний стан навколишнього середовища."
+   }
+  ]
+ },
+ "c3bc810686": {
+  "title": "Tracing early life in the Archean successions of India: a review of the palaeobiological evidence",
+  "abstract": "The Indian Archean cratons preserve one of the world’s oldest volcano-sedimentary records (>3.5 Ga), and provide a globally significant archive for reconstructing early Earth environments and the evolution of the biosphere. This review synthesizes five decades of research on the palaeobiological record of the Indian Archean cratons, integrating evidence from morphology, spectroscopy and stable-isotope studies to evaluate the nature, preservation and significance of Archean biosignatures. Evidence from the Singhbhum, Dharwar and Bundelkhand cratons demonstrates that the Indian Archean successions preserve a diverse suite of Precambrian biosignatures, including stromatolites, microbial mat textures, putative microfossils, carbonaceous matter and carbon- and iron-isotopic signatures. The Dharwar Craton contains the most diverse and best-preserved morphological biosignatures and isotopic ratios, whereas the Singhbhum Craton preserves stromatolites and putative microfossils, together with carbon- and iron-isotope evidence. Recent discoveries from the Bundelkhand Craton extend the Indian Archean fossil record, providing evidence for microbial ecosystems, anaerobic iron oxidation and anoxygenic photosynthesis. These biosignatures indicate that diverse microbial ecosystems flourished and contributed to carbon and iron biogeochemical cycling prior to the Great Oxidation Event (GOE). Collectively, these fossil localities demonstrate the exceptional palaeobiological potential of Indian Archean successions and provide an important framework for understanding the diversity, preservation and evolution of Earth’s earliest biosphere. Compared with the classic Archean successions of South Africa, Western Australia, Greenland, and Canada, the Indian record provides an important link between the oldest debated biosignatures and younger, better-preserved microbial ecosystems. Yogmaya Shukla [yogmayashukla@bsip.res.in], Birbal Sahni Institute of Palaeosciences, 53 University Road, Lucknow–226007, India.",
+  "journal": "Alcheringa An Australasian Journal of Palaeontology",
+  "date": "2026-12-06",
+  "doi": "10.1080/03115518.2026.2751638",
+  "url": "https://doi.org/10.1080/03115518.2026.2751638",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "c3bc810686",
+  "topics": [
+   "Эволюция",
+   "Биоастрономия"
+  ],
+  "terms": [
+   "fossil record",
+   "biosignatures"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття узагальнює п'ятирічні дослідження палеобіологічних доказів раннього життя в археанських відкладах індійських кратонів. Основний висновок полягає в тому, що ці послідовності містять різноманітні докембрійські біосигнатури, які свідчать про існування мікробних екосистем до Великої події окиснення.",
+  "study_type": "Оглядова стаття",
+  "evidence": "high",
+  "evidence_reason": "Текст описує комплексне дослідження, що інтегрує дані морфології, спектроскопії та стабільних ізотопів з кількох кратонів.",
+  "glossary": [
+   {
+    "term": "Архей",
+    "note": "Геологічний еон, що охоплює час від 4 до 2,5 мільярдів років тому."
+   },
+   {
+    "term": "Біосигнатури",
+    "note": "Об'єкти, речовини чи явища, які слугують науковими доказами наявності життя."
+   },
+   {
+    "term": "Строматоліти",
+    "note": "Окам'янілі шаруваті утворення, створені життєдіяльністю ціанобактерій та інших мікроорганізмів."
+   }
+  ]
+ },
+ "0dcf4040d0": {
+  "title": "Descent With Modification? The Changing Historiography of Behavioral Ecology",
+  "abstract": "Behavioral ecology is often portrayed as having emerged from the decline of classical ethology, replacing a predominantly descriptive tradition with an explicitly evolutionary and hypothesis‐driven approach. Yet adaptive function was already one of Tinbergen's four questions, and experimental hypothesis testing was well established within classical ethology. What, then, changed when behavioral ecology emerged as a distinct field? Drawing on contemporary accounts, influential textbooks and subsequent historical reconstructions, I distinguish three partly independent processes: the intellectual transformation of functional explanation, the institutional differentiation of behavioral ecology, and the retrospective reconstruction of disciplinary ancestry. Advances in inclusive fitness theory, optimality approaches and evolutionary game theory profoundly changed how adaptive questions could be investigated. However, the emergence of a distinct research community did not necessarily entail a narrative of disciplinary replacement. While some later accounts emphasized discontinuities between ethology and behavioral ecology, others continued to recognize their intellectual continuity. This distinction helps explain how genuine theoretical innovations could become associated with retrospectively sharpened disciplinary boundaries. As behavioral ecology increasingly reconnects functional explanation with mechanisms, development and evolutionary history, its trajectory may be understood neither as a straightforward succession nor as a return to an unchanged starting point. Rather, it represents descent with modification: a renewed engagement with ethology's integrative program, transformed by the conceptual and methodological advances developed during behavioral ecology's specialization.",
+  "journal": "Ethology",
+  "date": "2026-12-06",
+  "doi": "10.1111/eth.70138",
+  "url": "https://doi.org/10.1111/eth.70138",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "0dcf4040d0",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "behavioral ecology",
+   "ethology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується зміна історіографії поведінкової екології та її зв'язок із класичною етологією через аналіз сучасних описів, підручників та історичних реконструкцій. Головний висновок полягає в тому, що поява поведінкової екології є не простою заміною попередньої дисципліни, а «нащадком із модифікацією» — оновленою інтеграцією етології, зміненою новими теоретичними й методологічними підходами.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Стаття спирається на аналіз літератури, сучасних описів, підручників та історичних реконструкцій без проведення нового емпиричного дослідження.",
+  "glossary": [
+   {
+    "term": "Поведінкова екологія",
+    "note": "Галузь дослідження, що вивчає еволюційну адаптацію поведінки тварин до їхнього середовища."
+   },
+   {
+    "term": "Класична етологія",
+    "note": "Традиційний підхід до вивчення поведінки тварин, що спочатку спирався переважно на описові методи."
+   },
+   {
+    "term": "Теорія сукупної пристосованості",
+    "note": "Концепція в еволюційній біології, яка пояснює розвиток альтруїзму та соціальної поведінки."
+   }
+  ]
+ },
+ "f2f270e777": {
+  "title": "Other-than-human beings in archaeology: Agency and translatability",
+  "abstract": "",
+  "journal": "Australian Archaeology",
+  "date": "2026-12-06",
+  "doi": "10.1080/03122417.2026.2749943",
+  "url": "https://doi.org/10.1080/03122417.2026.2749943",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/03122417.2026.2749943?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/03122417.2026.2749943?needAccess=true",
+  "id": "f2f270e777",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття опублікована в журналі Australian Archaeology та присвячена нелюдським істотам в археології, зокрема їхній агентності та перекладності. У тексті відсутня анотація, тому конкретні висновки чи головні результати дослідження не наводяться.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "У наданому джерелі відсутні дані анотації та результати дослідження.",
+  "glossary": [
+   {
+    "term": "Агентність",
+    "note": "Здатність суб'єкта діяти та впливати на навколишній світ."
+   },
+   {
+    "term": "Перекладність",
+    "note": "Можливість передати значення понять або явищ з однієї культурної чи концептуальної системи в іншу."
+   }
+  ]
  }
 }

@@ -13218,5 +13218,466 @@
     "note": "Амулети, знайдені в могилах як частина похоронних ритуалів, незалежно від їх використання за життя власника."
    }
   ]
+ },
+ "bbd0ad069e": {
+  "title": "On the reliable inference of evolutionary histories without near reticulations",
+  "abstract": "Phylogenetic networks are increasingly used to represent evolutionary histories featuring reticulation events: hybridization, introgression and other events where lineages merge. A prerequisite for reliable network inference is identifiability: different networks must give rise to different distributions of the data. Without identifiability, no method can be guaranteed to reconstruct the right network, even from perfect data. Here we show that, under several popular models, identifiability holds for a much larger class than previously known, which may contain arbitrarily many reticulations in complex arrangements. The main condition is that reticulation events are not too close: at least two lineages must branch off between any pair of nearby reticulation events. As we demonstrate, this alone is not enough: reticulation events must also be interpretable as merging coexisting populations. These local conditions suffice for identifiability, although, depending on the data and model, small cycles may have to be left unoriented. Specifically, we prove that binary, semi-directed networks satisfying these conditions are identifiable from quartet concordance factors of gene trees, both when gene trees are displayed by the network and when they arise under the network multispecies coalescent model, which also accounts for incomplete lineage sorting, as well as from site pattern frequencies under the Jukes-Cantor and Kimura two-parameter models. We show that most networks simulated with a birth-death-hybridization process fall inside the class when reticulation and extinction rates are low. Since our proofs rely on showing that networks in this class are determined by their displayed quartets, they provide a theoretical foundation for statistically consistent, quartet-based network inference without restrictions on the global shape of the network. We illustrate the applicability of our results by reanalyzing a data set for Puerto Rican Anolis lizards.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-17",
+  "doi": "10.64898/2026.12.03.771203",
+  "url": "https://doi.org/10.64898/2026.12.03.771203",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771203v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771203v2.full.pdf",
+  "id": "bbd0ad069e",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "lizards"
+  ],
+  "summary": "Дослідження присвячене ідентифікованості філогенεтичних мереж, які відображають еволюційні історії з подіями злиття ліній, такими як гібридизація. Автори довели, що за певних локальних умов (коли події ретикуляції не надто близькі та інтерпретуються як злиття співіснуючих популяцій) мережі є ідентифікованими для кількох популярних моделей. Це забезпечує теоретичну основу для статистично узгодженого виведення мереж на основі квартів без обмежень на їхню глобальну форму.",
+  "study_type": "Препринт",
+  "evidence": "moderate",
+  "evidence_reason": "Це нерецензований препринт, який містить теоретичні доведення та ілюстрацію на одному наборі даних.",
+  "glossary": [
+   {
+    "term": "Філогенεтичні мережі",
+    "note": "Графи, що використовуються для представлення еволюційних історій із подіями злиття ліній, такими як гібридизація та інтрогресія."
+   },
+   {
+    "term": "Ретикуляція",
+    "note": "Подія в еволюційній історії, під час якої лінії об'єднуються або схрещуються."
+   },
+   {
+    "term": "Мультипецифічна модель коалесценції",
+    "note": "Модель, яка враховує процес об'єднання генів у спільних предків з урахуванням неповного сортування ліній."
+   }
+  ]
+ },
+ "3cc2202b04": {
+  "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+  "abstract": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
+  "journal": "ScienceDaily · Human evolution",
+  "date": "2026-12-17",
+  "doi": "",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+  "id": "3cc2202b04",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "ancient human",
+   "prehistoric"
+  ],
+  "summary": "Учені з'ясували, що стіни печер можуть зберігати стародавню людську ДНК протягом тисячоліть. Це відкриття виявляє невидимі сліди доісторичних людей і може допомогти розкрити особистості авторів найдавніших малюнків.",
+  "study_type": "Новина / прес-реліз",
+  "evidence": "moderate",
+  "evidence_reason": "Надано загальний опис наукового відкриття без детальних методологічних даних самого дослідження.",
+  "glossary": [
+   {
+    "term": "ДНК",
+    "note": "Молекула, яка містить генетичну інформацію та передається від предків до нащадків."
+   }
+  ]
+ },
+ "56a3287884": {
+  "title": "Functional maturation in abducens motoneurons populations during angular VOR larval development",
+  "abstract": "Extraocular motoneurons are the final neuronal relay implicated in gaze motor control and are known to be subdivided in functional subgroups, differently implicated in ocular motion dynamics. However, the maturation of these functional populations of extraocular motoneurons, in relation with the development of gaze-stabilizing reflexes remains largely unexplored. In amphibian tadpoles, the angular vestibulo-ocular reflex (VOR) appears later than other visuo-vestibular ocular reflexes and matures until the metamorphosis climax. Two types of Abducens motoneurons have been described to participate to the angular VOR in larval frog: spontaneous motor units, exhibiting a robust resting activity and silent motor units recruited only during head motion. The aim of this study was to investigate the maturation of these two types of Abducens motor units in relation with the development of the angular VOR by evaluating their discharge dynamic in response to head rotation in semi-intact preparations of larval Xenopus laevis. During larval life, the discharge modulation during sinusoidal head rotations increases significantly for silent units only, demonstrating a better sensitivity of this Abducens motoneuron sub-population to horizontal semicircular canal activation. In addition, this functional maturation was accompanied by an increase of the myelination in the lateral rectus motor nerve, promoting a faster conductivity in late larval stages than in early one. These findings showed that the development of the angular VOR is supported by a selective maturation of extraocular motoneurons subpopulations, specifically implicated in the improvement of the ocular kinematic during the reflex.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-17",
+  "doi": "10.64898/2026.07.28.741290",
+  "url": "https://doi.org/10.64898/2026.07.28.741290",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.07.28.741290v2.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.07.28.741290v2.full.pdf",
+  "id": "56a3287884",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "amphibian",
+   "frog"
+  ],
+  "summary": "Дослідження присвячене вивченню функціонального дозрівання популяцій мотонейронів відвідного нерва у зв'язку з розвитком кутового вестибуло-окулярного рефлексу в личинок Xenopus laevis. Головний висновок полягає в тому, що розвиток рефлексу забезпечується вибірковим дозріванням специфічних підпопуляцій екстраокулярних мотонейронів та збільшенням мієлінізації нерва.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, що містить попередні результати досліджень.",
+  "glossary": [
+   {
+    "term": "Вестибуло-окулярний рефлекс",
+    "note": "Рефлекс, який стабілізує зображення на сітківці під час рухів голови завдяки рухам очей у протилежний бік."
+   },
+   {
+    "term": "Мотонейрони",
+    "note": "Нервові клітини, які передають сигнали від центральної нервової системи до м'язів для забезпечення їх скорочення."
+   },
+   {
+    "term": "Мієлінізація",
+    "note": "Процес покриття нервових волокон спеціальною оболонкою, що прискорює проведення нервових імпульсів."
+   }
+  ]
+ },
+ "8c93c20880": {
+  "title": "Unveiling the impact of sociality on the evolution of longevity",
+  "abstract": "Sociality seems to extend lifespan. Why it does, is not well understood. We studied how the degree of sociality, in interaction with age-independent extrinsic mortality, affects lifespan evolution. We simulated three social scenarios emulating natural systems with differing degrees of helper altruisms. The altruists varied in their reproductive potential, being totipotent, pluripotent or sterile, reflecting full, partial or no chances of altruists to become reproductives. Both reproductive potential and extrinsic mortality of altruists impacted the evolution of extended lifespan in reproductives. When altruists were sterile, reproductives lived over 10 times longer than altruists, and extrinsic mortality had little impact. In contrast, when altruists were non-sterile (pluri- or totipotent) and can reproduce within the natal nest, high extrinsic mortality among altruists fostered the evolution of long lifespans of reproductives. This seemingly contradictory result that high extrinsic mortality favours long lifespan is caused by indirect fitness effects between related altruists and reproductives. Our model results align well with life history data from social species, including the long lifespan of naked mole rats and variation of longevity in diploid social insects, showing that indirect fitness effects together with extrinsic mortality must be considered to understand the evolution of longevity in social organisms.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-17",
+  "doi": "10.64898/2026.12.16.774503",
+  "url": "https://doi.org/10.64898/2026.12.16.774503",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774503v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774503v1.full.pdf",
+  "id": "8c93c20880",
+  "topics": [
+   "Муравьи"
+  ],
+  "terms": [
+   "social insects"
+  ],
+  "summary": "Дослідження вивчає, як ступінь соціальності та зовнішня смертність впливають на еволюцію тривалості життя. Моделювання показало, що репродуктивний потенціал помічників та зовнішня смертність суттєво впливають на тривалість життя репродуктивних особин через ефекти непрямої пристосованості.",
+  "study_type": "Комп'ютерне моделювання (препринт)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, що базується на результатах моделювання, а не на прямих експериментальних даних.",
+  "glossary": [
+   {
+    "term": "екстринічна смертність",
+    "note": "Смертність організмів від зовнішніх чиновників, таких як хижаки чи хвороби, яка не залежить від віку."
+   },
+   {
+    "term": "непряма пристосованість",
+    "note": "Внесок особини у поширення її генів через допомогу генетично спорідненим осодинам у виживанні та розмноженні."
+   },
+   {
+    "term": "тотипотентність",
+    "note": "Здатність клітини або організму давати початок будь-якому іншому типу клітин чи особині."
+   }
+  ]
+ },
+ "d238746967": {
+  "title": "Pollinators, unlike predators, forage at saturation which stabilizes mutualisms but destabilizes antagonisms",
+  "abstract": "A foundational assumption of consumer-resource theory is that consumers forage faster when their resources are more abundant; this is encapsulated by functional responses that saturate at very high resource density. While this assumption is supported empirically for antagonistic consumers, it may not extend to mutualistic consumers. Here, we performed a large observational study to characterize the functional response of per-bumble bee foraging rates with respect to flower density at two spatial scales: within flower patches and across foraging paths. At both scales, we found that foraging rates saturate at very low flower densities, such that, unlike most predators, bumble bees forage at near-maximum rates across natural flower densities. Saturation likely occurs because mutualistic resources attract, rather than evade, their consumers. This hypothesis was reinforced by population models showing that when saturation occurs at low resource density, the resilience of stable coexistence among consumers and resources improves for mutualisms and diminishes for antagonisms. These results provide empirical evidence for the saturation that population models have long invoked to stabilize mutualisms and challenge an assumption inherited from antagonistic consumers.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-17",
+  "doi": "10.64898/2026.12.15.774380",
+  "url": "https://doi.org/10.64898/2026.12.15.774380",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774380v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774380v1.full.pdf",
+  "id": "d238746967",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "Дослідження присвячене вивченню функціональної відповіді швидкості фуражування джмелів залежно від щільності квітів на двох просторових рівнях. Автори виявили, що швидкість фуражування джмелів досягає насичення за дуже низької щільності квітів, через що вони харчуються майже на максимальних швидкостях за природних умов.",
+  "study_type": "велике спостережне дослідження",
+  "evidence": "high",
+  "evidence_reason": "Висновок ґрунтується на результатах великого спостережного дослідження та популяційних моделях.",
+  "glossary": [
+   {
+    "term": "фуражування",
+    "note": "Пошук та збір їжі тваринами."
+   },
+   {
+    "term": "мутуалізм",
+    "note": "Тип біологічної взаємодії, від якого отримують користь обидва види."
+   },
+   {
+    "term": "функціональна відповідь",
+    "note": "Залежність кількості спожитої їжі споживачем від щільності ресурсів."
+   }
+  ]
+ },
+ "c4e2ffb454": {
+  "title": "Rare 1,000-year-old 'magic bowls' unearthed in Ramla in central Israel",
+  "abstract": "Archaeologists have uncovered two rare, approximately 1,000-year-old ceramic \"magic bowls\" in Ramla, marking the first discovery of their kind in a scientific archaeological excavation in Israel. Dating to the Abbasid period (eighth through 10th centuries CE), the bowls feature Arabic inscriptions and symbols believed to protect households against evil forces, illness and misfortune. The discovery offers a rare glimpse into the beliefs and everyday lives of the inhabitants while shedding new light on the evolution of magical practices across the Middle East.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-17",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html",
+  "id": "c4e2ffb454",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeologists",
+   "archaeological",
+   "excavation"
+  ],
+  "summary": "Археологи виявили дві рідкісні керамічні «магічні чаші» віком близько 1000 років у місті Рамла в центральному Ізраїлі. Це перша подібна знахідка під час наукових археологічних розкопок у країні, яка дає уявлення про вірування та повсякденне життя мешканців аббасидського періоду.",
+  "study_type": "Археологічні розкопки",
+  "evidence": "high",
+  "evidence_reason": "Артефакти були виявлені під час наукових археологічних розкопок.",
+  "glossary": [
+   {
+    "term": "Аббасидський період",
+    "note": "Історичний період з восьмого по десяте століття нашої ери."
+   }
+  ]
+ },
+ "cebefbb4b5": {
+  "title": "A new limestone karst-inhabiting forest frog (Anura: Ceratobatrachidae: Platymantis) from Samar Island, Philippines",
+  "abstract": "We describe a new species of limestone karst-dwelling forest frog of the genus Platymantis from the Municipality of Taft, Eastern Samar Province, Samar Island, Philippines. Surprising results from phylogenetic analysis unambiguously assign the miniature, terrestrial Platymantis gutiay sp. nov., to the otherwise morphologically and ecologically uniform assemblage of six moderate- to large-bodied, predominantly arboreal species of the subgenus Tahananpuno, the Rain Frogs, which possess widely expanded finger and toe discs. However, like all other unrelated but ecologically similar karst inhabiting Platymantis species, the new taxon is characterized by moderate dermal tuberculation, only slightly expanded terminal discs of the fingers and toes (disc width relative to phalanx width: Finger III, 1.2 ± 0.1; Toe IV, 1.3 ± 0.1 mm), and a cryptic, camouflaged color pattern of mottled tan, gray, or greenish-brown with bold black blotches, transverse dark bars on dorsal surfaces of the limbs and lips. The new taxon is notably small, with males measuring 16.8–19.8 mm in SVL (n = 19). This discovery of a limestone karst-inhabiting species contributes to an enhanced appreciation of a major, archipelago-wide, conservation priority: the need to document and protect species exclusively supported by this ecologically unique, patchily distributed, and increasingly imperiled forest habitat in the Philippines.",
+  "journal": "Zootaxa",
+  "date": "2026-12-17",
+  "doi": "10.11646/zootaxa.5919.3.1",
+  "url": "https://doi.org/10.11646/zootaxa.5919.3.1",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "cebefbb4b5",
+  "topics": [
+   "Эволюция",
+   "Герпетология"
+  ],
+  "terms": [
+   "phylogenetic",
+   "frog",
+   "frogs"
+  ],
+  "summary": "У статті описано новий вид лісової жаби роду Platymantis, яка мешкає у вапнякових карстових печерах на острові Самар у Філіппінах. Філогенетичний аналіз несподівано відніс цей мініатюрний наземний вид до підроду Tahananpuno, представники якого зазвичай є деревими жабами середнього та великого розміру.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Стаття містить результати детального філогенетичного та морфологічного опису нового біологічного виду з конкретними вимірюваннями.",
+  "glossary": [
+   {
+    "term": "Філогенетичний аналіз",
+    "note": "Метод дослідження еволюційних зв'язків між різними біологічними видами."
+   },
+   {
+    "term": "Підрод Tahananpuno",
+    "note": "Група жаб у межах роду Platymantis, відома як дощові жаби."
+   },
+   {
+    "term": "Таксон",
+    "note": "Група організмів, об'єднана спільними ознаками, що має певне систематичне положення."
+   }
+  ]
+ },
+ "0017b149f6": {
+  "title": "Ancient humans' failed escape from Africa reveals clues to our origins",
+  "abstract": "An international study involving an Adelaide University researcher has uncovered new evidence of an ancient human migration that ended in failure, shedding light on one of the greatest mysteries of human evolution. Archaeologists have long wondered why the earliest human migrations out of Africa cannot be traced in the genetic ancestry of people living today.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-17",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html",
+  "id": "0017b149f6",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "ancient humans",
+   "ancient human",
+   "human evolution",
+   "archaeologists"
+  ],
+  "summary": "Міжнародне дослідження за участю дослідника з університету Аделаїди виявило нові докази давньої міграції людей із Африки, яка закінчилася невдачею. Ця знахідка допомагає пролити світло на одну з найбільших таємниць еволюції людини, пояснюючи, чому найраніші міграції не залишили слідів у генетичному походженні сучасних людей.",
+  "study_type": "Міжнародне дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження спирається на нові докази та міжнародну участь, проте текст не містить деталей про конкретні обсяги емпіричних даних.",
+  "glossary": [
+   {
+    "term": "генетичне походження",
+    "note": "Сукупність спадкової інформації, яку сучасні люди успадкували від своїх предків."
+   },
+   {
+    "term": "міграція",
+    "note": "Переселення людей з одного регіону в інший у давні часи."
+   }
+  ]
+ },
+ "8228e4f44a": {
+  "title": "Mammals share some molecular instructions with axolotls that regrow limbs",
+  "abstract": "Losing a limb looks different for an axolotl than it does for most other animals. Within weeks, the salamander begins rebuilding the missing tissue, eventually growing a new limb with the right structures in the right places.",
+  "journal": "Phys.org · Evolution",
+  "date": "2026-12-17",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-mammals-molecular-axolotls-regrow-limbs.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-mammals-molecular-axolotls-regrow-limbs.html",
+  "id": "8228e4f44a",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "salamander"
+  ],
+  "summary": "У новинній статті розповідається про здатність аксолотлів відновлювати втрачені кінцівки. Головне спостереження полягає в тому, що ссавці поділяють деякі молекулярні інструкції з цими саламандрами.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "У тексті наведено лише загальне твердження без деталей конкретного наукового дослідження.",
+  "glossary": [
+   {
+    "term": "аксолотль",
+    "note": "Вид саламандри, здатний повністю регенерувати втрачені кінцівки."
+   },
+   {
+    "term": "регенерувати",
+    "note": "Відновлювати пошкоджені або втрачені частини тіла."
+   }
+  ]
+ },
+ "fcd9332bee": {
+  "title": "Nest volume shapes termitophile abundance in Constrictotermes cyphergaster colonies",
+  "abstract": "Social insect colonies function as ecological units whose size directly shapes the abundance of associated organisms. The nest volume determines initial colonization success in Constrictotermes cyphergaster, but its impact on post-colonization dynamics remains untested. Here, we sampled 60 arboreal nests across four localities in the Brazilian semiarid to investigate how the volume of this structure shapes termitophile abundance. Our results reveal that nest volume positively predicted the abundance of symbionts: each additional liter increases the expected count by 2.4%, generating an accumulation in abundance of nearly five-fold between small and large colonies. Notably, volume did not predict the probability of a nest harboring no termitophiles, suggesting that colony size modulates carrying capacity post-colonization rather than facilitating initial invasion. Furthermore, abundance differed among species, with Termitocola silvestrii numerically outnumbering both Corotoca species, and varied across the sampled locations. Interestingly,despite the increase in absolute abundance of symbionts, the ratio of termitophiles per worker remained constant across the entire volume gradient. This pattern suggests a population-level response scaling with worker number, host tolerance, or passive chemical integration, hypotheses that now pave the way for testing based on cuticular hydrocarbon profiles. Together, these findings extend our understanding of symbiont ecology, connecting initial colonization to the regulation of population dynamics and framework of termitophile–host interactions.",
+  "journal": "Insectes Sociaux",
+  "date": "2026-12-16",
+  "doi": "10.1007/s00040-026-01157-y",
+  "url": "https://doi.org/10.1007/s00040-026-01157-y",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s00040-026-01157-y.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00040-026-01157-y.pdf",
+  "id": "fcd9332bee",
+  "topics": [
+   "Муравьи"
+  ],
+  "terms": [
+   "social insect"
+  ],
+  "summary": "Дослідження присвячене вивченню того, як об'єм гнізд термітів виду Constrictotermes cyphergaster впливає на чисельність пов'язаних з ними організмів-термітофілів. Автори з'ясували, що об'єм гнізда позитивно впливає на кількість симбіонтів, збільшуючи їхню очікувану чисельність на 2,4% на кожен додатковий літр, хоча співвідношення термітофілів до робочих особин залишається незмінним.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на польовому виборі та аналізі 60 гнізд у чотирьох різних локаціях.",
+  "glossary": [
+   {
+    "term": "Термітофіли",
+    "note": "Організми, які мешкають у гніздах термітів і взаємодіють з ними."
+   },
+   {
+    "term": "Кутикулярні вуглеводні",
+    "note": "Хімічні речовини на поверхні тіла комах, які відіграють роль у їхньому розпізнаванні."
+   }
+  ]
+ },
+ "a5827abe0d": {
+  "title": "Cold, dark and hungry: dynamic transcriptional regulation across 8 months of brumation in the red-sided garter snake (Thamnophis sirtalis parietalis)",
+  "abstract": "Long-term winter dormancy in ectotherms (brumation) defines the annual cycle of many temperate-zone reptiles, yet the transcriptional regulation that supports survival across months of cold and aphagy remains poorly understood. We generated time-resolved transcriptomic profiles of liver and testis from male red-sided garter snakes (Thamnophis sirtalis parietalis) at five time points spanning the 8 month brumation cycle: pre-brumation, early, mid- and late brumation, and post-arousal under continued aphagy. Time course negative binomial regression (maSigPro) followed by gene set enrichment analysis identified 3710 transcripts in the liver and 5822 in the testis with significant temporal expression structure organized into five overarching temporal patterns: sustained downregulation, downregulation with post-arousal recovery, sustained upregulation, brumation-specific upregulation and cyclic modulation. The liver showed coordinated upregulation of fatty acid mobilization enzymes (ATGL, FOXO1, PPARα) and gluconeogenic regulators (CREBBP, PCK1) coincident with sustained low temperatures. Additionally, low temperature transcriptional activity was suggestive of a shift toward hepatic lipid mobilization and alanine-supported gluconeogenesis. The testis showed sustained suppression of meiosis, reproduction and DNA metabolism gene sets that did not fully recover at arousal, consistent with this species' dissociated reproductive pattern. Both tissues showed coordinated upregulation of stress-response pathways involving heat-shock proteins, and the liver showed upregulation of HIF1α and a glutathione-based antioxidant defense. Interestingly, three vitellogenin transcripts and 17β-hydroxysteroid dehydrogenases associated with estradiol-favoring steroid metabolism were upregulated in male liver during late brumation, which is not expected during natural physiology in adult males. Together, these data support a framework in which temperature- and prolonged aphagy-associated transcriptional programs contribute to survival of one of the longest, coldest brumations documented in a squamate.",
+  "journal": "Journal of Experimental Biology",
+  "date": "2026-12-07",
+  "doi": "10.1242/jeb.253002",
+  "url": "https://doi.org/10.1242/jeb.253002",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/06/16/2026.06.11.731677.full.pdf",
+  "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/06/16/2026.06.11.731677.full.pdf",
+  "id": "a5827abe0d",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake",
+   "reptiles",
+   "snakes",
+   "squamate"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження описує транскрипційну регуляцію у печінці та сім'яниках самців червонобоких змій-підв'язок протягом 8-місячної зимівлі (брумації). Основним висновком є те, що виживання під час тривалого холоду та відсутності їжі забезпечується скоординованою активацією ферментів мобілізації жирних кислот, глюконеогенезу, стрес-реакцій та специфічних паттернів експресії генів.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базоване на хронологічних транскриптомних профілях тканин у п'яти точках брумації з використанням статистичного аналізу.",
+  "glossary": [
+   {
+    "term": "Брумація",
+    "note": "Стан зимового спокою або сплячки у холоднокровних тварин."
+   },
+   {
+    "term": "Афагія",
+    "note": "Повна відмова від споживання їжі протягом тривалого часу."
+   },
+   {
+    "term": "Транскрипція",
+    "note": "Процес синтезу РНК на основі матриці ДНК, що визначає активність генів."
+   }
+  ]
+ },
+ "06e5bd9f08": {
+  "title": "Host adaptation drives genome evolution and virulence diversification in the bacterial zoonotic pathogen Leptospira interrogans",
+  "abstract": "Understanding how zoonotic pathogens diversify across reservoir hosts remains a central question in evolutionary biology and infectious disease research. Here, we address this challenge using Leptospira interrogans, a globally distributed bacterial pathogen with a wide range of animal reservoirs, as a model. After defining 13 genogroups that largely align with serogroups, we selected the rodent-associated serogroup Icterohaemorrhagiae (G4-Ict), which is more frequently associated with fatal outcomes in patients, and the cattle-associated serogroup Pomona (G13-Pom). Integrating multi-omics analyses and host-specific infection assays, we showed that these genogroups followed distinct evolutionary trajectories associated with host specialization. Genomics demonstrated that G4-Ict and G13-Pom are genetically less diverse, with variation in a subset of membrane and signaling genes under positive selection and associated with acquisition of host-adaptive functions. This variation includes the adhesins LigB and LenA, whose predicted binding the extracellular matrix components, differed according to host species. Changes in gene expression and protein production revealed distinct regulatory programs, predominantly affecting virulence pathways in G4-Ict and stress responses in G13-Pom. Consistently, G4-Ict causes greater disruption of human epithelial barrier integrity and elicits attenuated host-dependent macrophage responses relative to G13-Pom. These data suggest that G4-Ict combines immune evasion with disruption of cell-cell junctions, which may favor severe disease in humans. In contrast, G13-Pom appears to be more immunostimulatory in both human and murine models, triggering stress adaptation mechanisms. Collectively, these findings reveal distinct host-adaptive strategies and remarkable evolutionary plasticity in a major zoonotic bacterium, highlighting the central role of intraspecies heterogeneity in shaping host specialization.",
+  "journal": "Molecular Biology and Evolution",
+  "date": "2026-12-07",
+  "doi": "10.1093/molbev/msag300",
+  "url": "https://doi.org/10.1093/molbev/msag300",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag300/74587847/msag300.pdf",
+  "pdf_url": "https://academic.oup.com/mbe/advance-article-pdf/doi/10.1093/molbev/msag300/74587847/msag300.pdf",
+  "id": "06e5bd9f08",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "evolutionary biology"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню еволюції геному та диверсифікації вірулентності бактеріального патогена Leptospira interrogans залежно від адаптації до різних господарів. Автори виявили, що різні генoгрупи слідують окремим еволюційним траєкторіям із різними регуляторними програмами, що впливають на шляхи вірулентності у групі G4-Ict та стресові відповіді у групі G13-Pom.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження спирається на інтеграцію мультиомних аналізів та інфекційних тестів, специфічних для хазяїна.",
+  "glossary": [
+   {
+    "term": "Зоонозний патоген",
+    "note": "Збудник інфекційної хвороби, що передається від тварин до людей."
+   },
+   {
+    "term": "Адгезини",
+    "note": "Молекули на поверхні бактерій, які допомагають їм прикріплюватися до клітин хазяїна."
+   },
+   {
+    "term": "Мультиомні аналізи",
+    "note": "Комплексне дослідження різних біологічних молекул, таких як ДНК, РНК та білки."
+   }
+  ]
+ },
+ "a11427bfce": {
+  "title": "Stewarding Vanishing Art and Heritage with Collaborative Paleoanthropology in Kondoa, Tanzania",
+  "abstract": "",
+  "journal": "Archaeologies",
+  "date": "2026-12-07",
+  "doi": "10.1007/s11759-026-09562-2",
+  "url": "https://doi.org/10.1007/s11759-026-09562-2",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "a11427bfce",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "paleoanthropology"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття має назву «Stewarding Vanishing Art and Heritage with Collaborative Paleoanthropology in Kondoa, Tanzania» та опублікована в журналі Archaeologies. У наданому тексті відсутній анотований опис або результати дослідження, тому зміст та основні висновки не можуть бути встановлені.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "У наданому тексті відсутні дані анотації, результати чи деталі дослідження.",
+  "glossary": [
+   {
+    "term": "Paleoanthropology",
+    "note": "Наука про еволюцію людини та викопні рештки гомінідів."
+   }
+  ]
  }
 }

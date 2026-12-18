@@ -14038,5 +14038,117 @@
     "note": "Розділ філософії, який досліджує знання, його походження, природу та межі."
    }
   ]
+ },
+ "ce1eb8190b": {
+  "title": "Unlocking the venom vault: Museum venomics reveals an untapped biochemical archive in natural history collections",
+  "abstract": "Venoms are powerful weapons that shape ecological interactions across the animal kingdom. They also have high medical importance, causing thousands of human fatalities annually, while offering a rich resource for drug discovery. Despite this, considerable logistical, safety and ethical challenges mean only a fraction of the world's venoms have been profiled quantitatively. Natural history collections offer opportunities to greatly expand our knowledge of venom systems. We used quantitative proteomic mass spectrometry on preserved venom glands, spanning 0–57 years in age, from 38 venomous snake species (31 elapids and 7 viperids), alongside fresh venom samples from most of the same taxa. We also compared proteomes of preserved glands and milked venom for the same individual in five species, recovering near identical proteomes. Preserved glands and fresh venoms from the same species showed strong concordance in venom composition across multiple metrics. Critically, specimen age did not degrade data quality, indicating that decades‐old material yields reliable quantitative profiles, opening the possibility for vast quantities of existing museum specimens to be used. When we integrate our data with published profiles, we confirm known elapid vs. viper broad diversity patterns while revealing substantial Australasian elapid venom diversity. Our findings demonstrate the potential of natural history collections as a vast, largely untapped biochemical archive for high‐throughput ‘museum venomics’, enabling evolutionary and temporal analyses of venom diversity at unprecedented scale.",
+  "journal": "Methods in Ecology and Evolution",
+  "date": "2026-12-07",
+  "doi": "10.1111/2041-210x.70457",
+  "url": "https://doi.org/10.1111/2041-210x.70457",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210x.70457",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210x.70457",
+  "id": "ce1eb8190b",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake",
+   "viperids",
+   "viper"
+  ],
+  "archive_2026": true,
+  "summary": "У дослідженні оцінено можливість використання музейних природничих колекцій для вивчення отрут тварин за допомогою мас-спектрометрії. Основний висновок полягає в тому, що законсервовані музейні залози віком до 57 років дають надійні протеомні профілі, які збігаються зі свіжими зразками.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на емпіричному аналізі 38 видів отруйних змій із порівнянням свіжих та законсервованих зразків різного віку.",
+  "glossary": [
+   {
+    "term": "Веноміка",
+    "note": "Науковий напрям, що вивчає склад та властивості отрут тварин."
+   },
+   {
+    "term": "Протеомна мас-спектрометрія",
+    "note": "Метод лабораторного аналізу для ідентифікації та кількісного вимірювання білків у зразку."
+   },
+   {
+    "term": "Елапіди та віпериди",
+    "note": "Родини отруйних змій, зокрема аспідові та гадюкові."
+   }
+  ]
+ },
+ "887fd2ce32": {
+  "title": "Two decades of ultraconserved elements",
+  "abstract": "Since the joint discovery of ultraconserved elements (UCEs) by the Haussler and Mattick labs in 2004, UCEs have remained enigmatic features of genome biology, being nearly perfectly conserved in mammals and present to varying extents in other vertebrates. In this narrative review we look back at the main discoveries in the UCE field over the past 2 decades. We also examine their application in phylogenomics, and their variation in human populations and disease states. We highlight leading hypotheses for UCE conservation and discuss the supporting and dissenting evidence. Finally, we set forth an experimental guide we believe the field should follow if we are to determine why UCEs are so well conserved over vast evolutionary timescales.",
+  "journal": "Communications Biology",
+  "date": "2026-12-07",
+  "doi": "10.1038/s42003-026-11465-5",
+  "url": "https://doi.org/10.1038/s42003-026-11465-5",
+  "kind": "review",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s42003-026-11465-5.pdf",
+  "pdf_url": "https://www.nature.com/articles/s42003-026-11465-5.pdf",
+  "id": "887fd2ce32",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenomics"
+  ],
+  "archive_2026": true,
+  "summary": "Цей огляд присвячений двом десятиліттям дослідження ультраконсервативних елементів (UCE), які є майже повністю збереженими у ссавців та присутні у різних обсягах у інших хребетних. У статті розглядаються основні відкриття, застосування UCE у філогенівці, їхня варіація у популяціях людини і при захворюваннях, а також висвітлюються провідні гіпотези їхньої консервації.",
+  "study_type": "Огляд (рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Це наративний огляд літератури та гіпотез, а не нове емпіричне дослідження чи клінічне випробування.",
+  "glossary": [
+   {
+    "term": "ультраконсервативні елементи",
+    "note": "Дільниці геному, які залишаються майже незмінними протягом величезних еволюційних часових шкал у різних видів."
+   },
+   {
+    "term": "філогеноміка",
+    "note": "Галузь науки, яка використовує геномні дані для дослідження еволюційних зв'язків між організмами."
+   }
+  ]
+ },
+ "03c9df9145": {
+  "title": "Region‐specific patterns of sexual shape variation in the human bony labyrinth: 3D Geometric morphometric analysis of a sample with known genomic sex",
+  "abstract": "The human bony labyrinth has attracted increasing interest because of its taxonomic, evolutionary, and functional significance. Although sexual dimorphism has been reported in several aspects of the temporal bone, the extent to which sex, age, size, and allometry contribute to labyrinth shape variation remains poorly understood. Here, we investigated patterns of sexual shape variation in the human bony labyrinth using three-dimensional geometric morphometrics in a sample of 98 archaeological individuals from South America with known genomic sex. Centroid size and allometric effects were assessed in a subset of 90 individuals with comparable metric scaling. In addition to analyzing the complete labyrinth, the cochlea and semicircular canals were examined separately to evaluate region-specific patterns of sexual shape variation. Principal component analysis showed extensive overlap between females and males, and overall labyrinth shape did not differ significantly between sexes. Males exhibited significantly larger labyrinths than females, and centroid size explained a small but significant proportion of overall shape variation. Regional analyses showed no evidence of significant sexual shape differences in the cochlea or in any individual semicircular canal when analyzed separately. In contrast, the combined semicircular canal system exhibited subtle but significant sexual shape variation independent of centroid size, whereas morphological disparity did not differ between sexes. The geometric comparison of the female and male consensus configurations further showed that sexual shape variation was regionally heterogeneous. Whereas the cochlea exhibited a pattern of localized changes with low directional coherence, the semicircular canals displayed more coordinated regional shape changes. The male consensus also exhibited slightly higher canal circularity across all three semicircular canals, particularly the posterior canal, while differences in canal-plane orientation remained minimal. These findings indicate that sexual shape variation detected within the landmark-based geometric morphometric framework is subtle and anatomically partitioned among the components of the bony labyrinth. Although significant sex differences in centroid size were detected across most anatomical regions, overall labyrinth shape and cochlear morphology were primarily influenced by allometry, whereas significant sex-related shape differences were detected only when the semicircular canals were considered as an integrated anatomical system. Overall, the results indicate regionally heterogeneous patterns of sexual shape variation within the landmark-based geometric morphometric framework, with the cochlea and semicircular canals exhibiting distinct patterns that may reflect differences in their developmental, functional, and evolutionary histories.",
+  "journal": "Journal of Anatomy",
+  "date": "2026-12-07",
+  "doi": "10.1111/joa.70266",
+  "url": "https://doi.org/10.1111/joa.70266",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/joa.70266",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/joa.70266",
+  "id": "03c9df9145",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене аналізу статевої мінливості форми кісткового лабіринту людини за допомогою тривимірної геометричної морфометрії на вибірці з 98 археологічних індивідів. Головний висновок полягає в тому, що загальна форма лабіринту не має суттєвих відмінностей між статями, проте комбінована система півколових каналів демонструє тонку, але значущу статеву мінливість форми, незалежну від розміру.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на точних вимірюваннях 3D-геометричної морфометрії значної вибірки з відомою геномною статтю та застосовує детальний статистичний аналіз.",
+  "glossary": [
+   {
+    "term": "Кістковий лабіринт",
+    "note": "Система кісткових каналів та порожнин внутрішнього вуха, що включає равлика та півколові канали."
+   },
+   {
+    "term": "Геометрична морфометрія",
+    "note": "Метод кількісного аналізу геометрії форми об'єктів на основі координат анатомічних орієнтирів."
+   },
+   {
+    "term": "Алометрія",
+    "note": "Зміна пропорцій форми тіла залежно від загальних розмірів організму."
+   }
+  ]
  }
 }

@@ -14150,5 +14150,116 @@
     "note": "Зміна пропорцій форми тіла залежно від загальних розмірів організму."
    }
   ]
+ },
+ "f1e9b70808": {
+  "title": "ECR Spotlight – David Hubert",
+  "abstract": "ECR Spotlight is a series of interviews with early-career authors from a selection of papers published in Journal of Experimental Biology and aims to promote not only the diversity of early-career researchers (ECRs) working in experimental biology but also the huge variety of animals and physiological systems that are essential for the ‘comparative’ approach. David Hubert is an author on ‘Cold, dark and hungry: dynamic transcriptional regulation across 8 months of brumation in the red-sided garter snake (Thamnophis sirtalis parietalis)’, published in JEB. David conducted the research described in this article while a Graduate Student in Robert T. Mason's lab at Department of Integrative Biology, Oregon State University, USA. David is now a Research Associate in the lab of Mark A. Phillips at Oregon State University, USA, investigating the multi-level interactions between complex traits and the world around them.",
+  "journal": "Journal of Experimental Biology",
+  "date": "2026-12-07",
+  "doi": "10.1242/jeb.253709",
+  "url": "https://doi.org/10.1242/jeb.253709",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "f1e9b70808",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "Ця стаття є інтерв'ю з ранньокар'єрним дослідником Девідом Г'юбертом у межах серії ECR Spotlight. Він розповідає про своє дослідження динамічної транскрипційної регуляції протягом 8 місяців брумації у червонобоких змій із підв'язками. Наразі він працює науковим співробітником в Орегонському державному університеті.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Інформація базується безпосередньо на тексті рецензованої статті та офіційному джерелі.",
+  "glossary": [
+   {
+    "term": "Брумація",
+    "note": "Стан зимового заціпеніння у холоднокровних тварин, подібний до ссавчої сплячки."
+   },
+   {
+    "term": "Транскрипційна регуляція",
+    "note": "Процес керування активністю генів у клітинах через контроль створення РНК."
+   }
+  ]
+ },
+ "9df076e115": {
+  "title": "Plants, Wet Environments and Agrarian Landscape in the Roman Period. An Integrated Archaeological and Palynological Study at Rivanazzano Terme (Northern Italy)",
+  "abstract": "This integrated archaeological and palynological study of the site of Cascina Isola Felice at Rivanazzano Terme (Staffora Valley, northern Italy) provides a case study illustrating the potential of interdisciplinary approaches to reconstruct complex interactions between plants, wet environments and agrarian practices from the Roman period to Late Antiquity. Palynological analyses were carried out on sediment samples from an artificial water basin structure and from adjacent stratigraphic contexts, complemented by modern pollen rain data. The results indicate an open agrarian landscape dominated by herbaceous communities, with limited woodland cover and a persistent presence of wet environments. Cereal cultivation emerges as a major component of the local agrarian system, accompanied by evidence for textile plants, namely hemp, and in Late Antiquity, flax, suggesting fibreprocessing activities such as retting within the basin. Differences between the basin and surrounding areas highlight both local activity-related pollen inputs and regional environmental signals. Diachronic patterns point to a general continuity of the agrarian landscape, accompanied by stronger evidence of agricultural practices during Late Antiquity. By integrating archaeological and palynological evidence, the Rivanazzano study demonstrates how botanical data can be used to reconstruct site function, identify plant-processing activities, and evaluate the ecological role of water-related infrastructures in Roman rural landscapes.",
+  "journal": "Interdisciplinaria Archaeologica - Natural Sciences in Archaeology",
+  "date": "2026-12-07",
+  "doi": "10.24916/iansa.2027.1.4",
+  "url": "https://doi.org/10.24916/iansa.2027.1.4",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.24916/iansa.2027.1.4",
+  "pdf_url": "https://doi.org/10.24916/iansa.2027.1.4",
+  "id": "9df076e115",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "Це комплексно-археологічне та палінологічне дослідження пам'ятки Касчіна Ісола Феліче у Ріванаццано-Терме реконструює взаємодію рослин, вологих середовищ та аграрної практики в римський період та пізню античність. Результати показують відкритий аграрний ландшафт із переважанням трав'янистих угруповань, розвиненим вирощуванням зернових та діяльністю з обробки волокнистих рослин у штучному водному басейні.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на поєднанні палінологічних аналізів зразків осаду зі штучного водного басейну та суміжних стратиграфічних контекстів разом із даними сучасного пилкового дощу.",
+  "glossary": [
+   {
+    "term": "Палінологічний аналіз",
+    "note": "Наукове дослідження викопного пилку та спор для реконструювання рослинності минулого."
+   },
+   {
+    "term": "Стратиграфічний контекст",
+    "note": "Сукупність шарів землі, що допомагає визначити послідовність подій та вік знахідок в археології."
+   },
+   {
+    "term": "Мочіння (реттінг)",
+    "note": "Процес замочування волокнистих рослин (як-от коноплі чи льону) у воді для відділення волокон."
+   }
+  ]
+ },
+ "557b270521": {
+  "title": "Developmental profiling of fire ant workers reveals an association between venom alkaloid composition and social organization, but not social supergene genotype",
+  "abstract": "A key trait in social ecology and evolution is whether colonies have a single queen (monogyny) or multiple queens (polygyny). In fire ants ( Solenopsis invicta ), queen number is controlled genetically by a social supergene and mechanistically through chemical communication. In polygyne colonies, newly recruited queens are associated with a higher abundance of unsaturated cuticular hydrocarbons (CHCs). Worker chemical composition may also affect queen recruitment. Monogyne workers showed a higher proportion of saturated piperidines than polygyne workers. However, chemical profile differences over time and between genotypes have not been examined. Therefore, we compared the cuticular chemical profiles between monogyne and polygyne workers over the first month of adulthood. We found that the absolute abundance of individual piperidines increased steadily during this period while the levels of individual CHCs exhibited both simple and complex patterns. Additionally, we confirmed social form differences in piperidine composition with monogyne workers exhibiting a higher proportion of trans-C13-to-trans-C13:1 piperidines. To test whether these piperidine differences reflected worker genotype or social environment, we examined single worker samples and venom sac extracts (where piperidines are stored). For both, we found that monogyne workers ( SB/SB supergene genotype) exhibited a higher proportion of trans-C13-to-trans-C13:1 piperidines compared to both polygyne SB/SB and SB/Sb workers, while polygyne SB/SB and SB/Sb workers had similar proportions. These results suggest that the fire ant worker piperidine profile, which is presumably autonomously generated, is more closely associated with social environment than with supergene genotype. Finally, our results raise the possibility that piperidine composition may influence worker responses to queens, thereby contributing to queen acceptance processes and the maintenance of colony social organization in this social ecological system.",
+  "journal": "BMC Ecology and Evolution",
+  "date": "2026-12-04",
+  "doi": "10.1186/s12862-026-02615-8",
+  "url": "https://doi.org/10.1186/s12862-026-02615-8",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1186/s12862-026-02615-8",
+  "pdf_url": "",
+  "id": "557b270521",
+  "topics": [
+   "Муравьи"
+  ],
+  "terms": [
+   "fire ant",
+   "fire ants"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження порівнює хімічні профілі кутикули робітниць вогненних мурах моногенних та полігенних колоній протягом першого місяця дорослого життя. Основний висновок полягає в тому, що склад алкалоїдів отрути тісніше пов'язаний із соціальним середовищем, аніж із генотипом супергена.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження містить прямі порівняння хімічних профілів та аналіз зразків окремих робітниць і екстрактів отруйних мішків для перевірки генотипу й соціального середовища.",
+  "glossary": [
+   {
+    "term": "Соціальний суперген",
+    "note": "Група зчеплених генів, яка генетично контролює кількість маток у колонії вогненних мурах."
+   },
+   {
+    "term": "Піперидини",
+    "note": "Алкалоїди отрути, що містяться у вогненних мурах і зберігаються в отруйних мішках."
+   },
+   {
+    "term": "Кутикулярні вуглеводні (CHC)",
+    "note": "Хімічні речовини на поверхні тіла комах, які беруть участь у хімічній комунікації."
+   }
+  ]
  }
 }

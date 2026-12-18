@@ -13679,5 +13679,364 @@
     "note": "Наука про еволюцію людини та викопні рештки гомінідів."
    }
   ]
+ },
+ "d5ff0049fd": {
+  "title": "Could hungry Martian microbes be breathing in the Red Planet's thin air?",
+  "abstract": "Follow the water. That has been the mantra of NASA's search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life. So far, they have effectively found none. But according to a new hypothesis in a paper available as a preprint on arXiv from astrobiologist Jan Špaček, founder of IMPRESS Spaceworks and a researcher at the Foundation for Applied Molecular Evolution, that might be because they are looking for the wrong things.",
+  "journal": "Phys.org · Astrobiology",
+  "date": "2026-12-18",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html",
+  "id": "d5ff0049fd",
+  "topics": [
+   "Эволюция",
+   "Биоастрономия"
+  ],
+  "terms": [
+   "molecular evolution",
+   "search for life",
+   "astrobiologist"
+  ],
+  "summary": "Марсоходи NASA десятиліттями шукали сліди життя на Марсі переважно у висохлих озерних басейнах та річкових дельтах, але фактично нічого не знайшли. Нова гіпотеза астробіолога Яна Шпачека припускає, що невдачі можуть бути пов'язані з пошуком не тих речей.",
+  "study_type": "наукова гіпотеза",
+  "evidence": "low",
+  "evidence_reason": "Гіпотеза представлена лише у вигляді препринту на arXiv і ще не пройшла повне рецензування.",
+  "glossary": [
+   {
+    "term": "препринт",
+    "note": "Попередня версія наукової статті, яка ще не пройшла офіційне рецензування в науковому журналі."
+   },
+   {
+    "term": "астробіолог",
+    "note": "Вчений, який вивчає походження, еволюцію та поширення життя у Всесвіті."
+   }
+  ]
+ },
+ "f627c8d7c8": {
+  "title": "New benchmark pits leading long-read RNA sequencing technologies against one another",
+  "abstract": "Australian researchers have pitted the world's leading \"long-read\" RNA sequencing platforms against each other for the first time, revealing that each carries its own blind spots. Researchers at the Olivia Newton-John Cancer Research Institute (ONJCRI) and WEHI profiled a matched set of human lung cancer cell lines across three long-read platforms (Oxford Nanopore Technologies' PCR-cDNA and direct RNA sequencing, and PacBio's Kinnex platform) and standard short-read sequencing (Illumina).",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-17",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-benchmark-pits-rna-sequencing-technologies.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-benchmark-pits-rna-sequencing-technologies.html",
+  "id": "f627c8d7c8",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "newton"
+  ],
+  "summary": "Австралійські дослідники вперше порівняли провідні платформи довгочитаного секвенування РНК за допомогою однакових наборів клітинних ліній раку легень. Вони з'ясували, що кожна з технологій має власні сліпі зони.",
+  "study_type": "Наукове дослідження",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження описує результати тестування платформ на основі конкретних зразків без широкого мета-аналізу.",
+  "glossary": [
+   {
+    "term": "Довгочитане секвенування РНК",
+    "note": "Технологія прочитання довгих молекул РНК для детальнішого вивчення генетичної інформації."
+   },
+   {
+    "term": "Клітинні лінії раку легень",
+    "note": "Культури ракових клітин людини, які використовуються в лабораторних експериментах."
+   }
+  ]
+ },
+ "e6e79c5afc": {
+  "title": "Genomic characterisation of long-term continuity in ancient Central Asian sheep from the Bronze Age to Antiquity",
+  "abstract": "The genetic history of domestic sheep in Central Asia remains poorly understood despite the region's importance as a major historical crossroads in Eurasia. We analyse 55 newly generated sheep genomes from southern Uzbekistan, dating from the Late Bronze Age to Antiquity (~2000-280 BC), alongside publicly available ancient and modern genomes. The results reveal limited genetic differentiation among Uzbek sheep populations over time, suggesting substantial population continuity despite major cultural transitions. Ancient Uzbek sheep show greater genetic affinity to Chalcolithic Iranian sheep than to earlier Neolithic populations, consistent with a spread of early Middle Eastern sheep lineages during the Bronze Age. Despite a strong relationship between ancient Uzbek sheep and modern East Asian breeds, temporal analyses reveal that modern Asian breeds show increasing genetic affinity to ancient Iranian sheep after the Iron Age. This pattern may reflect intensive breeding practices in the Middle East and long-range livestock exchange potentially due to increased connectivity during the Mongol period. The magnitude of this shift differs between Northeastern, South Asian and Southeast Asian breeds, suggesting distinct regional histories. Our findings demonstrate the power of ancient genomics for reconstructing livestock population history and reveal links between human mobility, cultural transitions, and sheep husbandry across Eurasia.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-17",
+  "doi": "10.64898/2026.12.16.774155",
+  "url": "https://doi.org/10.64898/2026.12.16.774155",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774155v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774155v1.full.pdf",
+  "id": "e6e79c5afc",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "bronze age",
+   "neolithic",
+   "iron age",
+   "ancient genomics"
+  ],
+  "summary": "Дослідження аналізує 55 нових геномів овець із південного Узбекистану, що датують періодом від пізньої бронзової доби до античності. Основний висновки показують обмежену генетичну диференціацію та значну популяційну спадкоємність узбецьких овець із часом, незважаючи на культурні переходи.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, тому дані та висновки ще не пройшли незалежну наукову перевірку.",
+  "glossary": [
+   {
+    "term": "Геном",
+    "note": "Повний набір генетичного матеріалу організму."
+   },
+   {
+    "term": "Генетична диференціація",
+    "note": "Ступінь генетичних відмінностей між популяціями."
+   },
+   {
+    "term": "Популяційна спадкоємність",
+    "note": "Збереження генетичних ліній у популяції протягом тривалого часу."
+   }
+  ]
+ },
+ "1c8241b3c5": {
+  "title": "FERAL: A Supervised Video-Understanding System for Direct Video-to-Behavior Mapping",
+  "abstract": "Quantifying animal behavior often requires segmenting continuous actions into discrete, interpretable states, yet most automated pipelines infer actions from keypoint dynamics and are limited by keypoint tracking quality. We present FERAL (Feature Extraction for Recognition of Animal Locomotion), a supervised video-understanding toolkit that maps raw video directly to frame-level behavioral labels, bypassing keypoint extraction and pose classification. Here we show that FERAL exceeds published pose- and video-based baselines on the CalMS21 mouse social-interaction benchmark (max configuration), including Google's VideoPrism with a quarter of the training data, and matches or exceeds DeepEthogram on five of six of its benchmark datasets. FERAL was applied to apes, zebras, mice, beetles, ants, flies and nematodes, across recording conditions and levels of organization, from single animals to social interactions and colony-scale collective behavior. FERAL is released as an open-source package.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-17",
+  "doi": "10.1101/2025.11.16.688666",
+  "url": "https://doi.org/10.1101/2025.11.16.688666",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.1101/2025.11.16.688666v3.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.11.16.688666v3.full.pdf",
+  "id": "1c8241b3c5",
+  "topics": [
+   "Муравьи",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "ants",
+   "animal behavior",
+   "collective behavior"
+  ],
+  "summary": "У статті представлено FERAL — керовану систему розуміння відео для безпосереднього перетворення відео у поведінкові мітки на рівні кадрів без використання екстракції ключових точок. Автори показують, що FERAL перевершує опубліковані базові методи на бенчмарку соціальної взаємодії мишей CalMS21 і працює з багатьма видами тварин за різних умов зйомки.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, який описує новий інструментарій без незалежної перевірки.",
+  "glossary": [
+   {
+    "term": "Keypoint",
+    "note": "Ключова точка тіла тварини, яку відстежують на відео для аналізу рухів."
+   },
+   {
+    "term": "Бенчмарк",
+    "note": "Стандартизований набір даних або завдання для порівняння ефективності різних алгоритмів."
+   }
+  ]
+ },
+ "d52994b825": {
+  "title": "Infrared atmospheric heating hampers the habitability of M star planets",
+  "abstract": "M stars host a majority of currently characterizable exoplanets, and these systems will feature among the first targets of the next observatories aimed at small temperate planets. Their climate dynamics warrant a thorough investigation in preparation for these upcoming capabilities. Here we present a suite of three-dimensional global climate model simulations exploring the impact of the spectral energy distribution of the host star on the climate of tidally locked exoplanets around M stars up to the onset of the runaway greenhouse effect. We supplement these with equivalent simulations with the stellar spectrum of a G star, to isolate the influence of the stellar spectrum on climate. The extra infrared contribution from an M star hampers habitability relative to a G star. Infrared absorption amplifies the static stability of the atmosphere and inhibits convective heat transport, resulting in a state of radiative-advective equilibrium around M stars. The dayside of G star planets, on the other hand, remains in advective-convective equilibrium with higher planetary albedo and cooler surface temperatures, yielding a runaway threshold higher by 230-300 Wm-2. We identify a dynamical transition which shuts off the global overturning circulation at instellations much lower than the runaway threshold for both stellar types explored. This prevents the circulation's descending branch from drying the nightside and allows clouds to accumulate. This increases surface temperatures and hampers habitability even though the planet is still in its theoretical habitable zone.",
+  "journal": "arXiv (препринт)",
+  "date": "2026-12-17",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.28683v1",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "http://arxiv.org/pdf/2612.28683v1",
+  "pdf_url": "http://arxiv.org/pdf/2612.28683v1",
+  "id": "d52994b825",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "habitability",
+   "habitable zone"
+  ],
+  "summary": "Дослідження моделює клімат екзопланет біля М-зір за допомогою тривимірних глобальних кліматичних моделей та порівнює їх із планетами біля G-зір. Основний висновок полягає в тому, що додаткове інфрачервоне випромінювання М-зір посилює статичну стійкість атмосфери, перешкоджає конвективному переносу тепла та погіршує придатність планет для життя порівняно з G-зорями.",
+  "study_type": "Комп'ютерне моделювання клімату",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, що базується на комп'ютерному моделюванні без емпіричних спостережень екзопланет.",
+  "glossary": [
+   {
+    "term": "Екзопланета",
+    "note": "Планета, яка обертається навколо іншої зорі, а не навколо Сонця."
+   },
+   {
+    "term": "Рушійний парниковий ефект",
+    "note": "Критичний стан планети, за якого вода повністю випаровується і виходить з-під контролю."
+   },
+   {
+    "term": "Альбедо",
+    "note": "Здатність поверхні чи атмосфери планети відбивати сонячне світло назад у космос."
+   }
+  ]
+ },
+ "6e00ea8176": {
+  "title": "Meat my friend? Neanderthal social complexity evidenced by differential treatment of hominin bodies and fauna at Les Pradelles (France)",
+  "abstract": "Processing practices provide a key perspective for investigating the behavioral complexity and social organization of past human groups. Beyond subsistence considerations, they reflect socially learned behaviors and culturally structured actions. While animal carcasses are generally processed for nutritional purposes, the treatment of hominin remains may reflect broader motivations. Les Pradelles (France; ∼57 ± 3.8 ka) is a Quina Mousterian hunting camp dominated by reindeer remains that also yielded spatially scattered Neanderthal skeletal elements, some showing evidence of deliberate modification. This provides an opportunity to assess whether Neanderthals applied similar or distinct processing procedures to animal and hominin bodies. We compared cutmark patterns on reindeer and Neanderthal long bones, together with bone breakage and skeletal representation, to evaluate whether they reflect a common carcass-processing system. Our analyses reveal clear differences in cutmark distribution and orientation between the two assemblages. These differences are unlikely to reflect carcass freshness, nutritional stress, or butchering expertise, and instead indicate distinct processing objectives. Bone breakage patterns further support different treatment sequences. Analyses of reindeer remains from Layer 4a show intensive meat removal, including numerous longitudinal cutmarks consistent with drying and delayed consumption, suggesting logistical planning within a highly mobile settlement system. In contrast, Neanderthal remains reflect a distinct sequence of actions that cannot be explained solely by food procurement and likely involved non-nutritional motivations. Rather than documenting a single butchery system applied indiscriminately to all bodies, our results reveal distinct processing strategies at Les Pradelles, highlighting the complexity and variability of Neanderthal behavioral practices.",
+  "journal": "Science Advances",
+  "date": "2026-12-16",
+  "doi": "10.1126/sciadv.aeh5455",
+  "url": "https://doi.org/10.1126/sciadv.aeh5455",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1126/sciadv.aeh5455",
+  "pdf_url": "",
+  "id": "6e00ea8176",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "neanderthal",
+   "hominin",
+   "neanderthals"
+  ],
+  "summary": "Дослідження порівнює обробку решток північних оленів і неандертальців на французькій стоянці Ле-Прадель, щоб з'ясувати соціальну поведінку неандертальців. Аналіз виявив чіткі відмінності у слідах розрізання та зламуванні кісток, що свідчить про різні цілі обробки тіл тварин і гомінінів без зведення всього до здобуття їжі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Використано порівняльний аналіз слідів від порізів, зламування кісток та представленості скелетів для двох різних антропологічних і фауністичних зборів.",
+  "glossary": [
+   {
+    "term": "Квіна Мустьє",
+    "note": "Археологічна індустрія та тип стоянки епохи середнього палеоліту, пов'язані з неандертальцями."
+   },
+   {
+    "term": "Гомінін",
+    "note": "Представник родини людей, що включає сучасну людину та її вимерлих предків."
+   }
+  ]
+ },
+ "aa6636b2b9": {
+  "title": "A View from Above Reveals Hidden Dynamics into Driver-Barrier Foraging in Bottlenose Dolphins",
+  "abstract": "Driver-barrier foraging (DB) in bottlenose dolphins (Tursiops truncatus) is a rare example of role-specialized cooperative hunting in non-human mammals. During this behavior, a \"driver\" dolphin herds fish (Mugil sp.) in a circle, while one or more \"barrier\" individuals block the fish from escaping. Trapped fish leap from the water; dolphins capture them in the air. Although documented for over two decades from boat-based observations, coordination among individuals remains poorly understood. We compared DB bouts (N=54) recorded simultaneously from a handheld camera and from an unmanned aerial vehicle (UAV) near Cedar Key, Florida, between June and September 2024. We assessed 14 behavioral facets on both platforms: 7 previously established, 4 unresolved, and 3 novel. Established facets were consistent across both platforms, supporting earlier boat-based descriptions of DB. Unresolved and novel facets revealed new details into relative orientation of participating individuals (as well as non-participating individuals, including calves) and prey. Notably, barriers were frequently in synchrony and appeared to actively herd fish into the driver's circle. These observations suggest that barrier dolphins may play a more active and coordinated role than previously recognized. UAV footage opens the way to testing how complementary roles are organized. Keywords: cooperative hunting; bottlenose dolphin; drone; role specialization; synchrony",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-16",
+  "doi": "10.64898/2026.12.16.774454",
+  "url": "https://doi.org/10.64898/2026.12.16.774454",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774454v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774454v1.full.pdf",
+  "id": "aa6636b2b9",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "Дослідження присвячене вивченню полювання афалін із розділенням ролей («водій-бар'єр») за допомогою зйомки з безпілотника та ручної камери. Основний висновок полягає в тому, що дельфіни на ролях бар'єрів діють синхронно і беруть активнішу участь у загальному процесі, ніж вважалося раніше.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, що базується на обмеженій кількості епізодів спостереження.",
+  "glossary": [
+   {
+    "term": "Driver-barrier foraging",
+    "note": "Рідкісний тип кооперативного полювання дельфінів, де одна особина ганяє рибу, а інші створюють бар'єр для її утримання."
+   },
+   {
+    "term": "Bottlenose dolphins",
+    "note": "Вид морських ссавців родини дельфінових (Tursiops truncatus)."
+   },
+   {
+    "term": "Unmanned aerial vehicle (UAV)",
+    "note": "Безпілотний літальний апарат або дрон, що використовувався для аерофотозйомки."
+   }
+  ]
+ },
+ "3c3fad4112": {
+  "title": "Temperature and precipitation drive seasonal shifts in diel activity of a widespread amphibian",
+  "abstract": "",
+  "journal": "Behavioral Ecology and Sociobiology",
+  "date": "2026-12-07",
+  "doi": "10.1007/s00265-026-03840-3",
+  "url": "https://doi.org/10.1007/s00265-026-03840-3",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "3c3fad4112",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "amphibian"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття досліджує те, як температура та опади впливають на сезонні зміни добової активності поширеного виду земноводних. У тексті відсутня анотація, тому конкретні результати та головні висновки у джерелі не наведено.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Доступні лише назва та джерело статті, анотація та текст відсутні.",
+  "glossary": [
+   {
+    "term": "diel activity",
+    "note": "Активність організму протягом 24-годинного циклу доби."
+   },
+   {
+    "term": "amphibian",
+    "note": "Хребетна тварина, яка зазвичай живе і у воді, і на суші."
+   }
+  ]
+ },
+ "ae171871af": {
+  "title": "Redox heterogeneity and phosphorus cycling shaped early Mesoproterozoic eukaryote habitats",
+  "abstract": "The early Mesoproterozoic witnessed the emergence of large multicellular eukaryotes in redox-stratified oceans, with ferruginous deeper waters potentially leading to phosphorus-starved conditions. How redox conditions and phosphorus cycling shaped the habitat of these organisms has, however, remained unclear. Here, we investigate the ~1.56 Ga Gaoyuzhuang Formation, North China, which preserves decimeter- and centimeter-scale eukaryotic fossils. Iron speciation and redox-sensitive trace elements reveal that deeper waters remained predominantly ferruginous, while decimeter-scale eukaryotes inhabited highly dysoxic shallow waters. By contrast, weakly dysoxic conditions prevailed during the subsequent occurrence of centimeter-scale eukaryotes. Phosphorus phase partitioning indicates iron-mediated phosphorus retention in shallower waters and episodic recycling associated with sulphidic porewaters offshore. Enhanced sedimentary phosphorus recycling associated with decimeter-scale fossils, compared with phosphorus retention for centimeter-scale fossils, is consistent with phosphorus availability influencing eukaryotic growth. Our findings thus suggest that redox conditions and phosphorus cycling jointly shaped early large eukaryote habitats, likely constraining their ecological expansion.",
+  "journal": "Nature Communications",
+  "date": "2026-12-07",
+  "doi": "10.1038/s41467-026-79830-w",
+  "url": "https://doi.org/10.1038/s41467-026-79830-w",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s41467-026-79830-w_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41467-026-79830-w_reference.pdf",
+  "id": "ae171871af",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "speciation"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню умов середовища існування ранніх багатоклітинних еукаріотів у ранньому мезопротерозої на прикладі формації Гаоюйчжуан у Китаї. Автори з'ясували, що окисно-відновні умови та кругообіг фосфору спільно формували середовище проживання цих організмів, потенційно обмежуючи їх екологічне поширення.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на конкретних геохімічних даних формації віком ~1,56 млрд років, включаючи аналіз заліза та слідів елементів.",
+  "glossary": [
+   {
+    "term": "Ферругінозні води",
+    "note": "Глибокі шари океану, які були багаті на розчинене залізо та потенційно відчували нестачу фосфору."
+   },
+   {
+    "term": "Дизоксичні умови",
+    "note": "Стан середовища з дуже низьким, але ненульовим вмістом розчиненого кисню."
+   },
+   {
+    "term": "Ізоляція заліза та фосфору",
+    "note": "Процеси утримання або перерозподілу фосфору у водній товщі за участю сполук заліза."
+   }
+  ]
+ },
+ "85debbcb00": {
+  "title": "Imagining an Historical Archaeology of Climate Change: Evidentiary and Epistemological Challenges",
+  "abstract": "",
+  "journal": "Historical Archaeology",
+  "date": "2026-12-07",
+  "doi": "10.1007/s41636-026-00657-9",
+  "url": "https://doi.org/10.1007/s41636-026-00657-9",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "85debbcb00",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "Ця рецензована стаття присвячена історичній археології зміни клімату та розглядає пов'язані з цим джерельні й епістемологічні виклики. У тексті відсутня анотація, тому конкретні висновки не наведені.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст статті та анотація відсутні, що унеможливлює оцінку емпиричних доказів.",
+  "glossary": [
+   {
+    "term": "Історична археологія",
+    "note": "Розділ археології, що вивчає минулі суспільства за допомогою як матеріальних залишків, так і письмових джерел."
+   },
+   {
+    "term": "Епістемологія",
+    "note": "Розділ філософії, який досліджує знання, його походження, природу та межі."
+   }
+  ]
  }
 }

@@ -5815,46 +5815,6 @@
    }
   ]
  },
- "1af58101c4": {
-  "title": "Carotenoid-producing bacteria from the aphotic zones of Morca Cave (Türkiye) and the cave’s relevance as a terrestrial analogue for subsurface astrobiology",
-  "abstract": "Caves serve as terrestrial analogues for extraterrestrial subsurface environments: permanently dark, nutrient-poor and physicochemically stable on biologically relevant timescales. Morca Cave (Anamur, Mersin, Türkiye) extends to depths below 1200 m and is one of Türkiye’s deepest and least disturbed cave systems. Within our study, Gram-positive bacteria dominated at four of the five sampling sites (64.4–86.7%), while Gram-negative bacteria predominated at only one site (51.4%). Thirty-nine isolates produced visible yellow or orange pigmentation under laboratory conditions and were selected for further characterisation. Thin-layer chromatography detected xanthophyll-type pigments in 35 of these 39 isolates and a β-carotene-range spot in 22. HPLC tentatively identified a lutein-like xanthophyll in 36 of 39 isolates at concentrations of 1.34–34.65 ppb. Only two isolates yielded quantifiable HPLC peaks tentatively assigned to putative β-carotene; the remaining high-Rf TLC bands likely correspond to other apolar carotenoids. All pigment identifications are tentative, based on TLC and HPLC matching against authentic standards, and require LC-MS/MS or NMR confirmation. 16S rRNA gene sequencing assigned 31 of the 39 pigmented isolates to known taxa. Actinomycetia accounted for 20 isolates, Betaproteobacteria for six, Alphaproteobacteria for two, Bacilli for two and Gammaproteobacteria for one. Lutein-like pigment was recovered from bacteria isolated from surface samples at all three depths (−400, −620, −680 m) and from sediment samples at −400 and −620 m under standard heterotrophic cultivation; these isolates therefore retain biosynthetic capacity for carotenoid production independent of light. To our knowledge, this is the first study combining carotenoid profiling with 16S rRNA gene-based taxonomic assignment across a vertical depth gradient in a Turkish deep-karst cave system. The pigment concentration ranges and taxonomic distribution reported here provide an initial empirical reference dataset for carotenoid biosignature research in aphotic, oligotrophic subsurface environments proposed as terrestrial analogues for Mars and icy-moon habitability studies.",
-  "journal": "International Journal of Astrobiology",
-  "date": "2026-11-03",
-  "doi": "10.1017/s147355042610038x",
-  "url": "https://doi.org/10.1017/s147355042610038x",
-  "kind": "article",
-  "open": true,
-  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E811AE81EE9A08E871FFE81184419C79/S147355042610038Xa.pdf/div-class-title-carotenoid-producing-bacteria-from-the-aphotic-zones-of-morca-cave-turkiye-and-the-cave-s-relevance-as-a-terrestrial-analogue-for-subsurface-astrobiology-div.pdf",
-  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E811AE81EE9A08E871FFE81184419C79/S147355042610038Xa.pdf/div-class-title-carotenoid-producing-bacteria-from-the-aphotic-zones-of-morca-cave-turkiye-and-the-cave-s-relevance-as-a-terrestrial-analogue-for-subsurface-astrobiology-div.pdf",
-  "id": "1af58101c4",
-  "topics": [
-   "Биоастрономия"
-  ],
-  "terms": [
-   "astrobiology",
-   "biosignature",
-   "habitability"
-  ],
-  "archive_2026": true,
-  "summary": "Дослідження присвячене вивченню пігментоутворюючих бактерій з афотних зон печери Морка в Туреччині, яка розглядається як земний аналог позаземних підземних середовищ. Головною знахідкою є те, що багато виділених штамів здатні виробляти каротиноїдні пігменти, зокрема лютеїноподібні ксантофіли, в умовах повної темряви та оліготрофності.",
-  "study_type": "Рецензована стаття",
-  "evidence": "high",
-  "evidence_reason": "Дослідження базується на лабораторному аналізі ізолятів, тонкошаровій хроматографії, ВЕРХ та секвенуванні генів 16S рРНК.",
-  "glossary": [
-   {
-    "term": "Каротиноїди",
-    "note": "Природні органічні пігменти жовтого, помаранчевого або червоного кольору, які синтезуються бактеріями, водоростями та рослинами."
-   },
-   {
-    "term": "Афотна зона",
-    "note": "Глибинна область водойми або печери, куди повністю не проникає сонячне світло."
-   },
-   {
-    "term": "Оліготрофне середовище",
-    "note": "Середовище, яке бідне на поживні речовини та органічні споруди."
-   }
-  ]
- },
  "033dd3aa97": {
   "title": "Geoarchaeological evidence of karst instability at Grotta dei Santi: A multi-scalar perspective on cave microclimate and human occupation dynamics",
   "abstract": "Understanding the drivers of occupation patterns at sheltered sites is of primary importance for reconstructing the behavior of Palaeolithic hunter-gatherers. These patterns are often linked to climate oscillations and related environmental factors, yet they frequently fail to explain the complex depositional and behavioral dynamics observed at the site level. Grotta dei Santi (Tuscany, Italy) is an important Palaeolithic site that exemplifies this mismatch between regional climate trends and local site-scale dynamics. The archaeological record documents a complex pattern of intermittent occupations of the cave by Neanderthal groups followed by their definitive abandonment. Both occupation and abandonment occurred during a period when climate and related ecological drivers (such as prey abundance) had not undergone any significant changes and remained generally favorable for settlement. This paper examines the clastic succession of Grotta dei Santi through high-resolution sedimentological data and a process-based analysis. The results demonstrate that the cave's sedimentary infilling accumulated during three main phases, during which geological processes appear to correspond to frequentation and abandonment of the cave. More specifically, these phases correspond to distinct stages of hydrological activity and depositional settings within the cave, documenting a complex evolution culminating in the development of a subterranean swamp where deposition was primarily driven by sediment-laden flows. This evidence suggests that human presence at the site was conditioned and ultimately halted by the cave system's endogenous hydrological evolution, rather than by regional climate patterns.",

@@ -14661,5 +14661,353 @@
     "note": "Організм, що належить до того ж самого роду."
    }
   ]
+ },
+ "901ab3586f": {
+  "title": "A Bayesian inference framework for trait-dependent punctuated evolution reveals geographic variation in Indo-European lexical change",
+  "abstract": "Evolutionary change can be concentrated at lineage splits, a pattern known as punctuated evolution. Existing phylogenetic inference models can separate this discontinuous change from gradual evolution, but assume punctuational burst sizes follow the same distribution across lineages, irrespective of ecological or demographic context. Here we extend one such model so that diversification rates can vary through time and, together with burst-size distributions, depend on a discrete lineage type (trait). We implement and validate the model within the Bayesian inference platform BEAST~2, making it accessible to a broad user community. Applying it to basic vocabulary from 161 Indo-European languages, we test whether terrain ruggedness, which can reduce contact between newly separated communities, is associated with larger bursts of lexical change at language splits, independent of branching and extinction rates. We estimate that mean burst size is substantially larger in high-ruggedness lineages than in low-ruggedness lineages, a pattern that holds across a range of sensitivity analyses, whereas evidence for differences in net diversification and lineage turnover is less conclusive. Overall, our findings indicate that rugged terrain amplifies punctuated lexical change at language splits, consistent with reduced contact accelerating divergence between newly separated communities.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-18",
+  "doi": "10.64898/2026.12.16.774356",
+  "url": "https://doi.org/10.64898/2026.12.16.774356",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774356v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774356v1.full.pdf",
+  "id": "901ab3586f",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic"
+  ],
+  "summary": "Дослідники розробили новий байєсівський метод виведення еволюційних зв'язків, який дозволяє досліджувати залежність темпу еволюції від характеристик лінії. Застосувавши цей підхід до індоєвропейських мов, вони з'ясували, що складний рельєф місцевості суттєво збільшує обсяг лексичних змін під час поділу мов.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Автори застосували новий метод на основі словника 161 індоєвропейської мови та провели низку аналізів чутливості.",
+  "glossary": [
+   {
+    "term": "Пунктуативна еволюція",
+    "note": "Еволюційний процес, за якого зміни зосереджені переважно в моменти поділу ліній на нові гілки."
+   },
+   {
+    "term": "Байєсівський вивід",
+    "note": "Статистичний метод, який використовує ймовірність для оновлення оцінок на основі нових даних."
+   }
+  ]
+ },
+ "7656f9345a": {
+  "title": "Behavioral states organize the reuse of motor patterns under separable sensory and neuromodulatory control",
+  "abstract": "Animal behavior is not simply a sequence of individual actions but is organized into persistent states that shape how animals respond to their environment. How these states are established and maintained, and how their dynamics are regulated by sensory and neuromodulatory signals, remains poorly understood. Here, using large scale datasets of naturalistic, unrestrained foraging behavior, and hidden Markov modeling, we identify three latent behavioral states that organize predatory foraging dynamics in the nematode Pristionchus pacificus. We demonstrate that simpler binary models are insufficient to capture its rich behavioral organization. We find state occupancy and persistence are context-dependent, enabling adaptation of the behavioral repertoire to environmental conditions and the same motor patterns to serve distinct goals, including aggression and food acquisition. Moreover, bioaminergic neuromodulators selectively bias state occupancy and alter the timescales of state persistence revealing distinct neuromodulatory control over behavioral dynamics. Strikingly, sensory and neuromodulatory signals have separable roles in behavioral state regulation. Sensory information is required to initiate specific states, whereas bioamines are necessary for their persistence. Together, these results demonstrate that the initiation and persistence of behavioral states are governed by distinct but complementary mechanisms, providing a framework for understanding the temporal structure of behavior.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-18",
+  "doi": "10.64898/2026.12.17.774802",
+  "url": "https://doi.org/10.64898/2026.12.17.774802",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774802v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774802v1.full.pdf",
+  "id": "7656f9345a",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "animal behavior",
+   "foraging"
+  ],
+  "summary": "У дослідженні аналізується поведінка нематоди Pristionchus pacificus під час природного пошуку їжі за допомогою великих набоїв даних та прихованого моделювання Маркова. Автори виявили три приховані поведінкові стани і встановили, що сенсорні сигнали необхідні для ініціації станів, тоді як біоаміни необхідні для їхньої підтримки.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі великомасштабних набоїв даних природної поведінки та використанні статистичного моделювання.",
+  "glossary": [
+   {
+    "term": "Приховане моделювання Маркова",
+    "note": "Статистичний метод, який використовується для виявлення ненаблюданих внутрішніх станів на основі послідовності спостережуваних подій."
+   },
+   {
+    "term": "Біоамінергічні нейромодулятори",
+    "note": "Хімічні речовини в організмі, які здатні змінювати активність нейронів та впливати на тривалість поведінкових станів."
+   }
+  ]
+ },
+ "98d7a02d9d": {
+  "title": "We excavated fireplaces deep in the Gulf of Carpentaria and found evidence of Indonesian seafarers from 275 years ago",
+  "abstract": "The precolonial trepang (sea cucumber) industry in the Gulf of Carpentaria, in Australia's far north, was of a huge scale. By the 19th century, 40 or 50 ships from Indonesia carrying around 1,000 men undertook the two-week voyage to Arnhem Land and the Gulf of Carpentaria each year.",
+  "journal": "Phys.org · Archaeology & Fossils",
+  "date": "2026-12-18",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html",
+  "id": "98d7a02d9d",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "excavated"
+  ],
+  "summary": "У тексті повідомляється про розкопки вогнищ глибоко в затоці Карпентарія, які дали свідчення про перебування індонезійських мореплавців 275 років тому. До 19-го століття доколоніальна промисловість трепанга в цьому регіоні досягла величезних масштабів.",
+  "study_type": "Археологічне дослідження",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на безпосередніх розкопках вогнищ, що надали матеріальні свідчення присутності мореплавців.",
+  "glossary": [
+   {
+    "term": "трепанг",
+    "note": "Морський огірок, промисел якого був поширений у цьому регіоні."
+   }
+  ]
+ },
+ "54244b5370": {
+  "title": "Reconstructing the formation processes of the Middle Pleistocene assemblages at Sima del Elefante (Sierra de Atapuerca, Spain)",
+  "abstract": "The Middle Pleistocene levels TE19 and TE18 of Sima del Elefante (Sierra de Atapuerca, Spain) comprise nine faunal assemblages with a small lithic collection. Although these deposits were initially interpreted as a spring-hole, the processes responsible for the accumulation, modification, and preservation of the assemblage have remained poorly understood. This study presents the first comprehensive zooarchaeological, taphonomic, and spatial analysis of the TE19-TE18 units. A total of 2071 faunal remains were analyzed. Taxonomic composition, mortality profiles, skeletal representation, bone surface modifications, and spatial patterning were evaluated to identify the agents responsible for the accumulation and modification of the assemblage and to reconstruct its formation history. Equids dominate the faunal record, followed by bovids, cervids, and, locally, leporids and bears. Carnivore modifications are present throughout the sequence but occur at low to moderate frequencies, with furrowing as the most common alteration. Anthropogenic modifications are extremely scarce, with only one percussion mark identified. Spatial statistical analyses between faunal and 35 lithic artefacts recovered in TE19 reveal no significant association between both elements, indicating independent accumulation histories. The results suggest that the assemblage is best explained as a natural-trap accumulation resulting from the accidental entrapment of large herbivores within the cavity. Neither hominins nor carnivores appear to have acted as primary accumulating agents. However, bears likely used the cave for hibernation or denning, whereas other medium-large carnivores sporadically scavenged carcasses accumulated inside the trap. These findings provide insights into the paleoecology and site formation processes of the Atapuerca karst during the Middle Pleistocene.",
+  "journal": "Journal of Human Evolution",
+  "date": "2026-12-17",
+  "doi": "10.1016/j.jhevol.2026.103929",
+  "url": "https://doi.org/10.1016/j.jhevol.2026.103929",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1016/j.jhevol.2026.103929",
+  "pdf_url": "",
+  "id": "54244b5370",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominins"
+  ],
+  "summary": "Дослідження присвячене реконструкції процесів формування середньоплейстоценових відкладів TE19 та TE18 на стоянці Сіма-дель-Елефанте в Іспанії на основі зооархеологічних, тафономічних і просторових даних. Головний висновок полягає в тому, що скупчення фауни сформувалося внаслідок природної пастки для великих травоїдних тварин, тоді як первинна діяльність людей чи хижаків виключена.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження ґрунтується на детальному аналізі 2071 залишку фауни та 35 літічних артефактів із застосуванням зооархеологічних, тафономічних і просторово-статистичних методів.",
+  "glossary": [
+   {
+    "term": "Тафономія",
+    "note": "Науковий розділ, що вивчає процеси захоронення органічних залишків і перетворення їх на скам'янілості."
+   },
+   {
+    "term": "Літічна колекція",
+    "note": "Збірка кам'яних знарядь праці та артефактів, виготовлених давніми людьми."
+   },
+   {
+    "term": "Зооархеологія",
+    "note": "Галузь археології, яка вивчає кісткові залишки тварин для реконструкції взаємодії людини та тварин у минулому."
+   }
+  ]
+ },
+ "a22d6f610d": {
+  "title": "Retro-orbital blood sampling elicits short-term reductions in feeding behavior in western fence lizards (Sceloporus occidentalis)",
+  "abstract": "Retro-orbital blood sampling, a method where the retro-orbital (post-orbital) sinus is punctured to draw blood, is often used in herpetological research given its ease, speed, and presumed minimal negative effect on the subject. Although literature establishing the method claims little to no impact on subjects, there exists little data explicitly testing the behavioral or welfare-related effects of this technique. We conducted a field experiment with western fence lizards (Sceloporus occidentalis) to address these potential effects of retro-orbital blood sampling. Whereas handling the lizards had no demonstrable impact on lizard prey capture and feeding, there were significant short-term increases in time to initiate prey attack (attack latency) and time to successfully capture prey (feeding latency) in S. occidentalis immediately following blood draws. These increases diminished within 24 hours. Our experiments provide new evidence that this common blood sampling method reduces lizard feeding efficiency in the short-term. Researchers and welfare advocates may consider incorporating these findings into their research designs to optimize animal welfare and the generation of reliable ecological and behavioral data.",
+  "journal": "PLoS ONE",
+  "date": "2026-12-17",
+  "doi": "10.1371/journal.pone.0355139",
+  "url": "https://doi.org/10.1371/journal.pone.0355139",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.1371/journal.pone.0355139",
+  "pdf_url": "",
+  "id": "a22d6f610d",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "lizards",
+   "herpetological",
+   "lizard"
+  ],
+  "summary": "У статті досліджується вплив ретро-орбітального забора крові на поведінку західних парканових ящірок. Головна знахідка полягає в тому, що ця процедура викликає короткочасне зниження ефективності живлення, яке зникає протягом 24 годин.",
+  "study_type": "польовий експеримент",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на польовому експерименті з ящірками, проте воно обмежене однією конкретною методикою та видом тварин.",
+  "glossary": [
+   {
+    "term": "ретро-орбітальний забір крові",
+    "note": "Метод взяття крові шляхом проколювання синуса позаду очного яблука."
+   },
+   {
+    "term": "латентність атаки",
+    "note": "Час, необхідний для того, щоб розпочати атаку на здобич."
+   }
+  ]
+ },
+ "b4a5217344": {
+  "title": "A unified theory of vitality and intelligence across contexts and scales",
+  "abstract": "The characterization of life and intelligence across levels of biological organization remains an open problem in theoretical biology, particularly for borderline cases and systems exhibiting distributed reproductive and adaptive mechanisms. This work introduces a unified theoretical framework in which life is characterized through the reproductive potential of a species within a given context, and intelligence through the mechanisms and strategies by which this potential is realized, maintained or enhanced. Based on three fundamental concepts (entity, species and context), the framework introduces the degree of vitality as a gradual, context-dependent characterization of reproductive potential. Reproduction is interpreted in a generalized sense, encompassing collective, externally mediated and distributed processes. Comparative examples involve biological organisms, collective systems and non-biological entities. The framework provides conceptual foundations for qualitative and ordinal comparisons of reproductive potential, its experimental investigation and subsequent quantitative formalization. Its substrate-independent character has implications for the recognition of unfamiliar forms of life and intelligence, synthetic biology, artificial life and astrobiology.",
+  "journal": "arXiv (препринт)",
+  "date": "2026-12-17",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.27666v1",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "http://arxiv.org/pdf/2612.27666v1",
+  "pdf_url": "http://arxiv.org/pdf/2612.27666v1",
+  "id": "b4a5217344",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "astrobiology"
+  ],
+  "summary": "У роботі пропонується єдина теоретична концепція життя та інтелекту на основі репродуктивного потенціалу та стратегій його реалізації. Життя визначається через репродуктивний потенціал виду в певному контексті, а інтелект — через механізми підтримання чи посилення цього потенціалу.",
+  "study_type": "Препринт",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт теоретичного характеру без емпіричних даних.",
+  "glossary": [
+   {
+    "term": "Ступінь життєздатності (degree of vitality)",
+    "note": "Поступова, залежна від контексту характеристика репродуктивного потенціалу."
+   },
+   {
+    "term": "Субстратно-незалежний характер (substrate-independent character)",
+    "note": "Властивість концепції застосовуватися незалежно від фізичного матеріалу чи носія системи."
+   }
+  ]
+ },
+ "93bfac6ca4": {
+  "title": "Contrasting microbiome histories reveal distinct microbiome and host epigenetic development in the wood mouse",
+  "abstract": "A microbiome's past may shape not only how it develops, but also how its host ages. We investigated this possibility in two closely related colonies of wood mice (Apodemus sylvaticus) with contrasting microbial histories: Wild-like mice that retain wild-associated gut communities in captivity, whereas Lab-like mice which were established through caesarean rederivation and fostering by conventional laboratory mice (Mus musculus domesticus). We assessed gut microbiomes, DNA methylation (DNAm), and epigenetic ageing at weaning and older adults (11 months) in 45 mice. Despite increasing overlap in their core microbiomes, the colonies maintained distinct community compositions. Shannon diversity increased in Wild-like mice, and phylogenetic diversity increased in both colonies over time. Although average epigenetic-ageing rates were comparable, Wild-like mice showed nearly twice the variability in individual ageing slopes and 14% greater genome-wide CpG methylation change, biased towards methylation gains. Mean methylation and methylation entropy also followed different developmental trajectories across colonies. Longitudinal microbiome changes were not significantly associated with methylation reorganization. However, adult microbial composition along one Bray-Curtis gradient was associated with epigenetic age acceleration, accounting for initial epigenetic age. Together, these findings suggest that contrasting microbial histories are associated with distinct patterns of microbial development and host epigenetic variation, without necessarily altering average epigenetic-ageing rates. Whether specific microbial functions contribute to these differences remains a key question for future research.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-18",
+  "doi": "10.64898/2026.12.18.775118",
+  "url": "https://doi.org/10.64898/2026.12.18.775118",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775118v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775118v1.full.pdf",
+  "id": "93bfac6ca4",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic"
+  ],
+  "summary": "Дослідження вивчало взаємозв'язок між мікробіомом та епігенетичним старінням у двох колоній лісових мишей із різною мікробіальною історією (дикоподібні та лабораторні миші). Автори виявили, що різні історії мікробіома пов'язані з відмінними патернами розвитку мікробіома та епігенетичної варіативності хазяїна, хоча середні темпи епігенетичного старіння були порівнянними.",
+  "study_type": "Препринт",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, виконаний на обмеженій вибірці з 45 мишей, тому висновки потребують подальшої перевірки.",
+  "glossary": [
+   {
+    "term": "ДНК-метилювання (DNAm)",
+    "note": "Біохімічний процес, який додає метильні групи до молекули ДНК і може регулювати активність генів без зміни їхньої послідовності."
+   },
+   {
+    "term": "Епігенетичне старіння",
+    "note": "Зміни в метилюванні ДНК з віком, які використовують для оцінки біологічного віку організму."
+   },
+   {
+    "term": "Філогенетичне різноманіття",
+    "note": "Міра різноманітності мікроорганізмів з урахуванням їхньої еволюційної спорідненості."
+   }
+  ]
+ },
+ "da7dbd75eb": {
+  "title": "Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders",
+  "abstract": "Sexual conflict has been hypothesized as a driver of speciation, though its effects are likely heterogeneous across phylogenies and between sexes. The Gerromorpha (semi-aquatic bugs), which inhabit water surfaces across diverse aquatic environments, have long served as a model for studying sexual conflict. While previous studies have focused on rapid antagonistic coevolution and the genetic basis of sexually antagonistic traits, the macroevolutionary consequences of asymmetrical sexual conflict-particularly male-dominated grasping traits vs. female resistance-remain largely unexplored. Within the subgenus Pseudovelia, males exhibit pronounced phenotypic diversification in grasping structures, whereas females show modest, clade-specific resistance traits, suggesting male-biased asymmetric conflict. This system presents a valuable opportunity to examine how sexual conflict influences diversification and asymmetrical trait evolution across lineages. Using 204 individuals, representing over half of the subgenus's species diversity, we reconstructed a time-calibrated phylogeny, quantified diversification rates, assessed sexual conflict intensity across clades, and analyzed correlations between sexual trait evolution and diversification. Our results reveal extensive phylogenetic conflict, particularly within the East Asian clade, driven by introgression and incomplete lineage sorting (ILS). Furthermore, we observe significant phylogenetic heterogeneity in both phenotypic evolution and diversification rates. Notably, a male 'trait package' enhancing grasping ability likely drives rapid diversification in the recently radiated 'South China' lineage. In contrast, grasping traits involving abdominal segment VIII are associated with lower conflict intensity, facilitating greater evolutionary flexibility in female resistance and resulting in lineage-specific counter-adaptations. These findings highlight the heterogeneous dynamics of asymmetrical sexual conflict in shaping diversification and speciation.",
+  "journal": "eLife",
+  "date": "2026-12-08",
+  "doi": "10.7554/elife.112129",
+  "url": "https://doi.org/10.7554/elife.112129",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://elifesciences.org/reviewed-preprints/112129.pdf",
+  "pdf_url": "https://elifesciences.org/reviewed-preprints/112129.pdf",
+  "id": "da7dbd75eb",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic",
+   "macroevolutionary",
+   "speciation",
+   "phylogenies",
+   "phylogeny"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується макроеволюційний вплив асиметричного статевого конфлікту на диверсифікацію підродини водомірок Pseudovelia. Автори реконструювали філогенію та виявили, що чоловічі ознаки захоплення стимулюють швидке видоутворення в одній із ліній, тоді як інші ознаки пов'язані з нижчою інтенсивністю конфлікту та більшою еволюційною гнучкістю самок.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі 204 особин, реконструкції часу філогенії та кількісній оцінці темпів диверсифікації.",
+  "glossary": [
+   {
+    "term": "Gerromorpha",
+    "note": "Інфраряд напівводяних клопів, які мешкають на поверхні води в різних водному середовищах."
+   },
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генів між різними видами через гібридизацію та зворотне схрещування."
+   },
+   {
+    "term": "Філогенія",
+    "note": "Еволюційна історія та родинні зв'язки між групами організмів."
+   }
+  ]
+ },
+ "3b05c20213": {
+  "title": "Historical Cadastral Map Stratigraphy: A Methodological Framework for Historical Landscape Archaeology",
+  "abstract": "Historical cadastral maps are often treated as static records of a landscape’s fiscal state. Building on long-standing traditions of retrogressive map analysis, this paper introduces Historical Cadastral Map Stratigraphy (HCMS), a formalized methodological framework for deriving relative landscape sequences from cadastral maps through stratigraphic principles. The framework distinguishes observable cartographic relations from derived chronological inferences and records them through features, analytical segments, relation records, local evidence anchors, controlled relation types, and phase assignments. Its rule base centers on cross-cutting or truncation, alignment, and avoidance or respect. A fully worked implementation and three complementary applications from Austria and Sweden demonstrate the applicability of HCMS at macro, meso, and micro scales, ranging from regional route systems and hydrological landscapes to settlement fabrics and individual route or parcel relations. The results show that cadastral maps can preserve coherent evidence of earlier spatial organization even where later land consolidation, urbanization, or infrastructure development has removed much of the physical landscape. HCMS therefore provides a transparent relative framework for the historical archaeological analysis of long-term landscape change and for the targeted integration of complementary cartographic, documentary, topographic, geophysical, and environmental evidence.",
+  "journal": "International Journal of Historical Archaeology",
+  "date": "2026-12-08",
+  "doi": "10.1007/s10761-026-00839-4",
+  "url": "https://doi.org/10.1007/s10761-026-00839-4",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s10761-026-00839-4.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10761-026-00839-4.pdf",
+  "id": "3b05c20213",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті представлено методологічну систему «Історична стратиграфія кадастрових карт» (HCMS) для виведення відносних послідовностей ландшафту на основі стратиграфічних принципів. Основний висновок полягає в тому, що кадастрові карти можуть зберігати докази попередньої просторової організації навіть після змін ландшафту, що демонструють приклади з Австрії та Швеції.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Методологія підтверджена повноцінною реалізацією та трьома додатковими застосуваннями у різних масштабах в Австрії та Швеції.",
+  "glossary": [
+   {
+    "term": "Historical Cadastral Map Stratigraphy (HCMS)",
+    "note": "Формалізований методологічний каркас для отримання відносних послідовностей ландшафту з кадастрових карт за допомогою стратиграфічних принципів."
+   },
+   {
+    "term": "Retrogressive map analysis",
+    "note": "Метод аналізу карт від сучасного стану до минулого з метою дослідження еволюції ландшафту."
+   }
+  ]
+ },
+ "c688609ed8": {
+  "title": "Versatile antibody defangs two types of snake-venom toxins",
+  "abstract": "",
+  "journal": "Nature",
+  "date": "2026-12-07",
+  "doi": "10.1038/d41586-026-03901-7",
+  "url": "https://doi.org/10.1038/d41586-026-03901-7",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "c688609ed8",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "Це рецензована стаття з журналу Nature, присвячена універсальному антитілу. Головна знахідка полягає в тому, що це антитіло знешкоджує два типи токсинів зміїної отрути.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Надано лише заголовок статті без абстракту чи повного тексту з експериментальними даними.",
+  "glossary": [
+   {
+    "term": "antibody",
+    "note": "Білок імунної системи, який здатний зв'язуватися з чужорідними речовинами, такими як токсини."
+   },
+   {
+    "term": "snake-venom toxins",
+    "note": "Отруйні речовини, які виробляються зміями та завдають шкоди організму жертви."
+   }
+  ]
  }
 }

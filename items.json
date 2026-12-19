@@ -14221,5 +14221,445 @@
     "note": "Хімічні речовини на поверхні тіла комах, які беруть участь у хімічній комунікації."
    }
   ]
+ },
+ "436eee09da": {
+  "title": "CaliciTyper: a command-line tool for dual genotyping and genomic surveillance of noroviruses and sapoviruses",
+  "abstract": "Norovirus causes approximately 18% of acute gastroenteritis worldwide, while sapovirus causes 4 to 7% of cases, particularly in young children. Both viruses evolve rapidly due to an error prone polymerase and frequent recombination between the polymerase and capsid genes. Emerging variants evade temporal population immunity, necessitating dual typing of both regions during surveillance and outbreaks. Many laboratories rely on web portals or pipelines restricted to norovirus, limiting throughput and reproducibility in routine surveillance. Therefore, there is a need for software to type both genera reproducibly at scale. Here we present CaliciTyper, the first open source containerised command line tool for dual typing of norovirus and sapovirus under current nomenclature. Separate analysis modules assign norovirus immunotypes, screen for novel genotypes or recombination and optionally annotate antigenic sites strictly on norovirus GII.4 capsids. Performance was evaluated on 5,986 GenBank Caliciviridae sequences (5,658 non reference), held out reference viruses, in silico or simulated amplicons and independent panels of post 2024 genomes and full length recombination controls. Concordance with NoroNet was 99.5% for norovirus capsid, 99.8% for norovirus polymerase and 95.7% for sapovirus capsid. Leave one out analysis recovered 99.3% of human norovirus and 94.7% of dual region sapovirus references with zero misassignments, and synthetic consensus perturbations yielded zero misassignments across 3,283 evaluations. Sapovirus polymerase yield was lower (44.9%), reflecting capsid only GenBank entries and incomplete reference coverage. All post 2024 genomes received the correct genotype, with divergent norovirus GII.4 variants withheld or flagged. In total, 38 of 44 amplified assays reached 98.8 to 100.0% precision and simulated capsid amplicons reached 99.9% precision. Recombination screening achieved 87.5% sensitivity and 77.8% specificity on the full length controls. The full set of 5,986 sequences was typed in 20.8 minutes using 426 megabytes of memory. Overall, CaliciTyper provides a reliable and reproducible offline workflow for routine dual typing, and its recombination screening offers a tractable entry point for phylogenetic confirmation of candidate events.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-18",
+  "doi": "10.64898/2026.12.16.774617",
+  "url": "https://doi.org/10.64898/2026.12.16.774617",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774617v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774617v1.full.pdf",
+  "id": "436eee09da",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic"
+  ],
+  "summary": "",
+  "study_type": "",
+  "evidence": "",
+  "evidence_reason": "",
+  "glossary": []
+ },
+ "dfbf4a87d8": {
+  "title": "Genomic structure and evolutionary diversification of human CROCC gene family",
+  "abstract": "Gene family expansion through segmental duplication has contributed to the evolution of hominid genomes. In primates, repeated duplication of CROCC has given rise to several paralogs, including CROCCP2, which has been implicated in human cortical development. However, how individual members of the CROCC gene family have diverged in genomic structure and coding potential remains poorly understood. We compared two human genome assemblies and one each for chimpanzee and gorilla, identifying 6-10 CROCC-related loci per assembly. Although CROCCP2 and CROCCP4 were present in all three species, the two paralogs shared a composite genomic structure only in the human assemblies examined. This structure included two segments homologous to distant regions of chromosome 3, whose common order and spacing suggest that they underwent duplication together. Despite differences in genomic structure, human and chimpanzee CROCCP2 loci retained nearly the entire sequence of a candidate regulatory element upstream of parental CROCC and had predicted open reading frames of the same length. The predicted amino acid sequences of human CROCCP2 copies exhibited both features distinguishing them from their nonhuman counterparts and variation among human copies. Our findings suggest that features characteristic of the human lineage can emerge through the continued diversification of duplicated genes present in other hominids.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-18",
+  "doi": "10.64898/2026.12.17.774806",
+  "url": "https://doi.org/10.64898/2026.12.17.774806",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774806v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774806v1.full.pdf",
+  "id": "dfbf4a87d8",
+  "topics": [
+   "Антропогенез"
+  ],
+  "terms": [
+   "hominid",
+   "hominids"
+  ],
+  "summary": "У препринті досліджено геномну структуру та еволюційну диверсифікацію родини гена CROCC у людей, шимпанзе й горил. Автори виявили, що паралоги CROCCP2 та CROCCP4 мають спільну складену геномну структуру лише в людських зборах геному.",
+  "study_type": "Препринт",
+  "evidence": "moderate",
+  "evidence_reason": "Дослідження базується на порівнянні кількох геномних зборів без рецензування.",
+  "glossary": [
+   {
+    "term": "сегментарна дупликація",
+    "note": "Повторення великих ділянок ДНК у геномі."
+   },
+   {
+    "term": "паралоги",
+    "note": "Генетичні варіанти, що виникли внаслідок дупликації генів у процесі еволюції."
+   },
+   {
+    "term": "відкрита рамка зчитування",
+    "note": "Ділянка нуклеотидної послідовності, яка потенційно здатна кодувати білок."
+   }
+  ]
+ },
+ "189226bdef": {
+  "title": "Expression, purification, and structural characterization of Chelonia mydas G6PC3",
+  "abstract": "Glucose-6-phosphatase catalytic subunit 3 (G6PC3), also known as G6Pase-{beta}, is an endoplasmic reticulum (ER) membrane phosphatase that plays a crucial role in neutrophil function and survival. Together with the glucose-6-phosphate transporter (G6PT), G6PC3 removes 1,5-anhydroglucitol-6-phosphate, a metabolite that inhibits hexokinases and impairs glycolysis when it builds up. Loss-of-function variants in the human G6PC3 gene cause severe congenital neutropenia type 4. Structural studies of G6PC3 require the production of purified, homogeneous protein suitable for cryo-electron microscopy (cryo-EM). Here, we screened G6PC3 orthologs by transient transfection and identified the green sea turtle (Chelonia mydas) G6PC3 ortholog (ChmG6PC3) as a promising candidate based on its expression level and size-exclusion chromatography (SEC) profile. We then expressed ChmG6PC3 in HEK293S GnTI- cells using the pEG-BacMam system and purified it in lauryl maltose neopentyl glycol and cholesteryl hemisuccinate. SEC analysis and cryo-EM two-dimensional (2D) classification revealed particles assembled in dimers. To provide an additional feature for particle analysis, we fused an ALFA tag to the C terminus of ChmG6PC3. Cryo-EM 2D classification of the tagged protein in the presence of an anti-ALFA nanobody showed features consistent with nanobody binding. This workflow provides a starting point for further optimization and structural characterization of G6PC3 by cryo-EM.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-18",
+  "doi": "10.64898/2026.12.18.775095",
+  "url": "https://doi.org/10.64898/2026.12.18.775095",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775095v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775095v1.full.pdf",
+  "id": "189226bdef",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "turtle"
+  ],
+  "summary": "У цій роботі досліджено експресію, очищення та структурну характеристику каталітичної субодиниці 3 глюкозо-6-фосфатази зеленої морської черепахи (Chelonia mydas G6PC3). Автори ідентифікували цей ортолог як перспективного кандидата для структурних досліджень та отримали двовимірні класифікації за допомогою кріоелектронної мікроскопії, які вказують на димерну будову білка.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це нерецензований препринт, який описує початковий етап вивчення білка без остаточних високоатомних структурних моделей.",
+  "glossary": [
+   {
+    "term": "G6PC3",
+    "note": "Мембранна фосфатаза ендоплазматичного ретикулуму, що відіграє важливу роль у функціонуванні та виживанні нейтрофілів."
+   },
+   {
+    "term": "Кріоелектронна мікроскопія (cryo-EM)",
+    "note": "Метод мікроскопії заморожених зразків, який використовується для визначення тривимірної структури білків."
+   },
+   {
+    "term": "Ортолог",
+    "note": "Гомологічні гени в різних видах, які походять від єдиного предкового гену."
+   }
+  ]
+ },
+ "55f9bebda9": {
+  "title": "NMDA receptor gating implements multiplicative gain modulation in medial entorhinal conjunctive cells",
+  "abstract": "Conjunctive cells in the medial entorhinal cortex combine spatial variables, and their firing is well described by the product of the corresponding tuning curves. Because synapses sum currents, a product requires a nonlinear interaction between the two input pathways. NMDA receptor gating has been proposed as a mechanism for multiplicative gain modulation, but whether it accounts for conjunctive cells remains untested. We show that the voltage-dependent magnesium block of the NMDA receptor provides a graded gain control: an AMPA input relieves the block, so an NMDA input is amplified in proportion to it, making the firing rate approximately multiplicative. We model the population with a Fokker-Planck equation for the membrane-potential distribution of leaky integrate-and-fire neurons. The model reproduces the conjunctive responses of head-direction, centre-bearing, centre-distance, and grid cells on realistic foraging trajectories, as well as the measured tuning properties of these cell types and the multiplicative scaling of head-direction tuning by centre bearing. Removing the magnesium block abolishes the interaction. Both inputs may carry both receptor types, but multiplication requires different receptor compositions; identical compositions are nearly additive. The effect is robust across physiological running speeds and requires subthreshold inputs and stimuli slower than the membrane and NMDA time constants. The model offers a unified account of conjunctive cell types and their supralinear responses, and predicts the effects of NMDA-receptor blockade and hyperpolarization.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-18",
+  "doi": "10.64898/2026.12.11.773380",
+  "url": "https://doi.org/10.64898/2026.12.11.773380",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773380v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773380v1.full.pdf",
+  "id": "55f9bebda9",
+  "topics": [
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "foraging"
+  ],
+  "summary": "Дослідження присвячене тому, як відкриття NMDA-рецепторів реалізує мультиплікативну модуляцію посилення в кон'юнктивних клітинах медіальної енторінальної кори. Автори показують, що потенціалзалежний магнієвий блок NMDA-рецептора забезпечує градаційне управління посиленням, а створена модель відтворює відповіді різних типів клітин на реалістичних траєкторіях.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "low",
+  "evidence_reason": "Це не рецензований препринт, який описує математичне моделювання без проведення нових лабораторних експериментів на живих організмах.",
+  "glossary": [
+   {
+    "term": "NMDA receptor gating",
+    "note": "Процес відкриття та закриття іонних каналів NMDA-рецепторів, який залежить від напруги на мембрані."
+   },
+   {
+    "term": "Conjunctive cells",
+    "note": "Клітини мозку, які поєднують у собі кілька просторових змінних для навігації."
+   },
+   {
+    "term": "Fokker-Planck equation",
+    "note": "Математичне рівняння, яке використовується для опису еволюції розподілу ймовірностей стану нейронів."
+   }
+  ]
+ },
+ "52e1dde8fb": {
+  "title": "How prehistoric poop may have changed life on Earth forever",
+  "abstract": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
+  "journal": "ScienceDaily · Evolution",
+  "date": "2026-12-18",
+  "doi": "",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+  "id": "52e1dde8fb",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "prehistoric"
+  ],
+  "summary": "У новім повідомленні йдеться про те, що накопичення тваринних відходів могло спричинити один із найдраматичніших поворотних моментів в історії життя на Землі. Вчені припускають, що саме екскременти допомогли стимулити кембрійський вибух близько 540 мільйонів років тому.",
+  "study_type": "наукова гіпотеза",
+  "evidence": "low",
+  "evidence_reason": "У тексті зазначено лише припущення вчених без посилань на детальні результати досліджень.",
+  "glossary": [
+   {
+    "term": "Кембрійський вибух",
+    "note": "Еволюційна подія близько 540 мільйонів років тому, під час якої з'явилася більшість основних груп тварин."
+   }
+  ]
+ },
+ "9d037463f6": {
+  "title": "From auroras to ice: A possible pathway toward life's chemical beginnings",
+  "abstract": "How did a lifeless planet become a place where complex molecules could eventually organize into living systems? Scientists have long investigated the chemical ingredients and energy sources that might have contributed to the origin of life. Lightning, ultraviolet radiation, volcanic activity and hydrothermal environments have all been considered possible contributors to prebiotic chemistry.",
+  "journal": "Phys.org · Astrobiology",
+  "date": "2026-12-18",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
+  "id": "9d037463f6",
+  "topics": [
+   "Биоастрономия"
+  ],
+  "terms": [
+   "origin of life",
+   "prebiotic"
+  ],
+  "summary": "У статті розповідається про дослідження вчених щодо того, як безжиттєва планета перетворилася на місце, де могли з'явитися складні молекули та живі системи. Розглядаються можливі джерела енергії та хімічні інгредієнти, такі як блискавки, ультрафіолетове випромінювання, вулканічна активність та гідротермальні середовища, які могли сприяти пребіотичній хімії.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "У тексті згадано загальні гіпотези про походження життя без наведення результатів конкретного нового дослідження чи експерименту.",
+  "glossary": [
+   {
+    "term": "Пребіотична хімія",
+    "note": "Науковий напрямок, що вивчає хімічні процеси, які передували виникненню життя на Землі."
+   },
+   {
+    "term": "Гідротермальні середовища",
+    "note": "Області, зазвичай на дні океанів, де гаряча вода, насичена мінералами, виходить на поверхню."
+   }
+  ]
+ },
+ "c5a097ac6a": {
+  "title": "Army ants give first aid to wounded nestmates while raids are still underway",
+  "abstract": "When army ants of the species Eciton burchellii set out on their raids, hundreds of thousands of individuals swarm through the forests of Central and South America. Their prey includes other ants, whose nests they attack. But those ants fight back, and the raids come at a high cost.",
+  "journal": "Phys.org · Biology",
+  "date": "2026-12-18",
+  "doi": "",
+  "url": "https://phys.org/news/2026-12-army-ants-aid-wounded-nestmates.html",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://phys.org/news/2026-12-army-ants-aid-wounded-nestmates.html",
+  "id": "c5a097ac6a",
+  "topics": [
+   "Муравьи"
+  ],
+  "terms": [
+   "army ants",
+   "ants"
+  ],
+  "summary": "Коли армійські мурахи виду Eciton burchellii здійснюють свої рейди в лісах Центральної та Південної Америки, вони атакують гнізда інших мурах. Проте здобич дає відсіч, через що ці напади коштують мурахам високої ціни.",
+  "study_type": "Новина біології",
+  "evidence": "low",
+  "evidence_reason": "Текст є коротким новинним повідомленням без детальних даних наукового дослідження.",
+  "glossary": [
+   {
+    "term": "Eciton burchellii",
+    "note": "Вид армійських мурах, поширений у Центральній та Південній Америці."
+   }
+  ]
+ },
+ "04a481974b": {
+  "title": "First evidence for Umatilla virus circulation in the Netherlands",
+  "abstract": "Viruses of the genus Orbivirus are non-enveloped, segmented double-stranded RNA viruses that are transmitted between a wide range of vertebrates by hematophagous arthropods, such as midges, mosquitoes and ticks. Among them, bluetongue virus and African horse sickness virus have been extensively studied as they cause disease and mortality in livestock. Umatilla virus (UMAV) was first isolated from a sample of Culex pipiens mosquitoes in 1969 in the USA and has since been isolated from various bird and mosquito species worldwide. However, it remains unclear where and to what extent UMAV circulates and which species are involved in its transmission in these areas. Here, we report the first detection and isolation of UMAV in the Netherlands. UMAV was isolated from two Cx. pipiens pools collected in the summer of 2020, and the full-length coding sequences of all ten viral genome segments were obtained for one isolate. Phylogenetic analyses indicated that all but one segment were most closely related to UMAV sequences detected in Germany in 2019. Only segment 5, encoding the tubule protein NS1, was more closely related to sequences from Japan and Australia, consistent with a reassortment event. During the same summer, UMAV was detected by RT-PCR in 18 additional pools of Cx. pipiens mosquitoes from multiple locations across the Netherlands and in a house sparrow (Passer domesticus) in the city of Lelystad. To investigate a potential association between UMAV infection and avian mortality, we also tested birds found dead during the summer and autumn of 2020, but none tested positive for UMAV. The widespread presence of UMAV in mosquitoes and its detection in a resident bird species provide evidence for UMAV circulation in the Netherlands.",
+  "journal": "bioRxiv (препринт)",
+  "date": "2026-12-18",
+  "doi": "10.64898/2026.12.17.774629",
+  "url": "https://doi.org/10.64898/2026.12.17.774629",
+  "kind": "preprint",
+  "open": true,
+  "oa_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774629v1.full",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774629v1.full.pdf",
+  "id": "04a481974b",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic"
+  ],
+  "summary": "У цій роботі повідомляється про перше виявлення та ізоляцію вірусу Уматилла (UMAV) у Нідерландах. Вірус виділили з пулів комарів Culex pipiens, зібраних улітку 2020 року, а також виявили у хатнього горобця в місті Лелістад.",
+  "study_type": "Препринт (не рецензований)",
+  "evidence": "moderate",
+  "evidence_reason": "Дані ґрунтуються на першому виявленні вірусу в комарах та птаху в Нідерландах, однак це результати препринту, який ще не пройшов незалежного рецензування.",
+  "glossary": [
+   {
+    "term": "Orbivirus",
+    "note": "Рід нерегулярних дволанцюгових РНК-вірусів, які передаються кровосисними членистоногими."
+   },
+   {
+    "term": "Реасортимент",
+    "note": "Процес обміну сегментами геному між різними штамами вірусів під час спільного зараження клітини."
+   },
+   {
+    "term": "Філогенетичний аналіз",
+    "note": "Метод дослідження еволюційних зв'язків між різними організмами чи вірусами на основі їхнього генетичного матеріалу."
+   }
+  ]
+ },
+ "416dce517c": {
+  "title": "A stalled 100,000-year-old human expansion wave out of Africa",
+  "abstract": "Homo sapiens dispersed out of Africa repeatedly before 80,000 years ago, but as far as we know, these dispersals left no detectable genetic ancestry in living non-Africans. Why they failed is unclear. We present luminescence ages from southern Oman for Nubian Levallois, a stone tool tradition that spread from the Nile Valley (approximately 150,000 years ago) to southern Arabia and the Levant (approximately 110,000 to 80,000 years ago). Its bounded chronology and geography, as well as the absence of any indigenous substrate in southern Oman, suggest that Nubian technology tracks a discrete population dispersal. This tradition disappeared with aridification and was followed in southern Oman by a distinct miniaturized industry. These results suggest that early human dispersals out of Africa were demographically fragile, and their success depended on climate.",
+  "journal": "Science",
+  "date": "2026-12-17",
+  "doi": "10.1126/science.aeg9511",
+  "url": "https://doi.org/10.1126/science.aeg9511",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "416dce517c",
+  "topics": [
+   "Антропогенез",
+   "Археология"
+  ],
+  "terms": [
+   "homo sapiens",
+   "early human",
+   "stone tool"
+  ],
+  "summary": "Дослідження аналізує ранні міграції людей з Африки до того, як сформувалося сучасне неафриканське генетичне походження. Автори з'ясували, що поширення кам'яної індустрії нубійського Леваллуа з Африки до Аравії залежало від клімату, а її зникнення було пов'язане з аридизацією.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Оцінка базується на конкретних датуваннях методом люмінесценції для нубійського Леваллуа в південному Омані.",
+  "glossary": [
+   {
+    "term": "Нубійський Леваллуа",
+    "note": "Певна традиція виготовлення кам'яних знарядь праці, що поширилася з долини Нілу до південної Аравії та Леванту."
+   },
+   {
+    "term": "Аридизація",
+    "note": "Процес посилення посушливості клімату, що призводить до зменшення вологості та опадів."
+   }
+  ]
+ },
+ "2e882446d9": {
+  "title": "This australian frog has a hidden color-shifting superpower",
+  "abstract": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
+  "journal": "ScienceDaily · Plants & Animals",
+  "date": "2026-12-18",
+  "doi": "",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+  "kind": "news",
+  "open": true,
+  "oa_url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+  "id": "2e882446d9",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "frog",
+   "frogs"
+  ],
+  "summary": "У новому дослідженні повідомляється про знахідку в ендемічної австралійської жаби. Вона має шкіру зі здатністю змінювати колір від блакитного до зеленого з перламутровим відтінком. Ця особливість може пояснити, як жаби використовують світлові ефекти для захисту від хижаків.",
+  "study_type": "Новина",
+  "evidence": "low",
+  "evidence_reason": "Текст є коротким прес-релізом без детальних методологічних даних чи результатів повноцінного наукового дослідження.",
+  "glossary": [
+   {
+    "term": "оптичний секрет",
+    "note": "Властивість світла та зорового сприйняття, пов'язана зі зміною кольору."
+   }
+  ]
+ },
+ "c9f02acc23": {
+  "title": "Genomic architecture of species-specific sex pheromone variation and mate choice in two parasitoid wasp species",
+  "abstract": "How new species arise remains one of the central questions in biology, particularly when it comes to the molecular and phenotypic mechanisms governing species discrimination and mate choice. While shifts in sexual communication have the potential to drive speciation, the links between signaling divergence, behavioral preference and genomic architecture remain poorly understood. Here, we dissect the chemical and genomic basis underlying species-specific cuticular sex pheromone blends and their role in mate choice between two parasitoid wasp species, Nasonia giraulti and N. longicornis. Exploiting their haplo-diploid sex determination, we use high-resolution quantitative trait locus (QTL) mapping, chemical profiling, and mate choice assays to identify three key pheromonal compounds strongly correlating with mate preference. Various genomic regions explaining their species-specific variation co-localize with candidate genes involved in cuticular pheromone biosynthesis, suggesting a potential link between these loci and the divergence in chemical signaling and mate preference. This study is among the first to correlate variation in individual pheromonal compounds with mate choice and their underlying genomic basis in a haplodiploid system. Our findings offer a rare glimpse into the encoding mechanisms of species-specific preference in complex chemical profiles and how sexual signaling divergence can potentially contribute to mate discrimination and reproductive isolation. A Nasonia longicornis male is crossed with a Nasonia giraulti female to produce first-generation virgin females, which then produce second-generation hybrid males, that are backcrossed to the parental strain to generate clonal female sibships. Exemplary sex- and species-specific Quantitative trait locus (QTL) mapping results are shown based on the female sibships and their hybrid fathers. The mapped genotypes are separated according to sex and species specificity, and the phenotypes according to mate choice and pheromone variation.",
+  "journal": "Communications Biology",
+  "date": "2026-12-08",
+  "doi": "10.1038/s42003-026-11455-7",
+  "url": "https://doi.org/10.1038/s42003-026-11455-7",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://www.nature.com/articles/s42003-026-11455-7.pdf",
+  "pdf_url": "https://www.nature.com/articles/s42003-026-11455-7.pdf",
+  "id": "c9f02acc23",
+  "topics": [
+   "Эволюция",
+   "Поведенческая биология"
+  ],
+  "terms": [
+   "speciation",
+   "mate choice"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується хімічна та геномна основа специфічних статевих феромонів та їхній вплив на вибір партнерів у двох видів паразитоїдних ос, Nasonia giraulti та N. longicornis. Використовуючи картирування локусів кількісних ознак (QTL), автори виявили ключові феромонні сполуки та геномні регіони, які корелюють із вибором партнерів і можуть сприяти репродуктивній ізоляції.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на використанні високоточного картирування QTL, хімічного профілювання та аналізу поведінки у двох видів ос.",
+  "glossary": [
+   {
+    "term": "статевий феромон",
+    "note": "Хімічна речовина, що виділяється організмом для залучення статевого партнера."
+   },
+   {
+    "term": "локус кількісних ознак (QTL)",
+    "note": "Ділянка геному, яка пов'язана з певною фенотиповою ознакою, що має кількісний характер."
+   },
+   {
+    "term": "паразитоїдна оса",
+    "note": "Комаха, личинки якої розвиваються за рахунок живлення тілом інших організмів, зазвичай інших членистоногих."
+   }
+  ]
+ },
+ "5ba389830b": {
+  "title": "Introducing photogrammetry in Islamic Archaeology: Tools, challenges, and applicability for Algerian students",
+  "abstract": "",
+  "journal": "Digital Applications in Archaeology and Cultural Heritage",
+  "date": "2026-12-08",
+  "doi": "10.1016/j.daach.2026.e00630",
+  "url": "https://doi.org/10.1016/j.daach.2026.e00630",
+  "kind": "article",
+  "open": false,
+  "oa_url": "",
+  "pdf_url": "",
+  "id": "5ba389830b",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeology"
+  ],
+  "archive_2026": true,
+  "summary": "У статті розглядається впровадження фотограмметрії в ісламській археології з акцентом на інструменти, виклики та застосовність для алжирських студентів. Через відсутність анотації в джерелі конкретні основні висновки не наводяться.",
+  "study_type": "Рецензована стаття",
+  "evidence": "low",
+  "evidence_reason": "Текст джерела не містить анотації чи результатів дослідження.",
+  "glossary": [
+   {
+    "term": "Фотограмметрія",
+    "note": "Метод визначення геометричних характеристик об'єктів за їхніми фотографіями."
+   },
+   {
+    "term": "Ісламська археологія",
+    "note": "Галузь археології, що вивчає матеріальну культуру ісламського періоду."
+   }
+  ]
+ },
+ "88747f937e": {
+  "title": "Fuel for the machine: Predation of Micrurus paraensis (Serpentes: Elapidae) by the queen of the forest Drymarchon corais (Serpentes: Colubridae), with notes on its hunting behavior",
+  "abstract": "We report the first record of predation of Micrurus paraensis by Drymarchon corais, observed on 24 February 2019 in Feliz Natal, Mato Grosso, Brazil. Drymarchon corais held the coral snake by the head and swallowed it head-first. During the interaction, M. paraensis apparently threw the posterior portion of its body over the predator’s head, possibly attempting to free itself and escape. Published records indicate that D. corais subdues several snake species, including venomous ones, frequently seizing and swallowing them head-first. We suggest that D. corais may employ a hunting strategy similar to that described for its congener, involving head location and seizure, repeated biting, and vigorous chewing, thereby reducing the risk of retaliation by venomous prey. This record expands knowledge of the diet and predatory behavior of D. corais, identifies a new predator of M. paraensis, and highlights the value of citizen science for elucidating ophidian natural history.",
+  "journal": "Herpetologia Brasileira",
+  "date": "2026-12-07",
+  "doi": "10.67174/833fvx92",
+  "url": "https://doi.org/10.67174/833fvx92",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://hb.sbherpetologia.org.br/index.php/hb/article/download/283/228",
+  "pdf_url": "https://hb.sbherpetologia.org.br/index.php/hb/article/download/283/228",
+  "id": "88747f937e",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "snake"
+  ],
+  "archive_2026": true,
+  "summary": "У статті повідомляється про перший зафіксований випадок полювання змії виду Drymarchon corais на кораллового аспіда Micrurus paraensis у Бразилії. Спостереження розширює знання про раціон і поведінку хижака, а також демонструє потенційну стратегію уникнення отруйних укусів здобичі.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Наведено опис одного конкретного польового спостереження та посилання на опубліковані раніше дані.",
+  "glossary": [
+   {
+    "term": "Micrurus paraensis",
+    "note": "Вид отруйних змій родини аспідових."
+   },
+   {
+    "term": "Drymarchon corais",
+    "note": "Вид неотруйних великих змій родини полозових."
+   },
+   {
+    "term": "Conener",
+    "note": "Організм, що належить до того ж самого роду."
+   }
+  ]
  }
 }

@@ -15009,5 +15009,120 @@
     "note": "Отруйні речовини, які виробляються зміями та завдають шкоди організму жертви."
    }
   ]
+ },
+ "d905a02ee0": {
+  "title": "Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders",
+  "abstract": "Sexual conflict has been hypothesized as a driver of speciation, though its effects are likely heterogeneous across phylogenies and between sexes. The Gerromorpha (semi-aquatic bugs), which inhabit water surfaces across diverse aquatic environments, have long served as a model for studying sexual conflict. While previous studies have focused on rapid antagonistic coevolution and the genetic basis of sexually antagonistic traits, the macroevolutionary consequences of asymmetrical sexual conflict—particularly male-dominated grasping traits vs. female resistance—remain largely unexplored. Within the subgenus Pseudovelia, males exhibit pronounced phenotypic diversification in grasping structures, whereas females show modest, clade-specific resistance traits, suggesting male-biased asymmetric conflict. This system presents a valuable opportunity to examine how sexual conflict influences diversification and asymmetrical trait evolution across lineages. Using 204 individuals, representing over half of the subgenus’s species diversity, we reconstructed a time-calibrated phylogeny, quantified diversification rates, assessed sexual conflict intensity across clades, and analyzed correlations between sexual trait evolution and diversification. Our results reveal extensive phylogenetic conflict, particularly within the East Asian clade, driven by introgression and incomplete lineage sorting (ILS). Furthermore, we observe significant phylogenetic heterogeneity in both phenotypic evolution and diversification rates. Notably, a male ‘trait package’ enhancing grasping ability likely drives rapid diversification in the recently radiated ‘South China’ lineage. In contrast, grasping traits involving abdominal segment VIII are associated with lower conflict intensity, facilitating greater evolutionary flexibility in female resistance and resulting in lineage-specific counter-adaptations. These findings highlight the heterogeneous dynamics of asymmetrical sexual conflict in shaping diversification and speciation.",
+  "journal": "eLife",
+  "date": "2026-12-08",
+  "doi": "10.7554/elife.112129.3",
+  "url": "https://doi.org/10.7554/elife.112129.3",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://cdn.elifesciences.org/articles/112129/elife-112129-v1.pdf",
+  "pdf_url": "https://cdn.elifesciences.org/articles/112129/elife-112129-v1.pdf",
+  "id": "d905a02ee0",
+  "topics": [
+   "Эволюция"
+  ],
+  "terms": [
+   "phylogenetic",
+   "macroevolutionary",
+   "speciation",
+   "phylogenies",
+   "phylogeny"
+  ],
+  "archive_2026": true,
+  "summary": "Дослідження присвячене вивченню асиметричного статевого конфлікту у підроді дрібних водомірок Pseudovelia та його макроеволюційних наслідків. Автори реконструювали філогенію та встановили, що ознаки самців, які посилюють здатність до захоплення, сприяють швидкій диверсифікації у нещодавній лінії Південного Китаю, тоді як інші ознаки пов'язані з нижчою інтенсивністю конфлікту.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на аналізі 204 особин, побудові часу каліброваної філогенії та кількісній оцінці темпів диверсифікації.",
+  "glossary": [
+   {
+    "term": "Героморфи",
+    "note": "Інфраряд напівводяних клопів, що мешкають на поверхні води в різних водних середовищах."
+   },
+   {
+    "term": "Інтрогресія",
+    "note": "Перенесення генетичного матеріалу між різними видами внаслідок схрещування гібридів."
+   },
+   {
+    "term": "Диверсифікація",
+    "note": "Процес збільшення різноманітності видів у межах певної групи організмів."
+   }
+  ]
+ },
+ "68e397b8ac": {
+  "title": "Exploring the Utility of Coca-Cola Bottles as Chronologically Sensitive Indicators for Interpreting World War II Sites",
+  "abstract": "While World War II battlefield sites are spatially and chronologically well defined, military bases and occupation sites are spatially more amorphous, with fluctuating personnel levels and infrastructure, depending on the progress of the war. Fine-grained dating of military occupation sites solely from movable material culture has proven difficult, as most artefacts are insensitive to fine-grained chronological analysis. Borrowing from numismatic dating of Roman-era military camps, this paper expands the methodological toolkit available to historical archaeologists by demonstrating that mass-produced items of material culture, such as Coca-Cola soft drink bottles, can provide a chronologically sensitive diagnostic tool to develop a chronology for occupation sites. This methodology is exemplified with a case study of the U.S. occupation sites on Majuro Atoll, Marshall Islands. The analysis demonstrates that manufacturing dates, combined with bottle typology and spatial distribution, can help distinguish different phases of site use and identify activities that are poorly documented in historical records. The predominance of bottles manufactured in 1945 and 1946, despite the peak of military activity occurring in 1944, also shows that bottle-date frequencies cannot be treated as direct proxies for personnel numbers or occupation intensity. Rather, their interpretation must account for patterns of supply, consumption, reuse and discard. Where bottles survive in sufficient numbers, and in identifiable archaeological contexts, they can provide a useful chronological complement to documentary evidence, particularly at military occupation sites with changing functions and extended periods of use.",
+  "journal": "Archaeological Studies",
+  "date": "2026-12-08",
+  "doi": "10.3390/archaeolstud1010003",
+  "url": "https://doi.org/10.3390/archaeolstud1010003",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://doi.org/10.3390/archaeolstud1010003",
+  "pdf_url": "",
+  "id": "68e397b8ac",
+  "topics": [
+   "Археология"
+  ],
+  "terms": [
+   "archaeologists",
+   "archaeological"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджується можливість використання пляшок з-під Coca-Cola як хронологічно чутливих індикаторів для датування військових об'єктів часів Другої світової війни. Головний висновок полягає в тому, що дати виробництва, типологія та просторовий розподіл таких масових предметів допомагають розрізнити фази використання пам'яток, хоча частоту пляшок не можна розглядати як прямий показник чисельності особового складу.",
+  "study_type": "Рецензована стаття",
+  "evidence": "moderate",
+  "evidence_reason": "Методологію підтверджено конкретним кейс-дослідженням об'єктів американської окупації на атолі Маджуро.",
+  "glossary": [
+   {
+    "term": "нумізматичне датування",
+    "note": "Метод визначення віку археологічних об'єктів за знахідками монет."
+   },
+   {
+    "term": "рухома матеріальна культура",
+    "note": "Артефакти та предмети побуту, які можна переміщувати в провідних археологічних контекстах."
+   }
+  ]
+ },
+ "9ab8341ee0": {
+  "title": "A systematic comparison of predictive models on the retina",
+  "abstract": "Understanding the nonlinear encoding mechanisms of retinal ganglion cells (RGCs) in response to various visual stimuli presents a central challenge in neuroscience, driving the development of increasingly complex predictive models. Here, we systematically evaluate linear-nonlinear (LN) models - applying various regularization techniques - and convolutional neural networks (CNNs) of increasing depth, to predict RGC responses to white noise and natural movies. Our analysis includes publicly available datasets from marmoset and salamander retinas. We demonstrate that LN models, when equipped with appropriate inductive biases, can achieve robust predictive performance on neural responses to both white noise and natural movie stimuli. The optimal inductive biases vary substantially across datasets and stimulus types, indicating that the LN model's performance is susceptible to these choices. This warrants care when using LN models as baselines: their performance is not fixed, and inappropriate design choices can lead to \"unfair\"comparisons. However, even in the optimal inductive bias scenario, CNNs consistently outperform LN models across conditions, confirming the advantage derived from their nonlinear representation capacity. Investigating cross-stimulus generalization, we observe that models trained on white noise generalize better to natural movies than vice versa. Notably, LN models exhibit a smaller performance gap between in-domain and cross-domain predictions on white noise compared to CNNs, suggesting that the nonlinear processing captured by CNNs is more stimulus-specific. Overall, this study provides valuable benchmarks and methodological insights for neuroscientists designing predictive models of retinal encoding.",
+  "journal": "PLoS ONE",
+  "date": "2026-12-07",
+  "doi": "10.1371/journal.pone.0364149",
+  "url": "https://doi.org/10.1371/journal.pone.0364149",
+  "kind": "article",
+  "open": true,
+  "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364149&type=printable",
+  "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364149&type=printable",
+  "id": "9ab8341ee0",
+  "topics": [
+   "Герпетология"
+  ],
+  "terms": [
+   "salamander"
+  ],
+  "archive_2026": true,
+  "summary": "У статті досліджуються нелінійні механізми кодування гангліозних клітин сітківки за допомогою систематичної оцінки лінійно-нелінійних моделей та згорткових нейронних мереж на основі публічних наборів даних. Дослідження показало, що згорткові нейронні мережі перевершують лінійно-нелінійні моделі в умовах різноманітних візуальних стимулів, тоді як ефективність останніх суттєво залежить від правильності вибору індуктивних упереджень.",
+  "study_type": "Рецензована стаття",
+  "evidence": "high",
+  "evidence_reason": "Дослідження базується на систематичній оцінці моделей за допомогою публічних наборів даних з сітківки мармозетки та саламандри.",
+  "glossary": [
+   {
+    "term": "гангліозні клітини сітківки",
+    "note": "Тип нейронів у сітківці ока, які обробляють візуальну інформацію та передають її до головного мозку."
+   },
+   {
+    "term": "згорткові нейронні мережі",
+    "note": "Клас штучних нейронних мереж, які ефективно обробляють дані з просторовою структурою, наприклад зображення."
+   },
+   {
+    "term": "індуктивні упередження",
+    "note": "Припущення або обмеження моделі, які допомагають їй краще узагальнювати дані під час навчання."
+   }
+  ]
  }
 }
